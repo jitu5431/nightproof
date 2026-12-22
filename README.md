@@ -4,6 +4,10 @@ Foundation for an autonomous, evidence-driven mutation-testing and test-suite
 improvement platform for the WeMakeDevs Night Shift Hackathon 2026
 (Sonar and Future AGI). Tirion is the primary development agent.
 
+**Milestone 4: real third-party targets.** NightProof found a genuine test gap in a pinned
+copy of the open-source library boltons, and Tirion wrote a test that closes it; see
+[the recorded results](docs/target-boltons.md).
+
 **Milestone 2: one complete sample experiment.** Real Omega orchestration selects
 one controlled mutation, Tirion generates the missing regression test, and independent
 Pytest runs prove the test kills the mutant. This is not yet a general-purpose
@@ -101,8 +105,8 @@ Neither role claims to have generated a new test or verified a mutation.
 
 ## Safety and boundaries
 
-Only the bundled trusted sample is executed. There is no external-repository
-mutation path. Environment allowlisting and a temporary HOME protect subprocesses
+Only the bundled sample and the pinned, reviewed targets in `targets/` are executed.
+Mutation happens in disposable copies, never in a clone. Environment allowlisting and a temporary HOME protect subprocesses
 from inherited credentials, but **are not an OS filesystem or network sandbox**.
 Do not point this implementation at untrusted code. A per-run SQLite lock prevents
 concurrent owners of the same experiment and is released automatically on process
@@ -119,6 +123,7 @@ permission to log secrets. Omega automatic tracing is explicitly disabled.
 ## Documentation
 
 - [Complete sample experiment and actual evidence](docs/experiment.md)
+- [Real target: pinned boltons](docs/target-boltons.md) and [dateutil](docs/target-dateutil.md)
 - [Architecture and future algorithms](docs/architecture.md)
 - [Development and verified Omega API surface](docs/development.md)
 - [Testing and evidence interpretation](docs/testing.md)

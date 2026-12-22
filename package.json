@@ -11,6 +11,7 @@
     "start": "node dist/cli.js",
     "demo": "tsx src/cli.ts",
     "experiment": "tsx src/experiment-cli.ts",
+    "target": "tsx src/target-cli.ts",
     "experiment:built": "node dist/experiment-cli.js",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src tests scripts --max-warnings=0",

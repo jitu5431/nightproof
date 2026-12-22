@@ -6,9 +6,11 @@ import { atomicWrite, readText, writeJson } from '../src/evidence/files.js';
 import type { CommandResult } from '../src/execution/process.js';
 import {
   generationPrompt,
+  modelRoute,
   parseGeneration,
   recoverStoragePreflight,
   tirionGenerator,
+  tirionPrompt,
   usageNumbers,
 } from '../src/integrations/tirion.js';
 import { temporaryDirectory } from './helpers/fixtures.js';
@@ -96,6 +98,26 @@ await test('bounded generator runs once, stores the command and replays without 
   assert.match(readText(join(directory, 'generation.prompt.txt')), /fixture-source/);
   assert.ok(existsSync(join(directory, 'generation.started.json')));
   await assert.rejects(generate({ ...request, source: 'changed' }), /input changed/);
+});
+
+await test('an explicit model is passed as documented flags and malformed names are refused', async (t) => {
+  let args: string[] = [];
+  const generate = tirionPrompt((options) => {
+    args = options.args;
+    return Promise.resolve(result(success));
+  }, 'some-plan/model-1.5');
+  await generate({ directory: temporaryDirectory(t), prompt: 'fixture', maxOutputTokens: 700 });
+  assert.deepEqual(args.slice(-4), [
+    '--build-provider-profile',
+    'some-plan',
+    '--build-base-model',
+    'model-1.5',
+  ]);
+  assert.equal(args[args.indexOf('--max-output-tokens') + 1], '700');
+  assert.ok(args.includes('--deny-tool') && args.includes('--no-subagents'));
+  assert.deepEqual(modelRoute(undefined), []);
+  for (const name of ['', 'model', '--flag/model', 'a/b/c', 'a/--b', 'a b/c'])
+    assert.throws(() => modelRoute(name), /provider-profile/);
 });
 
 await test('uncertain outcomes, recursion and failed commands never silently retry', async (t) => {

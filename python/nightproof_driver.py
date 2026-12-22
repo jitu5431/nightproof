@@ -218,37 +218,16 @@ def _atomic_json(path: Path, value: dict) -> None:
             temporary.unlink(missing_ok=True)
 
 
-def run_pytest(selections: list[str]) -> int:
-    """Run selected copied files in the working directory and atomically persist evidence.
-
-    The caller isolates a run by choosing the working directory. No argument can name
-    the evidence location, and an existing report is never overwritten.
-    """
-    root = Path.cwd().resolve()
-    destination = root / REPORT_NAME
-    if destination.exists():
-        raise ValueError("A fresh isolated directory is required.")
-    if not selections or os.environ.get("PYTEST_DISABLE_PLUGIN_AUTOLOAD") != "1":
-        raise ValueError("Explicit test selection and disabled plugin autoload are required.")
-    if os.environ.get("PYTEST_ADDOPTS") or os.environ.get("PYTEST_PLUGINS"):
-        raise ValueError("Ambient pytest configuration is not supported.")
-    for selection in selections:
-        filename, *nodes = selection.split("::")
-        if (
-            not filename.startswith("test_") or not filename.endswith(".py")
-            or "/" in filename or "\\" in filename or "\x00" in selection
-            or any(not node or "/" in node or "\\" in node for node in nodes)
-            or not (root / filename).is_file()
-            or (root / filename).resolve().parent != root
-        ):
-            raise ValueError("Only explicit isolated test files or node IDs are supported.")
-
-    import pytest
-
-    result = {
+def empty_result() -> dict:
+    return {
         "exitCode": 2, "collected": 0, "nodeIds": [],
         "collectionErrors": [], "reports": [],
     }
+
+
+def evidence_plugin(result: dict, root: Path):
+    """A pytest plugin that records collection and per-phase outcomes into ``result``."""
+    import pytest
 
     class EvidencePlugin:
         def pytest_collection_finish(self, session):
@@ -285,10 +264,41 @@ def run_pytest(selections: list[str]) -> int:
                 "line": line + 1 if line is not None else None,
             })
 
+    return EvidencePlugin()
+
+
+def run_pytest(selections: list[str]) -> int:
+    """Run selected copied files in the working directory and atomically persist evidence.
+
+    The caller isolates a run by choosing the working directory. No argument can name
+    the evidence location, and an existing report is never overwritten.
+    """
+    root = Path.cwd().resolve()
+    destination = root / REPORT_NAME
+    if destination.exists():
+        raise ValueError("A fresh isolated directory is required.")
+    if not selections or os.environ.get("PYTEST_DISABLE_PLUGIN_AUTOLOAD") != "1":
+        raise ValueError("Explicit test selection and disabled plugin autoload are required.")
+    if os.environ.get("PYTEST_ADDOPTS") or os.environ.get("PYTEST_PLUGINS"):
+        raise ValueError("Ambient pytest configuration is not supported.")
+    for selection in selections:
+        filename, *nodes = selection.split("::")
+        if (
+            not filename.startswith("test_") or not filename.endswith(".py")
+            or "/" in filename or "\\" in filename or "\x00" in selection
+            or any(not node or "/" in node or "\\" in node for node in nodes)
+            or not (root / filename).is_file()
+            or (root / filename).resolve().parent != root
+        ):
+            raise ValueError("Only explicit isolated test files or node IDs are supported.")
+
+    import pytest
+
+    result = empty_result()
     result["exitCode"] = int(pytest.main([
         "-c", "/dev/null", f"--confcutdir={root}",
         "-p", "no:cacheprovider", "--assert=plain", "-q", *selections,
-    ], plugins=[EvidencePlugin()]))
+    ], plugins=[evidence_plugin(result, root)]))
     _atomic_json(destination, result)
     return result["exitCode"]
 

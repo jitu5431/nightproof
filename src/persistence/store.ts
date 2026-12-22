@@ -105,6 +105,18 @@ export class StateStore {
       .run(experiment.id, experiment.runId, JSON.stringify(experiment));
   }
 
+  /** Commit an experiment and its ledger event together; a repeated event ID is refused. */
+  recordExperiment(experiment: Experiment, value: ExecutionEvent): void {
+    const event = executionEventSchema.parse(value);
+    if (event.runId !== experiment.runId) throw new Error('Experiment/event run mismatch');
+    this.transaction(() => {
+      this.saveExperiment(experiment);
+      this.db
+        .prepare('INSERT INTO events VALUES (?, ?, ?)')
+        .run(event.id, event.runId, JSON.stringify(event));
+    });
+  }
+
   getExperiment(id: string): Experiment | undefined {
     return this.read(
       this.db.prepare('SELECT document FROM experiments WHERE id=?').get(id),

@@ -1,5 +1,5 @@
 import { existsSync, mkdirSync, renameSync } from 'node:fs';
-import { homedir } from 'node:os';
+import { homedir, userInfo } from 'node:os';
 import { join } from 'node:path';
 import { z } from 'zod';
 import { atomicWrite, readJson, readText, writeJson } from '../evidence/files.js';
@@ -75,8 +75,14 @@ export function parseGeneration(stdout: string): GenerationResult {
   return { source: `${source.trimEnd()}\n`, origin: 'tirion', usage: usageNumbers(parsed) };
 }
 
-/** One explicit recovery, only for the observed storage failure before any model step. */
-export function recoverStoragePreflight(directory: string): void {
+export const STORAGE_FAILURE = 'tool error: could not open storage-admission lock ';
+export const QUOTA_REFUSAL = 'quota exhausted; ';
+
+/** One explicit recovery, only for an allowed refusal that happened before any model step. */
+export function recoverStoragePreflight(
+  directory: string,
+  allowed: readonly string[] = [STORAGE_FAILURE],
+): void {
   const receiptPath = join(directory, 'generation.command.json');
   const archived = join(directory, 'generation.preflight-failure.json');
   if (existsSync(archived)) throw new Error('Storage preflight recovery was already attempted');
@@ -93,7 +99,7 @@ export function recoverStoragePreflight(directory: string): void {
     commandSucceeded(receipt) ||
     receipt.timedOut ||
     receipt.outputLimitExceeded ||
-    !proof.error.startsWith('tool error: could not open storage-admission lock ')
+    !allowed.some((prefix) => proof.error.startsWith(prefix))
   ) {
     throw new Error('No proven pre-dispatch storage failure; refusing another inference attempt');
   }
@@ -104,12 +110,30 @@ export function recoverStoragePreflight(directory: string): void {
   );
 }
 
-/** Exactly one bounded inference attempt per run; no automatic quota/auth retries. */
-export function tirionGenerator(execute: typeof runCommand = runCommand): TestGenerator {
-  return async ({ directory, source, tests }) => {
+export interface PromptRequest {
+  directory: string;
+  prompt: string;
+  maxOutputTokens: number;
+}
+export type PromptGenerator = (request: PromptRequest) => Promise<GenerationResult>;
+
+/** A configured Tirion provider profile and base model, as `<profile>/<model>`. */
+export function modelRoute(route: string | undefined): string[] {
+  if (route === undefined) return [];
+  const [, profile, model] = /^([a-z0-9][\w-]*)\/([a-z0-9][\w.-]*)$/i.exec(route) ?? [];
+  if (!profile || !model) throw new Error('The model must be <provider-profile>/<base-model>');
+  return ['--build-provider-profile', profile, '--build-base-model', model];
+}
+
+/** Exactly one bounded inference attempt per directory; no automatic quota/auth retries. */
+export function tirionPrompt(
+  execute: typeof runCommand = runCommand,
+  route?: string,
+): PromptGenerator {
+  const routeArguments = modelRoute(route);
+  return async ({ directory, prompt, maxOutputTokens }) => {
     if (process.env['NIGHTPROOF_GENERATION_CHILD'] === '1')
       throw new Error('Recursive NightProof generation is forbidden');
-    const prompt = generationPrompt(source, tests);
     const promptPath = join(directory, 'generation.prompt.txt');
     const receiptPath = join(directory, 'generation.command.json');
     const startedPath = join(directory, 'generation.started.json');
@@ -126,6 +150,8 @@ export function tirionGenerator(execute: typeof runCommand = runCommand): TestGe
       const env: NodeJS.ProcessEnv = {
         PATH: process.env['PATH'] ?? '/usr/bin:/bin',
         HOME: homedir(),
+        // A Claude plan's sign-in is looked up in the macOS keychain by account name.
+        USER: userInfo().username,
         TMPDIR: cwd,
         NIGHTPROOF_GENERATION_CHILD: '1',
         DO_NOT_TRACK: '1',
@@ -151,13 +177,14 @@ export function tirionGenerator(execute: typeof runCommand = runCommand): TestGe
           '--max-model-requests',
           '1',
           '--max-output-tokens',
-          '1500',
+          String(maxOutputTokens),
           '--reasoning-effort',
           'low',
           '--timeout',
           '90',
           '--ephemeral',
           '--quiet',
+          ...routeArguments,
         ],
         cwd,
         env,
@@ -173,5 +200,10 @@ export function tirionGenerator(execute: typeof runCommand = runCommand): TestGe
       );
     return parseGeneration(receipt.stdout);
   };
+}
+export function tirionGenerator(execute: typeof runCommand = runCommand): TestGenerator {
+  const generate = tirionPrompt(execute);
+  return ({ directory, source, tests }) =>
+    generate({ directory, prompt: generationPrompt(source, tests), maxOutputTokens: 1500 });
 }
 export const generateWithTirion = tirionGenerator();

@@ -1,0 +1,107 @@
+import { join, resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { parseArgs } from 'node:util';
+import { parseConfig } from './config.js';
+import { assertRunId, canonicalPath, readJson } from './evidence/files.js';
+import { sanitizeText } from './execution/process.js';
+import { createLogger } from './logging.js';
+import { runTarget } from './orchestration/target.js';
+import { StateStore } from './persistence/store.js';
+import { checkConsistency } from './target/consistency.js';
+import { PinnedTarget } from './target/checkout.js';
+import { loadTargetConfig } from './target/config.js';
+import { requestSchema, targetManifestSchema, targetSummarySchema } from './target/contracts.js';
+import { combineProjections, project } from './target/stats.js';
+
+export const USAGE = [
+  'Usage: npm run target -- <command>',
+  '  setup <target>                                  clone the pin and create its venv',
+  '  investigate <target> <run-id>                   run the configured investigations',
+  '  benchmark <target> <run-id> --count N --seed N  time a sample, without model calls',
+  '  resume <run-id> [--retry-preflight]             continue an interrupted run',
+  '  inspect <run-id>                                check and print stored results',
+  '     investigate and resume accept --model <provider-profile>/<base-model>',
+  '  project <investigation-run> <benchmark-run>...  size a seven-hour run',
+].join('\n');
+
+export async function targetCommand(args: string[], env: NodeJS.ProcessEnv): Promise<string> {
+  const { positionals, values } = parseArgs({
+    args,
+    allowPositionals: true,
+    options: {
+      count: { type: 'string' },
+      seed: { type: 'string' },
+      model: { type: 'string' },
+      'retry-preflight': { type: 'boolean' },
+    },
+  });
+  const [command, first, second, ...rest] = positionals;
+  const { dataDir } = parseConfig(env);
+  const directoryOf = (runId: string): string => {
+    assertRunId(runId);
+    return join(canonicalPath(dataDir), 'runs', runId);
+  };
+  const read = (runId: string) => ({
+    manifest: readJson(join(directoryOf(runId), 'manifest.json'), targetManifestSchema),
+    summary: readJson(join(directoryOf(runId), 'summary.json'), targetSummarySchema),
+  });
+  const print = (value: unknown): string => JSON.stringify(value, null, 2);
+  if (command === 'project' && first && second) {
+    const { survivorCyclesMs } = read(first).summary;
+    return print(
+      combineProjections(
+        [second, ...rest].map((runId) => {
+          const { manifest, summary } = read(runId);
+          return project(manifest, summary, survivorCyclesMs);
+        }),
+      ),
+    );
+  }
+  if (rest.length > 0 || !first) throw new Error(USAGE);
+  if (command === 'setup' && !second)
+    return print(
+      await new PinnedTarget(loadTargetConfig(first), canonicalPath(dataDir)).setup(
+        env['PATH'] ?? '/usr/bin:/bin',
+      ),
+    );
+  if ((command === 'investigate' || command === 'benchmark') && second) {
+    const request = requestSchema.parse({
+      mode: command,
+      count: Number(values.count),
+      seed: Number(values.seed),
+    });
+    const start = { target: first, request };
+    return print(await runTarget({ runId: second, dataDir, start, model: values.model }));
+  }
+  if (command === 'resume' && !second)
+    return print(
+      await runTarget({
+        runId: first,
+        dataDir,
+        model: values.model,
+        retryPreflight: values['retry-preflight'] ?? false,
+      }),
+    );
+  if (command === 'inspect' && !second) {
+    const { manifest, summary } = read(first);
+    const store = new StateStore(join(canonicalPath(dataDir), 'state.sqlite'));
+    try {
+      const consistency = checkConsistency(store, directoryOf(first), first);
+      return print({ manifest, consistency, summary });
+    } finally {
+      store.close();
+    }
+  }
+  throw new Error(USAGE);
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+  try {
+    console.log(await targetCommand(process.argv.slice(2), process.env));
+  } catch (error) {
+    createLogger().error('Target command failed', {
+      reason: sanitizeText(error instanceof Error ? error.message : 'Unknown failure'),
+    });
+    process.exitCode = 1;
+  }
+}

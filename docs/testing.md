@@ -34,6 +34,11 @@ reporting and configuration isolation. `npm run test:python` runs those plus the
 **two unchanged sample tests**. Neither unit fixture tests nor their mock model
 responses are presented as real generation evidence.
 
+`tests/python/test_target.py`, `tests/target.test.ts` and `tests/target-cases.test.ts` cover the
+pinned-target engine against a tiny local Git repository: both mutation operators, rejected
+mutants, the import-path check, baselines, verdicts, licence and pin mismatches, model budgets,
+and a real SIGKILL during an experiment followed by a resume. CI never clones a real target.
+
 The actual CLI experiment in [experiment.md](experiment.md) separately records
 one real Tirion inference and all seven verification executions. CI does not make
 model calls or require Tirion credentials; its existing `npm run check` covers the

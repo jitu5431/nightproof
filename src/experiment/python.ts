@@ -19,6 +19,7 @@ import {
   GENERATED_FILE,
   pytestReportSchema,
   type Candidate,
+  type PytestReport,
   type TestCaseEvidence,
 } from './contracts.js';
 
@@ -30,24 +31,48 @@ export function pythonIdentity(): string {
   return hash(JSON.stringify({ executable: PYTHON, size: stat.size, mtime: stat.mtimeMs }));
 }
 export async function pythonJson<T>(
-  operation: 'plan' | 'validate',
+  operation: 'plan' | 'validate' | 'enumerate' | 'apply' | 'context',
   input: unknown,
   schema: z.ZodType<T>,
+  options: { driver: string; timeoutMs: number; decode?: (stdout: string) => string } = {
+    driver: DRIVER,
+    timeoutMs: 10000,
+  },
 ): Promise<T> {
   const home = mkdtempSync(join(tmpdir(), 'nightproof-driver-'));
   try {
     const result = await runCommand({
       command: PYTHON,
-      args: [DRIVER, operation],
+      args: [options.driver, operation],
       cwd: PROJECT_ROOT,
       env: testEnvironment(home),
-      timeoutMs: 10000,
+      timeoutMs: options.timeoutMs,
       input: JSON.stringify(input),
     });
     if (!commandSucceeded(result)) throw new Error(`Python ${operation} rejected the input`);
-    return schema.parse(JSON.parse(result.stdout) as unknown);
+    const reply = options.decode ? options.decode(result.stdout) : result.stdout;
+    return schema.parse(JSON.parse(reply) as unknown);
   } finally {
     rmSync(home, { recursive: true, force: true });
+  }
+}
+
+/** A sanitized pytest report, or null when it is missing or malformed. */
+export function readReport<T extends PytestReport>(path: string, schema: z.ZodType<T>): T | null {
+  if (!existsSync(path)) return null;
+  try {
+    const report = readJson(path, schema);
+    return {
+      ...report,
+      collectionErrors: report.collectionErrors.map(sanitizeText),
+      reports: report.reports.map((item) => ({
+        ...item,
+        exceptionMessage:
+          item.exceptionMessage === null ? null : sanitizeText(item.exceptionMessage),
+      })),
+    };
+  } catch {
+    return null;
   }
 }
 
@@ -100,20 +125,7 @@ export async function executeCase(input: CaseInput): Promise<TestCaseEvidence> {
       env: testEnvironment(home),
       timeoutMs: input.timeoutMs,
     });
-    let report: TestCaseEvidence['report'] = null;
-    if (existsSync(reportPath)) {
-      try {
-        report = readJson(reportPath, pytestReportSchema);
-        report.collectionErrors = report.collectionErrors.map(sanitizeText);
-        report.reports = report.reports.map((item) => ({
-          ...item,
-          exceptionMessage:
-            item.exceptionMessage === null ? null : sanitizeText(item.exceptionMessage),
-        }));
-      } catch {
-        report = null;
-      }
-    }
+    const report = readReport(reportPath, pytestReportSchema);
     const sourceIntact =
       Object.entries(files).every(([name, content]) => {
         const path = join(work, name);

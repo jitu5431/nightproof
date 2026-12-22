@@ -28,6 +28,20 @@ dependency identities and timeout configuration must still match. A generation-s
 marker prevents an uncertain interrupted inference from being silently repeated.
 See [the experiment guide](experiment.md) for the actual verified run and limits.
 
+## Milestone 4: pinned third-party targets
+
+`src/orchestration/durable.ts` is the one Omega runner, shared by the sample and target
+workflows. The target graph is planner, runner, then a writer and a verifier per attempt.
+
+- `targets/*.json`: declarative pins, licences, test selections, exclusions and limits.
+- `python/nightproof_target.py`: general AST-located mutations, the generated-test grammar and
+  a pytest runner that reports timeouts and where the package was imported from.
+- `src/target/`: pinned checkouts, stable mutant IDs, verdicts, sampling and projections.
+- `src/persistence/store.ts`: each experiment and its ledger event commit together, so a
+  completed experiment is recorded exactly once, even across a SIGKILL.
+
+See [the boltons target](target-boltons.md) for the verdict rules, results and limits.
+
 ## Preserved foundation: a small modular monolith
 
 One Node process owns an Omega workflow and a synchronous SQLite connection.
@@ -66,7 +80,7 @@ The domain models cover Repository, Run, Experiment, Mutation, TestResult,
 GeneratedTest, VerificationResult, Checkpoint and ExecutionEvent. They describe
 general product contracts without creating empty classes. The original foundation
 workflow remains fixture-only; the new experiment workflow permits live execution
-only for the bundled, explicitly labelled sample.
+only for the bundled, explicitly labelled sample and the pinned targets.
 
 ### Persistence and recovery contract
 

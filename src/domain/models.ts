@@ -32,7 +32,15 @@ export const mutationSchema = z.object({
   original: z.string(),
   replacement: z.string(),
   fingerprint: z.string().min(1),
-  status: z.enum(['pending', 'killed', 'survived', 'invalid', 'timeout', 'equivalent-review']),
+  status: z.enum([
+    'pending',
+    'killed',
+    'survived',
+    'uncertain',
+    'invalid',
+    'timeout',
+    'equivalent-review',
+  ]),
 });
 export type Mutation = z.infer<typeof mutationSchema>;
 
