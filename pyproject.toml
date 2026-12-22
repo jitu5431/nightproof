@@ -1,0 +1,14 @@
+[tool.pytest.ini_options]
+testpaths = ["samples/eligibility", "tests/python"]
+pythonpath = ["samples/eligibility"]
+addopts = "-ra --strict-config --strict-markers"
+
+[tool.coverage.run]
+branch = true
+source = ["samples/eligibility"]
+omit = ["*/test_*.py"]
+relative_files = true
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 100

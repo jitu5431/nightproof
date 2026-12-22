@@ -1,0 +1,43 @@
+{
+  "name": "nightproof",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Durable, evidence-driven mutation testing foundation",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/cli.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/cli.js",
+    "demo": "tsx src/cli.ts",
+    "experiment": "tsx src/experiment-cli.ts",
+    "experiment:built": "node dist/experiment-cli.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests scripts --max-warnings=0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "tsx scripts/run-tests.ts",
+    "test:coverage": "tsx scripts/run-tests.ts --coverage",
+    "test:python": "tsx scripts/python-baseline.ts",
+    "verify:env": "tsx scripts/verify-env.ts",
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm run test:coverage && npm run test:python && npm run build"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.9.0",
+    "@future-agi/omega-memory": "1.9.0",
+    "@future-agi/omega-sdk": "1.9.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "22.20.8",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.76.0"
+  }
+}
