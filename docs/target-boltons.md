@@ -163,6 +163,8 @@ candidates**.
 | ------- | ------ | -------- | --------- | ------- | ------ | ------ |
 | 30      | 18     | 11       | 0         | 1       | 4.31 s | 4.61 s |
 
+The invalid mutant is not a timeout: `namedutils.py:171`, index `0` to `1`, made test collection fail.
+
 | Survivor given to Tirion  | Module       | Calls | Cycle  | Result              |
 | ------------------------- | ------------ | ----- | ------ | ------------------- |
 | `arithmetic`              | `iterutils`  | 2     | 27.4 s | Possibly equivalent |
@@ -184,14 +186,38 @@ quota limit is unknown. The median survivor cycle is 13.0 s over 10 measured sur
 calls each. 3 of 10 were possibly equivalent, which equals the assumed minimum of 30%; their cost
 is already in the measured cycles.
 
-| Target                         | Execution                 | Survivors | Before/after | Total      |
-| ------------------------------ | ------------------------- | --------- | ------------ | ---------- |
-| boltons                        | 3,289 × 4.309 s = 3.937 h | 0.036 h   | 0.012 h      | 3.986 h    |
-| [dateutil](target-dateutil.md) | 3,291 × 3.566 s = 3.260 h | 0         | 0.005 h      | 3.265 h    |
-| **Both**                       | **7.197 h**               | 0.036 h   | 0.018 h      | **7.25 h** |
+boltons and dateutil alone gave 7.20 h of execution and 7.25 h in total, short on both measures, so
+[more-itertools](target-more-itertools.md) was added. The table leaves out every mutant that any
+stored run has already executed: 70, 60 and 30.
 
-Both together fall short on each measure, so
-[more-itertools](target-more-itertools.md) was added. Its benchmark is not finished yet.
+| Target                                     | Execution                   | Survivors | Before/after | Total       |
+| ------------------------------------------ | --------------------------- | --------- | ------------ | ----------- |
+| boltons                                    | 3,219 × 4.309 s = 3.853 h   | 0.036 h   | 0.012 h      | 3.902 h     |
+| [dateutil](target-dateutil.md)             | 3,231 × 3.566 s = 3.200 h   | 0         | 0.005 h      | 3.205 h     |
+| [more-itertools](target-more-itertools.md) | 1,901 × 25.094 s = 13.251 h | 0         | 0            | 13.251 h    |
+| **All three**                              | **20.30 h**                 | 0.036 h   | 0.018 h      | **20.36 h** |
+
+**Both requirements are met.** Survival lower bounds are 21.9%, 11.8% and 7.3%. All 14 calls are
+assigned to boltons.
+
+```bash
+npm run target -- project-conservative --safe-calls 14 \
+  --exclude-run boltons-benchmark-001 --exclude-run boltons-recovery-001 \
+  --exclude-run boltons-investigate-001 --exclude-run dateutil-benchmark-002 \
+  boltons-expanded-001 dateutil-expanded-001 more-itertools-expanded-001
+```
+
+### Timeout overhead, not counted above
+
+| Target         | Timed out | Measured | If the sampled rate continues |
+| -------------- | --------- | -------- | ----------------------------- |
+| boltons        | 0 of 30   | 0 s      | 0 h                           |
+| dateutil       | 1 of 30   | 10.9 s   | 0.33 h                        |
+| more-itertools | 4 of 30   | 624.1 s  | 10.99 h                       |
+
+The last column rests on five mutants, so it is only a rough warning: a long run may spend much of
+its time on more-itertools mutants that never finish. The execution hours count each remaining
+mutant at the median time. Removing the sampled share of timeouts still leaves 18.4 h.
 
 ## Step 4 workload estimate, superseded
 

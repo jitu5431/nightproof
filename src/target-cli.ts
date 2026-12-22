@@ -30,6 +30,7 @@ export const USAGE = [
   '  inspect <run-id>                                check and print stored results',
   '  project <investigation-run> <benchmark-run>...  size a seven-hour run',
   '  project-conservative --safe-calls N <run>...    size it without overstating the work',
+  '     --exclude-run ID    also leave out mutants which that run executed (repeatable)',
 ].join('\n');
 
 export async function targetCommand(args: string[], env: NodeJS.ProcessEnv): Promise<string> {
@@ -73,6 +74,9 @@ export async function targetCommand(args: string[], env: NodeJS.ProcessEnv): Pro
       projectConservatively(
         positionals.slice(1).map(read),
         z.coerce.number().int().nonnegative().parse(values['safe-calls']),
+        (values['exclude-run'] ?? []).map((runId) =>
+          readJson(join(directoryOf(runId), 'manifest.json'), targetManifestSchema),
+        ),
       ),
     );
   if (rest.length > 0 || !first) throw new Error(USAGE);

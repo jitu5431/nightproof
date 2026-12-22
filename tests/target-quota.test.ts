@@ -143,8 +143,10 @@ await test('the conservative projection uses lower bounds and caps survivor work
   assert.equal(wilsonLower(0, 30), 0);
   const manifest = {
     target: 'mini',
+    commit: 'pin',
     runId: 'run',
-    candidates: { total: 3600 },
+    candidates: { total: 3602 },
+    mutants: [{ id: 'a' }, { id: 'b' }],
   } as unknown as TargetManifest;
   const survivor = (resolution: string, verifiedAttempts: number, cycleMs: number | null) => ({
     resolution,
@@ -152,7 +154,12 @@ await test('the conservative projection uses lower bounds and caps survivor work
     cycleMs,
   });
   const summary = {
-    results: Array.from({ length: 30 }),
+    results: Array.from({ length: 30 }, (_, index) => ({
+      outcome: index < 3 ? 'invalid' : 'killed',
+      reason:
+        ['the whole run timed out', 'per-test timeout in a', 'collection failed'][index] ?? '',
+      durationMs: 15000,
+    })),
     outcomes: { survived: 12 },
     medianMs: 2000,
     concurrency: 1,
@@ -169,6 +176,13 @@ await test('the conservative projection uses lower bounds and caps survivor work
   assert.ok(target);
   assert.equal(target.executionHours, 2);
   assert.equal(target.beforeAfterHours, 0.1);
+  // The run's own two mutants are used up; timeouts are reported but add no hours.
+  assert.deepEqual([target.candidates, target.alreadyExecuted, target.remaining], [3602, 2, 3600]);
+  assert.deepEqual(target.timeouts, { count: 2, measuredMs: 30000, projectedOverheadHours: 1 });
+  const earlier = { ...manifest, mutants: [{ id: 'b' }, { id: 'c' }] } as unknown as TargetManifest;
+  const others = [earlier, { ...earlier, target: 'other' }, { ...earlier, commit: 'old' }];
+  const [less] = projectConservatively([{ manifest, summary }], 4, others).targets;
+  assert.equal(less?.remaining, 3599);
   assert.equal(target.allowedCalls, 4);
   assert.equal(capped.pooled.medianCycleMs, 10000);
   assert.equal(capped.pooled.callsPerSurvivor, 4 / 3);

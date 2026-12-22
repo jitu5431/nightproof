@@ -69,6 +69,9 @@ mutants of Step 4 were not sampled again.
 | ------- | ------ | -------- | --------- | ------- | ------ | ------- |
 | 30      | 22     | 7        | 0         | 1       | 3.57 s | 22.39 s |
 
+The invalid mutant is a timeout: `_parser.py:818`, `i += 2` to `i -= 2`, exceeded the 10 s test
+limit and took 10.9 s.
+
 | Survivor given to Tirion  | Module    | Calls | Cycle  | Result              |
 | ------------------------- | --------- | ----- | ------ | ------------------- |
 | `boolean-operand-removal` | `rrule`   | 2     | 26.6 s | Possibly equivalent |

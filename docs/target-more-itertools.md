@@ -40,6 +40,27 @@ changed outcome between the two clean runs.
 **Enumeration:** 2,075 edits considered, 140 dropped as duplicate bytecode, 4 skipped in
 `__repr__`, **1,931 candidates**.
 
-**Benchmark `more-itertools-expanded-001`:** 30 mutants, seed `20261223`, no model calls. The process
-stopped at about 19:40 IST after 14 experiments (9 killed, 3 survived, 2 invalid). NightProof
-recorded no error, and the cause is unknown. The final figures are not measured yet.
+**Benchmark `more-itertools-expanded-001`:** 30 mutants, seed `20261223`, no model calls. All 53
+target executions ran in the sandbox.
+
+| Sampled | Killed | Survived | Uncertain | Timed out | Otherwise invalid | Median  | p90     |
+| ------- | ------ | -------- | --------- | --------- | ----------------- | ------- | ------- |
+| 30      | 21     | 5        | 0         | 4         | 0                 | 25.09 s | 28.83 s |
+
+A timeout is invalid, never a kill. The four took 624.1 s (10.4 minutes) together:
+
+| Mutant                                                             | Limit reached | Time    |
+| ------------------------------------------------------------------ | ------------- | ------- |
+| `more.py:2454`, `numeric_range._len`: `+=` to `-=`                 | 10 s per test | 11.0 s  |
+| `more.py:2354`, `numeric_range.__init__`: `>` to `<=`              | 10 s per test | 11.7 s  |
+| `more.py:866`, `distinct_permutations._partial`: condition negated | 300 s per run | 301.3 s |
+| `recipes.py:1063`, `_factor_pollard` (Pollard's rho): `%` to `*`   | 300 s per run | 300.1 s |
+
+**Interruption and recovery:** the process stopped at about 19:40 IST, during experiment 15. NightProof
+recorded no error, and the cause is unknown. The run was later resumed with the same ID:
+
+- `before-resume.json` and `after-resume.json` hold the ledger. The 14 finished experiments have
+  identical rows, including their timestamps and single attempt.
+- All 30 experiments have exactly one completion event. Only the interrupted one ran again.
+- `before-resume.sha256` lists 76 evidence files. 75 are unchanged. The other is the interrupted
+  experiment's sandbox profile, which its retry wrote again for a new disposable copy.

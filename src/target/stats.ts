@@ -120,6 +120,8 @@ const MINIMUM_EQUIVALENT_FRACTION = 0.3;
 export function projectConservatively(
   runs: readonly { manifest: TargetManifest; summary: TargetSummary }[],
   safeCalls: number,
+  /** Other runs whose mutants were already executed, so they are no longer available work. */
+  executed: readonly TargetManifest[] = [],
 ) {
   const survivors = runs.flatMap(({ summary }) => summary.survivors ?? []);
   const cycles = survivors.flatMap((item) => item.cycleMs ?? []);
@@ -131,8 +133,17 @@ export function projectConservatively(
   const review = answered.filter((item) => item.resolution === 'possibly-equivalent').length;
   let callsLeft = safeCalls;
   const targets = runs.map(({ manifest, summary }) => {
-    const { total } = manifest.candidates;
+    const used = new Set(
+      [manifest, ...executed]
+        .filter((item) => item.target === manifest.target && item.commit === manifest.commit)
+        .flatMap((item) => item.mutants.map((mutant) => mutant.id)),
+    );
+    const total = manifest.candidates.total - used.size;
     const sampled = summary.results.length;
+    const timedOut = summary.results.filter(
+      (item) => item.outcome === 'invalid' && /timeout|timed out/.test(item.reason),
+    );
+    const timeoutMs = timedOut.reduce((sum, item) => sum + item.durationMs, 0);
     const survived = summary.outcomes.survived;
     const survivalLower = wilsonLower(survived, sampled);
     const expectedSurvivors = total * survivalLower;
@@ -146,10 +157,18 @@ export function projectConservatively(
     return {
       target: manifest.target,
       run: manifest.runId,
-      candidates: total,
+      candidates: manifest.candidates.total,
+      alreadyExecuted: used.size,
+      remaining: total,
       medianMs: summary.medianMs,
       concurrency: summary.concurrency,
       sampled,
+      /** Never part of the hours below. The projection assumes the sampled rate continues. */
+      timeouts: {
+        count: timedOut.length,
+        measuredMs: timeoutMs,
+        projectedOverheadHours: (total * timeoutMs) / sampled / summary.concurrency / HOUR,
+      },
       survived,
       survivalLower,
       expectedSurvivors,

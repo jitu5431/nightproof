@@ -50,6 +50,9 @@ directory. Only the details of those links were added; no other rule changed. Th
 more-itertools proof failed on a doctest that upstream never runs, not on the sandbox; see
 [target-more-itertools.md](target-more-itertools.md).
 
+All 250 target executions of the three Step 4B benchmarks used the sandbox: 102 for boltons, 95 for
+dateutil and 53 for more-itertools.
+
 ## Test generation
 
 The Tirion process never runs generated code. NightProof starts it in an empty directory with only
