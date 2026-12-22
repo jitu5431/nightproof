@@ -2,6 +2,7 @@ import { join } from 'node:path';
 import { z } from 'zod';
 import { assertRunId, hash, readJson } from '../evidence/files.js';
 import { PROJECT_ROOT } from '../experiment/python.js';
+import { byCodeUnit } from '../target/checkout.js';
 import { REQUIRED_EXECUTION_HOURS, REQUIRED_HOURS } from '../target/stats.js';
 
 const target = z.string().regex(/^[a-z][a-z0-9-]{0,30}$/);
@@ -52,8 +53,8 @@ export const campaignConfigSchema = z
   })
   .refine(
     ({ targets, ordering: { alternate, insert } }) =>
-      JSON.stringify([...alternate, ...(insert === null ? [] : [insert])].sort()) ===
-      JSON.stringify([...targets].sort()),
+      JSON.stringify([...alternate, ...(insert === null ? [] : [insert])].sort(byCodeUnit)) ===
+      JSON.stringify([...targets].sort(byCodeUnit)),
     'The ordering must name every target exactly once',
   );
 export type CampaignConfig = z.infer<typeof campaignConfigSchema>;

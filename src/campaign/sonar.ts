@@ -2,6 +2,7 @@ import { copyFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
 import { atomicWrite, hash, readText } from '../evidence/files.js';
+import { byCodeUnit } from '../target/checkout.js';
 import type { SonarMode } from './config.js';
 import { IntegrityError } from './integrity.js';
 
@@ -175,7 +176,7 @@ export async function takeSnapshot(options: {
       measuredFiles: Object.keys(measures).length,
       ncloc: Object.values(measures).reduce((sum, item) => sum + (item['ncloc'] ?? 0), 0),
     },
-    unmatched: [...new Set(reported.filter((path) => !known.has(path)))].sort(),
+    unmatched: [...new Set(reported.filter((path) => !known.has(path)))].sort(byCodeUnit),
   };
   const directory = snapshotDirectory(dataDir, target, id);
   // The same responses give the same ID, and the first copy stays the frozen one.
