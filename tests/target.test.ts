@@ -4,7 +4,13 @@ import { once } from 'node:events';
 import { existsSync, mkdirSync, readdirSync, symlinkSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import test, { type TestContext } from 'node:test';
-import { atomicWrite, readJson, readText, writeJson } from '../src/evidence/files.js';
+import {
+  atomicWrite,
+  canonicalPath,
+  readJson,
+  readText,
+  writeJson,
+} from '../src/evidence/files.js';
 import { testEnvironment } from '../src/execution/environment.js';
 import type { CommandResult } from '../src/execution/process.js';
 import { PYTHON } from '../src/experiment/python.js';
@@ -15,8 +21,15 @@ import { targetCommand } from '../src/target-cli.js';
 import { dependencyProblems, digestTree, PinnedTarget } from '../src/target/checkout.js';
 import { loadTargetConfig, targetConfigSchema, type TargetConfig } from '../src/target/config.js';
 import { baselineSchema, targetManifestSchema } from '../src/target/contracts.js';
+import { quotaLogSchema } from '../src/target/quota.js';
 import { temporaryDirectory } from './helpers/fixtures.js';
-import { EXISTING, GOOD_TEST, scripted, targetFixture } from './helpers/target-fixture.js';
+import {
+  EXISTING,
+  fixtureSandbox,
+  GOOD_TEST,
+  scripted,
+  targetFixture,
+} from './helpers/target-fixture.js';
 
 async function prepare(
   t: TestContext,
@@ -32,7 +45,7 @@ async function prepare(
     runId: 'target-run',
     dataDir,
     start: { target: 'mini', request: { mode: 'investigate' } },
-    test: { config, python: PYTHON, generator },
+    test: { config, python: PYTHON, generator, sandbox: fixtureSandbox(canonicalPath(dataDir)) },
   };
 }
 const resumed = (options: TargetRunOptions): TargetRunOptions => {
@@ -106,8 +119,15 @@ await test('a benchmark is reproducible, calls no model and feeds the projection
   const request = { mode: 'benchmark' as const, count: 3, seed: 7 };
   const first = await runTarget({ ...options, start: { target: 'mini', request } });
   const manifest = readJson(join(first.directory, 'manifest.json'), targetManifestSchema);
-  assert.equal(manifest.candidates.total, 8);
-  assert.deepEqual(manifest.candidates.byKind, { comparison: 6, 'boolean-operand-removal': 2 });
+  const { total, byKind, byReason = {}, raw } = manifest.candidates;
+  const sum = (counts: Record<string, number>): number =>
+    Object.values(counts).reduce((left, right) => left + right, 0);
+  assert.equal(byKind['comparison'], 6);
+  assert.equal(byKind['boolean-operand-removal'], 2);
+  assert.equal(byKind['condition-negation'], 1);
+  assert.equal(total, sum(byKind));
+  assert.equal(raw, total + sum(byReason));
+  assert.equal(manifest.policy?.concurrencyReason, 'Fixture');
   assert.equal(new Set(manifest.mutants.map((item) => item.id)).size, 3);
   assert.deepEqual(first.summary.modelCalls, []);
   assert.ok(first.summary.medianMs > 0 && first.summary.p90Ms >= first.summary.medianMs);
@@ -116,6 +136,70 @@ await test('a benchmark is reproducible, calls no model and feeds the projection
   assert.match(projection, /"requiredHours": 8.75/);
   assert.match(projection, /"survivorHours": null/);
   assert.match(projection, /"sufficient": false/);
+});
+
+await test('the before/after stage adds accepted tests, runs once per ID and shows the improvement', async (t) => {
+  const options = await prepare(t, scripted(GOOD_TEST).generate);
+  await runTarget(options);
+  const model = scripted(GOOD_TEST, GOOD_TEST);
+  const request = {
+    mode: 'benchmark' as const,
+    count: 60,
+    seed: 3,
+    generate: 1,
+    withRuns: ['target-run'],
+  };
+  const later = {
+    ...options,
+    runId: 'later',
+    start: { target: 'mini', request },
+    test: { ...options.test, generator: model.generate },
+  };
+  const { summary, directory, consistency } = await runTarget(later);
+  const manifest = readJson(join(directory, 'manifest.json'), targetManifestSchema);
+  const first = readJson(
+    join(options.dataDir, 'runs/target-run/manifest.json'),
+    targetManifestSchema,
+  );
+  // The earlier run's mutants are measured again only by the before/after stage.
+  assert.equal(manifest.mutants.length, manifest.candidates.total - 2);
+  const [survivor] = summary.survivors ?? [];
+  assert.equal(survivor?.resolution, 'possibly-equivalent');
+  assert.equal(survivor.verifiedAttempts, 2);
+  assert.ok((survivor.cycleMs ?? 0) > 0);
+  assert.match(model.prompts[0] ?? '', /--- a\/mini\/limits.py/);
+
+  const stage = summary.remeasure;
+  assert.ok(stage);
+  assert.equal(stage.tests.length, 1);
+  const gap = first.mutants[0]?.id;
+  const closed = stage.results.find((item) => item.mutantId === gap);
+  assert.equal(closed?.before, 'survived');
+  assert.equal(closed.outcome, 'killed');
+  assert.match(closed.id, /^r-[0-9a-f]{24}$/);
+  assert.ok(stage.after.killed > stage.before.killed);
+  assert.ok((stage.after.detection ?? 0) > (stage.before.detection ?? 1));
+  assert.equal(stage.possiblyEquivalentExcluded, 1);
+  assert.equal(new Set(stage.results.map((item) => item.id)).size, stage.results.length);
+
+  const evidence = join(directory, 'remeasure', closed.id, 'after-1.json');
+  const recorded = readText(evidence);
+  const replay = await runTarget(resumed(later));
+  assert.deepEqual(replay.summary, summary);
+  assert.deepEqual(replay.consistency, consistency);
+  assert.equal(readText(evidence), recorded);
+
+  const env = { NIGHTPROOF_DATA_DIR: options.dataDir };
+  const projection = await targetCommand(['project-conservative', '--safe-calls=2', 'later'], env);
+  assert.match(projection, /"callsPerSurvivor": 2/);
+  await assert.rejects(
+    targetCommand(['project-conservative', '--safe-calls=2', 'target-run-x'], env),
+  );
+  const other = { ...request, withRuns: ['later'], excludeRuns: ['../escape'] };
+  await assert.rejects(
+    runTarget({ ...later, runId: 'bad', start: { target: 'mini', request: other } }),
+    /Run ID/,
+  );
 });
 
 await test('SIGKILL during an experiment resumes the same run without repeating or losing work', async (t) => {
@@ -179,7 +263,7 @@ await test('SIGKILL during an experiment resumes the same run without repeating 
   assert.equal(new Set(completed).size, 2);
 });
 
-await test('two unusable replies leave the survivor open, and the call budget is enforced', async (t) => {
+await test('two unusable replies make a survivor a review item, and the call cap adds no calls', async (t) => {
   const failing = GOOD_TEST.replace('== 2', '== 9');
   const options = await prepare(t, scripted('import os\n', failing).generate);
   const { summary, consistency } = await runTarget(options);
@@ -191,16 +275,21 @@ await test('two unusable replies leave the survivor open, and the call budget is
     ],
   );
   assert.equal(consistency.patches, 0);
-  const limited = await prepare(t, scripted(GOOD_TEST).generate, { maxModelCalls: 0 });
-  await assert.rejects(runTarget(limited), /budget is exhausted/);
+  assert.equal(summary.survivors?.[0]?.resolution, 'possibly-equivalent');
+  assert.equal(summary.remeasure, null);
+  const limited = await prepare(t, scripted().generate, { maxModelCalls: 0 });
+  const capped = await runTarget(limited);
+  assert.equal(capped.summary.survivors?.[0]?.resolution, 'call-cap');
+  assert.deepEqual(capped.summary.modelCalls, []);
 });
 
-await test('only a proven refusal before any model step can be retried, and it stays on record', async (t) => {
-  const reply = (value: object, exitCode: number): CommandResult => ({
+function reply(value: object, exitCode: number): CommandResult {
+  const now = new Date().toISOString();
+  return {
     command: ['fixture-only'],
     cwd: '/test-fixture',
-    startedAt: '2026-01-01T00:00:00.000Z',
-    finishedAt: '2026-01-01T00:00:01.000Z',
+    startedAt: now,
+    finishedAt: now,
     durationMs: 1000,
     exitCode,
     signal: null,
@@ -209,12 +298,139 @@ await test('only a proven refusal before any model step can be retried, and it s
     spawnError: null,
     stdout: JSON.stringify(value),
     stderr: '',
-  });
+  };
+}
+function refusal(error: string): CommandResult {
+  return reply(
+    { model_steps: 0, exit_classification: 'failure', outcome: { status: 'failed' }, error },
+    1,
+  );
+}
+const answer = (source: string): CommandResult =>
+  reply(
+    {
+      final_text: source,
+      outcome: { status: 'completed' },
+      exit_code: 0,
+      exit_classification: 'success',
+      model_steps: 1,
+      tools: { calls: 0 },
+      sandbox_degraded: false,
+      approval_bypass: false,
+      effective_restrictions: {
+        deny_patterns: ['*'],
+        max_model_requests: 1,
+        no_subagents: true,
+        no_memory_auto_save: true,
+      },
+      usage: { turn: { input_tokens: 10, output_tokens: 5 } },
+    },
+    0,
+  );
+/** Tirion replies in order, repeating the last one. */
+function tirionReplies(...replies: CommandResult[]): {
+  calls: () => number;
+  generate: PromptGenerator;
+} {
+  let calls = 0;
+  return {
+    calls: () => calls,
+    generate: tirionPrompt(() => {
+      const next = replies[Math.min(calls++, replies.length - 1)];
+      return next ? Promise.resolve(next) : Promise.reject(new Error('No reply'));
+    }),
+  };
+}
+
+await test('a quota refusal defers the survivor, waits once per the policy and then retries', async (t) => {
+  const model = tirionReplies(refusal('usage limit reached'), answer(GOOD_TEST));
+  const options = await prepare(t, model.generate);
+  const { summary, directory } = await runTarget(options);
+  assert.equal(model.calls(), 2);
+  assert.equal(summary.survivors?.[0]?.resolution, 'accepted');
+  assert.deepEqual(
+    summary.modelCalls.map((call) => [call.attempt, call.outcome, call.tokens]),
+    [
+      [1, 'refused-quota', 'UNKNOWN'],
+      [1, 'generated', { 'usage.turn.input_tokens': 10, 'usage.turn.output_tokens': 5 }],
+    ],
+  );
+  // Waiting is reported on its own and is not part of the measured cycle.
+  assert.ok((summary.waitingMs ?? 0) > 0);
+  const log = readJson(join(directory, 'quota.json'), quotaLogSchema);
+  assert.equal(log.refusals.length, 1);
+  assert.equal(log.refusals[0]?.resetsAt, null);
+  assert.equal(log.waiting.length, 1);
+  assert.equal(summary.remeasure?.after.killed, 2);
+});
+
+await test('a call that spends its output limit without a test is a failed attempt, not a stopped run', async (t) => {
+  const silent = {
+    outcome: { status: 'incomplete', reason: 'recovery_exhausted' },
+    exit_classification: 'incomplete',
+    stop_reason: 'max_tokens',
+    tools: { calls: 0 },
+    usage: { turn: { output_tokens: 1500 } },
+  };
+  const model = tirionReplies(reply(silent, 1), answer(GOOD_TEST));
+  const { summary } = await runTarget(await prepare(t, model.generate));
+  assert.equal(model.calls(), 2);
+  assert.deepEqual(
+    summary.modelCalls.map((call) => [call.attempt, call.outcome]),
+    [
+      [1, 'no-answer'],
+      [2, 'generated'],
+    ],
+  );
+  assert.match(summary.verdicts[0]?.reason ?? '', /output token limit/);
+  assert.equal(summary.survivors?.[0]?.resolution, 'accepted');
+  assert.ok((summary.survivorCyclesMs[0] ?? 0) >= 2000);
+
+  // Any other failure still stops the run, and resuming never repeats the call.
+  const broken = tirionReplies(reply({ ...silent, stop_reason: 'error' }, 1));
+  const options = await prepare(t, broken.generate);
+  await assert.rejects(runTarget(options), /generation blocked/);
+  await assert.rejects(runTarget(resumed(options)), /generation blocked/);
+  assert.equal(broken.calls(), 1);
+});
+
+await test('a target without pytest settings gets an empty pytest.ini in its copies only', async (t) => {
+  const tests = `${EXISTING}\n\ndef test_settings():\n    assert open('pytest.ini').read() == '[pytest]\\n'\n`;
+  const options = await prepare(t, undefined, { emptyPytestConfig: true }, tests);
+  const request = { mode: 'benchmark' as const, count: 1, seed: 1 };
+  const { directory } = await runTarget({ ...options, start: { target: 'mini', request } });
+  const manifest = readJson(join(directory, 'manifest.json'), targetManifestSchema);
+  assert.equal(manifest.cleanTree['pytest.ini'], undefined);
+  assert.equal(readJson(join(directory, 'baseline.json'), baselineSchema).counts.passed, 4);
+});
+
+await test('repeated refusals stop after the bounded retries, and long resets are not waited for', async (t) => {
+  const stubborn = tirionReplies(refusal('rate limit'));
+  const { summary } = await runTarget(await prepare(t, stubborn.generate));
+  assert.equal(stubborn.calls(), 3);
+  assert.equal(summary.survivors?.[0]?.resolution, 'deferred-quota');
+  assert.equal(summary.outcomes.killed, 1);
+
+  const distant = tirionReplies(refusal('quota exhausted; resets in 4d 11h'));
+  const later = await runTarget(await prepare(t, distant.generate));
+  assert.equal(distant.calls(), 1);
+  assert.equal(later.summary.waitingMs, 0);
+  assert.equal(later.summary.survivors?.[0]?.resolution, 'deferred-quota');
+
+  const hourly = tirionReplies(answer(GOOD_TEST.replace('5, 2, 2', '5, 1, 2')));
+  const limited = await prepare(t, hourly.generate);
+  limited.test.config.quota.maxCallsPerHour = 1;
+  const capped = await runTarget(limited);
+  assert.equal(hourly.calls(), 1);
+  assert.equal(capped.summary.survivors?.[0]?.resolution, 'deferred-quota');
+});
+
+await test('only a proven storage failure before any model step can be retried, and it stays on record', async (t) => {
   const blocked = {
     model_steps: 0,
     exit_classification: 'failure',
     outcome: { status: 'failed' },
-    error: 'quota exhausted; resets in 4d',
+    error: 'tool error: could not open storage-admission lock /fixture',
   };
   let calls = 0;
   const options = await prepare(
@@ -265,8 +481,8 @@ await test('unstable, failing and missing baselines and changed identities stop 
     /no passing tests/,
   );
 
-  const options = await prepare(t, undefined, { maxModelCalls: 0 });
-  await assert.rejects(runTarget(options), /budget/);
+  const options = await prepare(t);
+  await assert.rejects(runTarget(options), /Unexpected generation/);
   const changed = { ...options.test.config, perTestTimeoutMs: 4000 };
   await assert.rejects(
     runTarget({ ...resumed(options), test: { ...options.test, config: changed } }),
@@ -308,7 +524,8 @@ await test('licence changes, links and unsafe configurations are refused', async
     { tests: ['-q'] },
     { requirements: ['pytest>=8'] },
     { concurrency: 2 },
-    { maxModelCalls: 5 },
+    { maxModelCalls: 1001 },
+    { model: 'chatgpt/gpt-6-astra' },
     { commit: 'main' },
     { unknown: true },
   ])

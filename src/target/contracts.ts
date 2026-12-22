@@ -3,7 +3,9 @@ import { commandResultSchema } from '../execution/process.js';
 import { pytestReportSchema } from '../experiment/contracts.js';
 import { mutationKindSchema } from './config.js';
 
-export const TARGET_VERSION = 'pinned-target-v1/omega-1.9.0';
+export const TARGET_VERSION = 'pinned-target-v2/omega-1.9.0';
+/** Step 4 evidence stays readable, but its runs cannot be continued. */
+const PREVIOUS_VERSION = 'pinned-target-v1/omega-1.9.0';
 export const EVIDENCE_LABEL = 'real-third-party-target';
 
 export const environmentSchema = z.object({
@@ -49,12 +51,18 @@ export const requestSchema = z.discriminatedUnion('mode', [
     mode: z.literal('benchmark'),
     count: z.int().min(1).max(60),
     seed: z.int().nonnegative(),
+    /** How many survivors to give to Tirion, spread over the operators. */
+    generate: z.int().min(0).max(20).optional(),
+    /** Runs whose mutants must not be sampled again. */
+    excludeRuns: z.array(z.string()).optional(),
+    /** Runs whose mutants and accepted tests join the before/after stage. */
+    withRuns: z.array(z.string()).optional(),
   }),
 ]);
 export type TargetRequest = z.infer<typeof requestSchema>;
 
 export const targetManifestSchema = z.object({
-  version: z.literal(TARGET_VERSION),
+  version: z.enum([TARGET_VERSION, PREVIOUS_VERSION]),
   evidence: z.literal(EVIDENCE_LABEL),
   runId: z.string(),
   createdAt: z.iso.datetime(),
@@ -63,6 +71,15 @@ export const targetManifestSchema = z.object({
   commit: z.string(),
   licence: z.object({ name: z.string(), file: z.string(), sha256: z.string() }),
   request: requestSchema,
+  policy: z
+    .object({
+      concurrency: z.int(),
+      concurrencyReason: z.string(),
+      model: z.string(),
+      maxModelCalls: z.int(),
+      quota: z.record(z.string(), z.number()),
+    })
+    .optional(),
   configHash: z.string(),
   testConfigurationHash: z.string(),
   driverHash: z.string(),
@@ -72,6 +89,9 @@ export const targetManifestSchema = z.object({
     total: z.int(),
     byModule: z.record(z.string(), z.int()),
     byKind: z.record(z.string(), z.int()),
+    /** Every edit that was considered, and why the others were dropped. */
+    raw: z.int().optional(),
+    byReason: z.record(z.string(), z.int()).optional(),
     rejected: z.array(mutationSchema.extend({ file: z.string(), reason: z.string() })),
   }),
   mutants: z.array(mutantSchema).min(1),
@@ -84,6 +104,8 @@ export const targetReportSchema = pytestReportSchema.extend({
   testLines: z.record(z.string(), z.int()),
   imports: z.record(z.string(), z.string()),
   importsInsideCopy: z.boolean(),
+  /** Doctests of selected files outside the declared modules, deselected and listed. */
+  doctestsOutsideScope: z.array(z.string()),
 });
 export type TargetReport = z.infer<typeof targetReportSchema>;
 
@@ -98,11 +120,15 @@ export const targetCaseSchema = z.object({
   command: commandResultSchema,
   /** Wall time of copying, testing and hashing. */
   elapsedMs: z.number(),
+  /** Absent in evidence recorded before target code was confined. */
+  sandbox: z.object({ version: z.string(), profileHash: z.string() }).nullable().optional(),
   sourceIntact: z.boolean(),
   report: z
     .object({
       exitCode: z.int(),
       collected: z.int(),
+      /** Absent in evidence recorded before doctests were scoped to the declared modules. */
+      doctestsOutsideScope: z.array(z.string()).optional(),
       counts: z.record(outcomeSchema, z.int()),
       outcomesHash: z.string(),
       collectionErrors: z.array(z.string()),
@@ -173,6 +199,38 @@ export const modelCallSchema = z.object({
   startedAt: z.iso.datetime(),
   durationMs: z.number(),
   exitCode: z.int().nullable(),
+  outcome: z.enum(['generated', 'no-answer', 'refused-quota', 'failed', 'unknown']).optional(),
+  tokens: z.union([z.record(z.string(), z.number()), z.literal('UNKNOWN')]).optional(),
+});
+
+/** What became of a survivor that was selected for test generation. */
+export const resolutionSchema = z.enum([
+  'accepted',
+  'possibly-equivalent',
+  'deferred-quota',
+  'call-cap',
+  'rejected',
+  'not-attempted',
+]);
+export type Resolution = z.infer<typeof resolutionSchema>;
+
+const detectionSchema = z.object({
+  killed: z.int(),
+  survived: z.int(),
+  uncertain: z.int(),
+  invalid: z.int(),
+  timeouts: z.int(),
+  /** killed / (killed + survived), or null without either. */
+  detection: z.number().nullable(),
+});
+export type Detection = z.infer<typeof detectionSchema>;
+export const remeasureSchema = z.object({
+  tests: z.array(z.object({ file: z.string(), hash: z.string() })),
+  durationMs: z.number(),
+  results: z.array(resultSchema.extend({ id: z.string(), before: resultSchema.shape.outcome })),
+  possiblyEquivalentExcluded: z.int(),
+  before: detectionSchema,
+  after: detectionSchema,
 });
 
 export const targetSummarySchema = z.object({
@@ -189,5 +247,21 @@ export const targetSummarySchema = z.object({
   modelCalls: z.array(modelCallSchema),
   /** Successful generation plus verification, over all attempts of each mutant given to Tirion. */
   survivorCyclesMs: z.array(z.number()),
+  survivors: z
+    .array(
+      z.object({
+        mutantId: z.string(),
+        kind: mutationKindSchema,
+        file: z.string(),
+        resolution: resolutionSchema,
+        calls: z.int(),
+        verifiedAttempts: z.int(),
+        /** Null when no call produced an answer. */
+        cycleMs: z.number().nullable(),
+      }),
+    )
+    .optional(),
+  remeasure: remeasureSchema.nullable().optional(),
+  waitingMs: z.number().optional(),
 });
 export type TargetSummary = z.infer<typeof targetSummarySchema>;

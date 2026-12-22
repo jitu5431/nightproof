@@ -7,12 +7,14 @@ import {
   defect,
   matches,
   outcomesHash,
+  pytestCommand,
   relevantFailure,
   testOutcomes,
 } from '../src/target/cases.js';
 import { loadTargetConfig, moduleName, testConfigurationHash } from '../src/target/config.js';
 import type { Mutant, TargetCaseEvidence, TestOutcome } from '../src/target/contracts.js';
 import { mutantId } from '../src/target/engine.js';
+import { PinnedTarget } from '../src/target/checkout.js';
 import {
   combineProjections,
   percentile,
@@ -155,6 +157,7 @@ await test('test outcomes combine all phases', () => {
     nodeIds,
     collectionErrors: [],
     timeouts: [],
+    doctestsOutsideScope: [],
     testLines: {},
     imports: {},
     importsInsideCopy: true,
@@ -202,6 +205,23 @@ await test('mutant IDs are stable and depend on every part of their identity', (
   );
   assert.equal(moduleName(config, 'boltons/mathutils.py'), 'boltons.mathutils');
   assert.equal(moduleName({ ...config, importRoot: 'src' }, 'src/pkg/a/b.py'), 'pkg.a.b');
+});
+
+await test('doctests are scoped to the selected declared modules, never to test files', () => {
+  const config = loadTargetConfig('more-itertools');
+  const target = new PinnedTarget(config, '/data', '/venv/bin/python');
+  const scope = (selection: string[], doctestModules = true) =>
+    pytestCommand(target, { ...config, doctestModules }, selection, true).filter((item) =>
+      item.startsWith('--doctest'),
+    );
+  const suite = [...config.tests, ...config.modules];
+  assert.deepEqual(scope(suite), [
+    '--doctest-modules',
+    ...config.modules.map((item) => `--doctest-path=${item}`),
+  ]);
+  // A verification run of one generated test file collects no doctests at all.
+  assert.deepEqual(scope(['tests/test_generated.py']), []);
+  assert.deepEqual(scope(suite, false), []);
 });
 
 await test('sampling is seeded, distinct and proportional to modules and operators', () => {

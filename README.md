@@ -107,7 +107,8 @@ Neither role claims to have generated a new test or verified a mutation.
 
 Only the bundled sample and the pinned, reviewed targets in `targets/` are executed.
 Mutation happens in disposable copies, never in a clone. Environment allowlisting and a temporary HOME protect subprocesses
-from inherited credentials, but **are not an OS filesystem or network sandbox**.
+from inherited credentials, but are not a sandbox by themselves. Real targets also run inside a
+[macOS sandbox](docs/sandbox.md) without network access, and never start without it.
 Do not point this implementation at untrusted code. A per-run SQLite lock prevents
 concurrent owners of the same experiment and is released automatically on process
 exit. Keep one active experiment on this small machine; distributed scheduling and
@@ -123,7 +124,9 @@ permission to log secrets. Omega automatic tracing is explicitly disabled.
 ## Documentation
 
 - [Complete sample experiment and actual evidence](docs/experiment.md)
-- [Real target: pinned boltons](docs/target-boltons.md) and [dateutil](docs/target-dateutil.md)
+- Real targets: pinned [boltons](docs/target-boltons.md), [dateutil](docs/target-dateutil.md) and
+  [more-itertools](docs/target-more-itertools.md)
+- [Experiment sandbox and its proof](docs/sandbox.md)
 - [Architecture and future algorithms](docs/architecture.md)
 - [Development and verified Omega API surface](docs/development.md)
 - [Testing and evidence interpretation](docs/testing.md)

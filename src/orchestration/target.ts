@@ -1,13 +1,9 @@
 import { existsSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { assertRunId, canonicalPath, readJson } from '../evidence/files.js';
-import {
-  QUOTA_REFUSAL,
-  recoverStoragePreflight,
-  STORAGE_FAILURE,
-  tirionPrompt,
-} from '../integrations/tirion.js';
+import { recoverStoragePreflight, tirionPrompt } from '../integrations/tirion.js';
 import type { PromptGenerator } from '../integrations/tirion.js';
+import { defaultSandbox, type SandboxPolicy } from '../execution/sandbox.js';
 import { checkConsistency } from '../target/consistency.js';
 import { PinnedTarget } from '../target/checkout.js';
 import { loadTargetConfig, type TargetConfig } from '../target/config.js';
@@ -27,13 +23,13 @@ export interface TargetRunOptions {
   /** Start a new run. Without it, an existing run is resumed. */
   start?: { target: string; request: TargetRequest };
   retryPreflight?: boolean;
-  /** `<provider-profile>/<base-model>`; Tirion's configured default when absent. */
-  model?: string | undefined;
   /** Deterministic test-only hooks; the CLI never supplies a substitute target or generator. */
   test?: {
     config: TargetConfig;
     python: string;
     generator: PromptGenerator;
+    /** Null runs the bundled fixture unconfined, on systems without the sandbox. */
+    sandbox: SandboxPolicy | null;
     onStarted?: (experimentId: string) => void | Promise<void>;
   };
 }
@@ -76,6 +72,24 @@ function roles(engine: TargetExperiments, attempts: number): DurableRole[] {
       execute: () => engine.execute(),
     },
     ...generation,
+    {
+      id: 'remeasure',
+      tool: 'nightproof_remeasure',
+      description: 'Re-run earlier survivors against the suite plus every accepted test.',
+      execute: () => engine.remeasure(),
+    },
+    {
+      id: 'deferred',
+      tool: 'nightproof_retry_deferred',
+      description: 'Retry survivors deferred by quota, after its reset time or a bounded backoff.',
+      execute: () => engine.retryDeferred(),
+    },
+    {
+      id: 'final-remeasure',
+      tool: 'nightproof_final_remeasure',
+      description: 'Repeat the before/after stage only if deferred work added accepted tests.',
+      execute: () => engine.remeasure(),
+    },
   ];
 }
 
@@ -125,7 +139,8 @@ export async function runTarget(options: TargetRunOptions): Promise<TargetRunOut
         target,
         environment: await target.environment(),
         store,
-        generator: test?.generator ?? tirionPrompt(undefined, options.model),
+        sandbox: test ? test.sandbox : defaultSandbox(dataDir),
+        generator: test?.generator ?? tirionPrompt(undefined, config.model),
         testMode: Boolean(test),
         request: start?.request ?? previousRequest(directory),
         onStarted: test?.onStarted,
@@ -136,7 +151,7 @@ export async function runTarget(options: TargetRunOptions): Promise<TargetRunOut
         directory,
         store,
         mode,
-        id: 'nightproof-pinned-target-v1',
+        id: 'nightproof-pinned-target-v2',
         name: 'Plan, execute, write with Tirion, verify independently',
         version: TARGET_VERSION,
         roles: roles(engine, config.maxAttempts),
@@ -161,11 +176,10 @@ function previousRequest(directory: string): TargetRequest | undefined {
   return existsSync(path) ? readJson(path, targetManifestSchema).request : undefined;
 }
 
-/** Archive proven zero-step storage or quota refusals; any other failure is refused. */
+/** Archive proven zero-step storage failures; quota refusals are deferred automatically. */
 function retryPreflight(engine: TargetExperiments, directory: string): void {
-  for (const call of engine.modelCalls().filter((item) => item.exitCode !== 0))
+  for (const call of engine.modelCalls().filter((item) => item.outcome === 'failed'))
     recoverStoragePreflight(
       join(directory, 'experiments', call.mutantId, `attempt-${String(call.attempt)}`),
-      [STORAGE_FAILURE, QUOTA_REFUSAL],
     );
 }

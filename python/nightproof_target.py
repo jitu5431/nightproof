@@ -10,8 +10,9 @@ from __future__ import annotations
 import argparse
 import ast
 import base64
+from bisect import bisect_right
 from collections.abc import Iterator
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 import difflib
 import hashlib
 import io
@@ -24,6 +25,8 @@ import sys
 import threading
 import time
 import tokenize
+from types import CodeType
+import warnings
 
 from nightproof_driver import (
     ERROR_MESSAGE,
@@ -48,6 +51,26 @@ COMPARISONS: dict[type[ast.cmpop], tuple[str, tuple[type[ast.cmpop], ...]]] = {
     ast.Eq: ("==", (ast.NotEq,)),
     ast.NotEq: ("!=", (ast.Eq,)),
 }
+ARITHMETIC: dict[type[ast.operator], tuple[str, type[ast.operator]]] = {
+    ast.Add: ("+", ast.Sub),
+    ast.Sub: ("-", ast.Add),
+    ast.Mult: ("*", ast.Div),
+    ast.FloorDiv: ("//", ast.Div),
+    ast.Div: ("/", ast.FloorDiv),
+    ast.Mod: ("%", ast.Mult),
+}
+# Kind, the words that make up the operator, its replacement text and its replacement node.
+RELATIONS: dict[type[ast.cmpop], tuple[str, str, type[ast.cmpop]]] = {
+    ast.In: ("membership", "not in", ast.NotIn),
+    ast.NotIn: ("membership", "in", ast.In),
+    ast.Is: ("identity", "is not", ast.IsNot),
+    ast.IsNot: ("identity", "is", ast.Is),
+}
+PREDICATES = frozenset({"all", "any", "bool", "callable", "hasattr", "isinstance", "issubclass"})
+LOG_METHODS = frozenset({
+    "critical", "debug", "error", "exception", "info", "log", "warning",
+})
+FUNCTIONS = (ast.FunctionDef, ast.AsyncFunctionDef)
 DEFINITIONS = (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)
 SELECTION = re.compile(r"(?:[A-Za-z0-9_]+/)*[A-Za-z0-9_]+\.py(?:::[^/\\\x00]+)?")
 MAX_CONTEXT = 8000
@@ -82,6 +105,22 @@ class Edit:
     field: str
     index: int | None
     intended: ast.AST
+    # Why this place is not worth mutating, or None.
+    region: str | None = None
+
+
+@dataclass(frozen=True)
+class Place:
+    """What the ancestors of a node say about it."""
+
+    scope: str = ""
+    region: str | None = None
+    decorator: bool = False
+    # Within a condition or a returned value, where True and False decide something.
+    literals: bool = False
+    # An operand of a comparison, or a range() argument, slice bound or index.
+    numbers: bool = False
+    documented_return: bool = False
 
 
 class Source:
@@ -119,14 +158,28 @@ class Source:
         return found[0]
 
     def position(self, offset: int) -> tuple[int, int]:
-        line = next(i for i, start in enumerate(self.starts[1:], 1) if offset < start)
+        line = bisect_right(self.starts, offset)
         return line, offset - self.starts[line - 1]
+
+    def words_between(self, left: ast.expr, right: ast.expr) -> tuple[int, int]:
+        """The span of a word operator such as ``not in``, ignoring any parentheses."""
+        start, end = self.span(left)[1], self.span(right)[0]
+        found = [
+            (at, at + len(string)) for string, at in self.tokens
+            if string in {"in", "is", "not"} and start <= at < end
+        ]
+        if not found:
+            raise ValueError("Mutation token is ambiguous.")
+        return found[0][0], found[-1][1]
 
 
 def _comparisons(source: Source, node: ast.Compare, function: str) -> Iterator[Edit]:
     operands = [node.left, *node.comparators]
     for index, operator in enumerate(node.ops):
-        if type(operator) not in COMPARISONS:
+        if type(operator) in RELATIONS:
+            kind, words, relation = RELATIONS[type(operator)]
+            span = source.words_between(operands[index], operands[index + 1])
+            yield Edit(kind, function, *span, words, node, "ops", index, relation())
             continue
         text, replacements = COMPARISONS[type(operator)]
         start = source.token_between(operands[index], operands[index + 1], text)
@@ -162,22 +215,183 @@ def _operand_removals(
         )
 
 
-def edits(source: Source) -> Iterator[Edit]:
-    def visit(node: ast.AST, scope: str) -> Iterator[Edit]:
-        if isinstance(node, DEFINITIONS):
-            scope = f"{scope}.{node.name}" if scope else node.name
-        name = scope or "<module>"
+def _arithmetic(source: Source, node: ast.BinOp | ast.AugAssign, function: str) -> Iterator[Edit]:
+    if type(node.op) not in ARITHMETIC:
+        return
+    text, other = ARITHMETIC[type(node.op)]
+    left, right, suffix = (
+        (node.left, node.right, "") if isinstance(node, ast.BinOp) else (node.target, node.value, "=")
+    )
+    start = source.token_between(left, right, text + suffix)
+    yield Edit(
+        "arithmetic", function, start, start + len(text + suffix),
+        ARITHMETIC[other][0] + suffix, node, "op", None, other(),
+    )
+
+
+def _boolean_swap(source: Source, node: ast.BoolOp) -> tuple[str, ast.BoolOp]:
+    """The same operands joined by the other operator, parenthesised to keep their grouping."""
+    word, other, operator = (
+        ("and", "or", ast.Or) if isinstance(node.op, ast.And) else ("or", "and", ast.And)
+    )
+    changes = [
+        (source.token_between(left, right, word), len(word), other)
+        for left, right in zip(node.values, node.values[1:])
+    ]
+    for value in node.values:
+        if isinstance(value, ast.BoolOp):
+            start, end = source.span(value)
+            changes += [(start, 0, "("), (end, 0, ")")]
+    position, end = source.span(node)
+    pieces = []
+    for at, length, text in sorted(changes):
+        pieces += [source.text[position:at], text]
+        position = at + length
+    return f"({''.join(pieces)}{source.text[position:end]})", ast.BoolOp(operator(), node.values)
+
+
+def _is_boolean(node: ast.expr) -> bool:
+    if isinstance(node, ast.BoolOp):
+        return all(_is_boolean(value) for value in node.values)
+    return (
+        isinstance(node, ast.Compare)
+        or isinstance(node, ast.UnaryOp) and isinstance(node.op, ast.Not)
+        or isinstance(node, ast.Constant) and isinstance(node.value, bool)
+        or isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id in PREDICATES
+    )
+
+
+def _expression_changes(
+    source: Source, parent: ast.AST, field: str, node: ast.expr, place: Place
+) -> Iterator[tuple[str, int, int, str, ast.expr]]:
+    """Kind, span, new text and intended node for changes that replace one expression."""
+    start, end = source.span(node)
+    text = source.text[start:end]
+    if isinstance(node, ast.BoolOp):
+        yield ("boolean-operator", start, end, *_boolean_swap(source, node))
+    inverted = isinstance(node, ast.UnaryOp) and isinstance(node.op, ast.Not)
+    if inverted or isinstance(node, ast.UnaryOp) and isinstance(node.op, ast.USub):
+        rest = text[3 if inverted else 1:]
+        cut = start + len(text) - len(rest.lstrip())
+        yield ("not-removal" if inverted else "unary-minus-removal"), start, cut, "", node.operand
+    if isinstance(node, ast.Constant) and isinstance(node.value, bool) and place.literals:
+        yield "boolean-literal", start, end, str(not node.value), ast.Constant(not node.value)
+    if type(getattr(node, "value", None)) is int and isinstance(node, ast.Constant) and place.numbers:
+        for value in (node.value + 1, node.value - 1):
+            constant = ast.Constant(abs(value))
+            intended = constant if value >= 0 else ast.UnaryOp(ast.USub(), constant)
+            yield "constant-boundary", start, end, str(value), intended
+    negated = (f"not ({text})", ast.UnaryOp(ast.Not(), node))
+    if field == "test" and isinstance(parent, (ast.If, ast.While, ast.IfExp)) and not inverted:
+        yield ("condition-negation", start, end, *negated)
+    if isinstance(parent, ast.Return):
+        if _is_boolean(node) and not inverted:
+            yield ("return-negation", start, end, *negated)
+        if place.documented_return and not (isinstance(node, ast.Constant) and node.value is None):
+            yield "return-none", start, end, "None", ast.Constant(None)
+
+
+def _documents_return(node: ast.FunctionDef | ast.AsyncFunctionDef) -> bool:
+    """Whether the signature, or else the docstring, promises a value other than None."""
+    if node.returns is not None:
+        return not re.search(r"\b(None|Optional|NoReturn|Never)\b", ast.unparse(node.returns))
+    text = ast.get_docstring(node) or ""
+    return bool(re.search(r"\breturns?\b(?!\s+``?None|\s+None)", text, re.IGNORECASE))
+
+
+def _is_text(node: ast.expr) -> bool:
+    return isinstance(node, ast.JoinedStr) or isinstance(node, ast.Constant) and isinstance(node.value, str)
+
+
+def _call_region(node: ast.Call) -> str | None:
+    called = ast.unparse(node.func)
+    owner, _, method = called.rpartition(".")
+    if called in {"warnings.warn", "warnings.warn_explicit", "warn"}:
+        return "warnings"
+    if method in LOG_METHODS and "log" in owner.lower():
+        return "logging"
+    return "string-formatting" if owner and method == "format" else None
+
+
+def _region(node: ast.AST, field: str) -> str | None:
+    """Places whose mutants say little about behaviour, by reason code."""
+    if field in {"annotation", "returns"}:
+        return "annotation"
+    if isinstance(node, FUNCTIONS) and node.name in {"__repr__", "__str__"}:
+        return "repr"
+    if isinstance(node, ast.If):
+        test = ast.unparse(node.test)
+        if test in {"TYPE_CHECKING", "typing.TYPE_CHECKING"}:
+            return "type-checking"
+        return "main-guard" if test == "__name__ == '__main__'" else None
+    if isinstance(node, ast.JoinedStr):
+        return "string-formatting"
+    if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Mod) and _is_text(node.left):
+        return "string-formatting"
+    return _call_region(node) if isinstance(node, ast.Call) else None
+
+
+def _child_place(node: ast.AST, field: str, child: ast.AST, place: Place) -> Place:
+    carried = isinstance(node, (ast.UnaryOp, ast.BinOp)) and place.numbers
+    ranged = isinstance(node, ast.Call) and field == "args" and ast.unparse(node.func) == "range"
+    bound = isinstance(node, ast.Slice) and field in {"lower", "upper"}
+    indexed = isinstance(node, ast.Subscript) and field == "slice"
+    decorator = place.decorator or field == "decorator_list"
+    return replace(
+        place,
+        region=place.region or _region(child, field),
+        decorator=decorator,
+        literals=(
+            place.literals
+            or field == "test" and isinstance(node, (ast.If, ast.While, ast.IfExp))
+            or isinstance(node, ast.Return)
+        ),
+        numbers=not decorator and (
+            carried or ranged or bound or indexed or isinstance(node, ast.Compare)
+        ),
+    )
+
+
+def edits(source: Source, unreachable: frozenset[str] = frozenset()) -> Iterator[Edit]:
+    """Every candidate edit, including those in regions that will be skipped."""
+
+    def of_node(node: ast.AST, name: str) -> Iterator[Edit]:
         if isinstance(node, ast.Compare):
             yield from _comparisons(source, node, name)
+        elif isinstance(node, (ast.BinOp, ast.AugAssign)):
+            yield from _arithmetic(source, node, name)
+
+    def of_child(
+        node: ast.AST, field: str, index: int | None, child: ast.expr, place: Place, name: str
+    ) -> Iterator[Edit]:
+        if isinstance(child, ast.BoolOp):
+            yield from _operand_removals(source, node, field, index, child, name)
+        for kind, start, end, text, intended in _expression_changes(source, node, field, child, place):
+            yield Edit(kind, name, start, end, text, node, field, index, intended)
+
+    def visit(node: ast.AST, place: Place) -> Iterator[Edit]:
+        if isinstance(node, DEFINITIONS):
+            hidden = not place.scope and node.name in unreachable
+            place = Place(
+                scope=f"{place.scope}.{node.name}" if place.scope else node.name,
+                region=place.region or ("excluded-code" if hidden else None),
+                documented_return=isinstance(node, FUNCTIONS) and _documents_return(node),
+            )
+        name = place.scope or "<module>"
+        for edit in of_node(node, name):
+            yield replace(edit, region=place.region)
         for field, value in ast.iter_fields(node):
             children = enumerate(value) if isinstance(value, list) else [(None, value)]
             for index, child in children:
-                if isinstance(child, ast.BoolOp):
-                    yield from _operand_removals(source, node, field, index, child, name)
-                if isinstance(child, ast.AST):
-                    yield from visit(child, scope)
+                if not isinstance(child, ast.AST):
+                    continue
+                inner = _child_place(node, field, child, place)
+                if isinstance(child, ast.expr):
+                    for edit in of_child(node, field, index, child, inner, name):
+                        yield replace(edit, region=inner.region)
+                yield from visit(child, inner)
 
-    yield from visit(source.tree, "")
+    yield from visit(source.tree, Place())
 
 
 def _swap(edit: Edit, value: ast.AST) -> ast.AST:
@@ -191,18 +405,53 @@ def _swap(edit: Edit, value: ast.AST) -> ast.AST:
     return previous
 
 
-def mutate(source: Source, edit: Edit) -> tuple[str, str | None]:
-    """The mutated text and why it must be rejected, or None when it is exactly as intended."""
+def _constant(value: object) -> object:
+    if isinstance(value, CodeType):
+        return _instructions(value)
+    if isinstance(value, tuple):
+        return tuple(_constant(item) for item in value)
+    if isinstance(value, frozenset):
+        return ("frozenset", *sorted(repr(item) for item in value))
+    return type(value).__name__, repr(value)
+
+
+def _instructions(code: CodeType) -> tuple:
+    """Everything that decides what compiled code does, and nothing about line numbers."""
+    return (
+        code.co_name, code.co_code, code.co_exceptiontable, code.co_flags, code.co_stacksize,
+        code.co_argcount, code.co_posonlyargcount, code.co_kwonlyargcount,
+        code.co_names, code.co_varnames, code.co_freevars, code.co_cellvars,
+        tuple(_constant(value) for value in code.co_consts),
+    )
+
+
+def bytecode_hash(tree: ast.Module) -> str:
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        code = compile(tree, "<target>", "exec", dont_inherit=True, optimize=0)
+    return hashlib.sha256(repr(_instructions(code)).encode()).hexdigest()
+
+
+def mutate(source: Source, edit: Edit) -> tuple[str, str | None, ast.Module | None]:
+    """The mutated text, why it must be rejected (None if exactly as intended) and its tree."""
     mutated = source.text[:edit.start] + edit.replacement + source.text[edit.end:]
     try:
-        actual = ast.dump(_parse(mutated))
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            tree = _parse(mutated)
     except ValueError:
-        return mutated, "does not parse"
+        return mutated, "does not parse", None
+    # Text outside the edited top-level statement is unchanged, so only that one is compared.
+    body = source.tree.body
+    index = next(i for i, node in enumerate(body) if source.span(node)[1] >= edit.end)
+    if len(tree.body) != len(body):
+        return mutated, "changes other syntax", None
     previous = _swap(edit, edit.intended)
     try:
-        return mutated, None if ast.dump(source.tree) == actual else "changes other syntax"
+        same = ast.dump(body[index]) == ast.dump(tree.body[index])
     finally:
         _swap(edit, previous)
+    return mutated, None if same else "changes other syntax", tree
 
 
 def _describe(source: Source, edit: Edit) -> dict:
@@ -218,21 +467,49 @@ def _describe(source: Source, edit: Edit) -> dict:
     }
 
 
-def enumerate_mutations(text: str) -> dict:
-    source = Source(text)
-    seen = {hashlib.sha256(text.encode()).hexdigest()}
-    candidates, rejected = [], []
-    for edit in edits(source):
-        mutated, reason = mutate(source, edit)
-        digest = hashlib.sha256(mutated.encode()).hexdigest()
-        if reason is None and digest in seen:
-            reason = "duplicate"
-        if reason is not None:
-            rejected.append({**_describe(source, edit), "reason": reason})
+def unreachable_names(text: str, included: list[str], excluded: list[str]) -> frozenset[str]:
+    """Private top-level definitions that only modules excluded from mutation refer to."""
+    found = set()
+    for node in ast.parse(text).body:
+        if not isinstance(node, DEFINITIONS) or not node.name.startswith("_") or node.name.endswith("__"):
             continue
-        seen.add(digest)
-        candidates.append({**_describe(source, edit), "mutatedHash": digest})
-    candidates.sort(key=lambda item: (item["line"], item["column"], item["kind"], item["replacement"]))
+        word = re.compile(rf"\b{re.escape(node.name)}\b")
+        rest = text.replace(ast.get_source_segment(text, node) or "", "", 1)
+        if not any(map(word.search, [rest, *included])) and any(map(word.search, excluded)):
+            found.add(node.name)
+    return frozenset(found)
+
+
+def enumerate_mutations(text: str, unreachable: frozenset[str] = frozenset()) -> dict:
+    """Candidates in a fixed order, and every rejected edit with its reason code."""
+    source = Source(text)
+    original = bytecode_hash(source.tree)
+    texts, compiled = {hashlib.sha256(text.encode()).hexdigest()}, set()
+    candidates, rejected = [], []
+    described = [(_describe(source, edit), edit) for edit in edits(source, unreachable)]
+    described.sort(key=lambda pair: tuple(
+        pair[0][key] for key in ("line", "column", "kind", "replacement", "original")
+    ))
+    for item, edit in described:
+        if edit.region is not None:
+            rejected.append({**item, "reason": f"region:{edit.region}"})
+            continue
+        mutated, reason, tree = mutate(source, edit)
+        digest = hashlib.sha256(mutated.encode()).hexdigest()
+        if reason is None and digest in texts:
+            reason = "duplicate"
+        if reason is None:
+            code = bytecode_hash(tree)
+            if code == original:
+                reason = "bytecode:original"
+            elif code in compiled:
+                reason = "bytecode:duplicate"
+            compiled.add(code)
+        if reason is not None:
+            rejected.append({**item, "reason": reason})
+            continue
+        texts.add(digest)
+        candidates.append({**item, "mutatedHash": digest})
     return {"candidates": candidates, "rejected": rejected}
 
 
@@ -241,7 +518,7 @@ def apply_mutation(text: str, wanted: dict, name: str) -> dict:
     for edit in edits(source):
         if _describe(source, edit) != wanted:
             continue
-        mutated, reason = mutate(source, edit)
+        mutated, reason, _ = mutate(source, edit)
         if reason is not None:
             break
         return {
@@ -386,10 +663,22 @@ class PerTestTimeout(BaseException):
     """Not an Exception, so target code cannot easily swallow it."""
 
 
-def _target_plugin(result: dict, timeout_ms: int):
+def _target_plugin(result: dict, timeout_ms: int, doctest_scope: frozenset[Path] = frozenset()):
     import pytest
 
     class TargetPlugin:
+        def pytest_collection_modifyitems(self, config, items):
+            # --doctest-modules collects docstrings of every selected file, test files included.
+            # Only the declared modules' doctests belong to the suite; the rest are recorded.
+            outside = [
+                item for item in items
+                if isinstance(item, pytest.DoctestItem) and item.path.resolve() not in doctest_scope
+            ]
+            if outside:
+                config.hook.pytest_deselected(items=outside)
+                items[:] = [item for item in items if item not in outside]
+            result["doctestsOutsideScope"] = sorted(item.nodeid for item in outside)
+
         @pytest.hookimpl(hookwrapper=True)
         def pytest_runtest_call(self, item):
             def expire(signum, frame):
@@ -442,12 +731,23 @@ def _exit_with_parent() -> None:
     threading.Thread(target=watch, daemon=True).start()
 
 
+def _is_confined(root: Path) -> bool:
+    """The experiment sandbox denies listing the directory that holds the copy."""
+    try:
+        os.listdir(root.parent)
+    except PermissionError:
+        return True
+    return False
+
+
 def run_target_pytest(args: argparse.Namespace) -> int:
     """Run selected files of a disposable target copy, whose root is the working directory."""
     root = Path.cwd().resolve()
     destination = root / REPORT_NAME
     import_root = (root / args.import_root).resolve()
     selections = args.selections[1:]
+    if args.confined and not _is_confined(root):
+        raise ValueError("The experiment sandbox is not active.")
     if destination.exists() or args.timeout_ms < 1 or not import_root.is_relative_to(root):
         raise ValueError("A fresh isolated directory and a timeout are required.")
     if (
@@ -460,12 +760,15 @@ def run_target_pytest(args: argparse.Namespace) -> int:
         SELECTION.fullmatch(item) and (root / item.split("::")[0]).is_file() for item in selections
     ):
         raise ValueError("Explicit test files or node IDs are required.")
+    doctest_scope = frozenset((root / item).resolve() for item in args.doctest_path)
+    if args.doctest_modules != bool(doctest_scope) or not set(args.doctest_path) <= set(selections):
+        raise ValueError("Doctests need an explicit scope of selected module files.")
 
     import pytest
 
     _exit_with_parent()
     sys.path.insert(0, str(import_root))
-    result = {**empty_result(), "timeouts": [], "testLines": {}}
+    result = {**empty_result(), "timeouts": [], "testLines": {}, "doctestsOutsideScope": []}
     options = ["--doctest-modules"] if args.doctest_modules else []
     options += [f"--deselect={item}" for item in args.deselect]
     options += [item for name in args.plugin for item in ("-p", name)]
@@ -474,7 +777,9 @@ def run_target_pytest(args: argparse.Namespace) -> int:
             f"--rootdir={root}", f"--confcutdir={root}", "-p", "no:cacheprovider",
             "-q", "--tb=short", "--show-capture=no", *options, *selections,
         ],
-        plugins=[evidence_plugin(result, root), _target_plugin(result, args.timeout_ms)],
+        plugins=[
+            evidence_plugin(result, root), _target_plugin(result, args.timeout_ms, doctest_scope),
+        ],
     ))
     result["imports"], result["importsInsideCopy"] = _imports(args.package, root)
     _atomic_json(destination, result)
@@ -484,7 +789,9 @@ def run_target_pytest(args: argparse.Namespace) -> int:
 def _request(command: str) -> dict:
     payload = json.load(sys.stdin)
     if command == "enumerate":
-        return enumerate_mutations(payload["source"])
+        return enumerate_mutations(payload["source"], unreachable_names(
+            payload["source"], payload.get("included", []), payload.get("excluded", []),
+        ))
     if command == "apply":
         return apply_mutation(payload["source"], payload["mutation"], payload["file"])
     if command == "context":
@@ -505,6 +812,8 @@ def main(argv: list[str] | None = None) -> int:
         test_parser.add_argument("--import-root", required=True)
         test_parser.add_argument("--timeout-ms", type=int, required=True)
         test_parser.add_argument("--doctest-modules", action="store_true")
+        test_parser.add_argument("--doctest-path", action="append", default=[])
+        test_parser.add_argument("--confined", action="store_true")
         test_parser.add_argument("--deselect", action="append", default=[])
         test_parser.add_argument("--plugin", action="append", default=[])
         test_parser.add_argument("selections", nargs=argparse.REMAINDER)

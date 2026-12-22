@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "more-itertools",
+  "repository": "https://github.com/more-itertools/more-itertools",
+  "commit": "38a26e64cb4527d8130cc1c64bb182cd3841946e",
+  "licence": {
+    "name": "MIT",
+    "file": "LICENSE",
+    "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46"
+  },
+  "trust": "Widely used, permissively licensed, pure-Python library pinned to a commit whose upstream CI passed. Environment sanitisation alone is not a security boundary for arbitrary untrusted repositories.",
+  "package": "more_itertools",
+  "importRoot": ".",
+  "distribution": "more-itertools",
+  "python": "3.12",
+  "include": ["more_itertools", "tests", "pyproject.toml", "LICENSE"],
+  "modules": ["more_itertools/more.py", "more_itertools/recipes.py"],
+  "excludedModules": [],
+  "tests": ["tests/test_more.py", "tests/test_recipes.py"],
+  "doctestModules": true,
+  "excludedTests": [],
+  "requirements": [
+    "pytest==9.2.0",
+    "iniconfig==2.3.1",
+    "packaging==26.4",
+    "pluggy==1.7.0",
+    "Pygments==2.21.0"
+  ],
+  "emptyPytestConfig": true,
+  "perTestTimeoutMs": 10000,
+  "caseTimeoutMs": 300000,
+  "concurrency": 1,
+  "concurrencyReason": "Memory: an 8 GB machine that already reported memory pressure during these runs. The engine has always had one worker.",
+  "model": "claude-plan/claude-opus-5-6",
+  "maxAttempts": 2,
+  "maxModelCalls": 0,
+  "quota": {
+    "maxCallsPerHour": 20,
+    "backoffMs": 900000,
+    "maxBackoffMs": 3600000,
+    "maxWaitMs": 1800000,
+    "maxRetries": 2
+  },
+  "investigations": []
+}

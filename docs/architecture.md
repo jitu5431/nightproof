@@ -31,12 +31,15 @@ See [the experiment guide](experiment.md) for the actual verified run and limits
 ## Milestone 4: pinned third-party targets
 
 `src/orchestration/durable.ts` is the one Omega runner, shared by the sample and target
-workflows. The target graph is planner, runner, then a writer and a verifier per attempt.
+workflows. The target graph is planner, runner, a writer and a verifier per attempt, the
+before/after stage, a bounded retry of survivors deferred by quota, and a final before/after stage.
 
 - `targets/*.json`: declarative pins, licences, test selections, exclusions and limits.
 - `python/nightproof_target.py`: general AST-located mutations, the generated-test grammar and
   a pytest runner that reports timeouts and where the package was imported from.
 - `src/target/`: pinned checkouts, stable mutant IDs, verdicts, sampling and projections.
+- `src/execution/sandbox.ts`: the [macOS sandbox](sandbox.md) around every target process.
+- `src/target/quota.ts`: quota refusals, reset times and bounded backoff.
 - `src/persistence/store.ts`: each experiment and its ledger event commit together, so a
   completed experiment is recorded exactly once, even across a SIGKILL.
 

@@ -1,11 +1,11 @@
-import { existsSync, mkdirSync, mkdtempSync, rmSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { existsSync, mkdirSync, mkdtempSync, realpathSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { performance } from 'node:perf_hooks';
 import type { z } from 'zod';
 import { atomicWrite, hash, readJson, readText, writeJson } from '../evidence/files.js';
 import { testEnvironment } from '../execution/environment.js';
 import { runCommand } from '../execution/process.js';
+import { SANDBOX_VERSION, sandboxProfile, type SandboxPolicy } from '../execution/sandbox.js';
 import { DRIVER, PROJECT_ROOT, pythonJson, readReport } from '../experiment/python.js';
 import {
   byCodeUnit,
@@ -26,6 +26,8 @@ import {
   type TestOutcome,
 } from './contracts.js';
 
+export const SANDBOX_DEFECT = 'the sandbox did not start';
+const TEMPORARY = '.nightproof-tmp';
 export const TARGET_DRIVER = join(PROJECT_ROOT, 'python/nightproof_target.py');
 export function driverHash(): string {
   return hash(readText(DRIVER) + readText(TARGET_DRIVER));
@@ -39,7 +41,8 @@ export function targetJson<T>(
 ): Promise<T> {
   return pythonJson(operation, input, schema, {
     driver: TARGET_DRIVER,
-    timeoutMs: 120000,
+    timeoutMs: 300000,
+    maxOutputBytes: 32 * 1024 * 1024,
     decode: (stdout) => Buffer.from(stdout, 'base64').toString('utf8'),
   });
 }
@@ -48,15 +51,24 @@ export function pytestCommand(
   target: PinnedTarget,
   config: TargetConfig,
   selection: readonly string[],
+  confined: boolean,
 ): string[] {
+  // Doctests come only from the selected declared modules, as upstream's own doctest loaders
+  // do; docstrings in test files are never collected. No selected module means no doctests.
+  const doctests = config.doctestModules
+    ? config.modules.filter((item) => selection.includes(item))
+    : [];
   return [
     target.python,
     TARGET_DRIVER,
     'pytest',
+    ...(confined ? ['--confined'] : []),
     `--package=${config.package}`,
     `--import-root=${config.importRoot}`,
     `--timeout-ms=${String(config.perTestTimeoutMs)}`,
-    ...(config.doctestModules ? ['--doctest-modules'] : []),
+    ...(doctests.length > 0
+      ? ['--doctest-modules', ...doctests.map((item) => `--doctest-path=${item}`)]
+      : []),
     ...config.excludedTests.map((item) => `--deselect=${item.id}`),
     ...(config.pytestPlugins ?? []).map((item) => `--plugin=${item}`),
     '--',
@@ -93,6 +105,7 @@ function condense(report: TargetReport): NonNullable<TargetCaseEvidence['report'
   return {
     exitCode,
     collected,
+    doctestsOutsideScope: report.doctestsOutsideScope,
     counts: countOutcomes(outcomes),
     outcomesHash: outcomesHash(outcomes),
     collectionErrors,
@@ -111,6 +124,8 @@ function condense(report: TargetReport): NonNullable<TargetCaseEvidence['report'
 
 export interface TargetCase {
   target: PinnedTarget;
+  /** Null only for NightProof's own bundled test fixtures; the CLI always confines. */
+  sandbox: SandboxPolicy | null;
   /** Holds the disposable copy while it runs. */
   workDirectory: string;
   evidencePath: string;
@@ -126,11 +141,15 @@ export interface TargetCase {
 
 /** Run selected tests once in a fresh pinned copy; an identical finished case is reused. */
 export async function executeTargetCase(input: TargetCase): Promise<TargetCaseEvidence> {
-  const { target, evidencePath, name, cleanTree, selection } = input;
+  const { target, evidencePath, name, cleanTree, selection, sandbox } = input;
   const { config } = target;
+  const changes = {
+    ...(config.emptyPytestConfig ? { 'pytest.ini': '[pytest]\n' } : {}),
+    ...input.changes,
+  };
   const expected: TreeDigest = { ...cleanTree };
-  for (const [path, content] of Object.entries(input.changes)) expected[path] = hash(content);
-  const command = pytestCommand(target, config, selection);
+  for (const [path, content] of Object.entries(changes)) expected[path] = hash(content);
+  const command = pytestCommand(target, config, selection, sandbox !== null);
   const fingerprint = hash(
     JSON.stringify({
       commit: config.commit,
@@ -138,6 +157,7 @@ export async function executeTargetCase(input: TargetCase): Promise<TargetCaseEv
       command,
       driver: driverHash(),
       environment: input.environmentHash,
+      sandbox: sandbox === null ? 'bundled-fixture-unconfined' : SANDBOX_VERSION,
       timeout: config.caseTimeoutMs,
     }),
   );
@@ -149,28 +169,43 @@ export async function executeTargetCase(input: TargetCase): Promise<TargetCaseEv
   }
   const started = performance.now();
   mkdirSync(input.workDirectory, { recursive: true, mode: 0o700 });
-  const work = mkdtempSync(join(input.workDirectory, `${name}-`));
-  const home = mkdtempSync(join(tmpdir(), 'nightproof-pytest-'));
+  const work = realpathSync(mkdtempSync(join(input.workDirectory, `${name}-`)));
+  // Inside the copy, so that the sandbox needs only one writable directory.
+  const home = join(work, TEMPORARY);
   try {
     if (!sameTree(await target.export(work), cleanTree))
       throw new Error('The pinned copy differs from the planned clean tree');
-    for (const [path, content] of Object.entries(input.changes))
-      atomicWrite(join(work, path), content);
+    for (const [path, content] of Object.entries(changes)) atomicWrite(join(work, path), content);
+    mkdirSync(home, { mode: 0o700 });
+    const profile =
+      sandbox &&
+      sandboxProfile(sandbox, {
+        copy: work,
+        python: target.python,
+        driver: join(PROJECT_ROOT, 'python'),
+      });
+    const profilePath = evidencePath.replace(/\.json$/, '.sb');
+    if (profile !== null) atomicWrite(profilePath, profile);
+    // Without a working wrapper nothing starts: there is no unconfined fallback.
+    const [wrapper = '', ...wrapped] =
+      sandbox === null ? command : [sandbox.wrapper, '-f', profilePath, ...command];
     const result = await runCommand({
-      command: target.python,
-      args: command.slice(1),
+      command: wrapper,
+      args: wrapped,
       cwd: work,
       env: { ...testEnvironment(home), TZ: 'UTC', PYTHONHASHSEED: '0' },
       timeoutMs: config.caseTimeoutMs,
     });
     const report = readReport(join(work, 'report.json'), targetReportSchema);
     rmSync(join(work, 'report.json'), { force: true });
+    rmSync(home, { recursive: true, force: true, maxRetries: 3 });
     if (report) input.onReport?.(report);
     const evidence: TargetCaseEvidence = {
       name,
       fingerprint,
       selection,
       command: result,
+      sandbox: profile === null ? null : { version: SANDBOX_VERSION, profileHash: hash(profile) },
       sourceIntact: sameTree(digestTree(work), expected),
       report: report && condense(report),
       elapsedMs: performance.now() - started,
@@ -179,13 +214,18 @@ export async function executeTargetCase(input: TargetCase): Promise<TargetCaseEv
     return evidence;
   } finally {
     rmSync(work, { recursive: true, force: true, maxRetries: 3 });
-    rmSync(home, { recursive: true, force: true, maxRetries: 3 });
   }
 }
 
 /** Why an execution proves nothing, or null when its test outcomes can be trusted. */
 export function defect(evidence: TargetCaseEvidence): string | null {
   const { command, report } = evidence;
+  if (
+    evidence.sandbox &&
+    report === null &&
+    (command.spawnError !== null || /^sandbox-exec: /m.test(command.stderr))
+  )
+    return SANDBOX_DEFECT;
   if (command.timedOut) return 'the whole run timed out';
   if (command.outputLimitExceeded) return 'the output limit was exceeded';
   if (command.signal !== null || command.spawnError !== null) return 'the test process crashed';

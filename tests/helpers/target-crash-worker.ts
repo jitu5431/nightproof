@@ -1,8 +1,8 @@
-import { readJson } from '../../src/evidence/files.js';
+import { canonicalPath, readJson } from '../../src/evidence/files.js';
 import { PYTHON } from '../../src/experiment/python.js';
 import { runTarget } from '../../src/orchestration/target.js';
 import { targetConfigSchema } from '../../src/target/config.js';
-import { scripted } from './target-fixture.js';
+import { fixtureSandbox, scripted } from './target-fixture.js';
 
 const [dataDir, configPath] = process.argv.slice(2);
 if (!dataDir || !configPath) throw new Error('Data directory and configuration are required');
@@ -14,6 +14,7 @@ await runTarget({
   test: {
     config: readJson(configPath, targetConfigSchema),
     python: PYTHON,
+    sandbox: fixtureSandbox(canonicalPath(dataDir)),
     generator: scripted().generate,
     onStarted: async (experimentId) => {
       if (++started < 2) return;

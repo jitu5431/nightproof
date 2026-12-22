@@ -123,6 +123,14 @@ planner uses AST plus token positions and checks the exact expected mutated AST.
 Generation can only supply one new test file through a restrictive AST grammar;
 it has no edit tools. Patch viewing/replay checks artifact hashes and patch content.
 
+For pinned targets with `doctestModules`, doctests are collected only from the
+declared modules in the selection, as upstream doctest loaders do (for example
+more-itertools' `load_tests` adds `DocTestSuite` for its two library modules only).
+Pytest's `--doctest-modules` would otherwise also run prose docstrings in test
+helper classes. Those items are deselected, never silently: each case report
+lists their node IDs under `doctestsOutsideScope`. The driver refuses a doctest
+run without an explicit scope of selected module files.
+
 Successful case receipts are reused only when source, tests, candidate, driver,
 dependency lock, Python identity, timeout and environment contract match. Omega
 checkpoints and its tool journal handle stage progress; a start marker prevents

@@ -34,9 +34,14 @@ export async function pythonJson<T>(
   operation: 'plan' | 'validate' | 'enumerate' | 'apply' | 'context',
   input: unknown,
   schema: z.ZodType<T>,
-  options: { driver?: string; timeoutMs?: number; decode?: (stdout: string) => string } = {},
+  options: {
+    driver?: string;
+    timeoutMs?: number;
+    maxOutputBytes?: number;
+    decode?: (stdout: string) => string;
+  } = {},
 ): Promise<T> {
-  const { driver = DRIVER, timeoutMs = 10000, decode } = options;
+  const { driver = DRIVER, timeoutMs = 10000, maxOutputBytes = 512 * 1024, decode } = options;
   const home = mkdtempSync(join(tmpdir(), 'nightproof-driver-'));
   try {
     const result = await runCommand({
@@ -45,6 +50,7 @@ export async function pythonJson<T>(
       cwd: PROJECT_ROOT,
       env: testEnvironment(home),
       timeoutMs,
+      maxOutputBytes,
       input: JSON.stringify(input),
     });
     if (!commandSucceeded(result)) throw new Error(`Python ${operation} rejected the input`);

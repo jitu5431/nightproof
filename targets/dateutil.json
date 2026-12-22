@@ -55,7 +55,16 @@
   "perTestTimeoutMs": 10000,
   "caseTimeoutMs": 300000,
   "concurrency": 1,
+  "concurrencyReason": "Memory: an 8 GB machine that already reported memory pressure during these runs. The engine has always had one worker.",
+  "model": "claude-plan/claude-opus-5-6",
   "maxAttempts": 2,
-  "maxModelCalls": 0,
+  "maxModelCalls": 10,
+  "quota": {
+    "maxCallsPerHour": 20,
+    "backoffMs": 900000,
+    "maxBackoffMs": 3600000,
+    "maxWaitMs": 1800000,
+    "maxRetries": 2
+  },
   "investigations": []
 }

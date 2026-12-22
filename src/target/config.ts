@@ -11,7 +11,21 @@ const path = z
   .refine((value) => !value.split('/').includes('..'));
 const reason = z.string().min(1);
 
-export const mutationKindSchema = z.enum(['comparison', 'boolean-operand-removal']);
+export const mutationKindSchema = z.enum([
+  'comparison',
+  'boolean-operand-removal',
+  'arithmetic',
+  'unary-minus-removal',
+  'constant-boundary',
+  'boolean-operator',
+  'boolean-literal',
+  'condition-negation',
+  'not-removal',
+  'membership',
+  'identity',
+  'return-negation',
+  'return-none',
+]);
 const investigationSchema = z.object({
   name,
   select: z.object({
@@ -58,11 +72,31 @@ export const targetConfigSchema = z.strictObject({
   requirements: z.array(z.string().regex(/^[A-Za-z0-9._-]+==[A-Za-z0-9.]+$/)).min(1),
   /** Plugins the target's own test configuration needs; automatic loading stays disabled. */
   pytestPlugins: z.array(z.string().regex(/^[a-z_][a-z0-9_]*$/)).optional(),
+  /**
+   * Add an empty pytest.ini to each copy, for a target without pytest settings. Otherwise pytest
+   * looks for them in parent directories, which the sandbox denies.
+   */
+  emptyPytestConfig: z.literal(true).optional(),
   perTestTimeoutMs: z.int().min(100).max(300000),
   caseTimeoutMs: z.int().min(1000).max(900000),
   concurrency: z.literal(1),
+  /** The resource that sets the concurrency. */
+  concurrencyReason: reason,
+  /** The only approved Tirion route; there is no fallback. */
+  model: z.literal('claude-plan/claude-opus-5-6'),
   maxAttempts: z.int().min(1).max(2),
-  maxModelCalls: z.int().min(0).max(4),
+  /** Per run. Refused calls count too. */
+  maxModelCalls: z.int().min(0).max(1000),
+  quota: z.object({
+    /** Across all runs in the same data directory. */
+    maxCallsPerHour: z.int().min(1).max(200),
+    /** Used when a refusal states no reset time; doubles up to the maximum. */
+    backoffMs: z.int().min(1),
+    maxBackoffMs: z.int().min(1),
+    /** Longest single wait. Beyond it, survivors stay deferred. */
+    maxWaitMs: z.int().min(0),
+    maxRetries: z.int().min(0).max(20),
+  }),
   investigations: z.array(investigationSchema),
 });
 export type TargetConfig = z.infer<typeof targetConfigSchema>;
@@ -93,6 +127,7 @@ export function testConfigurationHash(config: TargetConfig): string {
       config.requirements,
       config.perTestTimeoutMs,
       ...(config.pytestPlugins ?? []),
+      ...(config.emptyPytestConfig ? ['empty-pytest-config'] : []),
     ]),
   );
 }

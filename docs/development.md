@@ -125,8 +125,8 @@ force-upgraded or allowlisted. Native coverage generates LCOV and enforces thres
 The final dependency audit is recorded in the milestone verification report.
 
 All test children get an allowlisted environment and disposable HOME. This does
-not restrict filesystem or network access by malicious code. Integrating external
-targets or Tirion-generated tests requires an enforceable sandbox first.
+not restrict filesystem or network access by malicious code. External targets and the tests
+generated for them therefore run inside the [experiment sandbox](sandbox.md).
 
 ## Git and CI
 

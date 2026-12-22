@@ -3,7 +3,12 @@ import { homedir, userInfo } from 'node:os';
 import { join } from 'node:path';
 import { z } from 'zod';
 import { atomicWrite, readJson, readText, writeJson } from '../evidence/files.js';
-import { commandResultSchema, commandSucceeded, runCommand } from '../execution/process.js';
+import {
+  commandResultSchema,
+  commandSucceeded,
+  runCommand,
+  type CommandResult,
+} from '../execution/process.js';
 
 export interface GenerationRequest {
   directory: string;
@@ -60,6 +65,9 @@ export function parseGeneration(stdout: string): GenerationResult {
       exit_classification: z.literal('success'),
       model_steps: z.literal(1),
       tools: z.object({ calls: z.literal(0) }),
+      // Tirion reports both; an answer produced without its protections is refused.
+      sandbox_degraded: z.literal(false).optional(),
+      approval_bypass: z.literal(false).optional(),
       effective_restrictions: z.object({
         deny_patterns: z.array(z.string()).refine((patterns) => patterns.includes('*')),
         max_model_requests: z.literal(1),
@@ -75,14 +83,29 @@ export function parseGeneration(stdout: string): GenerationResult {
   return { source: `${source.trimEnd()}\n`, origin: 'tirion', usage: usageNumbers(parsed) };
 }
 
-export const STORAGE_FAILURE = 'tool error: could not open storage-admission lock ';
-export const QUOTA_REFUSAL = 'quota exhausted; ';
+/**
+ * The model answered, but its whole output allowance went on reasoning and no text came back.
+ * The call is spent, so it counts as a failed attempt rather than as an infrastructure failure.
+ */
+export function exhaustedOutput(receipt: CommandResult): boolean {
+  if (commandSucceeded(receipt) || receipt.timedOut || receipt.outputLimitExceeded) return false;
+  try {
+    return z
+      .object({
+        exit_classification: z.literal('incomplete'),
+        stop_reason: z.literal('max_tokens'),
+        tools: z.object({ calls: z.literal(0) }),
+      })
+      .safeParse(JSON.parse(receipt.stdout)).success;
+  } catch {
+    return false;
+  }
+}
 
-/** One explicit recovery, only for an allowed refusal that happened before any model step. */
-export function recoverStoragePreflight(
-  directory: string,
-  allowed: readonly string[] = [STORAGE_FAILURE],
-): void {
+export const STORAGE_FAILURE = 'tool error: could not open storage-admission lock ';
+
+/** One explicit recovery, only for the observed storage failure before any model step. */
+export function recoverStoragePreflight(directory: string): void {
   const receiptPath = join(directory, 'generation.command.json');
   const archived = join(directory, 'generation.preflight-failure.json');
   if (existsSync(archived)) throw new Error('Storage preflight recovery was already attempted');
@@ -99,7 +122,7 @@ export function recoverStoragePreflight(
     commandSucceeded(receipt) ||
     receipt.timedOut ||
     receipt.outputLimitExceeded ||
-    !allowed.some((prefix) => proof.error.startsWith(prefix))
+    !proof.error.startsWith(STORAGE_FAILURE)
   ) {
     throw new Error('No proven pre-dispatch storage failure; refusing another inference attempt');
   }

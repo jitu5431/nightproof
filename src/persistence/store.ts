@@ -147,6 +147,16 @@ export class StateStore {
       .map((row) => executionEventSchema.parse(this.decode(row)));
   }
 
+  /** Events of one kind from every run, oldest first. */
+  listEventsSince(kind: string, timestamp: string): ExecutionEvent[] {
+    return this.db
+      .prepare(
+        "SELECT document FROM events WHERE json_extract(document, '$.kind')=? AND json_extract(document, '$.timestamp')>=? ORDER BY rowid",
+      )
+      .all(kind, timestamp)
+      .map((row) => executionEventSchema.parse(this.decode(row)));
+  }
+
   recordProgress(value: Omit<Checkpoint, 'sequence'>, event: ExecutionEvent): Checkpoint {
     return this.transaction(() => {
       const existing = this.read(

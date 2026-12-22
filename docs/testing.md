@@ -102,6 +102,8 @@ arbitrary workspace contents.
 
 The sample now proves original-pass, existing-suite survivor, generated-test kill,
 three independent original reruns, full-suite success and a test-only patch with
-linked evidence. Generalization still requires enforceable OS confinement, broader
-language/test grammars, cancellation, budget, lease and sandbox-escape checks before
-unattended operation.
+linked evidence. Pinned targets add OS confinement, call budgets and escape checks; see
+[sandbox.md](sandbox.md). Arbitrary repositories remain out of scope.
+
+`tests/sandbox.test.ts` runs the escape checks under the real profile. It is skipped on Linux and
+inside another sandbox, so run `npm run check` from an ordinary macOS Terminal to include it.

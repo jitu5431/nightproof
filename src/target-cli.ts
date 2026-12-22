@@ -1,27 +1,35 @@
+import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
+import { z } from 'zod';
 import { parseConfig } from './config.js';
 import { assertRunId, canonicalPath, readJson } from './evidence/files.js';
 import { sanitizeText } from './execution/process.js';
+import { defaultSandbox } from './execution/sandbox.js';
 import { createLogger } from './logging.js';
 import { runTarget } from './orchestration/target.js';
 import { StateStore } from './persistence/store.js';
 import { checkConsistency } from './target/consistency.js';
 import { PinnedTarget } from './target/checkout.js';
 import { loadTargetConfig } from './target/config.js';
+import { proveSandbox } from './target/proof.js';
 import { requestSchema, targetManifestSchema, targetSummarySchema } from './target/contracts.js';
-import { combineProjections, project } from './target/stats.js';
+import { combineProjections, project, projectConservatively } from './target/stats.js';
 
 export const USAGE = [
   'Usage: npm run target -- <command>',
   '  setup <target>                                  clone the pin and create its venv',
+  '  sandbox-proof <target> <proof-id>               prove that target code is confined',
   '  investigate <target> <run-id>                   run the configured investigations',
-  '  benchmark <target> <run-id> --count N --seed N  time a sample, without model calls',
+  '  benchmark <target> <run-id> --count N --seed N  time a sample of mutants',
+  '     --generate N        also ask Tirion for tests of N survivors (default 0)',
+  '     --exclude-run ID    never sample mutants of that run again (repeatable)',
+  '     --with-run ID       add its mutants and tests to the before/after stage (repeatable)',
   '  resume <run-id> [--retry-preflight]             continue an interrupted run',
   '  inspect <run-id>                                check and print stored results',
-  '     investigate and resume accept --model <provider-profile>/<base-model>',
   '  project <investigation-run> <benchmark-run>...  size a seven-hour run',
+  '  project-conservative --safe-calls N <run>...    size it without overstating the work',
 ].join('\n');
 
 export async function targetCommand(args: string[], env: NodeJS.ProcessEnv): Promise<string> {
@@ -31,7 +39,10 @@ export async function targetCommand(args: string[], env: NodeJS.ProcessEnv): Pro
     options: {
       count: { type: 'string' },
       seed: { type: 'string' },
-      model: { type: 'string' },
+      generate: { type: 'string' },
+      'exclude-run': { type: 'string', multiple: true },
+      'with-run': { type: 'string', multiple: true },
+      'safe-calls': { type: 'string' },
       'retry-preflight': { type: 'boolean' },
     },
   });
@@ -57,6 +68,13 @@ export async function targetCommand(args: string[], env: NodeJS.ProcessEnv): Pro
       ),
     );
   }
+  if (command === 'project-conservative' && first)
+    return print(
+      projectConservatively(
+        positionals.slice(1).map(read),
+        z.coerce.number().int().nonnegative().parse(values['safe-calls']),
+      ),
+    );
   if (rest.length > 0 || !first) throw new Error(USAGE);
   if (command === 'setup' && !second)
     return print(
@@ -64,21 +82,31 @@ export async function targetCommand(args: string[], env: NodeJS.ProcessEnv): Pro
         env['PATH'] ?? '/usr/bin:/bin',
       ),
     );
+  if (command === 'sandbox-proof' && second) {
+    const data = canonicalPath(dataDir);
+    const directory = directoryOf(second);
+    if (existsSync(directory)) throw new Error('This proof ID already exists');
+    const target = new PinnedTarget(loadTargetConfig(first), data);
+    const proof = await proveSandbox(target, directory, defaultSandbox(data));
+    if (!proof.passed) process.exitCode = 1;
+    return print(proof);
+  }
   if ((command === 'investigate' || command === 'benchmark') && second) {
     const request = requestSchema.parse({
       mode: command,
       count: Number(values.count),
       seed: Number(values.seed),
+      generate: Number(values.generate ?? 0),
+      excludeRuns: values['exclude-run'] ?? [],
+      withRuns: values['with-run'] ?? [],
     });
-    const start = { target: first, request };
-    return print(await runTarget({ runId: second, dataDir, start, model: values.model }));
+    return print(await runTarget({ runId: second, dataDir, start: { target: first, request } }));
   }
   if (command === 'resume' && !second)
     return print(
       await runTarget({
         runId: first,
         dataDir,
-        model: values.model,
         retryPreflight: values['retry-preflight'] ?? false,
       }),
     );

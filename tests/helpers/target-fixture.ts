@@ -1,7 +1,8 @@
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { atomicWrite, hash, writeJson } from '../../src/evidence/files.js';
+import { defaultSandbox, SANDBOX_EXEC, type SandboxPolicy } from '../../src/execution/sandbox.js';
 import type { GenerationResult, PromptRequest } from '../../src/integrations/tirion.js';
 import { targetConfigSchema, type TargetConfig } from '../../src/target/config.js';
 
@@ -42,12 +43,22 @@ def test_skipped():
 `;
 const LICENCE = 'Fixture licence\n';
 
+/** False on Linux and inside another macOS sandbox, which forbids a second one. */
+export const sandboxWorks =
+  spawnSync(SANDBOX_EXEC, ['-p', '(version 1)(allow default)', '/usr/bin/true']).status === 0;
+/** The real profile where it can start; otherwise this bundled fixture runs unconfined. */
+export function fixtureSandbox(dataDir: string): SandboxPolicy | null {
+  return sandboxWorks ? defaultSandbox(dataDir) : null;
+}
+
 /** Commit the fixture and return a configuration pinned to that commit. */
 export function targetFixture(root: string, tests = EXISTING): TargetConfig {
   const repository = join(root, 'upstream');
   mkdirSync(repository);
   for (const [file, content] of Object.entries({
     LICENSE: LICENCE,
+    // Like the real targets. Without it pytest searches parent directories, which are denied.
+    'pyproject.toml': '[tool.pytest.ini_options]\ntestpaths = ["tests"]\n',
     'mini/__init__.py': '',
     'mini/limits.py': LIMITS,
     'tests/__init__.py': '',
@@ -73,7 +84,7 @@ export function targetFixture(root: string, tests = EXISTING): TargetConfig {
     package: 'mini',
     importRoot: '.',
     python: '3.12',
-    include: ['mini', 'tests', 'LICENSE'],
+    include: ['mini', 'tests', 'pyproject.toml', 'LICENSE'],
     modules: ['mini/limits.py'],
     excludedModules: [],
     tests: ['tests/test_limits.py'],
@@ -83,8 +94,17 @@ export function targetFixture(root: string, tests = EXISTING): TargetConfig {
     perTestTimeoutMs: 5000,
     caseTimeoutMs: 30000,
     concurrency: 1,
+    concurrencyReason: 'Fixture',
+    model: 'claude-plan/claude-opus-5-6',
     maxAttempts: 2,
     maxModelCalls: 4,
+    quota: {
+      maxCallsPerHour: 100,
+      backoffMs: 200,
+      maxBackoffMs: 400,
+      maxWaitMs: 5000,
+      maxRetries: 2,
+    },
     investigations: [
       {
         name: 'equal-bounds',
