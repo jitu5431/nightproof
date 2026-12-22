@@ -33,7 +33,7 @@ Use `npm run dev` only when intentionally watching the demo; ordinary commands e
 No `.env` loader runs. Set variables explicitly in your shell. Invalid values are
 not echoed in error messages. The fixture's Omega steps separately have 10-second
 timeouts, an eight-superstep ceiling and one turn per agent. These are finite demo
-bounds, not a six-hour runtime budget. Tests have a two-minute outer deadline.
+bounds, not a six-hour runtime budget. Tests have a five-minute outer deadline.
 
 ## Verified Omega 1.9.0 APIs
 

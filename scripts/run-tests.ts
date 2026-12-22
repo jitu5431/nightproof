@@ -37,9 +37,11 @@ try {
         : []),
       ...files,
     ],
-    { env: testEnvironment(home), stdio: 'inherit', timeout: 120000, killSignal: 'SIGKILL' },
+    // Only a guard against a hang; hosted runners need about two minutes for the whole suite.
+    { env: testEnvironment(home), stdio: 'inherit', timeout: 300000, killSignal: 'SIGKILL' },
   );
-  if (result.error) console.error('TypeScript test runner could not complete.');
+  if (result.error)
+    console.error('TypeScript test runner could not complete:', result.error.message);
   process.exitCode = result.status === 0 && !result.error && !result.signal ? 0 : 1;
 } finally {
   rmSync(home, { recursive: true, force: true });
