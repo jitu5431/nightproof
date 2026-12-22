@@ -10,10 +10,16 @@ import { readEvents, summarize, type CampaignEvent } from '../src/campaign/event
 import { UncertainOrphanError } from '../src/campaign/integrity.js';
 import { CampaignLedger } from '../src/campaign/ledger.js';
 import { acquireLock, type LockOptions } from '../src/campaign/lock.js';
-import { ownIdentity, readProcess, readProcesses } from '../src/campaign/processes.js';
+import {
+  endOwnedOrphans,
+  ownIdentity,
+  readProcess,
+  readProcesses,
+} from '../src/campaign/processes.js';
 import { recordedSpawns } from '../src/campaign/spawns.js';
 import { restartRefusal, supervise } from '../src/campaign/supervisor.js';
 import { readText, writeJson } from '../src/evidence/files.js';
+import { TARGET_DRIVER } from '../src/target/cases.js';
 import {
   campaignFixture,
   fixtureRuntime,
@@ -41,6 +47,15 @@ const hanging = {
   tests: LOOPS_TESTS.replace('both, ', '').split('\n\n\ndef test_both')[0] ?? '',
   target: { perTestTimeoutMs: 6000 },
   config: { maxCallsTotal: 0 },
+};
+/**
+ * The same hanging test process, but it ignores SIGTERM, so only SIGKILL can end it. A stopped
+ * process with SIGTERM at its default action ends at once on macOS but stays stopped on Linux,
+ * so escalation is only proven the same way on both when SIGTERM is ignored.
+ */
+const stubborn = {
+  ...hanging,
+  tests: `import signal\n\nsignal.signal(signal.SIGTERM, signal.SIG_IGN)\n${hanging.tests}`,
 };
 
 type Fixture = Awaited<ReturnType<typeof campaignFixture>>;
@@ -240,11 +255,11 @@ await test(
 );
 
 await test(
-  'an owned orphan is ended only after verification, and one of two recoveries wins',
+  'an owned orphan that ignores SIGTERM is killed only after verification, and one of two recoveries wins',
   exact,
   async (t) => {
     const made = await campaignFixture(temporaryDirectory(t), {
-      ...hanging,
+      ...stubborn,
       waits: { selfExitMs: 1000, generationExitMs: 1000, graceMs: 1000 },
     });
     const manual = launch(t, made, 'start');
@@ -269,8 +284,63 @@ await test(
       ],
     );
     assert.equal(kinds(events, 'lock-takeover').length, 1);
+    assert.equal(alive(orphan), false);
   },
 );
+
+/** A real detached process that the table shows as a NightProof target driver it owns. */
+async function ownedStandIn(t: TestContext, script: string) {
+  const child = spawn(process.execPath, ['-e', script], {
+    detached: true,
+    stdio: ['ignore', 'pipe', 'ignore'],
+  });
+  t.after(() => {
+    if (child.pid !== undefined && alive(child.pid)) process.kill(child.pid, 'SIGKILL');
+  });
+  await once(child.stdout, 'data');
+  const pid = child.pid ?? 0;
+  const command = `/usr/bin/python3 ${TARGET_DRIVER} pytest --confined`;
+  const row = await until(() => readProcess(pid));
+  const table = () =>
+    readProcesses().map((item) => (item.pid === pid ? { ...item, command } : item));
+  const signalled: [number, string][] = [];
+  const options = {
+    profilePrefixes: [],
+    owned: [{ pid, startedAt: row.startedAt, command, role: 'helper' as const, afterExec: null }],
+    table,
+    log: (kind: string, fields: Record<string, unknown>) => {
+      if (kind === 'orphan-signalled')
+        signalled.push([Number(fields['pid']), String(fields['signal'])]);
+    },
+    selfExitMs: 0,
+    generationExitMs: 0,
+    graceMs: 2000,
+  };
+  return { pid, options, signalled };
+}
+
+await test('a verified orphan that honours SIGTERM is never sent SIGKILL', real, async (t) => {
+  const { pid, options, signalled } = await ownedStandIn(
+    t,
+    "process.stdout.write('ready'); setInterval(() => {}, 1000);",
+  );
+  await endOwnedOrphans(options);
+  assert.deepEqual(signalled, [[pid, 'SIGTERM']]);
+  await until(() => !alive(pid), 5000);
+});
+
+await test('a verified orphan that ignores SIGTERM is escalated to SIGKILL', real, async (t) => {
+  const { pid, options, signalled } = await ownedStandIn(
+    t,
+    "process.on('SIGTERM', () => {}); process.stdout.write('ready'); setInterval(() => {}, 1000);",
+  );
+  await endOwnedOrphans(options);
+  assert.deepEqual(signalled, [
+    [pid, 'SIGTERM'],
+    [pid, 'SIGKILL'],
+  ]);
+  await until(() => !alive(pid), 5000);
+});
 
 await test(
   'a frozen child of a dead supervisor is ended as owned before the takeover',
