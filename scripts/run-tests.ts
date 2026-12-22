@@ -37,8 +37,8 @@ try {
         : []),
       ...files,
     ],
-    // Only a guard against a hang; hosted runners need about two minutes for the whole suite.
-    { env: testEnvironment(home), stdio: 'inherit', timeout: 300000, killSignal: 'SIGKILL' },
+    // Only a guard against a hang; the campaign tests kill and restart real processes.
+    { env: testEnvironment(home), stdio: 'inherit', timeout: 900000, killSignal: 'SIGKILL' },
   );
   if (result.error)
     console.error('TypeScript test runner could not complete:', result.error.message);

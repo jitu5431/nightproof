@@ -138,6 +138,13 @@ export class PinnedTarget {
     return this.environment();
   }
 
+  /** Every path in the pinned commit. */
+  async paths(): Promise<string[]> {
+    await this.verify();
+    const list = await this.git('ls-tree', '-r', '-z', '--name-only', this.config.commit);
+    return list.split('\0').filter((path) => path !== '');
+  }
+
   async verify(): Promise<void> {
     const { commit } = this.config;
     const actual = await this.git('rev-parse', '--verify', `${commit}^{commit}`);

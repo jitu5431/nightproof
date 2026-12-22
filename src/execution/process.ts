@@ -41,6 +41,16 @@ export interface CommandOptions {
   maxOutputBytes?: number;
 }
 
+/** Told about every process this one starts, so that a campaign can record what it owns. */
+export interface SpawnObserver {
+  started: (pid: number, command: readonly string[]) => void;
+  ended: (pid: number) => void;
+}
+let observer: SpawnObserver | null = null;
+export function observeSpawns(next: SpawnObserver | null): void {
+  observer = next;
+}
+
 /** No shell; bounded combined output, deadline and process-group termination. */
 export async function runCommand(options: CommandOptions): Promise<CommandResult> {
   if (!Number.isSafeInteger(options.timeoutMs) || options.timeoutMs <= 0)
@@ -57,6 +67,8 @@ export async function runCommand(options: CommandOptions): Promise<CommandResult
       detached: process.platform !== 'win32',
       stdio: ['pipe', 'pipe', 'pipe'],
     });
+    const { pid } = child;
+    if (pid !== undefined) observer?.started(pid, [options.command, ...options.args]);
     let stdout = '';
     let stderr = '';
     let bytes = 0;
@@ -102,6 +114,7 @@ export async function runCommand(options: CommandOptions): Promise<CommandResult
     child.stdin.end(options.input ?? '');
     child.on('close', (exitCode, signal) => {
       clearTimeout(timer);
+      if (pid !== undefined) observer?.ended(pid);
       resolveResult({
         command: [options.command, ...options.args],
         cwd: options.cwd,

@@ -3,6 +3,8 @@ import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 import { z } from 'zod';
+import { CAMPAIGN_USAGE, campaignCommand, sonarCommand } from './campaign/command.js';
+import { exitCodeOf } from './campaign/supervisor.js';
 import { parseConfig } from './config.js';
 import { assertRunId, canonicalPath, readJson } from './evidence/files.js';
 import { sanitizeText } from './execution/process.js';
@@ -31,6 +33,7 @@ export const USAGE = [
   '  project <investigation-run> <benchmark-run>...  size a seven-hour run',
   '  project-conservative --safe-calls N <run>...    size it without overstating the work',
   '     --exclude-run ID    also leave out mutants which that run executed (repeatable)',
+  CAMPAIGN_USAGE,
 ].join('\n');
 
 export async function targetCommand(args: string[], env: NodeJS.ProcessEnv): Promise<string> {
@@ -45,9 +48,17 @@ export async function targetCommand(args: string[], env: NodeJS.ProcessEnv): Pro
       'with-run': { type: 'string', multiple: true },
       'safe-calls': { type: 'string' },
       'retry-preflight': { type: 'boolean' },
+      'exclude-from': { type: 'string', multiple: true },
+      start: { type: 'boolean' },
     },
   });
   const [command, first, second, ...rest] = positionals;
+  if (command === 'campaign') {
+    const options = { start: values.start ?? false, excludeFrom: values['exclude-from'] ?? [] };
+    const reply = await campaignCommand(positionals.slice(1), options, env);
+    if (reply === null) throw new Error(USAGE);
+    return reply;
+  }
   const { dataDir } = parseConfig(env);
   const directoryOf = (runId: string): string => {
     assertRunId(runId);
@@ -80,6 +91,8 @@ export async function targetCommand(args: string[], env: NodeJS.ProcessEnv): Pro
       ),
     );
   if (rest.length > 0 || !first) throw new Error(USAGE);
+  if ((command === 'sonar-snapshot' || command === 'sonar-copy') && second)
+    return sonarCommand(command, first, second, env);
   if (command === 'setup' && !second)
     return print(
       await new PinnedTarget(loadTargetConfig(first), canonicalPath(dataDir)).setup(
@@ -134,6 +147,6 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     createLogger().error('Target command failed', {
       reason: sanitizeText(error instanceof Error ? error.message : 'Unknown failure'),
     });
-    process.exitCode = 1;
+    process.exitCode = exitCodeOf(error);
   }
 }

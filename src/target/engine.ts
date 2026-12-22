@@ -1,4 +1,4 @@
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, renameSync, rmSync } from 'node:fs';
+import { existsSync, readdirSync, renameSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
 import { performance } from 'node:perf_hooks';
 import { setTimeout } from 'node:timers/promises';
@@ -36,12 +36,15 @@ import {
 } from './cases.js';
 import { byCodeUnit, type PinnedTarget } from './checkout.js';
 import { moduleName, suiteSelection, testConfigurationHash } from './config.js';
+import { enumerateMutants, pinnedSources } from './enumeration.js';
+import type { CampaignHooks } from './hooks.js';
+import { noted } from './interrupted.js';
+import { outcomeClass } from './outcomes.js';
 import {
   appliedSchema,
   baselineSchema,
   candidateFileSchema,
   contextSchema,
-  enumerationSchema,
   EVIDENCE_LABEL,
   generatedTestsSchema,
   resultSchema,
@@ -85,20 +88,13 @@ export interface TargetEngineOptions {
   request?: TargetRequest | undefined;
   /** Test hook, called once an experiment is durably marked as running. */
   onStarted?: ((experimentId: string) => void | Promise<void>) | undefined;
+  /** Present only when the run is a batch of a campaign. */
+  campaign?: CampaignHooks | undefined;
 }
 
 const startedSchema = z.object({ startedAt: z.iso.datetime() });
-
-export function mutantId(
-  commit: string,
-  file: string,
-  mutation: Pick<Mutant, 'kind' | 'line' | 'column' | 'original' | 'replacement'>,
-  testConfiguration: string,
-): string {
-  const { kind, line, column, original, replacement } = mutation;
-  const identity = [commit, file, line, column, kind, original, replacement, testConfiguration];
-  return `m-${hash(JSON.stringify(identity)).slice(0, 24)}`;
-}
+/** A spent attempt without a reply. It says nothing about whether the mutant is equivalent. */
+const CALL_INTERRUPTED = 'the model call was interrupted, and its outcome is unknown';
 
 function patchFor(file: string, source: string): string {
   const lines = source.trimEnd().split('\n');
@@ -181,7 +177,7 @@ export function detection(results: readonly Pick<MutantResult, 'outcome' | 'reas
 
 /** Domain services invoked only by the Omega workflow's planner, runner, writer and verifier. */
 export class TargetExperiments {
-  private clean: Promise<Record<string, string>> | undefined;
+  private clean: ReturnType<typeof pinnedSources> | undefined;
 
   constructor(readonly options: TargetEngineOptions) {}
 
@@ -213,29 +209,12 @@ export class TargetExperiments {
   }
 
   /** The pinned text of every module, test file, excluded module and the licence. */
-  private sources(): Promise<Record<string, string>> {
-    this.clean ??= (async () => {
-      const { config } = this.options.target;
-      mkdirSync(this.path('work'), { recursive: true, mode: 0o700 });
-      const copy = mkdtempSync(this.path('work', 'clean-'));
-      try {
-        const tree = await this.options.target.export(copy);
-        const excluded = Object.keys(tree).filter((file) => this.isExcluded(file));
-        const files = [...config.modules, ...config.tests, config.licence.file, ...excluded];
-        return Object.fromEntries(files.map((file) => [file, readText(join(copy, file))]));
-      } finally {
-        rmSync(copy, { recursive: true, force: true });
-      }
-    })();
-    return this.clean;
+  private async sources(): Promise<Record<string, string>> {
+    return (await this.pinned()).sources;
   }
-  private isExcluded(file: string): boolean {
-    return (
-      file.endsWith('.py') &&
-      this.options.target.config.excludedModules.some(
-        ({ path }) => file === path || file.startsWith(`${path}/`),
-      )
-    );
+  private pinned(): ReturnType<typeof pinnedSources> {
+    this.clean ??= pinnedSources(this.options.target, this.path('work'));
+    return this.clean;
   }
   private async source(file: string): Promise<string> {
     const text = (await this.sources())[file];
@@ -259,34 +238,11 @@ export class TargetExperiments {
     const { runId, target, environment, request } = this.options;
     const { config } = target;
     if (!request) throw new Error('A new run needs a request');
-    mkdirSync(this.path('work'), { recursive: true, mode: 0o700 });
-    const copy = mkdtempSync(this.path('work', 'clean-'));
-    let cleanTree: Record<string, string>;
-    try {
-      cleanTree = await target.export(copy);
-    } finally {
-      rmSync(copy, { recursive: true, force: true });
-    }
+    const { tree: cleanTree, sources } = await this.pinned();
     atomicWrite(this.path(`LICENSE.${config.id}`), await this.source(config.licence.file));
     const testHash = testConfigurationHash(config);
-    const all: Mutant[] = [];
-    const rejected: TargetManifest['candidates']['rejected'] = [];
-    const sources = Object.entries(await this.sources());
-    const excluded = sources.filter(([file]) => this.isExcluded(file)).map(([, text]) => text);
-    // The configuration's order is not used, so enumeration order depends on paths alone.
-    for (const file of [...config.modules].sort(byCodeUnit)) {
-      const included = sources
-        .filter(([other]) => other !== file && other.endsWith('.py') && !this.isExcluded(other))
-        .map(([, text]) => text);
-      const found = await targetJson(
-        'enumerate',
-        { source: await this.source(file), included, excluded },
-        enumerationSchema,
-      );
-      rejected.push(...found.rejected.map((item) => ({ ...item, file })));
-      for (const item of found.candidates)
-        all.push({ ...item, file, rule: null, id: mutantId(config.commit, file, item, testHash) });
-    }
+    const { all, rejected } =
+      this.options.campaign?.enumeration ?? (await enumerateMutants(config, sources));
     const byModule: Record<string, number> = {};
     const byKind: Record<string, number> = {};
     for (const item of all) {
@@ -325,11 +281,23 @@ export class TargetExperiments {
         byReason,
         rejected,
       },
-      mutants:
-        request.mode === 'benchmark'
-          ? stratifiedSample(this.unused(all, request), request.count, request.seed)
-          : this.investigated(all),
+      mutants: this.requested(all, request),
     };
+  }
+
+  private requested(all: readonly Mutant[], request: TargetRequest): Mutant[] {
+    if (request.mode === 'investigate') return this.investigated(all);
+    if (request.mode === 'benchmark')
+      return stratifiedSample(this.unused(all, request), request.count, request.seed);
+    const known = new Map(all.map((mutant) => [mutant.id, mutant]));
+    if (new Set(request.mutants).size !== request.mutants.length)
+      throw new Error('Queue integrity violation: a mutant is repeated');
+    return request.mutants.map((id) => {
+      const mutant = known.get(id);
+      if (!mutant)
+        throw new Error(`${id} is not a pinned mutation of ${this.options.target.config.id}`);
+      return mutant;
+    });
   }
 
   private otherRun(runId: string): { directory: string; manifest: TargetManifest } {
@@ -370,26 +338,39 @@ export class TargetExperiments {
     });
   }
 
-  private case(
+  private async case(
     name: string,
     evidencePath: string,
     changes: Record<string, string>,
     selection: string[],
-    onReport?: (outcomes: Record<string, TestOutcome>) => void,
+    options: { mutantId?: string; onReport?: (outcomes: Record<string, TestOutcome>) => void } = {},
   ): Promise<TargetCaseEvidence> {
     const manifest = this.manifest();
-    return executeTargetCase({
-      target: this.options.target,
-      sandbox: this.options.sandbox,
-      workDirectory: this.path('work'),
-      evidencePath,
-      name,
-      cleanTree: manifest.cleanTree,
-      environmentHash: hash(JSON.stringify(manifest.environment)),
-      changes,
-      selection,
-      onReport: (report) => onReport?.(testOutcomes(report)),
-    });
+    const active = { name, evidencePath, mutantId: options.mutantId ?? null };
+    const evidence = await noted(this.options.directory, active, () =>
+      executeTargetCase({
+        target: this.options.target,
+        sandbox: this.options.sandbox,
+        workDirectory: this.path('work'),
+        evidencePath,
+        name,
+        cleanTree: manifest.cleanTree,
+        environmentHash: hash(JSON.stringify(manifest.environment)),
+        changes,
+        selection,
+        onReport: (report) => options.onReport?.(testOutcomes(report)),
+      }),
+    );
+    if (this.options.campaign && defect(evidence) === SANDBOX_DEFECT) {
+      // A campaign stops here instead of recording hundreds of results that prove nothing.
+      renameSync(evidencePath, evidencePath.replace(/\.json$/, '.sandbox-failure.json'));
+      throw new Error(SANDBOX_DEFECT);
+    }
+    return evidence;
+  }
+  private observe(kind: string, fields: Record<string, unknown>): void {
+    const { campaign, runId, target } = this.options;
+    campaign?.observe(kind, { batchId: runId, target: target.config.id, ...fields });
   }
 
   /** Two identical clean runs must agree, pass, and leave the copy untouched. */
@@ -406,8 +387,10 @@ export class TargetExperiments {
         evidencePath,
         {},
         suiteSelection(config),
-        (outcomes) => {
-          writeJson(outcomesPath, outcomes);
+        {
+          onReport: (outcomes) => {
+            writeJson(outcomesPath, outcomes);
+          },
         },
       );
       const problem = defect(evidence);
@@ -525,9 +508,19 @@ export class TargetExperiments {
     measure: () => Promise<{ result: MutantResult; last: TargetCaseEvidence }>,
   ): Promise<MutantResult> {
     const { store } = this.options;
+    const stage = label === 'experiment' ? 'existing-suite' : 'remeasure';
+    const about = { experimentId: id, mutantId: mutant.id, stage };
+    const ended = (result: MutantResult): MutantResult => {
+      const { outcome, reason, durationMs, executions } = result;
+      const facts = { ...about, outcome, outcomeClass: outcomeClass(result), durationMs };
+      this.observe('experiment-end', { ...facts, executions, reason: reason.slice(0, 300) });
+      return result;
+    };
     const saved = store.getExperiment(id);
-    if (saved?.status === 'completed') return readJson(path, resultSchema);
+    if (saved?.status === 'completed') return ended(readJson(path, resultSchema));
     const attempts = (saved?.attempts ?? 0) + 1;
+    if (attempts > 1) this.observe('experiment-interrupted', { ...about, attempt: attempts - 1 });
+    this.observe('experiment-start', { ...about, attempt: attempts });
     this.record(
       mutant,
       { status: 'running', attempts },
@@ -566,7 +559,7 @@ export class TargetExperiments {
       { outcome: result.outcome, durationMs: result.durationMs },
       id,
     );
-    return result;
+    return ended(result);
   }
 
   private async mutated(mutant: Mutant): Promise<{ [file: string]: string }> {
@@ -604,7 +597,8 @@ export class TargetExperiments {
     const selection = [...suiteSelection(this.options.target.config), ...Object.keys(added)];
     const run = (attempt: number): Promise<TargetCaseEvidence> => {
       const path = evidencePath(attempt);
-      return this.case(basename(path, '.json'), path, changes, selection);
+      const name = basename(path, '.json');
+      return this.case(name, path, changes, selection, { mutantId: mutant.id });
     };
     let last = await run(1);
     let verdict = classify(last, outcomes);
@@ -635,6 +629,8 @@ export class TargetExperiments {
       .filter(({ result }) => result.outcome === 'survived')
       .map(({ mutant }) => mutant);
     const { request } = this.manifest();
+    // A campaign decides the order of its queue, and its call limits decide how many are asked.
+    if (request.mode === 'queue') return survivors;
     return request.mode === 'investigate'
       ? survivors.filter((mutant) => mutant.rule !== null)
       : spreadOverKinds(survivors, request.generate ?? 0, request.seed);
@@ -653,7 +649,10 @@ export class TargetExperiments {
   private resolution(mutant: Mutant): Resolution {
     const verdicts = [1, 2].flatMap((attempt) => this.verdict(mutant, attempt) ?? []);
     if (verdicts.some((verdict) => verdict.accepted)) return 'accepted';
-    if (verdicts.length >= this.options.target.config.maxAttempts) return 'possibly-equivalent';
+    if (verdicts.length >= this.options.target.config.maxAttempts)
+      return verdicts.some((verdict) => verdict.reason === CALL_INTERRUPTED)
+        ? 'rejected'
+        : 'possibly-equivalent';
     const path = this.mutantPath(mutant, 'deferred.json');
     if (existsSync(path)) return readJson(path, deferredSchema).reason;
     return verdicts.length > 0 ? 'rejected' : 'not-attempted';
@@ -692,7 +691,9 @@ export class TargetExperiments {
     const number = log.refusals.length + 1;
     const now = Date.now();
     const { quota } = this.options.target.config;
-    const retryAt = nextAttemptAt(quota, number, refusal.resetsAt, now);
+    const retryAt =
+      this.options.campaign?.calls.blocked()?.retryAt ??
+      nextAttemptAt(quota, number, refusal.resetsAt, now);
     const at = new Date(now).toISOString();
     log.refusals.push({ mutantId: mutant.id, attempt, at, ...refusal, retryAt });
     writeJson(this.path('quota.json'), log);
@@ -748,6 +749,13 @@ export class TargetExperiments {
     let deferred = 0;
     for (const mutant of this.open(attempt)) {
       if (existsSync(this.attemptPath(mutant, attempt, 'candidate.json'))) continue;
+      if (this.options.campaign) {
+        const refusal = this.campaignRefusal(mutant, attempt);
+        if (refusal) this.defer(mutant, attempt, refusal.reason, refusal.retryAt);
+        if (refusal || !(await this.generate(mutant, attempt))) deferred++;
+        else generated++;
+        continue;
+      }
       const started = existsSync(this.attemptPath(mutant, attempt, 'generation.started.json'));
       const until = started ? null : this.blockedUntil();
       if (!started && this.modelCalls().length >= config.maxModelCalls) {
@@ -760,6 +768,43 @@ export class TargetExperiments {
       else deferred++;
     }
     return { generated, deferred };
+  }
+
+  /** Why a campaign may not start a new call now. A call that already ended costs nothing. */
+  private campaignRefusal(mutant: Mutant, attempt: number) {
+    const { campaign } = this.options;
+    if (!campaign || campaign.calls.wasInterrupted(mutant.id, attempt)) return null;
+    if (existsSync(this.attemptPath(mutant, attempt, 'generation.command.json'))) return null;
+    return campaign.calls.blocked();
+  }
+
+  /** Ask the generator, with the call recorded before it starts and after it ends. */
+  private async ask(mutant: Mutant, attempt: number, prompt: string): Promise<GenerationResult> {
+    const { campaign, generator, runId } = this.options;
+    const directory = this.attemptPath(mutant, attempt);
+    const receiptPath = join(directory, 'generation.command.json');
+    const request = { directory, prompt, maxOutputTokens: 1500 };
+    if (!campaign || existsSync(receiptPath)) return generator(request);
+    const callId = campaign.calls.started(runId, mutant.id, attempt);
+    const finish = (failed: boolean): void => {
+      const receipt = existsSync(receiptPath) ? readJson(receiptPath, commandResultSchema) : null;
+      const found = callOutcome(receipt);
+      const outcome = found === 'unknown' || (failed && found === 'generated') ? 'failed' : found;
+      campaign.calls.finished(callId, {
+        outcome,
+        durationMs: receipt?.durationMs ?? 0,
+        exitCode: receipt?.exitCode ?? null,
+        resetsAt: receipt ? (quotaRefusal(receipt)?.resetsAt ?? null) : null,
+      });
+    };
+    try {
+      const reply = await generator(request);
+      finish(false);
+      return reply;
+    } catch (error) {
+      finish(true);
+      throw error;
+    }
   }
 
   private noteCall(mutant: Mutant, attempt: number, receipt: CommandResult): void {
@@ -778,6 +823,14 @@ export class TargetExperiments {
     const { config } = this.options.target;
     const path = this.attemptPath(mutant, attempt, 'candidate.json');
     const receiptPath = this.attemptPath(mutant, attempt, 'generation.command.json');
+    /** An empty candidate, which the verifier rejects like any other unusable reply. */
+    const unusable = (usage: Record<string, number>, failure?: string): boolean => {
+      const empty = { source: '', sourceHash: hash(''), origin: 'tirion', usage, tests: null };
+      writeJson(path, { ...empty, failure });
+      return true;
+    };
+    if (this.options.campaign?.calls.wasInterrupted(mutant.id, attempt))
+      return unusable({}, CALL_INTERRUPTED);
     const module = moduleName(config, mutant.file);
     const source = await this.source(mutant.file);
     const mentions = `${config.package}.${basename(mutant.file, '.py')}`;
@@ -798,20 +851,20 @@ export class TargetExperiments {
     });
     let reply: GenerationResult;
     try {
-      const directory = this.attemptPath(mutant, attempt);
-      reply = await this.options.generator({ directory, prompt, maxOutputTokens: 1500 });
+      reply = await this.ask(mutant, attempt, prompt);
     } catch (error) {
       if (!existsSync(receiptPath)) throw error;
       const receipt = readJson(receiptPath, commandResultSchema);
       if (exhaustedOutput(receipt)) {
         this.noteCall(mutant, attempt, receipt);
-        const usage = usageNumbers(JSON.parse(receipt.stdout));
-        // An empty candidate, which the verifier rejects like any other unusable reply.
-        const empty = { source: '', sourceHash: hash(''), origin: 'tirion', usage, tests: null };
-        writeJson(path, empty);
-        return true;
+        return unusable(usageNumbers(JSON.parse(receipt.stdout)));
       }
-      const refusal = quotaRefusal(receipt);
+      // A campaign pauses generation after any failed call, and keeps testing mutants.
+      const refusal =
+        quotaRefusal(receipt) ??
+        (this.options.campaign
+          ? { message: 'the model call failed; see its receipt', resetsAt: null }
+          : null);
       if (refusal === null) throw error;
       this.noteCall(mutant, attempt, receipt);
       this.refuse(mutant, attempt, refusal);
@@ -830,11 +883,25 @@ export class TargetExperiments {
     return true;
   }
 
+  private pending(): number {
+    return this.selected().filter((mutant) => this.resolution(mutant) === 'deferred-quota').length;
+  }
+
+  /** One more generation round for a finished campaign batch. It never waits. */
+  async sweep(): Promise<void> {
+    for (let attempt = 1; attempt <= this.options.target.config.maxAttempts; attempt++) {
+      await this.write(attempt);
+      await this.verify(attempt);
+    }
+    await this.remeasure();
+  }
+
   /** Retry deferred survivors, waiting at most once per round and never beyond the policy. */
   async retryDeferred(): Promise<{ rounds: number; stillDeferred: number }> {
     const { quota, maxAttempts } = this.options.target.config;
-    const pending = (): number =>
-      this.selected().filter((mutant) => this.resolution(mutant) === 'deferred-quota').length;
+    const pending = (): number => this.pending();
+    // A campaign sweeps deferred survivors later, while other batches run.
+    if (this.options.campaign) return { rounds: 0, stillDeferred: pending() };
     let rounds = 0;
     while (rounds < quota.maxRetries && pending() > 0) {
       const until = this.blockedUntil();
@@ -872,6 +939,13 @@ export class TargetExperiments {
         { attempt, accepted: isAccepted, reason, patchHash },
         this.resolution(mutant) === 'possibly-equivalent' ? 'equivalent-review' : 'survived',
       );
+      this.observe('candidate-verified', {
+        mutantId: mutant.id,
+        attempt,
+        accepted: isAccepted,
+        reason,
+        durationMs: verdict.verificationMs,
+      });
     }
     return { accepted };
   }
@@ -911,8 +985,9 @@ export class TargetExperiments {
     mutant: Mutant,
     attempt: number,
     testFile: string,
-    { source, tests }: z.infer<typeof candidateFileSchema>,
+    { source, tests, failure }: z.infer<typeof candidateFileSchema>,
   ): Promise<string | null> {
+    if (failure !== undefined) return failure;
     if (source === '') return 'no test was returned within the output token limit';
     if (tests === null) return 'the code is outside the allowed test grammar';
     const added = { [testFile]: source };
@@ -922,7 +997,7 @@ export class TargetExperiments {
       selection: string[],
     ): Promise<TargetCaseEvidence> => {
       const path = this.attemptPath(mutant, attempt, 'cases', `${name}.json`);
-      const evidence = await this.case(name, path, changes, selection);
+      const evidence = await this.case(name, path, changes, selection, { mutantId: mutant.id });
       // Says nothing about the generated test, so it must not become a rejection.
       if (defect(evidence) === SANDBOX_DEFECT) throw new Error(SANDBOX_DEFECT);
       return evidence;

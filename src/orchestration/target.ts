@@ -1,4 +1,4 @@
-import { existsSync, rmSync } from 'node:fs';
+import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { assertRunId, canonicalPath, readJson } from '../evidence/files.js';
 import { recoverStoragePreflight, tirionPrompt } from '../integrations/tirion.js';
@@ -15,6 +15,8 @@ import {
   type TargetSummary,
 } from '../target/contracts.js';
 import { TargetExperiments } from '../target/engine.js';
+import type { CampaignHooks } from '../target/hooks.js';
+import { preserveInterrupted } from '../target/interrupted.js';
 import { alreadySucceeded, runDurableWorkflow, withRun, type DurableRole } from './durable.js';
 
 export interface TargetRunOptions {
@@ -23,6 +25,10 @@ export interface TargetRunOptions {
   /** Start a new run. Without it, an existing run is resumed. */
   start?: { target: string; request: TargetRequest };
   retryPreflight?: boolean;
+  /** Set only by a campaign, for one of its batches. */
+  campaign?: CampaignHooks | undefined;
+  /** Give the deferred survivors of a finished batch to Tirion again. */
+  sweep?: boolean | undefined;
   /** Deterministic test-only hooks; the CLI never supplies a substitute target or generator. */
   test?: {
     config: TargetConfig;
@@ -129,9 +135,12 @@ export async function runTarget(options: TargetRunOptions): Promise<TargetRunOut
         },
       });
     }
-    if (!alreadySucceeded(store, runId, TARGET_VERSION)) {
-      // Only copies left behind by a killed invocation; the run lock excludes any other owner.
-      rmSync(join(directory, 'work'), { recursive: true, force: true, maxRetries: 3 });
+    const finished = alreadySucceeded(store, runId, TARGET_VERSION);
+    if (!finished || options.sweep) {
+      // Only what a killed invocation left behind; the run lock excludes any other owner.
+      const interrupted = preserveInterrupted(directory);
+      if (interrupted)
+        options.campaign?.observe('interruption-preserved', { batchId: runId, ...interrupted });
       await target.verify();
       const engine = new TargetExperiments({
         runId,
@@ -144,22 +153,27 @@ export async function runTarget(options: TargetRunOptions): Promise<TargetRunOut
         testMode: Boolean(test),
         request: start?.request ?? previousRequest(directory),
         onStarted: test?.onStarted,
+        campaign: options.campaign,
       });
       if (options.retryPreflight) retryPreflight(engine, directory);
-      await runDurableWorkflow({
-        runId,
-        directory,
-        store,
-        mode,
-        id: 'nightproof-pinned-target-v2',
-        name: 'Plan, execute, write with Tirion, verify independently',
-        version: TARGET_VERSION,
-        roles: roles(engine, config.maxAttempts),
-        finalCheck: () => {
-          engine.finish();
-          checkConsistency(store, directory, runId);
-        },
-      });
+      if (finished) {
+        await engine.sweep();
+        engine.finish();
+      } else
+        await runDurableWorkflow({
+          runId,
+          directory,
+          store,
+          mode,
+          id: 'nightproof-pinned-target-v2',
+          name: 'Plan, execute, write with Tirion, verify independently',
+          version: TARGET_VERSION,
+          roles: roles(engine, config.maxAttempts),
+          finalCheck: () => {
+            engine.finish();
+            checkConsistency(store, directory, runId);
+          },
+        });
     }
     return {
       runId,

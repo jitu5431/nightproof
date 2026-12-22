@@ -31,7 +31,7 @@ export function pythonIdentity(): string {
   return hash(JSON.stringify({ executable: PYTHON, size: stat.size, mtime: stat.mtimeMs }));
 }
 export async function pythonJson<T>(
-  operation: 'plan' | 'validate' | 'enumerate' | 'apply' | 'context',
+  operation: 'plan' | 'validate' | 'enumerate' | 'apply' | 'context' | 'function_spans',
   input: unknown,
   schema: z.ZodType<T>,
   options: {

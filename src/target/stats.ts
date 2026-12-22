@@ -58,13 +58,18 @@ export function spreadOverKinds(
     .map(({ item }) => item);
 }
 
-/** Lower end of the 95% Wilson score interval for a proportion. */
-export function wilsonLower(successes: number, total: number): number {
-  if (total === 0) return 0;
+/** The 95% Wilson score interval for a proportion. */
+export function wilsonInterval(successes: number, total: number): [number, number] {
+  if (total === 0) return [0, 1];
   const z = 1.96;
   const p = successes / total;
   const spread = z * Math.sqrt((p * (1 - p)) / total + (z * z) / (4 * total * total));
-  return Math.max(0, (p + (z * z) / (2 * total) - spread) / (1 + (z * z) / total));
+  const centre = p + (z * z) / (2 * total);
+  const scale = 1 + (z * z) / total;
+  return [Math.max(0, (centre - spread) / scale), Math.min(1, (centre + spread) / scale)];
+}
+export function wilsonLower(successes: number, total: number): number {
+  return wilsonInterval(successes, total)[0];
 }
 
 export const REQUIRED_HOURS = 7 * 1.25;

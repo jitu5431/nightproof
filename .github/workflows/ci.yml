@@ -16,7 +16,7 @@ concurrency:
 jobs:
   foundation:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     env:
       OMEGA_TELEMETRY: '0'
       OMEGA_FI_TRACING: 'off'

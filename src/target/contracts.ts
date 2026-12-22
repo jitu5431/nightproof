@@ -58,6 +58,15 @@ export const requestSchema = z.discriminatedUnion('mode', [
     /** Runs whose mutants and accepted tests join the before/after stage. */
     withRuns: z.array(z.string()).optional(),
   }),
+  /** A batch of a campaign: exactly these mutants, in this order. */
+  z.object({
+    mode: z.literal('queue'),
+    campaign: z.string(),
+    mutants: z
+      .array(z.string().regex(/^m-[0-9a-f]{24}$/))
+      .min(1)
+      .max(100),
+  }),
 ]);
 export type TargetRequest = z.infer<typeof requestSchema>;
 
@@ -179,6 +188,8 @@ export const candidateFileSchema = z.object({
   usage: z.record(z.string(), z.number()),
   /** Null when the restricted test grammar rejected the reply. */
   tests: generatedTestsSchema.nullable(),
+  /** Why there is no reply at all, when it is not that the output limit was spent. */
+  failure: z.string().optional(),
 });
 
 export const verdictSchema = z.object({

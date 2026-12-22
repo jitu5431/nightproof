@@ -13,7 +13,7 @@ import {
 } from '../src/target/cases.js';
 import { loadTargetConfig, moduleName, testConfigurationHash } from '../src/target/config.js';
 import type { Mutant, TargetCaseEvidence, TestOutcome } from '../src/target/contracts.js';
-import { mutantId } from '../src/target/engine.js';
+import { mutantId } from '../src/target/enumeration.js';
 import { PinnedTarget } from '../src/target/checkout.js';
 import {
   combineProjections,

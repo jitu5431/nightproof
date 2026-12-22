@@ -52,7 +52,7 @@ export function fixtureSandbox(dataDir: string): SandboxPolicy | null {
 }
 
 /** Commit the fixture and return a configuration pinned to that commit. */
-export function targetFixture(root: string, tests = EXISTING): TargetConfig {
+export function targetFixture(root: string, tests = EXISTING, source = LIMITS): TargetConfig {
   const repository = join(root, 'upstream');
   mkdirSync(repository);
   for (const [file, content] of Object.entries({
@@ -60,7 +60,7 @@ export function targetFixture(root: string, tests = EXISTING): TargetConfig {
     // Like the real targets. Without it pytest searches parent directories, which are denied.
     'pyproject.toml': '[tool.pytest.ini_options]\ntestpaths = ["tests"]\n',
     'mini/__init__.py': '',
-    'mini/limits.py': LIMITS,
+    'mini/limits.py': source,
     'tests/__init__.py': '',
     'tests/test_limits.py': tests,
   }))
