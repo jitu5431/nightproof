@@ -19,7 +19,35 @@ raw responses are kept locally in `.nightproof/sonarqube/before/` (ignored by Gi
 | Lines of code                | 4,008                                     |
 | Coverage                     | None: automatic analysis cannot import it |
 | Quality gate (API / UI)      | `NONE` / Not computed                     |
-| Analysis warnings (UI count) | 2; their text requires signing in         |
+| Analysis warnings (UI count) | 2, listed below                           |
+
+The two warnings are only visible when signed in; the project owner supplied their text:
+
+1. Python 3.10 through 3.15 was assumed. `sonar.python.version=3.12` now sets the version.
+2. Test files were detected without `sonar.tests`. Source and test paths are now declared.
+
+## Result after remediation
+
+Recorded on 2026-12-22 from the same API after the CI-based analysis of `5748444`
+([Actions run](https://github.com/jitu5431/nightproof/actions/runs/51028856261)). The raw
+responses are kept locally in `.nightproof/sonarqube/after/`.
+
+| Measure                | Before (`b9a269e9`) | After (`5748444`)                    |
+| ---------------------- | ------------------- | ------------------------------------ |
+| Security rating        | C (2)               | A (0)                                |
+| Reliability rating     | D (2)               | A (0)                                |
+| Maintainability rating | A (0)               | A (0)                                |
+| Duplicated lines       | 0.0%                | 0.0%                                 |
+| Security hotspots      | 0                   | 0                                    |
+| Coverage               | None                | 94.1% (95.6% lines, 88.0% branches)  |
+| Coverage on new code   | None                | 95.2% of 19 new lines to cover       |
+| Quality gate           | Not computed        | Passed, all six Sonar way conditions |
+| Lines of code          | 4,008               | 2,510                                |
+
+SonarQube closed all four original issues as `FIXED`. The line count is not a like-for-like
+comparison: test files are now declared as tests, which SonarQube leaves out of lines of
+code, and the source paths are listed explicitly. The scanner reported no files ignored
+by exclusion patterns.
 
 ## Issues and remediation
 
