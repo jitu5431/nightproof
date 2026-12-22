@@ -34,23 +34,21 @@ export async function pythonJson<T>(
   operation: 'plan' | 'validate' | 'enumerate' | 'apply' | 'context',
   input: unknown,
   schema: z.ZodType<T>,
-  options: { driver: string; timeoutMs: number; decode?: (stdout: string) => string } = {
-    driver: DRIVER,
-    timeoutMs: 10000,
-  },
+  options: { driver?: string; timeoutMs?: number; decode?: (stdout: string) => string } = {},
 ): Promise<T> {
+  const { driver = DRIVER, timeoutMs = 10000, decode } = options;
   const home = mkdtempSync(join(tmpdir(), 'nightproof-driver-'));
   try {
     const result = await runCommand({
       command: PYTHON,
-      args: [options.driver, operation],
+      args: [driver, operation],
       cwd: PROJECT_ROOT,
       env: testEnvironment(home),
-      timeoutMs: options.timeoutMs,
+      timeoutMs,
       input: JSON.stringify(input),
     });
     if (!commandSucceeded(result)) throw new Error(`Python ${operation} rejected the input`);
-    const reply = options.decode ? options.decode(result.stdout) : result.stdout;
+    const reply = decode ? decode(result.stdout) : result.stdout;
     return schema.parse(JSON.parse(reply) as unknown);
   } finally {
     rmSync(home, { recursive: true, force: true });

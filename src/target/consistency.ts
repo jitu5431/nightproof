@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { z } from 'zod';
 import { hash, readJson, readText } from '../evidence/files.js';
 import type { StateStore } from '../persistence/store.js';
+import { byCodeUnit } from './checkout.js';
 import { targetManifestSchema, targetSummarySchema } from './contracts.js';
 
 const checkpointSchema = z.object({
@@ -20,13 +21,14 @@ export function checkConsistency(
 ): { experiments: number; patches: number; interruptedAndRetried: string[] } {
   const { mutants } = readJson(join(directory, 'manifest.json'), targetManifestSchema);
   const summary = readJson(join(directory, 'summary.json'), targetSummarySchema);
-  const planned = mutants.map((mutant) => `${runId}:${mutant.id}`).sort();
+  const planned = mutants.map((mutant) => `${runId}:${mutant.id}`).sort(byCodeUnit);
   const experiments = store.listExperiments(runId);
   const completed = store
     .listEvents(runId)
     .filter((event) => event.kind === 'experiment.completed');
   const checkpoint = checkpointSchema.parse(store.latestCheckpoint(runId)?.snapshot);
-  const same = (ids: string[]): boolean => JSON.stringify(ids.sort()) === JSON.stringify(planned);
+  const same = (ids: string[]): boolean =>
+    JSON.stringify(ids.sort(byCodeUnit)) === JSON.stringify(planned);
   if (
     new Set(planned).size !== planned.length ||
     !experiments.every((item) => item.status === 'completed') ||

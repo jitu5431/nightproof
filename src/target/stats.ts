@@ -25,7 +25,7 @@ export function stratifiedSample(
   const ordered = candidates
     .map((item) => ({ item, key: key(item) }))
     .sort((a, b) => byCodeUnit(a.key, b.key));
-  const start = parseInt(hash(`start:${String(seed)}`).slice(0, 8), 16) / 2 ** 32;
+  const start = Number.parseInt(hash(`start:${String(seed)}`).slice(0, 8), 16) / 2 ** 32;
   return Array.from({ length: count }, (_, index) => {
     const chosen = ordered[Math.floor(((index + start) * ordered.length) / count)];
     if (!chosen) throw new Error('Sampling out of range');
