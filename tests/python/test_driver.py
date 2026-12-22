@@ -5,6 +5,7 @@ from __future__ import annotations
 import ast
 import importlib.util
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -25,11 +26,15 @@ VALID_TEST = "from eligibility import is_eligible\n\ndef test_boundary():\n    a
 
 def safe_environment():
     # No inherited credentials, even when this trusted unit suite is run directly.
-    return {
+    environment = {
         "PATH": "/usr/bin:/bin",
         "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
         "PYTHONDONTWRITEBYTECODE": "1",
     }
+    # Set by coverage.py only while measuring, so driver subprocesses are counted too.
+    if "COVERAGE_PROCESS_CONFIG" in os.environ:
+        environment["COVERAGE_PROCESS_CONFIG"] = os.environ["COVERAGE_PROCESS_CONFIG"]
+    return environment
 
 
 def invoke(*arguments, cwd, payload=None, environment=None):
@@ -224,13 +229,8 @@ def run_copy(tmp_path, source, test_source, selection="test_generated_boundary.p
     (isolated / "test_generated_boundary.py").write_text(test_source)
     for filename, contents in (extra_files or {}).items():
         (isolated / filename).write_text(contents)
-    report = tmp_path / "evidence.json"
-    report.write_text('{"stale": true}')
-    process = invoke(
-        "pytest", "--directory", str(isolated), "--report", str(report),
-        "--", selection, cwd=tmp_path,
-    )
-    return process, json.loads(report.read_text())
+    process = invoke("pytest", "--", selection, cwd=isolated)
+    return process, json.loads((isolated / "report.json").read_text())
 
 
 def test_pytest_original_passes_and_mutant_fails_at_assertion(tmp_path):
@@ -257,8 +257,10 @@ def test_pytest_original_passes_and_mutant_fails_at_assertion(tmp_path):
         assert call["path"] == "test_generated_boundary.py"
         if exit_code:
             assert call["line"] == 4
-        assert not (root / "isolated" / ".pytest_cache").exists()
-        assert sorted(path.name for path in root.iterdir()) == ["evidence.json", "isolated"]
+        assert [path.name for path in root.iterdir()] == ["isolated"]
+        assert sorted(path.name for path in (root / "isolated").iterdir()) == [
+            "eligibility.py", "report.json", "test_generated_boundary.py",
+        ]
 
 
 def test_pytest_ignores_parent_config_and_unselected_files(tmp_path):
@@ -307,22 +309,39 @@ def test_pytest_preserves_fixture_exception_type_and_phase(failure_phase, tmp_pa
 
 @pytest.mark.parametrize("selection", [".", "../test_outside.py", "/tmp/test_outside.py", "-q", "test_missing.py"])
 def test_pytest_rejects_nonisolated_or_implicit_selection(selection, tmp_path):
-    report = tmp_path / "report.json"
-    process = invoke(
-        "pytest", "--directory", str(tmp_path), "--report", str(report),
-        "--", selection, cwd=tmp_path,
-    )
+    process = invoke("pytest", "--", selection, cwd=tmp_path)
     assert process.returncode == 2
     assert json.loads(process.stdout) == {"error": DRIVER.ERROR_MESSAGE}
-    assert not report.exists()
+    assert not (tmp_path / "report.json").exists()
+
+
+@pytest.mark.parametrize("option", ["--report", "--directory"])
+def test_pytest_arguments_cannot_choose_the_evidence_location(option, tmp_path):
+    isolated = tmp_path / "isolated"
+    isolated.mkdir()
+    (isolated / "test_ok.py").write_text("def test_ok():\n    pass\n")
+    outside = tmp_path / "outside"
+    process = invoke("pytest", option, str(outside), "--", "test_ok.py", cwd=isolated)
+    assert process.returncode == 2
+    assert json.loads(process.stdout) == {"error": DRIVER.ERROR_MESSAGE}
+    assert not outside.exists()
+    assert [path.name for path in isolated.iterdir()] == ["test_ok.py"]
+
+
+def test_pytest_never_overwrites_an_existing_report(tmp_path):
+    (tmp_path / "test_ok.py").write_text("def test_ok():\n    pass\n")
+    report = tmp_path / "report.json"
+    report.write_text("earlier evidence")
+    process = invoke("pytest", "--", "test_ok.py", cwd=tmp_path)
+    assert process.returncode == 2
+    assert report.read_text() == "earlier evidence"
 
 
 def test_pytest_requires_plugin_autoload_disabled(tmp_path):
     environment = safe_environment()
     environment.pop("PYTEST_DISABLE_PLUGIN_AUTOLOAD")
     process = invoke(
-        "pytest", "--directory", str(tmp_path), "--report", str(tmp_path / "report.json"),
-        "--", "test_something.py", cwd=tmp_path, environment=environment,
+        "pytest", "--", "test_something.py", cwd=tmp_path, environment=environment,
     )
     assert process.returncode == 2
     assert json.loads(process.stdout) == {"error": DRIVER.ERROR_MESSAGE}

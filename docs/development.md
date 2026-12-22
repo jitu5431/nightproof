@@ -9,7 +9,7 @@ Docker CLI 29.10.1 and Tirion 0.5.0.983+a793bae22837.
 Docker daemon availability is not required or claimed. Git identity was not changed.
 
 ```bash
-npm ci
+npm ci --ignore-scripts
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
 .venv/bin/python -m pip check
@@ -130,9 +130,8 @@ targets or Tirion-generated tests requires an enforceable sandbox first.
 
 ## Git and CI
 
-No commits or pushes are part of this milestone. `.gitignore` excludes `.env*`
+`.gitignore` excludes `.env*`
 (except the safe example), `.venv`, dependencies, build output, local databases,
-coverage and runtime state. Preserve the existing identity when commits are later
-approved. CI uses only `contents: read`, disables persisted checkout credentials,
-requires no custom secrets and pins official actions to verified v7 commit SHAs.
-The hosted workflow must still be run after the repository is published.
+coverage and runtime state. CI uses only `contents: read`, disables persisted checkout
+credentials and pins official actions to commit SHAs. Its only custom secret is
+`SONAR_TOKEN`, which is limited to the scanner step; see [sonarqube.md](sonarqube.md).

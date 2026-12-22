@@ -5,6 +5,7 @@ import { join, resolve } from 'node:path';
 import { parseConfig } from '../src/config.js';
 import { testEnvironment } from '../src/execution/environment.js';
 
+const driver = process.argv.includes('--driver');
 const home = mkdtempSync(join(tmpdir(), 'nightproof-python-'));
 try {
   mkdirSync('coverage', { recursive: true });
@@ -17,8 +18,13 @@ try {
       'pytest_cov',
       '--cov',
       '--cov-report=term-missing',
-      '--cov-report=xml:coverage/python.xml',
-      '--junitxml=coverage/python-junit.xml',
+      ...(driver
+        ? [
+            '--cov-config=python/driver-coverage.ini',
+            '--cov-report=xml:coverage/python-driver.xml',
+            'tests/python',
+          ]
+        : ['--cov-report=xml:coverage/python.xml', '--junitxml=coverage/python-junit.xml']),
     ],
     {
       cwd: process.cwd(),

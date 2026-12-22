@@ -28,7 +28,7 @@ content-keyed replay, generation idempotency, patch integrity, safe paths, CLI
 inspection and the per-run SQLite lock. Unit generators are explicitly labelled
 fixtures and cannot be selected by the production CLI.
 
-`tests/python/test_driver.py` contains 106 deterministic tests of AST mutation,
+`tests/python/test_driver.py` contains 109 deterministic tests of AST mutation,
 UTF-8 byte/encoding limits, allowed test grammar, rejected code, pytest phase
 reporting and configuration isolation. `npm run test:python` runs those plus the
 **two unchanged sample tests**. Neither unit fixture tests nor their mock model
@@ -75,7 +75,8 @@ loads only pytest-cov. The sample requires 100% statement coverage, which is eas
 for this one-line function and intentionally **does not** cover the age-18 boundary.
 The sample's initial suite remains two tests: age 15 rejected, age 20 accepted.
 The Python driver unit tests are additional, not changes to that baseline. The
-100% coverage gate measures the sample only, not the new Python driver.
+100% coverage gate measures the sample only. A second run measures the driver and the
+subprocesses its tests start, writes `coverage/python-driver.xml` and requires 90%.
 
 All reports under `coverage/` are generated local artifacts, not committed results.
 CI uploads only named coverage/JUnit files, not databases, environment files or
@@ -89,7 +90,8 @@ arbitrary workspace contents.
 - Step 2 demonstrates one survivor killed by a real generated boundary test; this
   is a single controlled example, not a general mutation-score benchmark.
 - A verified test-only patch exists in local evidence; it is not applied to the sample.
-- No Sonar quality-gate pass or six-hour uptime result exists yet.
+- SonarQube results are recorded in [sonarqube.md](sonarqube.md), separately from mutation
+  results. No six-hour uptime result exists yet.
 - A test subprocess timeout, signal, spawn error or nonzero exit is a failure.
 - The fixture environment is not sufficient to safely execute an untrusted target.
 

@@ -7,8 +7,7 @@ improvement platform for the WeMakeDevs Night Shift Hackathon 2026
 **Milestone 2: one complete sample experiment.** Real Omega orchestration selects
 one controlled mutation, Tirion generates the missing regression test, and independent
 Pytest runs prove the test kills the mutant. This is not yet a general-purpose
-unattended platform. No six-hour run, frontend, SonarQube Cloud scan or publication
-has been started.
+unattended platform. No six-hour run or frontend has been started.
 
 ## What works
 
@@ -31,7 +30,7 @@ Use Node **22.18 or later** (verified locally on 22.20.0), npm, Git, and
 **python3.12**. macOS Apple Silicon and Linux are the intended hosts.
 
 ```bash
-npm ci
+npm ci --ignore-scripts
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
 npm run verify:env
@@ -54,8 +53,10 @@ npm run experiment -- patch sample-step2-001
 The recorded `sample-step2-001` run is verified: existing tests passed on original
 and mutant, the real Tirion-generated age-18 test passed three times on original,
 failed at its assertion on mutant, and the complete original suite passed. Reusing
-a completed run ID reads the evidence without another model call. Choose a fresh ID
-only when intentionally requesting another experiment.
+a completed run ID reads the evidence without another model call. `resume` refuses a run
+whose driver, source or environment has since changed, which now includes this recorded
+run; `inspect` and `patch` still read it. Choose a fresh ID only when intentionally
+requesting another experiment.
 
 Evidence and the test-only patch live under `.nightproof/runs/<run-id>/`. Nothing is
 automatically applied to the sample. See [the experiment guide](docs/experiment.md)
@@ -122,7 +123,7 @@ permission to log secrets. Omega automatic tracing is explicitly disabled.
 - [Development and verified Omega API surface](docs/development.md)
 - [Testing and evidence interpretation](docs/testing.md)
 - [Reference study and attribution](docs/references.md)
-- [SonarQube Cloud connection plan](docs/sonarqube.md)
+- [SonarQube Cloud baseline, remediation and CI analysis](docs/sonarqube.md)
 
 Original NightProof code is [MIT licensed](LICENSE). Dependencies and references
 retain their own licences; none of the reference projects was cloned into this

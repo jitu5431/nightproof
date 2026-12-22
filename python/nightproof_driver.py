@@ -21,6 +21,7 @@ import tokenize
 
 
 MAX_TEST_BYTES = 8192
+REPORT_NAME = "report.json"
 ERROR_MESSAGE = "NightProof driver rejected the request."
 
 
@@ -217,16 +218,20 @@ def _atomic_json(path: Path, value: dict) -> None:
             temporary.unlink(missing_ok=True)
 
 
-def run_pytest(directory: str, report: str, selections: list[str]) -> int:
-    """Run explicitly selected copied files and atomically persist pytest evidence."""
-    root, destination = Path(directory), Path(report)
-    if not root.is_absolute() or not root.is_dir() or not destination.is_absolute():
-        raise ValueError("Absolute isolated paths are required.")
+def run_pytest(selections: list[str]) -> int:
+    """Run selected copied files in the working directory and atomically persist evidence.
+
+    The caller isolates a run by choosing the working directory. No argument can name
+    the evidence location, and an existing report is never overwritten.
+    """
+    root = Path.cwd().resolve()
+    destination = root / REPORT_NAME
+    if destination.exists():
+        raise ValueError("A fresh isolated directory is required.")
     if not selections or os.environ.get("PYTEST_DISABLE_PLUGIN_AUTOLOAD") != "1":
         raise ValueError("Explicit test selection and disabled plugin autoload are required.")
     if os.environ.get("PYTEST_ADDOPTS") or os.environ.get("PYTEST_PLUGINS"):
         raise ValueError("Ambient pytest configuration is not supported.")
-    root = root.resolve()
     for selection in selections:
         filename, *nodes = selection.split("::")
         if (
@@ -280,15 +285,10 @@ def run_pytest(directory: str, report: str, selections: list[str]) -> int:
                 "line": line + 1 if line is not None else None,
             })
 
-    previous_directory = Path.cwd()
-    try:
-        os.chdir(root)
-        result["exitCode"] = int(pytest.main([
-            "-c", "/dev/null", f"--confcutdir={root}",
-            "-p", "no:cacheprovider", "--assert=plain", "-q", *selections,
-        ], plugins=[EvidencePlugin()]))
-    finally:
-        os.chdir(previous_directory)
+    result["exitCode"] = int(pytest.main([
+        "-c", "/dev/null", f"--confcutdir={root}",
+        "-p", "no:cacheprovider", "--assert=plain", "-q", *selections,
+    ], plugins=[EvidencePlugin()]))
     _atomic_json(destination, result)
     return result["exitCode"]
 
@@ -307,14 +307,12 @@ def main(argv: list[str] | None = None) -> int:
         commands.add_parser("plan")
         commands.add_parser("validate")
         test_parser = commands.add_parser("pytest")
-        test_parser.add_argument("--directory", required=True)
-        test_parser.add_argument("--report", required=True)
         test_parser.add_argument("selections", nargs=argparse.REMAINDER)
         args = parser.parse_args(argv)
         if args.command == "pytest":
             if not args.selections or args.selections[0] != "--":
                 raise ValueError("Explicit test selection separator is required.")
-            return run_pytest(args.directory, args.report, args.selections[1:])
+            return run_pytest(args.selections[1:])
         payload = json.load(sys.stdin)
         field = "source" if args.command == "plan" else "testSource"
         if not isinstance(payload, dict) or set(payload) != {field}:

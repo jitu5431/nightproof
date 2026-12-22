@@ -144,6 +144,12 @@ await test('case cache reuses evidence only for identical inputs; locks prevent 
     timeoutMs: 10000,
   };
   const first = await executeCase(input);
+  const [young, old] = first.report?.nodeIds ?? [];
+  assert.ok(young && old);
+  assert.equal(allPassed(first, [young, old]), true);
+  assert.equal(allPassed(first, [old, young]), true);
+  for (const ids of [[], [young], [young, young], [young, 'other'], [young, old, old]])
+    assert.equal(allPassed(first, ids), false);
   assert.deepEqual(await executeCase(input), first);
   await assert.rejects(executeCase({ ...input, tests: `${tests}\n` }), /inputs changed/);
   await assert.rejects(executeCase({ ...input, name: '../escape' }), /case name/);

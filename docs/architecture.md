@@ -131,7 +131,8 @@ from kills. No autonomous production-code repair is planned for the test-only pa
 2. **Incremental caching:** include source, tests, dependencies, runner settings,
    tool versions and environment identity; invalidate conservatively.
 3. **Risk prioritization:** combine uncovered boundaries, complexity and change
-   history; retain scoring features so rankings are explainable.
+   history, with SonarQube findings as one more input; retain scoring features so rankings
+   are explainable. SonarQube never decides whether a mutant was killed.
 4. **Runtime-aware scheduling:** use measured baseline/test durations to fit a
    bounded run budget; begin with a single worker, no speculative parallelism.
 5. **Adaptive retries:** classify transient infrastructure errors; use bounded

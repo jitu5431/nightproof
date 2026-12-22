@@ -14,8 +14,10 @@ npm run experiment -- inspect sample-step2-001
 npm run experiment -- patch sample-step2-001
 ```
 
-A completed ID is replayed without another inference or test execution. A new ID
-intentionally starts a new experiment. `NIGHTPROOF_DATA_DIR` selects another evidence
+A completed ID is replayed without another inference or test execution, as long as the
+driver, inputs and environment are unchanged. The Step 3C security fix changed the Python
+driver, so `resume sample-step2-001` now refuses with an identity error. Its evidence is
+intact, and `inspect` and `patch` still work. A new ID intentionally starts a new experiment. `NIGHTPROOF_DATA_DIR` selects another evidence
 root. Optional `--pause-after=planner` or `--pause-after=writer` pauses at a durable
 Omega boundary. After `npm run build`, the same commands are available through
 `npm run experiment:built -- <command> <id>`.

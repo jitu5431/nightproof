@@ -18,7 +18,7 @@
     "format:check": "prettier --check .",
     "test": "tsx scripts/run-tests.ts",
     "test:coverage": "tsx scripts/run-tests.ts --coverage",
-    "test:python": "tsx scripts/python-baseline.ts",
+    "test:python": "tsx scripts/python-baseline.ts && tsx scripts/python-baseline.ts --driver",
     "verify:env": "tsx scripts/verify-env.ts",
     "check": "npm run typecheck && npm run lint && npm run format:check && npm run test:coverage && npm run test:python && npm run build"
   },

@@ -95,16 +95,7 @@ export async function executeCase(input: CaseInput): Promise<TestCaseEvidence> {
     const reportPath = join(work, 'report.json');
     const command = await runCommand({
       command: PYTHON,
-      args: [
-        DRIVER,
-        'pytest',
-        '--directory',
-        work,
-        '--report',
-        reportPath,
-        '--',
-        ...input.selection,
-      ],
+      args: [DRIVER, 'pytest', '--', ...input.selection],
       cwd: work,
       env: testEnvironment(home),
       timeoutMs: input.timeoutMs,
@@ -161,6 +152,15 @@ export function structurallyValid(evidence: TestCaseEvidence): boolean {
     ),
   );
 }
+/** Order-independent and locale-independent equality of two duplicate-free ID lists. */
+function sameIds(expected: readonly string[], actual: readonly string[]): boolean {
+  const ids = new Set(actual);
+  return (
+    expected.length === actual.length &&
+    new Set(expected).size === ids.size &&
+    expected.every((id) => ids.has(id))
+  );
+}
 export function allPassed(evidence: TestCaseEvidence, expectedIds?: readonly string[]): boolean {
   if (
     !structurallyValid(evidence) ||
@@ -168,11 +168,7 @@ export function allPassed(evidence: TestCaseEvidence, expectedIds?: readonly str
     evidence.report === null
   )
     return false;
-  if (
-    expectedIds &&
-    JSON.stringify([...expectedIds].sort()) !== JSON.stringify([...evidence.report.nodeIds].sort())
-  )
-    return false;
+  if (expectedIds && !sameIds(expectedIds, evidence.report.nodeIds)) return false;
   return evidence.report.reports.every(
     (entry) => entry.outcome === 'passed' && entry.exceptionType === null,
   );

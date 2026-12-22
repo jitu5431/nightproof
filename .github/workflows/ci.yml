@@ -34,7 +34,7 @@ jobs:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: requirements-dev.txt
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - name: Prepare Python 3.12 environment
         run: |
           python3.12 -m venv .venv
@@ -54,6 +54,30 @@ jobs:
           path: |
             coverage/lcov.info
             coverage/python.xml
+            coverage/python-driver.xml
             coverage/python-junit.xml
           if-no-files-found: error
           retention-days: 7
+
+  sonarqube:
+    needs: foundation
+    # Fork and Dependabot pull requests cannot read the token, so they are not scanned.
+    if: >-
+      github.actor != 'dependabot[bot]' &&
+      (github.event_name != 'pull_request' ||
+      github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: foundation-coverage
+          path: coverage
+      # Only this step receives the token; no project code or test runs in this job.
+      - uses: SonarSource/sonarqube-scan-action@df8fcbf68e4d0aa897a60b23717c13dec6bfe079 # v9.0.0
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
