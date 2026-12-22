@@ -20,14 +20,24 @@ export function resetTime(message: string, now: number): string | null {
     const [year = 0, month = 1, day = 1, hour = 0, minute = 0] = clock.slice(1).map(Number);
     return new Date(year, month - 1, day, hour, minute).toISOString();
   }
-  const span = /resets? in ((?:\d+ ?[dhms]\w* ?)+)/i.exec(message)?.[1];
-  if (span === undefined) return null;
-  const parts = [...span.matchAll(/(\d+) ?([dhms])/gi)];
-  const ms = parts.reduce(
-    (total, [, count, unit = '']) => total + Number(count) * (UNITS[unit.toLowerCase()] ?? 0),
-    0,
-  );
-  return new Date(now + ms).toISOString();
+  const start = /resets? in /i.exec(message);
+  const ms = start ? spanMs(message.slice(start.index + start[0].length)) : 0;
+  return ms > 0 ? new Date(now + ms).toISOString() : null;
+}
+
+/** The leading duration in words such as "4d 11h" or "45 seconds"; 0 if there is none. */
+function spanMs(text: string): number {
+  let total = 0;
+  let count: number | null = null;
+  for (const word of text.split(' ')) {
+    const [, digits, unit] = /^(\d{1,6})?([dhms])?/i.exec(word) ?? [];
+    if (digits !== undefined) count = Number(digits);
+    if (count === null) break;
+    if (unit === undefined) continue;
+    total += count * (UNITS[unit.toLowerCase()] ?? 0);
+    count = null;
+  }
+  return total;
 }
 
 /** The provider's refusal in a failed receipt, or null if it failed for any other reason. */

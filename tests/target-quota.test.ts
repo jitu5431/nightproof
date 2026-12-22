@@ -17,6 +17,12 @@ await test('reset times are read from clock times, durations or not at all', () 
   assert.equal(resetTime('resets in 1h 30m', now), '2026-12-22T11:30:00.000Z');
   assert.equal(resetTime('reset in 45 seconds', now), '2026-12-22T10:00:45.000Z');
   assert.equal(resetTime('try again later', now), null);
+  assert.equal(resetTime('resets in a while', now), null);
+  assert.equal(resetTime('resets in 2h; then retry in 5m', now), '2026-12-22T12:00:00.000Z');
+  // Repetitive input must stay fast: the earlier pattern could backtrack exponentially.
+  const started = performance.now();
+  assert.notEqual(resetTime(`resets in ${'1d'.repeat(20000)}!`, now), undefined);
+  assert.ok(performance.now() - started < 1000);
 });
 
 await test('only failed receipts that name a quota or rate limit are refusals', () => {
