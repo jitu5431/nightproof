@@ -102,6 +102,7 @@ Neither role claims to have generated a new test or verified a mutation.
 | `npm run test:python`                     | Pytest baseline, coverage XML and JUnit output                          |
 | `npm run verify:env`                      | Versions, required tooling, official package pins and SQLite            |
 | `npm run check`                           | All local quality gates and build                                       |
+| `npm run target -- campaign preflight ID` | Check a campaign and its capacity without starting it                   |
 
 ## Safety and boundaries
 
@@ -127,6 +128,7 @@ permission to log secrets. Omega automatic tracing is explicitly disabled.
 - Real targets: pinned [boltons](docs/target-boltons.md), [dateutil](docs/target-dateutil.md) and
   [more-itertools](docs/target-more-itertools.md)
 - [Experiment sandbox and its proof](docs/sandbox.md)
+- [Unattended campaigns: launch, recovery and evidence](docs/night-run.md)
 - [Architecture and future algorithms](docs/architecture.md)
 - [Development and verified Omega API surface](docs/development.md)
 - [Testing and evidence interpretation](docs/testing.md)

@@ -39,6 +39,16 @@ pinned-target engine against a tiny local Git repository: both mutation operator
 mutants, the import-path check, baselines, verdicts, licence and pin mismatches, model budgets,
 and a real SIGKILL during an experiment followed by a resume. CI never clones a real target.
 
+`tests/campaign*.test.ts` cover campaigns with the same fixture. `campaign-recovery.test.ts` starts
+real supervisors and children and kills them with SIGKILL during an experiment, during generation,
+between batches and while closing; it also covers competing owners, orphans, reused process IDs,
+restart limits and the deadline. These tests need the system's `ps`. Where a surrounding sandbox
+refuses it they are skipped, so run them in an ordinary Terminal:
+
+```bash
+node --import tsx --test --test-reporter=spec tests/campaign-recovery.test.ts
+```
+
 The actual CLI experiment in [experiment.md](experiment.md) separately records
 one real Tirion inference and all seven verification executions. CI does not make
 model calls or require Tirion credentials; its existing `npm run check` covers the

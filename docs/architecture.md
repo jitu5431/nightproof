@@ -45,6 +45,23 @@ before/after stage, a bounded retry of survivors deferred by quota, and a final 
 
 See [the boltons target](target-boltons.md) for the verdict rules, results and limits.
 
+## Milestone 5: unattended campaigns
+
+A campaign is an outer Omega workflow that runs pinned-target workflows as batches. See
+[the operating rules](night-run.md).
+
+- `campaigns/*.json`: windows, ceilings, thresholds, fixed ordering and the SonarQube source.
+- `src/campaign/campaign.ts`: creation, the four roles, the batch loop and the final comparison of
+  events, ledger and batch results.
+- `src/campaign/supervisor.ts`, `lock.ts`, `processes.ts`: one owner, bounded restarts, and orphans
+  that are ended only when they are proven to be NightProof's own.
+- `src/campaign/events.ts`: the append-only evidence log, from which every summary is computed.
+- `src/campaign/calls.ts`: campaign-wide model ceilings; an interrupted call stays counted.
+- `src/campaign/preflight.ts`, `capacity.ts`: refusals before a start, and the workload projection.
+- `src/campaign/sonar.ts`, `prioritise.ts`: a frozen SonarQube snapshot and the order it gives.
+  `python/nightproof_spans.py` only parses, and is separate so that the mutation driver's hash and
+  every stored mutant ID stay the same.
+
 ## Preserved foundation: a small modular monolith
 
 One Node process owns an Omega workflow and a synchronous SQLite connection.
