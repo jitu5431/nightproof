@@ -58,6 +58,8 @@ A campaign is an outer Omega workflow that runs pinned-target workflows as batch
 - `src/campaign/events.ts`: the append-only evidence log, from which every summary is computed.
 - `src/campaign/calls.ts`: campaign-wide model ceilings; an interrupted call stays counted.
 - `src/campaign/preflight.ts`, `capacity.ts`: refusals before a start, and the workload projection.
+- `src/export/`: the reproducible copy of a campaign for [`runs/`](../runs/README.md), its reversible
+  cleaning, a checker that recomputes the figures from the copy alone, and the secret scan.
 - `src/campaign/sonar.ts`, `prioritise.ts`: a frozen SonarQube snapshot and the order it gives.
   `python/nightproof_spans.py` only parses, and is separate so that the mutation driver's hash and
   every stored mutant ID stay the same.

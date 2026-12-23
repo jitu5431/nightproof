@@ -106,17 +106,53 @@ repeated. NightProof does not claim that external calls run exactly once.
 
 ## Pull-the-plug demonstration
 
-Close the supervisor's Terminal, then run the same campaign without `--start`:
+`demo-plug-001` shows recovery after a deliberate interruption. It is **not a qualifying run**. It has a
+15-minute window, at most 3 model calls, and its own worktree and data directory. Never run it at the
+same time as a qualifying run. Launching it needs separate approval.
 
-```bash
-cd ~/Developer/nightproof-night && NIGHTPROOF_DATA_DIR="$PWD/.nightproof" npm run target -- campaign supervise <id>
-```
+1. Launch it:
 
-Record this **after** the qualifying run, with a separate `demo-*` campaign in a separate data
-directory. Never run it at the same time as the qualifying run.
+   ```bash
+   ~/Developer/nightproof/scripts/night-launch.sh --campaign demo-plug-001 --commit "$(git -C ~/Developer/nightproof ls-remote origin refs/heads/main | cut -f1)" --worktree ~/Developer/nightproof-plug --exclude-from ~/Developer/nightproof/.nightproof --exclude-from ~/Developer/nightproof-night/.nightproof
+   ```
+
+2. In a second window, watch
+   `tail -n 20 -F ~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/campaign-events.jsonl`.
+   Close the launch Terminal during an experiment: after an `experiment-start` without its
+   `experiment-end`. Better still, close it within a few seconds of a `model-call-started`.
+3. Resume the same campaign, without `--start`:
+
+   ```bash
+   cd ~/Developer/nightproof-plug && NIGHTPROOF_DATA_DIR="$PWD/.nightproof" npm run target -- campaign supervise demo-plug-001
+   ```
+
+4. In the event log, check that:
+   - `supervisor-lost` is followed by a second supervisor's `process-start`, `lock-takeover` and
+     `lock-inherited`. A `restart` event is not expected: it is written only when a living supervisor
+     restarts its child;
+   - `window-start` appears once, so the deadline did not move;
+   - no `experimentId` has two `experiment-end` events. An interrupted experiment has an
+     `experiment-interrupted` event and a second `experiment-start`;
+   - an interrupted call has one `model-call-interrupted` event, still counts towards the 3, and no
+     second `model-call-started` for the same mutant and attempt.
+5. Export and check it afterwards:
+
+   ```bash
+   cd ~/Developer/nightproof && npm run target -- evidence export demo-plug-001 --from ~/Developer/nightproof-plug/.nightproof --to runs/demo-plug-001 && npm run target -- evidence check runs/demo-plug-001
+   ```
+
+## Results
+
+`night-001` ran on 23 December 2026 for 7 h 16 m 29 s without a restart. Its evidence, and that of the
+rehearsal, is in [`runs/`](../runs/README.md); the [README](../README.md#results) has the figures and
+the limitations.
 
 ## Evidence
 
 Everything is under `campaigns/<id>/` in the data directory. `campaign-events.jsonl` is append-only,
 sanitised and complete from its first line; `campaign-summary.json` is computed from it alone.
 Model calls appear as metadata only, never with their prompt or reply.
+
+`npm run target -- evidence export <id> --from <data-directory> --to runs/<id>` copies a finished
+campaign out for publication, without changing it. `evidence check`, `evidence restore-check` and
+`evidence scan` then verify the copy.
