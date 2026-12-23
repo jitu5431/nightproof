@@ -1,0 +1,103 @@
+{
+  "source": "from boltons.iterutils import GUIDerator\nimport pytest\n\n\ndef test_guiderator_rejects_size_below_minimum():\n    with pytest.raises(ValueError):\n        GUIDerator(size=19)\n\n\ndef test_guiderator_rejects_size_above_maximum():\n    with pytest.raises(ValueError):\n        GUIDerator(size=37)\n\n\ndef test_guiderator_accepts_boundary_sizes():\n    assert len(next(GUIDerator(size=20))) == 20\n    assert len(next(GUIDerator(size=36))) == 36\n",
+  "origin": "tirion",
+  "usage": {
+    "effective_restrictions.max_model_requests": 1,
+    "usage.pricing_status.0.reference_input_usd_micros_per_mtok": 4000000,
+    "usage.pricing_status.0.reference_output_usd_micros_per_mtok": 20000000,
+    "usage.turn.input_tokens": 11047,
+    "usage.turn.output_tokens": 188,
+    "usage.turn.reasoning_output_tokens": 0,
+    "usage.turn.cached_input_tokens": 3096,
+    "usage.turn.cache_write_input_tokens": 7949,
+    "usage.turn.cache_write_1h_input_tokens": 7949,
+    "usage.turn.estimated_usd_micros": 67979,
+    "usage.turn.subscription_covered_usd_micros": 67979,
+    "usage.turn.applied_pricing.0.metadata.reference_source.captured_at": 1797944335,
+    "usage.turn.applied_pricing.0.metadata.provider_fetched_at": 1797931254,
+    "usage.turn.applied_pricing.0.metadata.rates.input": 4000000,
+    "usage.turn.applied_pricing.0.metadata.rates.output": 20000000,
+    "usage.turn.applied_pricing.0.metadata.rates.cache_read": 200000,
+    "usage.turn.applied_pricing.0.metadata.rates.cache_write": 5000000,
+    "usage.turn.applied_pricing.0.metadata.rates.cache_write_1h": 8000000,
+    "usage.turn.priced_provider_calls": 1,
+    "usage.turn.provider_request_attempts": 1,
+    "usage.turn.provider_requests.0.sequence": 1,
+    "usage.turn.provider_requests.0.logical_request_sequence": 1,
+    "usage.turn.provider_requests.0.attempt": 1,
+    "usage.turn.provider_requests.0.input_tokens": 11047,
+    "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+    "usage.turn.provider_requests.0.cache_write_input_tokens": 7949,
+    "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7949,
+    "usage.turn.provider_requests.0.output_tokens": 188,
+    "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+    "usage.turn.provider_requests.0.estimated_input_tokens": 9701,
+    "usage.turn.provider_requests.0.gate_input_tokens": 5886,
+    "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+    "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+    "usage.turn.provider_requests.0.requested_output_tokens": 1500,
+    "usage.turn.provider_requests.0.estimated_context_utilization_millionths": 11201,
+    "usage.turn.provider_requests.0.actual_context_utilization_millionths": 11235,
+    "usage.turn.provider_requests.0.estimated_usd_micros": 67979,
+    "usage.session.input_tokens": 11047,
+    "usage.session.output_tokens": 188,
+    "usage.session.reasoning_output_tokens": 0,
+    "usage.session.cached_input_tokens": 3096,
+    "usage.session.cache_write_input_tokens": 7949,
+    "usage.session.cache_write_1h_input_tokens": 7949,
+    "usage.session.estimated_usd_micros": 67979,
+    "usage.session.subscription_covered_usd_micros": 67979,
+    "usage.session.applied_pricing.0.metadata.reference_source.captured_at": 1797944335,
+    "usage.session.applied_pricing.0.metadata.provider_fetched_at": 1797931254,
+    "usage.session.applied_pricing.0.metadata.rates.input": 4000000,
+    "usage.session.applied_pricing.0.metadata.rates.output": 20000000,
+    "usage.session.applied_pricing.0.metadata.rates.cache_read": 200000,
+    "usage.session.applied_pricing.0.metadata.rates.cache_write": 5000000,
+    "usage.session.applied_pricing.0.metadata.rates.cache_write_1h": 8000000,
+    "usage.session.priced_provider_calls": 1,
+    "usage.session.provider_request_attempts": 1,
+    "usage.session.provider_requests.0.sequence": 1,
+    "usage.session.provider_requests.0.logical_request_sequence": 1,
+    "usage.session.provider_requests.0.attempt": 1,
+    "usage.session.provider_requests.0.input_tokens": 11047,
+    "usage.session.provider_requests.0.cached_input_tokens": 3096,
+    "usage.session.provider_requests.0.cache_write_input_tokens": 7949,
+    "usage.session.provider_requests.0.cache_write_1h_input_tokens": 7949,
+    "usage.session.provider_requests.0.output_tokens": 188,
+    "usage.session.provider_requests.0.reasoning_output_tokens": 0,
+    "usage.session.provider_requests.0.estimated_input_tokens": 9701,
+    "usage.session.provider_requests.0.gate_input_tokens": 5886,
+    "usage.session.provider_requests.0.raw_context_window_tokens": 1000000,
+    "usage.session.provider_requests.0.effective_input_window_tokens": 938000,
+    "usage.session.provider_requests.0.requested_output_tokens": 1500,
+    "usage.session.provider_requests.0.estimated_context_utilization_millionths": 11201,
+    "usage.session.provider_requests.0.actual_context_utilization_millionths": 11235,
+    "usage.session.provider_requests.0.estimated_usd_micros": 67979
+  },
+  "sourceHash": "8a6120335444da5bd4ee0beee158878a11a34c8546f72c386c5d132b99b92bf2",
+  "tests": {
+    "testNames": [
+      "test_guiderator_rejects_size_below_minimum",
+      "test_guiderator_rejects_size_above_maximum",
+      "test_guiderator_accepts_boundary_sizes"
+    ],
+    "assertions": [
+      [
+        6,
+        7
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        16,
+        16
+      ],
+      [
+        17,
+        17
+      ]
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "generated-original-3",
+  "fingerprint": "ae47bb1831418ab942f2c8dbaa8422f43af6849771e6802332fb6f9286ca526e",
+  "selection": [
+    "tests/test_nightproof_6c24cf15f4bd.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/experiments/m-6c24cf15f4bd29e50121549b/attempt-2/cases/generated-original-3.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_6c24cf15f4bd.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/generated-original-3-xnytns",
+    "startedAt": "2026-12-22T21:57:32.530Z",
+    "finishedAt": "2026-12-22T21:57:32.685Z",
+    "durationMs": 154.09566600003745,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "38887d7b66ecbdac5bd49fc89fec99d7808aa4ccc102aeecf3b976e930924338"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "d86b8430d7fed6c1904837f4ffc46dd335cc9f68de7f354a9838e1b116124578",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.iterutils": "boltons/iterutils.py",
+      "boltons.typeutils": "boltons/typeutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": []
+  },
+  "elapsedMs": 235.10241699998733
+}

@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-a1f154b2798e4b5b95fcb743",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_a1f154b2798e.py::test_peekable_index_minus_one_returns_last_remaining_item",
+      "exceptionType": "IndexError",
+      "message": "deque index out of range"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 25288.18212499935
+}

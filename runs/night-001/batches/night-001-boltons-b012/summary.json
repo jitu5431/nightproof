@@ -1,0 +1,798 @@
+{
+  "runId": "night-001-boltons-b012",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T02:03:53.753Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 40,
+    "survived": 0,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 4232.977833999321,
+  "p90Ms": 4266.736457999796,
+  "survivalRate": 0,
+  "results": [
+    {
+      "mutantId": "m-4a70c8b21ceaeae35cb5ed26",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for |: 'Bits' and 'Bits'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4230.903040999547
+    },
+    {
+      "mutantId": "m-4b78af93bf264233a078c2a3",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "ValueError",
+          "message": "Bits length must be non-negative, not 2"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_len_bound",
+          "exceptionType": "ValueError",
+          "message": "Bits length must be non-negative, not 2"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "ValueError",
+          "message": "Bits length must be non-negative, not 0"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_negative_len",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE ValueError"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_rshift_past_width",
+          "exceptionType": "ValueError",
+          "message": "Bits length must be non-negative, not 3"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4274.940209001303
+    },
+    {
+      "mutantId": "m-4c66f11e805de32508895d1a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "ValueError",
+          "message": "invalid literal for int() with base 2: 'AA'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4247.901790998876
+    },
+    {
+      "mutantId": "m-53068efba0bb9733365a1825",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "AttributeError",
+          "message": "'str' object has no attribute 'decode'"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "AttributeError",
+          "message": "'str' object has no attribute 'decode'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4259.16291699931
+    },
+    {
+      "mutantId": "m-5c6db5c9f5cbba238453fbcc",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "IndexError",
+          "message": "2"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4235.402750000358
+    },
+    {
+      "mutantId": "m-5f14cd4d1897943039b0b564",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "IndexError",
+          "message": "0"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4226.50858400017
+    },
+    {
+      "mutantId": "m-5fdf295e3d24e9d0589872ea",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "ValueError",
+          "message": "Bits cannot represent negative values"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "ValueError",
+          "message": "Bits cannot represent negative values"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_rshift_past_width",
+          "exceptionType": "ValueError",
+          "message": "Bits cannot represent negative values"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4254.209249000996
+    },
+    {
+      "mutantId": "m-6230c18619415b2abf82d6ca",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits_len_bound",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE ValueError"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4267.52179200016
+    },
+    {
+      "mutantId": "m-64a343cb2cca36f9113aa0de",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "ValueError",
+          "message": "Bits cannot represent negative values"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_len_bound",
+          "exceptionType": "ValueError",
+          "message": "Bits cannot represent negative values"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "ValueError",
+          "message": "Bits cannot represent negative values"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_rshift_past_width",
+          "exceptionType": "ValueError",
+          "message": "Bits cannot represent negative values"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4251.009666997939
+    },
+    {
+      "mutantId": "m-65bc8e8b8b858fd75763ffc8",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'str' and 'str'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4223.521292002872
+    },
+    {
+      "mutantId": "m-6cfaa34139e4e5388f6094d6",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "AssertionError",
+          "message": "True\nassert True == False"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "TypeError",
+          "message": "initialized with bad type: list"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4233.192083001137
+    },
+    {
+      "mutantId": "m-7932f49554cf814f09c925bb",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "TypeError",
+          "message": "initialized with bad type: str"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "TypeError",
+          "message": "initialized with bad type: str"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_rshift_past_width",
+          "exceptionType": "TypeError",
+          "message": "initialized with bad type: str"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4246.789000000805
+    },
+    {
+      "mutantId": "m-7b34aa7c5954a5fb029dae4d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_floor_basic",
+          "exceptionType": "AssertionError",
+          "message": "assert 269.3 == 247\n +  where 269.3 = floor(247, [1618, 1378, 166, 1521, 2347, 2016, ...])"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_floor_oor_upper",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "boltons/mathutils.py::boltons.mathutils.floor",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.mathutils.floor from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b012/work/existing-1-l7cXZB/boltons/mathutils.py:97 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4251.434209000319
+    },
+    {
+      "mutantId": "m-7b7b2d254b37e5d12c32a2fd",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "ValueError",
+          "message": "value 2 cannot be represented with 0 bits"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "ValueError",
+          "message": "Bits length must be non-negative, not -8"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_rshift_past_width",
+          "exceptionType": "ValueError",
+          "message": "value 2 cannot be represented with 0 bits"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4261.078165998682
+    },
+    {
+      "mutantId": "m-839fb4eff7dc03d28acbd0b8",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "AssertionError",
+          "message": "Bits('')\nassert Bits('') == Bits('10101010')\n  \n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "ValueError",
+          "message": "invalid literal for int() with base 16: '0x'"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_rejects_non_hex_inputs",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE AttributeError"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4244.376749999821
+    },
+    {
+      "mutantId": "m-83b0972b240d31120ab55e33",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "AssertionError",
+          "message": "Bits('001')\nassert Bits('001') == Bits('1')\n  \n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_rshift_past_width",
+          "exceptionType": "AssertionError",
+          "message": "assert 7 == 0\n +  where 7 = len(Bits('0000000'))"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4238.08712599799
+    },
+    {
+      "mutantId": "m-852a0bbc79280be3dfe8d4da",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE IndexError"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4231.065583001822
+    },
+    {
+      "mutantId": "m-86106f54ba0ec1377a1481bd",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "TypeError",
+          "message": "<class 'slice'>"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "TypeError",
+          "message": "<class 'slice'>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4233.932666998357
+    },
+    {
+      "mutantId": "m-871ed67a6fc4bc1aa29f9092",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_floor_basic",
+          "exceptionType": "ValueError",
+          "message": "no floor options less than or equal to: 247"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_floor_sorted",
+          "exceptionType": "ValueError",
+          "message": "no floor options less than or equal to: 247"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_floor_oor_upper",
+          "exceptionType": "ValueError",
+          "message": "no floor options less than or equal to: 2500"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_floor_oor_lower",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE ValueError"
+        },
+        {
+          "testId": "boltons/mathutils.py::boltons.mathutils.floor",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.mathutils.floor from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b012/work/existing-1-iM407Z/boltons/mathutils.py:97 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4266.736457999796
+    },
+    {
+      "mutantId": "m-8916d2a4b25d01900771e76c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "IndexError",
+          "message": "0"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4218.7937909998
+    },
+    {
+      "mutantId": "m-8f51d412a1596500878822f9",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "AssertionError",
+          "message": "False\nassert False == True"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "ValueError",
+          "message": "invalid literal for int() with base 2: ''"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4224.04175000079
+    },
+    {
+      "mutantId": "m-95501f281c0ad633bed3a3a1",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_ceil_basic",
+          "exceptionType": "AssertionError",
+          "message": "assert None == 247\n +  where None = ceil(247, [1618, 1378, 166, 1521, 2347, 2016, ...])"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_ceil_oor_lower",
+          "exceptionType": "AssertionError",
+          "message": "assert 66 == None\n +  where 66 = min([1618, 1378, 166, 1521, 2347, 2016, ...])\n +  and   None = ceil(60, [1618, 1378, 166, 1521, 2347, 2016, ...])"
+        },
+        {
+          "testId": "boltons/mathutils.py::boltons.mathutils.ceil",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.mathutils.ceil from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b012/work/existing-1-qMwWyq/boltons/mathutils.py:72 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4232.977833999321
+    },
+    {
+      "mutantId": "m-9a3f65c15c454246e998d702",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_floor_basic",
+          "exceptionType": "AssertionError",
+          "message": "assert None == 247\n +  where None = floor(247, [1618, 1378, 166, 1521, 2347, 2016, ...])"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_floor_oor_upper",
+          "exceptionType": "AssertionError",
+          "message": "assert 2399 == None\n +  where 2399 = max([1618, 1378, 166, 1521, 2347, 2016, ...])\n +  and   None = floor(2500, [1618, 1378, 166, 1521, 2347, 2016, ...])"
+        },
+        {
+          "testId": "boltons/mathutils.py::boltons.mathutils.floor",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.mathutils.floor from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b012/work/existing-1-4y29mC/boltons/mathutils.py:97 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4228.531999999657
+    },
+    {
+      "mutantId": "m-9a5e60673b2771d60933f0bf",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "ValueError",
+          "message": "value 2 cannot be represented with 2 bits"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_len_bound",
+          "exceptionType": "ValueError",
+          "message": "value 3 cannot be represented with 2 bits"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "ValueError",
+          "message": "value 5 cannot be represented with 3 bits"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_rshift_past_width",
+          "exceptionType": "ValueError",
+          "message": "value 5 cannot be represented with 3 bits"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4270.4127499982715
+    },
+    {
+      "mutantId": "m-9d492095c5a722c77be9833d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "IndexError",
+          "message": "-3"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4225.428000999615
+    },
+    {
+      "mutantId": "m-9df280510578ac9333cc819b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "AssertionError",
+          "message": "Bits('1')\nassert Bits('1') == Bits('1')\n  \n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "AssertionError",
+          "message": "assert Bits('') == Bits('')\n  \n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_rshift_past_width",
+          "exceptionType": "AssertionError",
+          "message": "assert Bits('10') == Bits('10')\n  \n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4233.041707998142
+    },
+    {
+      "mutantId": "m-a01344ab079b29b1f89d24be",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE IndexError"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4222.774333998561
+    },
+    {
+      "mutantId": "m-a08efe8441929d8cc54f51b5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "TypeError",
+          "message": "<class 'int'>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4242.193416999653
+    },
+    {
+      "mutantId": "m-a1c0a389547b4134832a64eb",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "IndexError",
+          "message": "0"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4224.192082999274
+    },
+    {
+      "mutantId": "m-add1afaae353716cec4b40f5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "AssertionError",
+          "message": "assert Bits('0') != Bits('00')\n +  where Bits('0') = Bits('0')\n +  and   Bits('00') = Bits('00')"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4218.5870839990675
+    },
+    {
+      "mutantId": "m-b0229d93d3c8447059803cfa",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "IndexError",
+          "message": "2"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4231.225291997194
+    },
+    {
+      "mutantId": "m-b345362c2ffca55c26c9fa4f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "AssertionError",
+          "message": "False\nassert False == True"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4221.117375001311
+    },
+    {
+      "mutantId": "m-bacbb9588fa1d2ad6d54b256",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "AssertionError",
+          "message": "False\nassert False == True"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4220.26062499918
+    },
+    {
+      "mutantId": "m-bd0338a6b77ab6acf887a4c0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "IndexError",
+          "message": "2"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4207.843791000545
+    },
+    {
+      "mutantId": "m-c083f07dde09db4b73a922cc",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "IndexError",
+          "message": "0"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4222.4593749996275
+    },
+    {
+      "mutantId": "m-c118333f1744e82d501fd5b8",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "AssertionError",
+          "message": "Bits('')\nassert Bits('') == Bits('10101010')\n  \n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "ValueError",
+          "message": "invalid literal for int() with base 16: '0x'"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_rejects_non_hex_inputs",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE AttributeError"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4235.836082998663
+    },
+    {
+      "mutantId": "m-c1c8855d7d94aca2a760eed8",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "ValueError",
+          "message": "Bits length must be non-negative, not 0"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_rshift_past_width",
+          "exceptionType": "ValueError",
+          "message": "Bits length must be non-negative, not 0"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4227.641540998593
+    },
+    {
+      "mutantId": "m-c7537554d677e4479b0a8003",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "ValueError",
+          "message": "value 2 cannot be represented with 0 bits"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4215.692707998678
+    },
+    {
+      "mutantId": "m-cf4bf845b161940f0aad64a5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "ValueError",
+          "message": "Bits length must be non-negative, not 2"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_len_bound",
+          "exceptionType": "ValueError",
+          "message": "Bits length must be non-negative, not 2"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "ValueError",
+          "message": "Bits length must be non-negative, not 0"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_negative_len",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE ValueError"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_bits_rshift_past_width",
+          "exceptionType": "ValueError",
+          "message": "Bits length must be non-negative, not 3"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4276.817666999996
+    },
+    {
+      "mutantId": "m-cfbeae4cdd5c9622a23d1b38",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_mathutils.py::test_bits",
+          "exceptionType": "AssertionError",
+          "message": "\nassert '' == '0F'\n  \n  - 0F"
+        },
+        {
+          "testId": "tests/test_mathutils.py::test_empty_bits_conversions",
+          "exceptionType": "AssertionError",
+          "message": "assert '0' == ''\n  \n  + 0"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4222.024292001501
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [],
+  "remeasure": null,
+  "waitingMs": 0
+}

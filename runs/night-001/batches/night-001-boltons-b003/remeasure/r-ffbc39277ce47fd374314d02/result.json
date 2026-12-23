@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-f8b9c4749420c380a090f769",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_f8b9c4749420.py::test_threshold_counter_rejects_threshold_of_one_or_more",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4330.800290998071
+}

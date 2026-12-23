@@ -1,0 +1,71 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "e6b350c395ba906d5c5097fe7a627e2da0e1fe913b9312d5fd4feb434d1511c2",
+  "selection": [
+    "tests/test_nightproof_164d410ff607.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/experiments/m-164d410ff6074165c80c4250/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_164d410ff607.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/generated-mutant-2-zhvn8S",
+    "startedAt": "2026-12-22T21:56:25.217Z",
+    "finishedAt": "2026-12-22T21:56:25.389Z",
+    "durationMs": 171.97925000000396,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_get_zscore_zero_std_dev _________________________\ntests/test_nightproof_164d410ff607.py:6: in test_get_zscore_zero_std_dev\n    assert stats.get_zscore(5) == 0\n           ^^^^^^^^^^^^^^^^^^^\nboltons/statsutils.py:530: in get_zscore\n    return (float(value) - mean) / self.std_dev\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ZeroDivisionError: float division by zero\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_164d410ff607.py::test_get_zscore_zero_std_dev - ...\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "b755b81ff828edff1178f837ae1861abb54fb5a296343e22080be94cadf9a069"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "897ac3a889f7802640a8074cf83f63bb4244c506e2260d51603806c753eef4e9",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.statsutils": "boltons/statsutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_164d410ff607.py::test_get_zscore_zero_std_dev",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "ZeroDivisionError",
+        "exceptionMessage": "float division by zero",
+        "path": "boltons/statsutils.py",
+        "line": 530,
+        "testLine": 6
+      }
+    ]
+  },
+  "elapsedMs": 259.0205839999835
+}

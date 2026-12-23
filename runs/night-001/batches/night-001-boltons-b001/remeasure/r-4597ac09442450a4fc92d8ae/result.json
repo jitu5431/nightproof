@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-d0f86d1833f94512eb9314a9",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_d0f86d1833f9.py::test_backoff_iter_rejects_count_of_minus_one",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4747.687791000004
+}

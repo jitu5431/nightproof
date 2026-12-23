@@ -1,0 +1,19 @@
+{
+  "mutantId": "m-00559aebf1828ac6cc5b890c",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_00559aebf182.py::test_negative_fractional_r_yields_nothing",
+      "exceptionType": "TypeError",
+      "message": "slice indices must be integers or None or have an __index__ method"
+    },
+    {
+      "testId": "tests/test_nightproof_0d0828ebd1c2.py::test_zero_length_with_float_zero_yields_one_empty_permutation",
+      "exceptionType": "TypeError",
+      "message": "slice indices must be integers or None or have an __index__ method"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 24633.25008200109
+}

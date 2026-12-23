@@ -1,0 +1,29 @@
+{
+  "mutantId": "m-6dd4c83178d4f5db66e658f9",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_43699ca0449e.py::test_trim_relative_rejects_negative_amount",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    },
+    {
+      "testId": "tests/test_nightproof_6dd4c83178d4.py::test_trim_relative_rejects_half",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    },
+    {
+      "testId": "tests/test_nightproof_81323cadb3e0.py::test_trim_relative_removes_fraction_from_each_end",
+      "exceptionType": "ValueError",
+      "message": "expected amount between 0.0 and 0.5, not 0.2"
+    },
+    {
+      "testId": "tests/test_nightproof_a198a851768d.py::test_trim_relative_rejects_half",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4950.675833001733
+}

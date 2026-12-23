@@ -1,0 +1,54 @@
+{
+  "name": "missing-wrapper",
+  "fingerprint": "6509bd6c0edfa4a64339fa548a4acd0e0cf08ad73c4f0f835b1b565af37a6925",
+  "selection": [
+    "tests/test_easter.py",
+    "tests/test_internals.py",
+    "tests/test_isoparser.py",
+    "tests/test_parser.py",
+    "tests/test_relativedelta.py",
+    "tests/test_rrule.py",
+    "tests/test_utils.py"
+  ],
+  "command": {
+    "command": [
+      "~/Developer/nightproof-night/.nightproof/campaigns/rehearsal-001/preflight/1797974081902/dateutil/no-such-sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/campaigns/rehearsal-001/preflight/1797974081902/dateutil/cases/missing-wrapper.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_easter.py",
+      "tests/test_internals.py",
+      "tests/test_isoparser.py",
+      "tests/test_parser.py",
+      "tests/test_relativedelta.py",
+      "tests/test_rrule.py",
+      "tests/test_utils.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/campaigns/rehearsal-001/preflight/1797974081902/dateutil/work/missing-wrapper-ZnD6MR",
+    "startedAt": "2026-12-22T21:14:59.564Z",
+    "finishedAt": "2026-12-22T21:14:59.565Z",
+    "durationMs": 0.36212499999965075,
+    "exitCode": -2,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": "ENOENT",
+    "stdout": "",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "b71c3dbcf31c8bc311d1aec995e4984661c9d22088e807ed11f7cdc7dda0a2fc"
+  },
+  "sourceIntact": true,
+  "report": null,
+  "elapsedMs": 73.41004200000316
+}

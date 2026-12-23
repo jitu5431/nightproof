@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-df6d98e246c3303d7db2a43e",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_df6d98e246c3.py::test_backoff_iter_zero_start_reaching_stop_exactly",
+      "exceptionType": "AssertionError",
+      "message": "assert '[0.0, 1.0]' == '[0.0, 1]'\n  \n  - [0.0, 1]\n  + [0.0, 1.0]\n  ?        ++"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4724.280708000064
+}

@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-25b626e288668cb72bfd5f0e",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_25b626e28866.py::test_single_zero_padded_year_is_resolved_as_year",
+      "exceptionType": "AssertionError",
+      "message": "assert 2026 == 15\n +  where 2026 = datetime.datetime(2026, 12, 15, 0, 0).year\n +    where datetime.datetime(2026, 12, 15, 0, 0) = parse('0015-')"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 3089.64304099977
+}

@@ -1,0 +1,3282 @@
+{
+  "runId": "night-001-more-itertools-b004",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T01:17:00.810Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 29,
+    "survived": 2,
+    "uncertain": 0,
+    "invalid": 9
+  },
+  "medianMs": 27631.91675000079,
+  "p90Ms": 300856.7533329986,
+  "survivalRate": 0.05,
+  "results": [
+    {
+      "mutantId": "m-f2beefee12995d11005f410f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-W7x9OZ/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27857.71191699989
+    },
+    {
+      "mutantId": "m-6d9af246552932c2a88c4175",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-I8HWH4/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27996.410082999617
+    },
+    {
+      "mutantId": "m-f30691eecd00ca1037737d54",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('m',)\nFirst has 0, Second has 1:  ('p',)\nFirst has 0, Second has 1:  ('s',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 90210 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 261887 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1)\nFirst has 0, Second has 1:  (1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 0, 1)\nFirst has 0, Second has 1:  (0, 1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,)] != [(1,), (2,), (3,), (4,)]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n(2,)\n\n- [(1,)]\n+ [(1,), (2,), (3,), (4,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (3, 1)] != [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), (2, 4), (3[40 chars], 3)]\n\nFirst differing element 1:\n(3, 1)\n(1, 3)\n\nSecond list contains 10 additional elements.\nFirst extra element 2:\n(1, 4)\n\n- [(1, 2), (3, 1)]\n+ [(1, 2),\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (1, 4, 2), (3, 1, 2), (3, 4, 1), (4, 2, 1), (4, 3, 2)] != [(1, 2, 3), (1, 2, 4), (1, 3, 2), (1, 3, 4), (1, 4, 2), ([202 chars], 2)]\n\nFirst differing element 1:\n(1, 4, 2)\n(1, 2, 4)\n\nSecond list contains 18 additional elements.\nFirst extra element 6:\n(2, 1, 3)\n\n- [(1, 2, 3), (1, 4, 2), (3, 1, 2), (3, 4, 1), (4, 2, 1), (4, 3, 2)]\n+ [(1, 2, 3),\n+  (1, 2, 4),\n+  (1, 3, 2),\n+  (1, 3, 4),\n+  (1, 4, 2),\n+  (1, 4, 3),\n+  (2, 1, 3),\n+  (2, 1, 4),\n+  (2, 3, 1),\n+  (2, 3, 4),\n+  (2"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,)] != [(1,), (2,), (3,)]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n(2,)\n\n- [(1,)]\n+ [(1,), (2,), (3,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (2, 1)] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nFirst differing element 1:\n(2, 1)\n(1, 3)\n\nSecond list contains 5 additional elements.\nFirst extra element 2:\n(2, 1)\n\n- [(1, 2), (2, 1)]\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2), (1, 3, 2), (2, 1, 2), (2, 3, 1), (3, 2, 1)] != [(1, 2, 2), (1, 2, 3), (1, 3, 2), (2, 1, 2), (2, 1, 3), ([70 chars], 2)]\n\nFirst differing element 1:\n(1, 3, 2)\n(1, 2, 3)\n\nSecond list contains 7 additional elements.\nFirst extra element 5:\n(2, 2, 1)\n\n- [(1, 2, 2), (1, 3, 2), (2, 1, 2), (2, 3, 1), (3, 2, 1)]\n+ [(1, 2, 2),\n+  (1, 2, 3),\n+  (1, 3, 2),\n+  (2, 1, 2),\n+  (2, 1, 3),\n+  (2, 2, 1),\n+  (2, 2, 3),\n+  (2, 3, 1),\n+  (2, 3, 2),\n+  (3, 1, 2),\n+  (3, 2, 1),\n+  (3, 2, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (2,)\nFirst has 0, Second has 1:  (3,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('1', 3)\nFirst has 0, Second has 1:  (3, 2)\nFirst has 0, Second has 1:  (2, 3)\nFirst has 0, Second has 1:  (3, 3)\nFirst has 0, Second has 1:  (2, 2)\nFirst has 0, Second has 1:  (3, '1')"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('1', 2, 3)\nFirst has 0, Second has 1:  (2, 3, 3)\nFirst has 0, Second has 1:  (2, 2, '1')\nFirst has 0, Second has 1:  (3, 3, '1')\nFirst has 0, Second has 1:  (3, 2, 3)\nFirst has 0, Second has 1:  (2, 3, 2)\nFirst has 0, Second has 1:  (2, '1', 3)\nFirst has 0, Second has 1:  (3, '1', 2)\nFirst has 0, Second has 1:  (2, 2, 3)\nFirst has 0, Second has 1:  (3, 2, 2)\nFirst has 0, Second has 1:  (2, 3, '1')\nFirst has 0, Second has 1:  (3, 3, 3)\nF"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 1101 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 1773 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-HQjTCO/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26831.938667997718
+    },
+    {
+      "mutantId": "m-b2a14388bb49bb3f0b1b2126",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('m',)\nFirst has 0, Second has 1:  ('p',)\nFirst has 0, Second has 1:  ('s',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 63424 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 182399 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 0)\nFirst has 0, Second has 1:  (1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,)] != [(1,), (2,), (3,), (4,)]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n(2,)\n\n- [(1,)]\n+ [(1,), (2,), (3,), (4,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [13 chars]1, 4)] != [(1, [13 chars]1, 4), (2, 1), (2, 3), (2, 4), (3, 1), (3, 2),[27 chars], 3)]\n\nSecond list contains 9 additional elements.\nFirst extra element 3:\n(2, 1)\n\n- [(1, 2), (1, 3), (1, 4)]\n+ [(1, 2),\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [55 chars]4, 3)] != [(1, [55 chars]4, 3), (2, 1, 3), (2, 1, 4), (2, 3, 1), (2, 3,[153 chars], 2)]\n\nSecond list contains 18 additional elements.\nFirst extra element 6:\n(2, 1, 3)\n\n- [(1, 2, 3), (1, 2, 4), (1, 3, 2), (1, 3, 4), (1, 4, 2), (1, 4, 3)]\n+ [(1, 2, 3),\n+  (1, 2, 4),\n+  (1, 3, 2),\n+  (1, 3, 4),\n+  (1, 4, 2),\n+  (1, 4, 3),\n+  (2, 1, 3),\n+  (2, 1, 4),\n+  (2, 3, 1),\n+  (2, 3, 4),\n+  (2, 4, 1),\n+  (2, 4, 3),\n+  (3, 1, 2),\n+  (3, 1, 4),\n+  (3, 2, 1),\n+  (3, 2, 4),\n+  (3, 4, "
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,)] != [(1,), (2,), (3,)]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n(2,)\n\n- [(1,)]\n+ [(1,), (2,), (3,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (1, 3)] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nSecond list contains 5 additional elements.\nFirst extra element 2:\n(2, 1)\n\n- [(1, 2), (1, 3)]\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [22 chars]3, 2)] != [(1, [22 chars]3, 2), (2, 1, 2), (2, 1, 3), (2, 2, 1), (2, 2,[54 chars], 2)]\n\nSecond list contains 9 additional elements.\nFirst extra element 3:\n(2, 1, 2)\n\n- [(1, 2, 2), (1, 2, 3), (1, 3, 2)]\n+ [(1, 2, 2),\n+  (1, 2, 3),\n+  (1, 3, 2),\n+  (2, 1, 2),\n+  (2, 1, 3),\n+  (2, 2, 1),\n+  (2, 2, 3),\n+  (2, 3, 1),\n+  (2, 3, 2),\n+  (3, 1, 2),\n+  (3, 2, 1),\n+  (3, 2, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (2,)\nFirst has 0, Second has 1:  (3,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3, 2)\nFirst has 0, Second has 1:  (2, 3)\nFirst has 0, Second has 1:  (3, 3)\nFirst has 0, Second has 1:  (2, 2)\nFirst has 0, Second has 1:  (2, '1')\nFirst has 0, Second has 1:  (3, '1')"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3, 2, '1')\nFirst has 0, Second has 1:  (3, 3, 2)\nFirst has 0, Second has 1:  (2, 3, 3)\nFirst has 0, Second has 1:  (2, 2, '1')\nFirst has 0, Second has 1:  (3, '1', 3)\nFirst has 0, Second has 1:  (3, 3, '1')\nFirst has 0, Second has 1:  (3, 2, 3)\nFirst has 0, Second has 1:  (2, 3, 2)\nFirst has 0, Second has 1:  (2, '1', 3)\nFirst has 0, Second has 1:  (3, '1', 2)\nFirst has 0, Second has 1:  (2, 2, 3)\nFirst has 0, Second has 1:  (3, 2, 2)\nF"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 1312 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2279 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-nk5XdV/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26693.580958999693
+    },
+    {
+      "mutantId": "m-f0c3fbf1dac41d3978ddf93e",
+      "outcome": "invalid",
+      "reason": "the whole run timed out",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 301068.44204199873
+    },
+    {
+      "mutantId": "m-2fedfa8425ef41c729d36b4b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('m',)\nFirst has 0, Second has 1:  ('p',)\nFirst has 0, Second has 1:  ('s',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 94930 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 277695 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1)\nFirst has 0, Second has 1:  (1, 0)\nFirst has 0, Second has 1:  (1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0)\nFirst has 0, Second has 1:  (0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,)] != [(1,), (2,), (3,), (4,)]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n(2,)\n\n- [(1,)]\n+ [(1,), (2,), (3,), (4,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2)] != [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), (2, 4),[43 chars], 3)]\n\nSecond list contains 11 additional elements.\nFirst extra element 1:\n(1, 3)\n\n- [(1, 2)]\n?        ^\n\n+ [(1, 2),\n?        ^\n\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (1, 2, 4), (1, 3, 2), (1, 3, 4), (1, 4,[208 chars], 2)]\n\nSecond list contains 23 additional elements.\nFirst extra element 1:\n(1, 2, 4)\n\n- [(1, 2, 3)]\n?           ^\n\n+ [(1, 2, 3),\n?           ^\n\n+  (1, 2, 4),\n+  (1, 3, 2),\n+  (1, 3, 4),\n+  (1, 4, 2),\n+  (1, 4, 3),\n+  (2, 1, 3),\n+  (2, 1, 4),\n+  (2, 3, 1),\n+  (2, 3, 4),\n+  (2, 4, 1),\n+  (2, 4, 3),\n+  (3, 1, 2),\n+  (3, 1, 4),\n+  (3, 2, 1),\n+  (3, 2, 4),\n+  (3, 4, 1),\n+  (3, 4, 2),\n+  (4, 1, 2),\n+  (4, 1, 3),"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,)] != [(1,), (2,), (3,)]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n(2,)\n\n- [(1,)]\n+ [(1,), (2,), (3,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2)] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nSecond list contains 6 additional elements.\nFirst extra element 1:\n(1, 3)\n\n- [(1, 2)]\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2)] != [(1, 2, 2), (1, 2, 3), (1, 3, 2), (2, 1, 2), (2, 1,[76 chars], 2)]\n\nSecond list contains 11 additional elements.\nFirst extra element 1:\n(1, 2, 3)\n\n- [(1, 2, 2)]\n?           ^\n\n+ [(1, 2, 2),\n?           ^\n\n+  (1, 2, 3),\n+  (1, 3, 2),\n+  (2, 1, 2),\n+  (2, 1, 3),\n+  (2, 2, 1),\n+  (2, 2, 3),\n+  (2, 3, 1),\n+  (2, 3, 2),\n+  (3, 1, 2),\n+  (3, 2, 1),\n+  (3, 2, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (2,)\nFirst has 0, Second has 1:  (3,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('1', 3)\nFirst has 0, Second has 1:  (3, 2)\nFirst has 0, Second has 1:  (2, 3)\nFirst has 0, Second has 1:  (3, 3)\nFirst has 0, Second has 1:  (2, 2)\nFirst has 0, Second has 1:  (2, '1')\nFirst has 0, Second has 1:  (3, '1')"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 705 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 1570 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2693 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-FrhQTY/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27281.67754200101
+    },
+    {
+      "mutantId": "m-4e8aae086ee3168d9fbd7170",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 94753 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 276863 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 0)\nFirst has 0, Second has 1:  (1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 1, 0)\nFirst has 0, Second has 1:  (0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [13 chars]1, 4)] != [(1, [13 chars]1, 4), (2, 1), (2, 3), (2, 4), (3, 1), (3, 2),[27 chars], 3)]\n\nSecond list contains 9 additional elements.\nFirst extra element 3:\n(2, 1)\n\n- [(1, 2), (1, 3), (1, 4)]\n+ [(1, 2),\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [14 chars]4), (3, 1, 4), (4, 2, 3)] != [(1, [14 chars]4), (1, 3, 2), (1, 3, 4), (1, 4, 2), (1, 4, 3)[194 chars], 2)]\n\nFirst differing element 2:\n(3, 1, 4)\n(1, 3, 2)\n\nSecond list contains 20 additional elements.\nFirst extra element 4:\n(1, 4, 2)\n\n- [(1, 2, 3), (1, 2, 4), (3, 1, 4), (4, 2, 3)]\n+ [(1, 2, 3),\n+  (1, 2, 4),\n+  (1, 3, 2),\n+  (1, 3, 4),\n+  (1, 4, 2),\n+  (1, 4, 3),\n+  (2, 1, 3),\n+  (2, 1, 4),\n+  (2, 3, 1),\n+  (2, 3, 4),\n+  (2, 4, 1),\n+  (2, 4, 3),\n+  (3, 1, 2),\n+  (3, "
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (1, 3)] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nSecond list contains 5 additional elements.\nFirst extra element 2:\n(2, 1)\n\n- [(1, 2), (1, 3)]\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [14 chars]3), (2, 1, 3), (3, 2, 2)] != [(1, [14 chars]3), (1, 3, 2), (2, 1, 2), (2, 1, 3), (2, 2, 1)[62 chars], 2)]\n\nFirst differing element 2:\n(2, 1, 3)\n(1, 3, 2)\n\nSecond list contains 8 additional elements.\nFirst extra element 4:\n(2, 1, 3)\n\n- [(1, 2, 2), (1, 2, 3), (2, 1, 3), (3, 2, 2)]\n+ [(1, 2, 2),\n+  (1, 2, 3),\n+  (1, 3, 2),\n+  (2, 1, 2),\n+  (2, 1, 3),\n+  (2, 2, 1),\n+  (2, 2, 3),\n+  (2, 3, 1),\n+  (2, 3, 2),\n+  (3, 1, 2),\n+  (3, 2, 1),\n+  (3, 2, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3, 2)\nFirst has 0, Second has 1:  (2, 3)\nFirst has 0, Second has 1:  (3, 3)\nFirst has 0, Second has 1:  (2, 2)\nFirst has 0, Second has 1:  (2, '1')\nFirst has 0, Second has 1:  (3, '1')"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3, 2, '1')\nFirst has 0, Second has 1:  ('1', 3, 2)\nFirst has 0, Second has 1:  (3, 3, 2)\nFirst has 0, Second has 1:  (2, 3, 3)\nFirst has 0, Second has 1:  (2, 2, '1')\nFirst has 0, Second has 1:  (3, '1', 3)\nFirst has 0, Second has 1:  (3, 3, '1')\nFirst has 0, Second has 1:  (2, 3, 2)\nFirst has 0, Second has 1:  (3, '1', 2)\nFirst has 0, Second has 1:  (2, 2, 3)\nFirst has 0, Second has 1:  (3, 2, 2)\nFirst has 0, Second has 1:  (2, 3, '1')"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 1527 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2601 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-bHMFtF/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26151.145625999197
+    },
+    {
+      "mutantId": "m-1f6e88515f3707e15600f4e7",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('m',)\nFirst has 0, Second has 1:  ('p',)\nFirst has 0, Second has 1:  ('s',)\nFirst has 0, Second has 1:  ('i',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 94989 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 277759 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0,)\nFirst has 0, Second has 1:  (1,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1)\nFirst has 0, Second has 1:  (1, 0)\nFirst has 0, Second has 1:  (1, 1)\nFirst has 0, Second has 1:  (0, 0)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0)\nFirst has 0, Second has 1:  (0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0)\nFirst has 0, Second has 1:  (0, 0, 1)\nFirst has 0, Second has 1:  (0, 1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1,), (2,), (3,), (4,)]\n\nSecond list contains 4 additional elements.\nFirst extra element 0:\n(1,)\n\n- []\n+ [(1,), (2,), (3,), (4,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), ([49 chars], 3)]\n\nSecond list contains 12 additional elements.\nFirst extra element 0:\n(1, 2)\n\n- []\n+ [(1, 2),\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3), (1, 2, 4), (1, 3, 2), (1, 3, 4[217 chars], 2)]\n\nSecond list contains 24 additional elements.\nFirst extra element 0:\n(1, 2, 3)\n\n- []\n+ [(1, 2, 3),\n+  (1, 2, 4),\n+  (1, 3, 2),\n+  (1, 3, 4),\n+  (1, 4, 2),\n+  (1, 4, 3),\n+  (2, 1, 3),\n+  (2, 1, 4),\n+  (2, 3, 1),\n+  (2, 3, 4),\n+  (2, 4, 1),\n+  (2, 4, 3),\n+  (3, 1, 2),\n+  (3, 1, 4),\n+  (3, 2, 1),\n+  (3, 2, 4),\n+  (3, 4, 1),\n+  (3, 4, 2),\n+  (4, 1, 2),\n+  (4, 1, 3),\n+  (4, 2, 1),\n+  (4, 2, 3),\n+  (4, 3, 1),\n+  (4, 3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1,), (2,), (3,)]\n\nSecond list contains 3 additional elements.\nFirst extra element 0:\n(1,)\n\n- []\n+ [(1,), (2,), (3,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nSecond list contains 7 additional elements.\nFirst extra element 0:\n(1, 2)\n\n- []\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 2), (1, 2, 3), (1, 3, 2), (2, 1, 2[85 chars], 2)]\n\nSecond list contains 12 additional elements.\nFirst extra element 0:\n(1, 2, 2)\n\n- []\n+ [(1, 2, 2),\n+  (1, 2, 3),\n+  (1, 3, 2),\n+  (2, 1, 2),\n+  (2, 1, 3),\n+  (2, 2, 1),\n+  (2, 2, 3),\n+  (2, 3, 1),\n+  (2, 3, 2),\n+  (3, 1, 2),\n+  (3, 2, 1),\n+  (3, 2, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (2,)\nFirst has 0, Second has 1:  (3,)\nFirst has 0, Second has 1:  ('1',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('1', 3)\nFirst has 0, Second has 1:  (3, 2)\nFirst has 0, Second has 1:  ('1', 2)\nFirst has 0, Second has 1:  (2, 3)\nFirst has 0, Second has 1:  (3, 3)\nFirst has 0, Second has 1:  (2, 2)\nFirst has 0, Second has 1:  (2, '1')\nFirst has 0, Second has 1:  (3, '1')"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 745 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 1613 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2739 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-1OqudW/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27097.88116700016
+    },
+    {
+      "mutantId": "m-6d4e04780a2289f494fcaaea",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('m',)\nFirst has 0, Second has 1:  ('p',)\nFirst has 0, Second has 1:  ('s',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 72333 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 249663 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,), (2,), (3,)] != [(1,), (2,), (3,), (4,)]\n\nSecond list contains 1 additional elements.\nFirst extra element 3:\n(4,)\n\n- [(1,), (2,), (3,)]\n+ [(1,), (2,), (3,), (4,)]\n?                  ++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,), (2,)] != [(1,), (2,), (3,)]\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n(3,)\n\n- [(1,), (2,)]\n+ [(1,), (2,), (3,)]\n?            ++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3, 3)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3, 3, 3)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-gzX8hb/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27194.327999999747
+    },
+    {
+      "mutantId": "m-25d9dcf01d150bc58e07b196",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('m',)\nFirst has 0, Second has 1:  ('p',)\nFirst has 0, Second has 1:  ('s',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 88735 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 243711 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,), (2,)] != [(1,), (2,), (3,), (4,)]\n\nSecond list contains 2 additional elements.\nFirst extra element 2:\n(3,)\n\n- [(1,), (2,)]\n+ [(1,), (2,), (3,), (4,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (1, 3), (2, 1), (2, 4), (3, 1), (3, 2)] != [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), (2, 4), (3, 1), (3[32 chars], 3)]\n\nFirst differing element 2:\n(2, 1)\n(1, 4)\n\nSecond list contains 6 additional elements.\nFirst extra element 6:\n(3, 1)\n\n- [(1, 2), (1, 3), (2, 1), (2, 4), (3, 1), (3, 2)]\n+ [(1, 2),\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,), (2,)] != [(1,), (2,), (3,)]\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n(3,)\n\n- [(1,), (2,)]\n+ [(1,), (2,), (3,)]\n?            ++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (2, 1), (2, 3), (3, 1), (3, 2)] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nFirst differing element 1:\n(2, 1)\n(1, 3)\n\nSecond list contains 2 additional elements.\nFirst extra element 5:\n(3, 1)\n\n- [(1, 2), (2, 1), (2, 3), (3, 1), (3, 2)]\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n?          ++++++++            ++++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('1', 3)\nFirst has 0, Second has 1:  (3, 3)\nFirst has 0, Second has 1:  (2, 2)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3, 3, 2)\nFirst has 0, Second has 1:  (2, 3, 3)\nFirst has 0, Second has 1:  (2, 2, '1')\nFirst has 0, Second has 1:  (3, 3, '1')\nFirst has 0, Second has 1:  (3, 2, 3)\nFirst has 0, Second has 1:  (2, 2, 3)\nFirst has 0, Second has 1:  (3, 3, 3)\nFirst has 0, Second has 1:  ('1', 3, 3)\nFirst has 0, Second has 1:  (2, '1', 2)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3, 2, 3, 3)\nFirst has 0, Second has 1:  ('1', 3, 3, 3)\nFirst has 0, Second has 1:  (2, 3, 3, 3)\nFirst has 0, Second has 1:  (3, 3, '1', 3)\nFirst has 0, Second has 1:  (3, '1', 3, 3)\nFirst has 0, Second has 1:  (2, '1', 2, 3)\nFirst has 0, Second has 1:  (3, 2, '1', 2)\nFirst has 0, Second has 1:  (3, 3, 2, 2)"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26633.4217089992
+    },
+    {
+      "mutantId": "m-8c078cd0c8aa5df40d8f6582",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 14513 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 130815 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,), (2,), (3,)] != [(1,), (2,), (3,), (4,)]\n\nSecond list contains 1 additional elements.\nFirst extra element 3:\n(4,)\n\n- [(1,), (2,), (3,)]\n+ [(1,), (2,), (3,), (4,)]\n?                  ++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (1, 3), (2, 1), (2, 4), (3, 1), (3, 2)] != [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), (2, 4), (3, 1), (3[32 chars], 3)]\n\nFirst differing element 2:\n(2, 1)\n(1, 4)\n\nSecond list contains 6 additional elements.\nFirst extra element 6:\n(3, 1)\n\n- [(1, 2), (1, 3), (2, 1), (2, 4), (3, 1), (3, 2)]\n+ [(1, 2),\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,), (2,)] != [(1,), (2,), (3,)]\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n(3,)\n\n- [(1,), (2,)]\n+ [(1,), (2,), (3,)]\n?            ++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (2, 1), (2, 3), (3, 1), (3, 2)] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nFirst differing element 1:\n(2, 1)\n(1, 3)\n\nSecond list contains 2 additional elements.\nFirst extra element 5:\n(3, 1)\n\n- [(1, 2), (2, 1), (2, 3), (3, 1), (3, 2)]\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n?          ++++++++            ++++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3, 3, 3)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3, 2, 3, 3)\nFirst has 0, Second has 1:  ('1', 3, 3, 3)\nFirst has 0, Second has 1:  (2, 3, 3, 3)\nFirst has 0, Second has 1:  (3, 3, '1', 3)\nFirst has 0, Second has 1:  (3, '1', 3, 3)\nFirst has 0, Second has 1:  (2, '1', 2, 3)\nFirst has 0, Second has 1:  (3, 2, '1', 2)\nFirst has 0, Second has 1:  (3, 3, 2, 2)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-wS9pn0/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26919.058458996937
+    },
+    {
+      "mutantId": "m-5eb524601a9cf3a4239ec1bf",
+      "outcome": "invalid",
+      "reason": "the whole run timed out",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 300758.11591699906
+    },
+    {
+      "mutantId": "m-e70041b35addba07191dad42",
+      "outcome": "invalid",
+      "reason": "the whole run timed out",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 300850.32887499966
+    },
+    {
+      "mutantId": "m-fa5b755809f60ee2efcea034",
+      "outcome": "invalid",
+      "reason": "the whole run timed out",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 300856.7533329986
+    },
+    {
+      "mutantId": "m-e45d4d531d0b4a97fd3bb9ce",
+      "outcome": "invalid",
+      "reason": "the test process crashed",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 270851.10520800017
+    },
+    {
+      "mutantId": "m-8c218541d4b9a1a491e30ecc",
+      "outcome": "invalid",
+      "reason": "the whole run timed out",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 301221.8084580004
+    },
+    {
+      "mutantId": "m-ed93ad6ebcbd6e044d31b4b3",
+      "outcome": "invalid",
+      "reason": "the whole run timed out",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 300961.1235420015
+    },
+    {
+      "mutantId": "m-3954bbaad5ff707cf69ab874",
+      "outcome": "invalid",
+      "reason": "the whole run timed out",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 300881.70508299954
+    },
+    {
+      "mutantId": "m-58609033777ce8c7e7bb2c88",
+      "outcome": "invalid",
+      "reason": "the test process crashed",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 299688.16279199906
+    },
+    {
+      "mutantId": "m-c1c0dbb91cdf87d6a9d41dfa",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'list' and 'list'"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-ZMn6q6/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 29436.17025099881
+    },
+    {
+      "mutantId": "m-a9f685cc4d464ddb06f0b0da",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (1, 3), (2, 1), (2, 2)] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nSecond list contains 3 additional elements.\nFirst extra element 4:\n(2, 3)\n\n- [(1, 2), (1, 3), (2, 1), (2, 2)]\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3, 3)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-Xoyg0T/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27505.78858299926
+    },
+    {
+      "mutantId": "m-4f05e065ac02694b1dffcef6",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 94871 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 279233 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (1, 3), (2, 1)] != [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), (2, 4), (3, 1), (3[32 chars], 3)]\n\nFirst differing element 2:\n(2, 1)\n(1, 4)\n\nSecond list contains 9 additional elements.\nFirst extra element 3:\n(2, 1)\n\n- [(1, 2), (1, 3), (2, 1)]\n+ [(1, 2),\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [25 chars]2), (2, 1, 2), (2, 2, 1), (2, 2, 2)] != [(1, [25 chars]2), (1, 3, 4), (1, 4, 2), (1, 4, 3), (2, 1, 3)[183 chars], 2)]\n\nFirst differing element 3:\n(2, 1, 2)\n(1, 3, 4)\n\nSecond list contains 18 additional elements.\nFirst extra element 6:\n(2, 1, 3)\n\n- [(1, 2, 3), (1, 2, 4), (1, 3, 2), (2, 1, 2), (2, 2, 1), (2, 2, 2)]\n+ [(1, 2, 3),\n+  (1, 2, 4),\n+  (1, 3, 2),\n+  (1, 3, 4),\n+  (1, 4, 2),\n+  (1, 4, 3),\n+  (2, 1, 3),\n+  (2, 1, 4),\n+  (2, 3, 1),\n+  (2, 3, 4),\n+  (2, 4, 1),\n+ "
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (1, 3), (2, 1)] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nSecond list contains 4 additional elements.\nFirst extra element 3:\n(2, 2)\n\n- [(1, 2), (1, 3), (2, 1)]\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [39 chars] (2, 2, 1), (2, 2, 2)] != [(1, [39 chars] (2, 1, 3), (2, 2, 1), (2, 2, 3), (2, 3, 1), ([37 chars], 2)]\n\nFirst differing element 4:\n(2, 2, 1)\n(2, 1, 3)\n\nSecond list contains 6 additional elements.\nFirst extra element 6:\n(2, 2, 3)\n\n- [(1, 2, 2), (1, 2, 3), (1, 3, 2), (2, 1, 2), (2, 2, 1), (2, 2, 2)]\n+ [(1, 2, 2),\n+  (1, 2, 3),\n+  (1, 3, 2),\n+  (2, 1, 2),\n+  (2, 1, 3),\n+  (2, 2, 1),\n+  (2, 2, 3),\n+  (2, 3, 1),\n+  (2, 3, 2),\n+  (3, 1, 2),\n+  (3, 2, 1),\n+  (3, 2, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (3, 2)\nFirst has 0, Second has 1:  (2, 3)\nFirst has 0, Second has 1:  (3, 3)\nFirst has 0, Second has 1:  (2, 2)\nFirst has 0, Second has 1:  (3, '1')"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (2, 2, 2)\nFirst has 0, Second has 1:  (3, 2, '1')\nFirst has 0, Second has 1:  (3, 3, 2)\nFirst has 0, Second has 1:  (2, 3, 3)\nFirst has 0, Second has 1:  (3, '1', 3)\nFirst has 0, Second has 1:  (3, 3, '1')\nFirst has 0, Second has 1:  (3, 2, 3)\nFirst has 0, Second has 1:  (2, 3, 2)\nFirst has 0, Second has 1:  (3, '1', 2)\nFirst has 0, Second has 1:  (2, 2, 3)\nFirst has 0, Second has 1:  (3, 2, 2)\nFirst has 0, Second has 1:  (2, 3, '1')\nFir"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3611 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-j29Lx8/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26645.18787500076
+    },
+    {
+      "mutantId": "m-7df246ffcc829333ee18990f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  ('i', 'i')\nFirst has 1, Second has 0:  ('p', 'i', 'i')\nFirst has 1, Second has 0:  ('s', 'i', 'i', 'p')\nFirst has 0, Second has 1:  ('m',)\nFirst has 0, Second has 1:  ('p',)\nFirst has 0, Second has 1:  ('s',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  ('1', 2)\nFirst has 1, Second has 0:  (3, '1', 3)\nFirst has 0, Second has 1:  (2,)\nFirst has 0, Second has 1:  (3,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-SMjbSO/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27918.724458001554
+    },
+    {
+      "mutantId": "m-1cfea1b58a564ab897cb13b9",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  ('m', 'i', 'i')\nFirst has 1, Second has 0:  ('p', 'i', 'i')\nFirst has 1, Second has 0:  ('s', 'i', 'i')\nFirst has 0, Second has 1:  ('m',)\nFirst has 0, Second has 1:  ('p',)\nFirst has 0, Second has 1:  ('s',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 101798 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 281213 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (1, 0, 0)\nFirst has 0, Second has 1:  (1,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (0, 1, 0, 1)\nFirst has 1, Second has 0:  (1, 0, 0, 1)\nFirst has 1, Second has 0:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1)\nFirst has 0, Second has 1:  (1, 0)\nFirst has 0, Second has 1:  (1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (0, 1, 0, 1)\nFirst has 1, Second has 0:  (0, 1, 1, 0)\nFirst has 1, Second has 0:  (1, 0, 0, 0)\nFirst has 0, Second has 1:  (1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0)\nFirst has 0, Second has 1:  (0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,), (2, 1, 3), (3, 1, 2), (4, 1, 2)] != [(1,), (2,), (3,), (4,)]\n\nFirst differing element 1:\n(2, 1, 3)\n(2,)\n\n- [(1,), (2, 1, 3), (3, 1, 2), (4, 1, 2)]\n?           -----      -----      -----\n\n+ [(1,), (2,), (3,), (4,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (1, 3, 2, 4), (1, 4, 2, 3), (2, 1, 3, 3), (2, [46 chars], 2)] != [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), (2, 4), (3, 1)[36 chars], 3)]\n\nFirst differing element 1:\n(1, 3, 2, 4)\n(1, 3)\n\nSecond list contains 4 additional elements.\nFirst extra element 8:\n(3, 4)\n\n  [(1, 2),\n-  (1, 3, 2, 4),\n-  (1, 4, 2, 3),\n-  (2, 1, 3, 3),\n-  (2, 3, 1, 3),\n-  (3, 1, 2, 3),\n-  (3, 2, 1, 3),\n-  (3, 3, 1, 2)]\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (1, 2, 4, 3), (1, 3, 2, 3), (1, 3, 3, 2), (2, 1, [43 chars], 1)] != [(1, 2, 3), (1, 2, 4), (1, 3, 2), (1, 3, 4), (1, 4, 2), (1, 4[198 chars], 2)]\n\nFirst differing element 1:\n(1, 2, 4, 3)\n(1, 2, 4)\n\nSecond list contains 16 additional elements.\nFirst extra element 8:\n(2, 3, 1)\n\n  [(1, 2, 3),\n-  (1, 2, 4, 3),\n?          ---\n\n+  (1, 2, 4),\n-  (1, 3, 2, 3),\n?          ---\n\n+  (1, 3, 2),\n-  (1, 3, 3, 2),\n?         ^^^^\n\n+  (1, 3, 4),\n?         ^\n\n+  (1, 4, 2),\n+  (1, 4, 3),\n-"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,), (2, 1, 2), (3, 1, 2)] != [(1,), (2,), (3,)]\n\nFirst differing element 1:\n(2, 1, 2)\n(2,)\n\n- [(1,), (2, 1, 2), (3, 1, 2)]\n?           -----      -----\n\n+ [(1,), (2,), (3,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (1, 3, 2, 2), (2, 1, 2, 2), (2, 2, 1, 2)] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nFirst differing element 1:\n(1, 3, 2, 2)\n(1, 3)\n\nSecond list contains 3 additional elements.\nFirst extra element 4:\n(2, 3)\n\n- [(1, 2), (1, 3, 2, 2), (2, 1, 2, 2), (2, 2, 1, 2)]\n?                            ^^^^^^^    ^  ^  ^\n\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n?               +  +  ++++++++         ^    ^  ^^  ^^\n"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2), (1, 2, 3, 2), (1, 3, 2, 2), (2, 1, 2, 2), (2, 2, [15 chars], 1)] != [(1, 2, 2), (1, 2, 3), (1, 3, 2), (2, 1, 2), (2, 1, 3), (2, 2[66 chars], 2)]\n\nFirst differing element 1:\n(1, 2, 3, 2)\n(1, 2, 3)\n\nSecond list contains 6 additional elements.\nFirst extra element 6:\n(2, 2, 3)\n\n  [(1, 2, 2),\n-  (1, 2, 3, 2),\n?          ---\n\n+  (1, 2, 3),\n-  (1, 3, 2, 2),\n?        ---\n\n+  (1, 3, 2),\n-  (2, 1, 2, 2),\n?        ---\n\n+  (2, 1, 2),\n+  (2, 1, 3),\n-  (2, 2, 1, 2),\n?          ---\n\n+"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (2, '1', 2)\nFirst has 1, Second has 0:  (3, '1', 2)\nFirst has 0, Second has 1:  (2,)\nFirst has 0, Second has 1:  (3,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  ('1', 3, 2, 2, 3, 3)\nFirst has 1, Second has 0:  (2, '1', 2, 3)\nFirst has 1, Second has 0:  (2, 2, '1', 3, 3, 3)\nFirst has 1, Second has 0:  (2, 3, '1', 2, 3, 3)\nFirst has 1, Second has 0:  (3, '1', 2, 2)\nFirst has 1, Second has 0:  (3, 2, '1', 2, 3, 3)\nFirst has 1, Second has 0:  (3, 3, '1', 2, 2, 3)\nFirst has 0, Second has 1:  ('1', 3)\nFirst has 0, Second has 1:  (3, 2)\nFirst has 0, Second has 1:  (2, 3)\nFirst has 0, Second has 1:  (3,"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 1287 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 1962 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3428 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-1HWaij/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26634.389457998797
+    },
+    {
+      "mutantId": "m-6fbf38e6813abc6f35871906",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-IXLlhi/more_itertools/more.py:764 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27631.91675000079
+    },
+    {
+      "mutantId": "m-98ff73301b12120e28eec816",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2910630 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2910739 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3005589 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3188359 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2910599 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (0, 0, 1, 1)\nFirst has 1, Second has 0:  (0, 1, 0, 1)\nFirst has 1, Second has 0:  (0, 1, 1, 0)\nFirst has 1, Second has 0:  (1, 0, 0, 1)\nFirst has 1, Second has 0:  (1, 0, 1, 0)\nFirst has 1, Second has 0:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  ()"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (0, 0, 1, 1)\nFirst has 1, Second has 0:  (0, 1, 0, 1)\nFirst has 1, Second has 0:  (0, 1, 1, 0)\nFirst has 1, Second has 0:  (1, 0, 0, 1)\nFirst has 1, Second has 0:  (1, 0, 1, 0)\nFirst has 1, Second has 0:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0,)\nFirst has 0, Second has 1:  (1,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (0, 0, 1, 1)\nFirst has 1, Second has 0:  (0, 1, 0, 1)\nFirst has 1, Second has 0:  (0, 1, 1, 0)\nFirst has 1, Second has 0:  (1, 0, 0, 1)\nFirst has 1, Second has 0:  (1, 0, 1, 0)\nFirst has 1, Second has 0:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1)\nFirst has 0, Second has 1:  (1, 0)\nFirst has 0, Second has 1:  (1, 1)\nFirst has 0, Second has 1:  (0, 0)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (0, 0, 1, 1)\nFirst has 1, Second has 0:  (0, 1, 0, 1)\nFirst has 1, Second has 0:  (0, 1, 1, 0)\nFirst has 1, Second has 0:  (1, 0, 0, 1)\nFirst has 1, Second has 0:  (1, 0, 1, 0)\nFirst has 1, Second has 0:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0)\nFirst has 0, Second has 1:  (0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0)\nFirst has 0, Second has 1:  (0, 0, 1)\nFirst has 0, Second has 1:  (0, 1"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  ('a',)\nFirst has 0, Second has 1:  ()"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  ('a',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  ()"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  ()"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4), [288 chars], 1)] != [()]\n\nFirst differing element 0:\n(1, 2, 3, 4)\n()\n\nFirst list contains 23 additional elements.\nFirst extra element 1:\n(1, 2, 4, 3)\n\n+ [()]\n- [(1, 2, 3, 4),\n-  (1, 2, 4, 3),\n-  (1, 3, 2, 4),\n-  (1, 3, 4, 2),\n-  (1, 4, 2, 3),\n-  (1, 4, 3, 2),\n-  (2, 1, 3, 4),\n-  (2, 1, 4, 3),\n-  (2, 3, 1, 4),\n-  (2, 3, 4, 1),\n-  (2, 4, 1, 3),\n-  (2, 4, 3, 1),\n-  (3, 1, 2, 4),\n-  (3, 1, 4, 2),\n-  (3, 2, 1, 4),\n-  (3, 2, 4, 1),\n-  (3, 4, 1, "
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4), (1[286 chars], 1)] != [(1,), (2,), (3,), (4,)]\n\nFirst differing element 0:\n(1, 2, 3, 4)\n(1,)\n\nFirst list contains 20 additional elements.\nFirst extra element 4:\n(1, 4, 2, 3)\n\n+ [(1,), (2,), (3,), (4,)]\n- [(1, 2, 3, 4),\n-  (1, 2, 4, 3),\n-  (1, 3, 2, 4),\n-  (1, 3, 4, 2),\n-  (1, 4, 2, 3),\n-  (1, 4, 3, 2),\n-  (2, 1, 3, 4),\n-  (2, 1, 4, 3),\n-  (2, 3, 1, 4),\n-  (2, 3, 4, 1),\n-  (2, 4, 1, 3),\n-  (2, 4, 3, 1),\n-  (3, 1, 2, 4),\n-  (3, 1, 4, 2),\n-  "
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4), (1, [284 chars], 1)] != [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), (2, 4)[44 chars], 3)]\n\nFirst differing element 0:\n(1, 2, 3, 4)\n(1, 2)\n\nFirst list contains 12 additional elements.\nFirst extra element 12:\n(3, 1, 2, 4)\n\n+ [(1, 2),\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]\n- [(1, 2, 3, 4),\n-  (1, 2, 4, 3),\n-  (1, 3, 2, 4),\n-  (1, 3, 4, 2),\n-  (1, 4, 2, 3),\n-  (1, 4"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4), (1, 3, [281 chars], 1)] != [(1, 2, 3), (1, 2, 4), (1, 3, 2), (1, 3, 4), (1, 4[209 chars], 2)]\n\nFirst differing element 0:\n(1, 2, 3, 4)\n(1, 2, 3)\n\nDiff is 1128 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2), [120 chars], 1)] != [()]\n\nFirst differing element 0:\n(1, 2, 2, 3)\n()\n\nFirst list contains 11 additional elements.\nFirst extra element 1:\n(1, 2, 3, 2)\n\n+ [()]\n- [(1, 2, 2, 3),\n-  (1, 2, 3, 2),\n-  (1, 3, 2, 2),\n-  (2, 1, 2, 3),\n-  (2, 1, 3, 2),\n-  (2, 2, 1, 3),\n-  (2, 2, 3, 1),\n-  (2, 3, 1, 2),\n-  (2, 3, 2, 1),\n-  (3, 1, 2, 2),\n-  (3, 2, 1, 2),\n-  (3, 2, 2, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2), (2[118 chars], 1)] != [(1,), (2,), (3,)]\n\nFirst differing element 0:\n(1, 2, 2, 3)\n(1,)\n\nFirst list contains 9 additional elements.\nFirst extra element 3:\n(2, 1, 2, 3)\n\n+ [(1,), (2,), (3,)]\n- [(1, 2, 2, 3),\n-  (1, 2, 3, 2),\n-  (1, 3, 2, 2),\n-  (2, 1, 2, 3),\n-  (2, 1, 3, 2),\n-  (2, 2, 1, 3),\n-  (2, 2, 3, 1),\n-  (2, 3, 1, 2),\n-  (2, 3, 2, 1),\n-  (3, 1, 2, 2),\n-  (3, 2, 1, 2),\n-  (3, 2, 2, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2), (2, [116 chars], 1)] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nFirst differing element 0:\n(1, 2, 2, 3)\n(1, 2)\n\nFirst list contains 5 additional elements.\nFirst extra element 7:\n(2, 3, 1, 2)\n\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n- [(1, 2, 2, 3),\n-  (1, 2, 3, 2),\n-  (1, 3, 2, 2),\n-  (2, 1, 2, 3),\n-  (2, 1, 3, 2),\n-  (2, 2, 1, 3),\n-  (2, 2, 3, 1),\n-  (2, 3, 1, 2),\n-  (2, 3, 2, 1),\n-  (3, 1, 2, 2),\n-  ("
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2), (2, 1, [113 chars], 1)] != [(1, 2, 2), (1, 2, 3), (1, 3, 2), (2, 1, 2), (2, 1[77 chars], 2)]\n\nFirst differing element 0:\n(1, 2, 2, 3)\n(1, 2, 2)\n\n- [(1, 2, 2, 3),\n?          ---\n\n+ [(1, 2, 2),\n-  (1, 2, 3, 2),\n?          ---\n\n+  (1, 2, 3),\n-  (1, 3, 2, 2),\n?        ---\n\n+  (1, 3, 2),\n-  (2, 1, 2, 3),\n?          ---\n\n+  (2, 1, 2),\n-  (2, 1, 3, 2),\n?          ---\n\n+  (2, 1, 3),\n-  (2, 2, 1, 3),\n?          ---\n\n+  (2, 2, 1),\n-  (2, 2, 3, 1),\n?"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2970 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3040 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3227 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3685 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 4553 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 5679 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-SpwtOU/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-SpwtOU/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 30088.728958999738
+    },
+    {
+      "mutantId": "m-9588a15001332223e970abe3",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2910739 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3005589 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3188359 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (0, 0, 1, 1)\nFirst has 1, Second has 0:  (0, 1, 0, 1)\nFirst has 1, Second has 0:  (0, 1, 1, 0)\nFirst has 1, Second has 0:  (1, 0, 0, 1)\nFirst has 1, Second has 0:  (1, 0, 1, 0)\nFirst has 1, Second has 0:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0,)\nFirst has 0, Second has 1:  (1,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (0, 0, 1, 1)\nFirst has 1, Second has 0:  (0, 1, 0, 1)\nFirst has 1, Second has 0:  (0, 1, 1, 0)\nFirst has 1, Second has 0:  (1, 0, 0, 1)\nFirst has 1, Second has 0:  (1, 0, 1, 0)\nFirst has 1, Second has 0:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1)\nFirst has 0, Second has 1:  (1, 0)\nFirst has 0, Second has 1:  (1, 1)\nFirst has 0, Second has 1:  (0, 0)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (0, 0, 1, 1)\nFirst has 1, Second has 0:  (0, 1, 0, 1)\nFirst has 1, Second has 0:  (0, 1, 1, 0)\nFirst has 1, Second has 0:  (1, 0, 0, 1)\nFirst has 1, Second has 0:  (1, 0, 1, 0)\nFirst has 1, Second has 0:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0)\nFirst has 0, Second has 1:  (0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0)\nFirst has 0, Second has 1:  (0, 0, 1)\nFirst has 0, Second has 1:  (0, 1"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4), (1[286 chars], 1)] != [(1,), (2,), (3,), (4,)]\n\nFirst differing element 0:\n(1, 2, 3, 4)\n(1,)\n\nFirst list contains 20 additional elements.\nFirst extra element 4:\n(1, 4, 2, 3)\n\n+ [(1,), (2,), (3,), (4,)]\n- [(1, 2, 3, 4),\n-  (1, 2, 4, 3),\n-  (1, 3, 2, 4),\n-  (1, 3, 4, 2),\n-  (1, 4, 2, 3),\n-  (1, 4, 3, 2),\n-  (2, 1, 3, 4),\n-  (2, 1, 4, 3),\n-  (2, 3, 1, 4),\n-  (2, 3, 4, 1),\n-  (2, 4, 1, 3),\n-  (2, 4, 3, 1),\n-  (3, 1, 2, 4),\n-  (3, 1, 4, 2),\n-  "
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4), (1, [284 chars], 1)] != [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), (2, 4)[44 chars], 3)]\n\nFirst differing element 0:\n(1, 2, 3, 4)\n(1, 2)\n\nFirst list contains 12 additional elements.\nFirst extra element 12:\n(3, 1, 2, 4)\n\n+ [(1, 2),\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]\n- [(1, 2, 3, 4),\n-  (1, 2, 4, 3),\n-  (1, 3, 2, 4),\n-  (1, 3, 4, 2),\n-  (1, 4, 2, 3),\n-  (1, 4"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4), (1, 3, [281 chars], 1)] != [(1, 2, 3), (1, 2, 4), (1, 3, 2), (1, 3, 4), (1, 4[209 chars], 2)]\n\nFirst differing element 0:\n(1, 2, 3, 4)\n(1, 2, 3)\n\nDiff is 1128 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2), (2[118 chars], 1)] != [(1,), (2,), (3,)]\n\nFirst differing element 0:\n(1, 2, 2, 3)\n(1,)\n\nFirst list contains 9 additional elements.\nFirst extra element 3:\n(2, 1, 2, 3)\n\n+ [(1,), (2,), (3,)]\n- [(1, 2, 2, 3),\n-  (1, 2, 3, 2),\n-  (1, 3, 2, 2),\n-  (2, 1, 2, 3),\n-  (2, 1, 3, 2),\n-  (2, 2, 1, 3),\n-  (2, 2, 3, 1),\n-  (2, 3, 1, 2),\n-  (2, 3, 2, 1),\n-  (3, 1, 2, 2),\n-  (3, 2, 1, 2),\n-  (3, 2, 2, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2), (2, [116 chars], 1)] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nFirst differing element 0:\n(1, 2, 2, 3)\n(1, 2)\n\nFirst list contains 5 additional elements.\nFirst extra element 7:\n(2, 3, 1, 2)\n\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n- [(1, 2, 2, 3),\n-  (1, 2, 3, 2),\n-  (1, 3, 2, 2),\n-  (2, 1, 2, 3),\n-  (2, 1, 3, 2),\n-  (2, 2, 1, 3),\n-  (2, 2, 3, 1),\n-  (2, 3, 1, 2),\n-  (2, 3, 2, 1),\n-  (3, 1, 2, 2),\n-  ("
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2), (2, 1, [113 chars], 1)] != [(1, 2, 2), (1, 2, 3), (1, 3, 2), (2, 1, 2), (2, 1[77 chars], 2)]\n\nFirst differing element 0:\n(1, 2, 2, 3)\n(1, 2, 2)\n\n- [(1, 2, 2, 3),\n?          ---\n\n+ [(1, 2, 2),\n-  (1, 2, 3, 2),\n?          ---\n\n+  (1, 2, 3),\n-  (1, 3, 2, 2),\n?        ---\n\n+  (1, 3, 2),\n-  (2, 1, 2, 3),\n?          ---\n\n+  (2, 1, 2),\n-  (2, 1, 3, 2),\n?          ---\n\n+  (2, 1, 3),\n-  (2, 2, 1, 3),\n?          ---\n\n+  (2, 2, 1),\n-  (2, 2, 3, 1),\n?"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3040 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3227 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3685 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 4553 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 5679 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-P0nUt2/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-P0nUt2/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 29328.256208999082
+    },
+    {
+      "mutantId": "m-6ac431d0a7cd976979af2c22",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2910739 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3005589 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3188359 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (0, 0, 1, 1)\nFirst has 1, Second has 0:  (0, 1, 0, 1)\nFirst has 1, Second has 0:  (0, 1, 1, 0)\nFirst has 1, Second has 0:  (1, 0, 0, 1)\nFirst has 1, Second has 0:  (1, 0, 1, 0)\nFirst has 1, Second has 0:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0,)\nFirst has 0, Second has 1:  (1,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (0, 0, 1, 1)\nFirst has 1, Second has 0:  (0, 1, 0, 1)\nFirst has 1, Second has 0:  (0, 1, 1, 0)\nFirst has 1, Second has 0:  (1, 0, 0, 1)\nFirst has 1, Second has 0:  (1, 0, 1, 0)\nFirst has 1, Second has 0:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1)\nFirst has 0, Second has 1:  (1, 0)\nFirst has 0, Second has 1:  (1, 1)\nFirst has 0, Second has 1:  (0, 0)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (0, 0, 1, 1)\nFirst has 1, Second has 0:  (0, 1, 0, 1)\nFirst has 1, Second has 0:  (0, 1, 1, 0)\nFirst has 1, Second has 0:  (1, 0, 0, 1)\nFirst has 1, Second has 0:  (1, 0, 1, 0)\nFirst has 1, Second has 0:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0)\nFirst has 0, Second has 1:  (0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0)\nFirst has 0, Second has 1:  (0, 0, 1)\nFirst has 0, Second has 1:  (0, 1"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4), (1[286 chars], 1)] != [(1,), (2,), (3,), (4,)]\n\nFirst differing element 0:\n(1, 2, 3, 4)\n(1,)\n\nFirst list contains 20 additional elements.\nFirst extra element 4:\n(1, 4, 2, 3)\n\n+ [(1,), (2,), (3,), (4,)]\n- [(1, 2, 3, 4),\n-  (1, 2, 4, 3),\n-  (1, 3, 2, 4),\n-  (1, 3, 4, 2),\n-  (1, 4, 2, 3),\n-  (1, 4, 3, 2),\n-  (2, 1, 3, 4),\n-  (2, 1, 4, 3),\n-  (2, 3, 1, 4),\n-  (2, 3, 4, 1),\n-  (2, 4, 1, 3),\n-  (2, 4, 3, 1),\n-  (3, 1, 2, 4),\n-  (3, 1, 4, 2),\n-  "
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4), (1, [284 chars], 1)] != [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), (2, 4)[44 chars], 3)]\n\nFirst differing element 0:\n(1, 2, 3, 4)\n(1, 2)\n\nFirst list contains 12 additional elements.\nFirst extra element 12:\n(3, 1, 2, 4)\n\n+ [(1, 2),\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]\n- [(1, 2, 3, 4),\n-  (1, 2, 4, 3),\n-  (1, 3, 2, 4),\n-  (1, 3, 4, 2),\n-  (1, 4, 2, 3),\n-  (1, 4"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4), (1, 3, [281 chars], 1)] != [(1, 2, 3), (1, 2, 4), (1, 3, 2), (1, 3, 4), (1, 4[209 chars], 2)]\n\nFirst differing element 0:\n(1, 2, 3, 4)\n(1, 2, 3)\n\nDiff is 1128 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2), (2[118 chars], 1)] != [(1,), (2,), (3,)]\n\nFirst differing element 0:\n(1, 2, 2, 3)\n(1,)\n\nFirst list contains 9 additional elements.\nFirst extra element 3:\n(2, 1, 2, 3)\n\n+ [(1,), (2,), (3,)]\n- [(1, 2, 2, 3),\n-  (1, 2, 3, 2),\n-  (1, 3, 2, 2),\n-  (2, 1, 2, 3),\n-  (2, 1, 3, 2),\n-  (2, 2, 1, 3),\n-  (2, 2, 3, 1),\n-  (2, 3, 1, 2),\n-  (2, 3, 2, 1),\n-  (3, 1, 2, 2),\n-  (3, 2, 1, 2),\n-  (3, 2, 2, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2), (2, [116 chars], 1)] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nFirst differing element 0:\n(1, 2, 2, 3)\n(1, 2)\n\nFirst list contains 5 additional elements.\nFirst extra element 7:\n(2, 3, 1, 2)\n\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n- [(1, 2, 2, 3),\n-  (1, 2, 3, 2),\n-  (1, 3, 2, 2),\n-  (2, 1, 2, 3),\n-  (2, 1, 3, 2),\n-  (2, 2, 1, 3),\n-  (2, 2, 3, 1),\n-  (2, 3, 1, 2),\n-  (2, 3, 2, 1),\n-  (3, 1, 2, 2),\n-  ("
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2), (2, 1, [113 chars], 1)] != [(1, 2, 2), (1, 2, 3), (1, 3, 2), (2, 1, 2), (2, 1[77 chars], 2)]\n\nFirst differing element 0:\n(1, 2, 2, 3)\n(1, 2, 2)\n\n- [(1, 2, 2, 3),\n?          ---\n\n+ [(1, 2, 2),\n-  (1, 2, 3, 2),\n?          ---\n\n+  (1, 2, 3),\n-  (1, 3, 2, 2),\n?        ---\n\n+  (1, 3, 2),\n-  (2, 1, 2, 3),\n?          ---\n\n+  (2, 1, 2),\n-  (2, 1, 3, 2),\n?          ---\n\n+  (2, 1, 3),\n-  (2, 2, 1, 3),\n?          ---\n\n+  (2, 2, 1),\n-  (2, 2, 3, 1),\n?"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3040 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3227 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3685 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 4553 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 5679 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-Ls6kOj/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-Ls6kOj/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 29402.701457999647
+    },
+    {
+      "mutantId": "m-83bfafbbcf5b2afea52dd7b0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 26879 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('m',)\nFirst has 0, Second has 1:  ('p',)\nFirst has 0, Second has 1:  ('s',)\nFirst has 0, Second has 1:  ('i',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 94989 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 277759 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0,)\nFirst has 0, Second has 1:  (1,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1)\nFirst has 0, Second has 1:  (1, 0)\nFirst has 0, Second has 1:  (1, 1)\nFirst has 0, Second has 1:  (0, 0)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0)\nFirst has 0, Second has 1:  (0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0)\nFirst has 0, Second has 1:  (0, 0, 1)\nFirst has 0, Second has 1:  (0, 1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0, 1)\nFirst has 0, Second has 1:  (0, 0, 1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('a',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1,), (2,), (3,), (4,)]\n\nSecond list contains 4 additional elements.\nFirst extra element 0:\n(1,)\n\n- []\n+ [(1,), (2,), (3,), (4,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), ([49 chars], 3)]\n\nSecond list contains 12 additional elements.\nFirst extra element 0:\n(1, 2)\n\n- []\n+ [(1, 2),\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3), (1, 2, 4), (1, 3, 2), (1, 3, 4[217 chars], 2)]\n\nSecond list contains 24 additional elements.\nFirst extra element 0:\n(1, 2, 3)\n\n- []\n+ [(1, 2, 3),\n+  (1, 2, 4),\n+  (1, 3, 2),\n+  (1, 3, 4),\n+  (1, 4, 2),\n+  (1, 4, 3),\n+  (2, 1, 3),\n+  (2, 1, 4),\n+  (2, 3, 1),\n+  (2, 3, 4),\n+  (2, 4, 1),\n+  (2, 4, 3),\n+  (3, 1, 2),\n+  (3, 1, 4),\n+  (3, 2, 1),\n+  (3, 2, 4),\n+  (3, 4, 1),\n+  (3, 4, 2),\n+  (4, 1, 2),\n+  (4, 1, 3),\n+  (4, 2, 1),\n+  (4, 2, 3),\n+  (4, 3, 1),\n+  (4, 3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4),[289 chars], 1)]\n\nSecond list contains 24 additional elements.\nFirst extra element 0:\n(1, 2, 3, 4)\n\n- []\n+ [(1, 2, 3, 4),\n+  (1, 2, 4, 3),\n+  (1, 3, 2, 4),\n+  (1, 3, 4, 2),\n+  (1, 4, 2, 3),\n+  (1, 4, 3, 2),\n+  (2, 1, 3, 4),\n+  (2, 1, 4, 3),\n+  (2, 3, 1, 4),\n+  (2, 3, 4, 1),\n+  (2, 4, 1, 3),\n+  (2, 4, 3, 1),\n+  (3, 1, 2, 4),\n+  (3, 1, 4, 2),\n+  (3, 2, 1, 4),\n+  (3, 2, 4, 1),\n+  (3, 4, 1, 2),\n+  (3, 4, 2, 1),\n+  (4, 1, 2, 3),\n+  (4, 1, "
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1,), (2,), (3,)]\n\nSecond list contains 3 additional elements.\nFirst extra element 0:\n(1,)\n\n- []\n+ [(1,), (2,), (3,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nSecond list contains 7 additional elements.\nFirst extra element 0:\n(1, 2)\n\n- []\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 2), (1, 2, 3), (1, 3, 2), (2, 1, 2[85 chars], 2)]\n\nSecond list contains 12 additional elements.\nFirst extra element 0:\n(1, 2, 2)\n\n- []\n+ [(1, 2, 2),\n+  (1, 2, 3),\n+  (1, 3, 2),\n+  (2, 1, 2),\n+  (2, 1, 3),\n+  (2, 2, 1),\n+  (2, 2, 3),\n+  (2, 3, 1),\n+  (2, 3, 2),\n+  (3, 1, 2),\n+  (3, 2, 1),\n+  (3, 2, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2),[121 chars], 1)]\n\nSecond list contains 12 additional elements.\nFirst extra element 0:\n(1, 2, 2, 3)\n\n- []\n+ [(1, 2, 2, 3),\n+  (1, 2, 3, 2),\n+  (1, 3, 2, 2),\n+  (2, 1, 2, 3),\n+  (2, 1, 3, 2),\n+  (2, 2, 1, 3),\n+  (2, 2, 3, 1),\n+  (2, 3, 1, 2),\n+  (2, 3, 2, 1),\n+  (3, 1, 2, 2),\n+  (3, 2, 1, 2),\n+  (3, 2, 2, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ([1], [1], 2)\nFirst has 0, Second has 1:  ([1], 2, [1])\nFirst has 0, Second has 1:  (2, [1], [1])"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2939 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (2,)\nFirst has 0, Second has 1:  (3,)\nFirst has 0, Second has 1:  ('1',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('1', 3)\nFirst has 0, Second has 1:  (3, 2)\nFirst has 0, Second has 1:  ('1', 2)\nFirst has 0, Second has 1:  (2, 3)\nFirst has 0, Second has 1:  (3, 3)\nFirst has 0, Second has 1:  (2, 2)\nFirst has 0, Second has 1:  (2, '1')\nFirst has 0, Second has 1:  (3, '1')"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 745 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 1613 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2739 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2939 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('3', 1, True)\nFirst has 0, Second has 1:  (1, '3', True)\nFirst has 0, Second has 1:  (1, True, '3')"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "120 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "60 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "180 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "5040 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "210 != 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-VPrWQl/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-VPrWQl/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 28835.151874998584
+    },
+    {
+      "mutantId": "m-00559aebf1828ac6cc5b890c",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12257.690042000264
+    },
+    {
+      "mutantId": "m-547e2e247a34a1418fa728d9",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('m',)\nFirst has 0, Second has 1:  ('p',)\nFirst has 0, Second has 1:  ('s',)\nFirst has 0, Second has 1:  ('i',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0,)\nFirst has 0, Second has 1:  (1,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('a',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1,), (2,), (3,), (4,)]\n\nSecond list contains 4 additional elements.\nFirst extra element 0:\n(1,)\n\n- []\n+ [(1,), (2,), (3,), (4,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1,), (2,), (3,)]\n\nSecond list contains 3 additional elements.\nFirst extra element 0:\n(1,)\n\n- []\n+ [(1,), (2,), (3,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (2,)\nFirst has 0, Second has 1:  (3,)\nFirst has 0, Second has 1:  ('1',)"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25628.667166000232
+    },
+    {
+      "mutantId": "m-0d0828ebd1c2b04d8565a82b",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12654.56904200092
+    },
+    {
+      "mutantId": "m-891e3cb84ceed8aff9cd23a0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 26879 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('m',)\nFirst has 0, Second has 1:  ('p',)\nFirst has 0, Second has 1:  ('s',)\nFirst has 0, Second has 1:  ('i',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 94989 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 277759 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0,)\nFirst has 0, Second has 1:  (1,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1)\nFirst has 0, Second has 1:  (1, 0)\nFirst has 0, Second has 1:  (1, 1)\nFirst has 0, Second has 1:  (0, 0)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0)\nFirst has 0, Second has 1:  (0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0)\nFirst has 0, Second has 1:  (0, 0, 1)\nFirst has 0, Second has 1:  (0, 1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0, 1)\nFirst has 0, Second has 1:  (0, 0, 1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('a',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1,), (2,), (3,), (4,)]\n\nSecond list contains 4 additional elements.\nFirst extra element 0:\n(1,)\n\n- []\n+ [(1,), (2,), (3,), (4,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), ([49 chars], 3)]\n\nSecond list contains 12 additional elements.\nFirst extra element 0:\n(1, 2)\n\n- []\n+ [(1, 2),\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3), (1, 2, 4), (1, 3, 2), (1, 3, 4[217 chars], 2)]\n\nSecond list contains 24 additional elements.\nFirst extra element 0:\n(1, 2, 3)\n\n- []\n+ [(1, 2, 3),\n+  (1, 2, 4),\n+  (1, 3, 2),\n+  (1, 3, 4),\n+  (1, 4, 2),\n+  (1, 4, 3),\n+  (2, 1, 3),\n+  (2, 1, 4),\n+  (2, 3, 1),\n+  (2, 3, 4),\n+  (2, 4, 1),\n+  (2, 4, 3),\n+  (3, 1, 2),\n+  (3, 1, 4),\n+  (3, 2, 1),\n+  (3, 2, 4),\n+  (3, 4, 1),\n+  (3, 4, 2),\n+  (4, 1, 2),\n+  (4, 1, 3),\n+  (4, 2, 1),\n+  (4, 2, 3),\n+  (4, 3, 1),\n+  (4, 3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4),[289 chars], 1)]\n\nSecond list contains 24 additional elements.\nFirst extra element 0:\n(1, 2, 3, 4)\n\n- []\n+ [(1, 2, 3, 4),\n+  (1, 2, 4, 3),\n+  (1, 3, 2, 4),\n+  (1, 3, 4, 2),\n+  (1, 4, 2, 3),\n+  (1, 4, 3, 2),\n+  (2, 1, 3, 4),\n+  (2, 1, 4, 3),\n+  (2, 3, 1, 4),\n+  (2, 3, 4, 1),\n+  (2, 4, 1, 3),\n+  (2, 4, 3, 1),\n+  (3, 1, 2, 4),\n+  (3, 1, 4, 2),\n+  (3, 2, 1, 4),\n+  (3, 2, 4, 1),\n+  (3, 4, 1, 2),\n+  (3, 4, 2, 1),\n+  (4, 1, 2, 3),\n+  (4, 1, "
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1,), (2,), (3,)]\n\nSecond list contains 3 additional elements.\nFirst extra element 0:\n(1,)\n\n- []\n+ [(1,), (2,), (3,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nSecond list contains 7 additional elements.\nFirst extra element 0:\n(1, 2)\n\n- []\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 2), (1, 2, 3), (1, 3, 2), (2, 1, 2[85 chars], 2)]\n\nSecond list contains 12 additional elements.\nFirst extra element 0:\n(1, 2, 2)\n\n- []\n+ [(1, 2, 2),\n+  (1, 2, 3),\n+  (1, 3, 2),\n+  (2, 1, 2),\n+  (2, 1, 3),\n+  (2, 2, 1),\n+  (2, 2, 3),\n+  (2, 3, 1),\n+  (2, 3, 2),\n+  (3, 1, 2),\n+  (3, 2, 1),\n+  (3, 2, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2),[121 chars], 1)]\n\nSecond list contains 12 additional elements.\nFirst extra element 0:\n(1, 2, 2, 3)\n\n- []\n+ [(1, 2, 2, 3),\n+  (1, 2, 3, 2),\n+  (1, 3, 2, 2),\n+  (2, 1, 2, 3),\n+  (2, 1, 3, 2),\n+  (2, 2, 1, 3),\n+  (2, 2, 3, 1),\n+  (2, 3, 1, 2),\n+  (2, 3, 2, 1),\n+  (3, 1, 2, 2),\n+  (3, 2, 1, 2),\n+  (3, 2, 2, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ([1], [1], 2)\nFirst has 0, Second has 1:  ([1], 2, [1])\nFirst has 0, Second has 1:  (2, [1], [1])"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2939 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (2,)\nFirst has 0, Second has 1:  (3,)\nFirst has 0, Second has 1:  ('1',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('1', 3)\nFirst has 0, Second has 1:  (3, 2)\nFirst has 0, Second has 1:  ('1', 2)\nFirst has 0, Second has 1:  (2, 3)\nFirst has 0, Second has 1:  (3, 3)\nFirst has 0, Second has 1:  (2, 2)\nFirst has 0, Second has 1:  (2, '1')\nFirst has 0, Second has 1:  (3, '1')"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 745 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 1613 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2739 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2939 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('3', 1, True)\nFirst has 0, Second has 1:  (1, '3', True)\nFirst has 0, Second has 1:  (1, True, '3')"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "120 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "60 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "180 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "5040 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "210 != 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-xKDEi4/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-xKDEi4/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 28208.23733300157
+    },
+    {
+      "mutantId": "m-1e31c1ea2dab2477e09cdc64",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 26879 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0, 1)\nFirst has 0, Second has 1:  (0, 0, 1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('a',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4),[289 chars], 1)]\n\nSecond list contains 24 additional elements.\nFirst extra element 0:\n(1, 2, 3, 4)\n\n- []\n+ [(1, 2, 3, 4),\n+  (1, 2, 4, 3),\n+  (1, 3, 2, 4),\n+  (1, 3, 4, 2),\n+  (1, 4, 2, 3),\n+  (1, 4, 3, 2),\n+  (2, 1, 3, 4),\n+  (2, 1, 4, 3),\n+  (2, 3, 1, 4),\n+  (2, 3, 4, 1),\n+  (2, 4, 1, 3),\n+  (2, 4, 3, 1),\n+  (3, 1, 2, 4),\n+  (3, 1, 4, 2),\n+  (3, 2, 1, 4),\n+  (3, 2, 4, 1),\n+  (3, 4, 1, 2),\n+  (3, 4, 2, 1),\n+  (4, 1, 2, 3),\n+  (4, 1, "
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2),[121 chars], 1)]\n\nSecond list contains 12 additional elements.\nFirst extra element 0:\n(1, 2, 2, 3)\n\n- []\n+ [(1, 2, 2, 3),\n+  (1, 2, 3, 2),\n+  (1, 3, 2, 2),\n+  (2, 1, 2, 3),\n+  (2, 1, 3, 2),\n+  (2, 2, 1, 3),\n+  (2, 2, 3, 1),\n+  (2, 3, 1, 2),\n+  (2, 3, 2, 1),\n+  (3, 1, 2, 2),\n+  (3, 2, 1, 2),\n+  (3, 2, 2, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ([1], [1], 2)\nFirst has 0, Second has 1:  ([1], 2, [1])\nFirst has 0, Second has 1:  (2, [1], [1])"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2939 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2939 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('3', 1, True)\nFirst has 0, Second has 1:  (1, '3', True)\nFirst has 0, Second has 1:  (1, True, '3')"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "120 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "60 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "180 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "5040 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "210 != 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-oMg9DM/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-oMg9DM/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25891.1176660005
+    },
+    {
+      "mutantId": "m-82f246cbe795cb93ecd3b872",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 26879 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('m',)\nFirst has 0, Second has 1:  ('p',)\nFirst has 0, Second has 1:  ('s',)\nFirst has 0, Second has 1:  ('i',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 94989 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 277759 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0,)\nFirst has 0, Second has 1:  (1,)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1)\nFirst has 0, Second has 1:  (1, 0)\nFirst has 0, Second has 1:  (1, 1)\nFirst has 0, Second has 1:  (0, 0)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0)\nFirst has 0, Second has 1:  (0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0)\nFirst has 0, Second has 1:  (0, 0, 1)\nFirst has 0, Second has 1:  (0, 1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0, 1)\nFirst has 0, Second has 1:  (0, 0, 1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('a',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1,), (2,), (3,), (4,)]\n\nSecond list contains 4 additional elements.\nFirst extra element 0:\n(1,)\n\n- []\n+ [(1,), (2,), (3,), (4,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2), (1, 3), (1, 4), (2, 1), (2, 3), ([49 chars], 3)]\n\nSecond list contains 12 additional elements.\nFirst extra element 0:\n(1, 2)\n\n- []\n+ [(1, 2),\n+  (1, 3),\n+  (1, 4),\n+  (2, 1),\n+  (2, 3),\n+  (2, 4),\n+  (3, 1),\n+  (3, 2),\n+  (3, 4),\n+  (4, 1),\n+  (4, 2),\n+  (4, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3), (1, 2, 4), (1, 3, 2), (1, 3, 4[217 chars], 2)]\n\nSecond list contains 24 additional elements.\nFirst extra element 0:\n(1, 2, 3)\n\n- []\n+ [(1, 2, 3),\n+  (1, 2, 4),\n+  (1, 3, 2),\n+  (1, 3, 4),\n+  (1, 4, 2),\n+  (1, 4, 3),\n+  (2, 1, 3),\n+  (2, 1, 4),\n+  (2, 3, 1),\n+  (2, 3, 4),\n+  (2, 4, 1),\n+  (2, 4, 3),\n+  (3, 1, 2),\n+  (3, 1, 4),\n+  (3, 2, 1),\n+  (3, 2, 4),\n+  (3, 4, 1),\n+  (3, 4, 2),\n+  (4, 1, 2),\n+  (4, 1, 3),\n+  (4, 2, 1),\n+  (4, 2, 3),\n+  (4, 3, 1),\n+  (4, 3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4),[289 chars], 1)]\n\nSecond list contains 24 additional elements.\nFirst extra element 0:\n(1, 2, 3, 4)\n\n- []\n+ [(1, 2, 3, 4),\n+  (1, 2, 4, 3),\n+  (1, 3, 2, 4),\n+  (1, 3, 4, 2),\n+  (1, 4, 2, 3),\n+  (1, 4, 3, 2),\n+  (2, 1, 3, 4),\n+  (2, 1, 4, 3),\n+  (2, 3, 1, 4),\n+  (2, 3, 4, 1),\n+  (2, 4, 1, 3),\n+  (2, 4, 3, 1),\n+  (3, 1, 2, 4),\n+  (3, 1, 4, 2),\n+  (3, 2, 1, 4),\n+  (3, 2, 4, 1),\n+  (3, 4, 1, 2),\n+  (3, 4, 2, 1),\n+  (4, 1, 2, 3),\n+  (4, 1, "
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1,), (2,), (3,)]\n\nSecond list contains 3 additional elements.\nFirst extra element 0:\n(1,)\n\n- []\n+ [(1,), (2,), (3,)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]\n\nSecond list contains 7 additional elements.\nFirst extra element 0:\n(1, 2)\n\n- []\n+ [(1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 2), (1, 2, 3), (1, 3, 2), (2, 1, 2[85 chars], 2)]\n\nSecond list contains 12 additional elements.\nFirst extra element 0:\n(1, 2, 2)\n\n- []\n+ [(1, 2, 2),\n+  (1, 2, 3),\n+  (1, 3, 2),\n+  (2, 1, 2),\n+  (2, 1, 3),\n+  (2, 2, 1),\n+  (2, 2, 3),\n+  (2, 3, 1),\n+  (2, 3, 2),\n+  (3, 1, 2),\n+  (3, 2, 1),\n+  (3, 2, 2)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2),[121 chars], 1)]\n\nSecond list contains 12 additional elements.\nFirst extra element 0:\n(1, 2, 2, 3)\n\n- []\n+ [(1, 2, 2, 3),\n+  (1, 2, 3, 2),\n+  (1, 3, 2, 2),\n+  (2, 1, 2, 3),\n+  (2, 1, 3, 2),\n+  (2, 2, 1, 3),\n+  (2, 2, 3, 1),\n+  (2, 3, 1, 2),\n+  (2, 3, 2, 1),\n+  (3, 1, 2, 2),\n+  (3, 2, 1, 2),\n+  (3, 2, 2, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ([1], [1], 2)\nFirst has 0, Second has 1:  ([1], 2, [1])\nFirst has 0, Second has 1:  (2, [1], [1])"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2939 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (2,)\nFirst has 0, Second has 1:  (3,)\nFirst has 0, Second has 1:  ('1',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('1', 3)\nFirst has 0, Second has 1:  (3, 2)\nFirst has 0, Second has 1:  ('1', 2)\nFirst has 0, Second has 1:  (2, 3)\nFirst has 0, Second has 1:  (3, 3)\nFirst has 0, Second has 1:  (2, 2)\nFirst has 0, Second has 1:  (2, '1')\nFirst has 0, Second has 1:  (3, '1')"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 745 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 1613 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2739 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2939 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('3', 1, True)\nFirst has 0, Second has 1:  (1, '3', True)\nFirst has 0, Second has 1:  (1, True, '3')"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "120 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "60 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "180 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "5040 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "210 != 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-hlUZN3/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-hlUZN3/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 29348.891874998808
+    },
+    {
+      "mutantId": "m-1a7d255dca78de11f847055e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'str' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'str' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'str' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'str' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'str' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'str' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'str' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'bool' and 'str'"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'indices' where it is not associated with a value"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-JkljqO/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-JkljqO/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 29249.47216599807
+    },
+    {
+      "mutantId": "m-3280ffc4d4a62d32ac0908c1",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ()"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  ()"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ()"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ()"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  ()"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ()"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  ()"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  ()"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [()]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n()\n\n- []\n+ [()]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [()]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n()\n\n- []\n+ [()]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ()"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25974.78520799987
+    },
+    {
+      "mutantId": "m-e758a40ec4b7ab2cf79ef5e5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_even",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n_zero",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_nested",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_not_iterable",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_odd",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.intersperse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.intersperse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-ah8S9f/more_itertools/more.py:980 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25887.78137599863
+    },
+    {
+      "mutantId": "m-5161314854ab28deea4748e1",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_even",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n_zero",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_nested",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_not_iterable",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_odd",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.intersperse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.intersperse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/existing-1-D9Lr9g/more_itertools/more.py:980 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25871.742998998612
+    },
+    {
+      "mutantId": "m-d0fffb8e07444b65f004d71e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n_zero",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24697.666708000004
+    }
+  ],
+  "verdicts": [
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T01:15:43.622Z",
+      "verificationMs": 13977.50733299926,
+      "testFile": "tests/test_nightproof_00559aebf182.py",
+      "testHash": "3b5cb6a43d8d2a1b859846a15ab70930e8ecffdcb869d511b9b8388ffaf679a5",
+      "patchHash": "a77ceabfe398aab4bae4c56a4bc848407fd1e6cf6883a93e92e19160902a5930",
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-00559aebf1828ac6cc5b890c",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T01:15:57.788Z",
+      "verificationMs": 14152.99895799905,
+      "testFile": "tests/test_nightproof_0d0828ebd1c2.py",
+      "testHash": "732884a8413e0a6472e5d58e0ae7a0387cbd355d5ef8fd4103390f2ab955faef",
+      "patchHash": "2550ffaa5eafaf1fae5b397fae41a73a7b019f8bebe76d4f52e0ef647da8d1b2",
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-0d0828ebd1c2b04d8565a82b",
+      "attempt": 1
+    }
+  ],
+  "modelCalls": [
+    {
+      "mutantId": "m-00559aebf1828ac6cc5b890c",
+      "attempt": 1,
+      "startedAt": "2026-12-23T01:15:01.098Z",
+      "durationMs": 13206.867333998904,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 12944,
+        "usage.turn.output_tokens": 861,
+        "usage.turn.reasoning_output_tokens": 654,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 9846,
+        "usage.turn.cache_write_1h_input_tokens": 9846,
+        "usage.turn.provider_requests.0.input_tokens": 12944,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 9846,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 9846,
+        "usage.turn.provider_requests.0.output_tokens": 861,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 654,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 11385,
+        "usage.turn.provider_requests.0.gate_input_tokens": 7182,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-0d0828ebd1c2b04d8565a82b",
+      "attempt": 1,
+      "startedAt": "2026-12-23T01:15:14.854Z",
+      "durationMs": 14637.27333400026,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 12955,
+        "usage.turn.output_tokens": 1088,
+        "usage.turn.reasoning_output_tokens": 854,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 9857,
+        "usage.turn.cache_write_1h_input_tokens": 9857,
+        "usage.turn.provider_requests.0.input_tokens": 12955,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 9857,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 9857,
+        "usage.turn.provider_requests.0.output_tokens": 1088,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 854,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 11385,
+        "usage.turn.provider_requests.0.gate_input_tokens": 7182,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    }
+  ],
+  "survivorCyclesMs": [
+    27184.374666998163,
+    28790.27229199931
+  ],
+  "survivors": [
+    {
+      "mutantId": "m-00559aebf1828ac6cc5b890c",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 27184.374666998163
+    },
+    {
+      "mutantId": "m-0d0828ebd1c2b04d8565a82b",
+      "kind": "comparison",
+      "file": "more_itertools/more.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 28790.27229199931
+    }
+  ],
+  "remeasure": {
+    "tests": [
+      {
+        "file": "tests/test_nightproof_00559aebf182.py",
+        "hash": "3b5cb6a43d8d2a1b859846a15ab70930e8ecffdcb869d511b9b8388ffaf679a5"
+      },
+      {
+        "file": "tests/test_nightproof_0d0828ebd1c2.py",
+        "hash": "732884a8413e0a6472e5d58e0ae7a0387cbd355d5ef8fd4103390f2ab955faef"
+      }
+    ],
+    "durationMs": 50004.92770600133,
+    "results": [
+      {
+        "mutantId": "m-00559aebf1828ac6cc5b890c",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_00559aebf182.py::test_negative_fractional_r_yields_nothing",
+            "exceptionType": "TypeError",
+            "message": "slice indices must be integers or None or have an __index__ method"
+          },
+          {
+            "testId": "tests/test_nightproof_0d0828ebd1c2.py::test_zero_length_with_float_zero_yields_one_empty_permutation",
+            "exceptionType": "TypeError",
+            "message": "slice indices must be integers or None or have an __index__ method"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 24633.25008200109,
+        "id": "r-10b12d0939ec151622062284",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-0d0828ebd1c2b04d8565a82b",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_0d0828ebd1c2.py::test_zero_length_with_float_zero_yields_one_empty_permutation",
+            "exceptionType": "TypeError",
+            "message": "slice indices must be integers or None or have an __index__ method"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 25371.677624000236,
+        "id": "r-450d1f632ccd7e4d4ec76158",
+        "before": "survived"
+      }
+    ],
+    "possiblyEquivalentExcluded": 0,
+    "before": {
+      "killed": 29,
+      "survived": 2,
+      "uncertain": 0,
+      "invalid": 9,
+      "timeouts": 0,
+      "detection": 0.9354838709677419
+    },
+    "after": {
+      "killed": 31,
+      "survived": 0,
+      "uncertain": 0,
+      "invalid": 9,
+      "timeouts": 0,
+      "detection": 1
+    }
+  },
+  "waitingMs": 0
+}

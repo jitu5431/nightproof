@@ -1,0 +1,70 @@
+{
+  "name": "read-sensitive-2",
+  "fingerprint": "7f6e9964b74603f42d45c90f9faa6ed07f3c19a7672766771d57b35fb91551ea",
+  "selection": [
+    "tests/test_nightproof_probe.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/campaigns/night-001/preflight/1797976180482/boltons/cases/read-sensitive-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_probe.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/campaigns/night-001/preflight/1797976180482/boltons/work/read-sensitive-2-W8POKm",
+    "startedAt": "2026-12-22T21:49:46.490Z",
+    "finishedAt": "2026-12-22T21:49:46.658Z",
+    "durationMs": 168.12283299999945,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________________ test_probe __________________________________\ntests/test_nightproof_probe.py:7: in test_probe\n    os.open(\"~/.config\", os.O_RDONLY)\nE   PermissionError: [Errno 1] Operation not permitted: '~/.config'\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_probe.py::test_probe - PermissionError: [Errno 1...\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "95a4c5d80237626272b69ffd6ec3fafa36ceb48930f228c34cff63457109f610"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "f544a2cf72ac6a841e5ea859139ce77cb4f8eecbe1dc6210a0adcf76dbb17daf",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_probe.py::test_probe",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "PermissionError",
+        "exceptionMessage": "[Errno 1] Operation not permitted: '~/.config'",
+        "path": "tests/test_nightproof_probe.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 258.73462500000005
+}

@@ -1,0 +1,8 @@
+{
+  "mutantId": "m-43699ca0449e61ed392770c6",
+  "outcome": "survived",
+  "reason": "every existing test kept its outcome",
+  "killedBy": [],
+  "executions": 1,
+  "durationMs": 2243.1150000002235
+}

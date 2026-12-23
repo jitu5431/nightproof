@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-ba9bbcf01034e74bea57c79b",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_ba9bbcf01034.py::test_four_ymd_values_with_month_and_year_known_raise_parser_error",
+      "exceptionType": "AssertionError",
+      "message": ""
+    }
+  ],
+  "executions": 2,
+  "durationMs": 3084.4042080007493
+}

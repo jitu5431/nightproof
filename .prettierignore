@@ -2,6 +2,7 @@ node_modules/
 .venv/
 dist/
 coverage/
+runs/
 .nightproof/
 package-lock.json
 requirements-dev.txt

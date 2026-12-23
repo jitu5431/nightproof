@@ -1,0 +1,10 @@
+{
+  "accepted": true,
+  "reason": "passed on the original and failed relevantly on the mutant",
+  "decidedAt": "2026-12-23T02:24:36.490Z",
+  "verificationMs": 13913.496292000636,
+  "testFile": "tests/test_nightproof_2f461cab2e32.py",
+  "testHash": "4d5ae6147d6bf13465852034e252f99ca928d4b6a999ee1b3037b8a06af7564a",
+  "patchHash": "af32763cd6565b2d584e9cc692abee77afb95946b2b1167b6ffb0bcdebe5d675",
+  "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools"
+}

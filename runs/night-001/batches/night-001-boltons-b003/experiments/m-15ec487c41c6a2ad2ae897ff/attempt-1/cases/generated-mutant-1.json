@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "3eb160bc2742887eeb857f9c4769bcae1c5999d84f59964be489acd5fe1c79f3",
+  "selection": [
+    "tests/test_nightproof_15ec487c41c6.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b003/experiments/m-15ec487c41c6a2ad2ae897ff/attempt-1/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_15ec487c41c6.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b003/work/generated-mutant-1-3jBEP6",
+    "startedAt": "2026-12-23T04:43:35.509Z",
+    "finishedAt": "2026-12-23T04:43:35.679Z",
+    "durationMs": 169.2429170012474,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________ test_chunk_ranges_align_offset_beyond_first_step _______________\ntests/test_nightproof_15ec487c41c6.py:6: in test_chunk_ranges_align_offset_beyond_first_step\n    assert result == [(10, 13), (12, 17), (16, 20)]\nE   assert [(10, 15), (14, 19), (18, 20)] == [(10, 13), (12, 17), (16, 20)]\nE     \nE     At index 0 diff: (10, 15) != (10, 13)\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_15ec487c41c6.py::test_chunk_ranges_align_offset_beyond_first_step\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "ac84f1e16028263a0fc3971a8117f4273eebe3c0c837c6172831a5e9bb3298dc"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "6e69913982f2f41ef4a81d2bb2456177fdf60b444659552fe0be92e7ba188e9e",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.iterutils": "boltons/iterutils.py",
+      "boltons.typeutils": "boltons/typeutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_15ec487c41c6.py::test_chunk_ranges_align_offset_beyond_first_step",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert [(10, 15), (14, 19), (18, 20)] == [(10, 13), (12, 17), (16, 20)]\n  \n  At index 0 diff: (10, 15) != (10, 13)\n  Use -v to get more diff",
+        "path": "tests/test_nightproof_15ec487c41c6.py",
+        "line": 6,
+        "testLine": 6
+      }
+    ]
+  },
+  "elapsedMs": 265.2109160013497
+}

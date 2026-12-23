@@ -1,0 +1,71 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "5d79dcf2657b0ad9be0b097398a9a47bc8e09d7ac4cedac8014220161f9bcb35",
+  "selection": [
+    "tests/test_nightproof_a198a851768d.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/experiments/m-a198a851768d7548ceabe4a4/attempt-2/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_a198a851768d.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/generated-mutant-1-VONjEC",
+    "startedAt": "2026-12-23T03:35:54.612Z",
+    "finishedAt": "2026-12-23T03:35:54.779Z",
+    "durationMs": 166.46920900046825,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_trim_relative_rejects_half ________________________\ntests/test_nightproof_a198a851768d.py:7: in test_trim_relative_rejects_half\n    with pytest.raises(ValueError):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   Failed: DID NOT RAISE ValueError\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_a198a851768d.py::test_trim_relative_rejects_half\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "bef82ffd35a50117cbf821b6d565c5b5db597c14ca846045bc8e98a381595962"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "41ac90423b750b99da879ea502d2c2706dc76595d114b36b55b1340ea5f0db3b",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.statsutils": "boltons/statsutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_a198a851768d.py::test_trim_relative_rejects_half",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "Failed",
+        "exceptionMessage": "DID NOT RAISE ValueError",
+        "path": "tests/test_nightproof_a198a851768d.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 262.47112499922514
+}

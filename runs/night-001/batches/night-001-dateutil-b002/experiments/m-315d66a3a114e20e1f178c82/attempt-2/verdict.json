@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "reason": "the code is outside the allowed test grammar",
+  "decidedAt": "2026-12-23T03:38:59.127Z",
+  "verificationMs": 0.008584000170230865,
+  "testFile": "tests/test_nightproof_315d66a3a114.py",
+  "testHash": "784040233ec6b989309b22e60a1bd6a280d593fb3a8498a8fec69dc3c32a816e",
+  "patchHash": null,
+  "licence": "Written against dateutil (Apache-2.0 OR BSD-3-Clause); see LICENSE.dateutil"
+}

@@ -1,0 +1,69 @@
+{
+  "mutantId": "m-ea3da9852a47afec0e64b833",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_1e5be5c7336f.py::test_get_zscore_subtracts_nonzero_mean",
+      "exceptionType": "AssertionError",
+      "message": "assert inf == 1.0\n +  where inf = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10a0ebce0>.get_zscore"
+    },
+    {
+      "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_above_mean",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_below_mean",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_5a0043faa0c2.py::test_get_zscore_below_mean_with_zero_std_dev",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_5dcc1feb7ef1.py::test_get_zscore_zero_std_dev_below_mean",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_68c036fa3289.py::test_get_zscore_returns_fractional_value",
+      "exceptionType": "AssertionError",
+      "message": "assert inf == 0.5\n +  where inf = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10a049c40>.get_zscore"
+    },
+    {
+      "testId": "tests/test_nightproof_6c1c1cebf449.py::test_get_zscore_zero_and_nonzero_std_dev",
+      "exceptionType": "AssertionError",
+      "message": "assert inf == 1.0\n +  where inf = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10a04a540>.get_zscore"
+    },
+    {
+      "testId": "tests/test_nightproof_9846666bca05.py::test_get_zscore_zero_std_dev",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_a0486ee14894.py::test_get_zscore_zero_std_dev_value_above_mean",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_dd31c9e09770.py::test_get_zscore_zero_std_dev",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_nonzero_std_dev",
+      "exceptionType": "AssertionError",
+      "message": "assert inf == 2.0\n +  where inf = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10a0ebec0>.get_zscore"
+    },
+    {
+      "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_zero_std_dev",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4928.565874999389
+}

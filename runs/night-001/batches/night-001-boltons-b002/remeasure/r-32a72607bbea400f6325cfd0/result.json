@@ -1,0 +1,19 @@
+{
+  "mutantId": "m-fd7905d4afe09e4ccc5ed46d",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_fd7905d4afe0.py::test_get_format_args_rejects_single_attribute_access",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    },
+    {
+      "testId": "tests/test_nightproof_fd7905d4afe0.py::test_get_format_args_rejects_single_index_access",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4971.607040993869
+}

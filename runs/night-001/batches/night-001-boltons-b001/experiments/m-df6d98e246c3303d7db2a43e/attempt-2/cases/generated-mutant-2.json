@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "e57af0e93a12391607db9b86460e195047a6f1b73738e917c4a3f869ca21139e",
+  "selection": [
+    "tests/test_nightproof_df6d98e246c3.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/experiments/m-df6d98e246c3303d7db2a43e/attempt-2/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_df6d98e246c3.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/generated-mutant-2-h64bGV",
+    "startedAt": "2026-12-22T21:57:29.581Z",
+    "finishedAt": "2026-12-22T21:57:29.751Z",
+    "durationMs": 169.81112500000745,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________ test_backoff_iter_zero_start_reaching_stop_exactly ______________\ntests/test_nightproof_df6d98e246c3.py:9: in test_backoff_iter_zero_start_reaching_stop_exactly\n    assert repr(list(backoff_iter(0, 1, count=2))) == \"[0.0, 1]\"\nE   AssertionError: assert '[0.0, 1.0]' == '[0.0, 1]'\nE     \nE     - [0.0, 1]\nE     + [0.0, 1.0]\nE     ?        ++\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_df6d98e246c3.py::test_backoff_iter_zero_start_reaching_stop_exactly\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "1b9673bfd9d69f35bd5d8e1e4228d7934c30abb78a63bb96e86f0ceb56beba94"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "450f9c6bbc0bb9b724e7c53f932177d9daa9609233cb20be15b2ba856103e4f9",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.iterutils": "boltons/iterutils.py",
+      "boltons.typeutils": "boltons/typeutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_df6d98e246c3.py::test_backoff_iter_zero_start_reaching_stop_exactly",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert '[0.0, 1.0]' == '[0.0, 1]'\n  \n  - [0.0, 1]\n  + [0.0, 1.0]\n  ?        ++",
+        "path": "tests/test_nightproof_df6d98e246c3.py",
+        "line": 9,
+        "testLine": 9
+      }
+    ]
+  },
+  "elapsedMs": 264.8122919999878
+}

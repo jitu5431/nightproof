@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "e348793d3f7e657028c4f38e75fd198e2d5ae0ab3d0e89437e1ae41256d784c6",
+  "selection": [
+    "tests/test_nightproof_b08d2746544d.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/experiments/m-b08d2746544d6fb13a0d236f/attempt-2/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_b08d2746544d.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/generated-mutant-1-j2PxHx",
+    "startedAt": "2026-12-22T21:57:25.662Z",
+    "finishedAt": "2026-12-22T21:57:25.831Z",
+    "durationMs": 169.47895899997093,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________ test_backoff_iter_jitter_lower_bound_is_inclusive _______________\ntests/test_nightproof_b08d2746544d.py:13: in test_backoff_iter_jitter_lower_bound_is_inclusive\n    assert len(delays) == 1\nE   assert 0 == 1\nE    +  where 0 = len([])\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_b08d2746544d.py::test_backoff_iter_jitter_lower_bound_is_inclusive\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "3285fbab09bf2372ac11f5eea6322fc623b9948d43bff23ed6049d015c77f722"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "6980eb1aede51042fab29ee2660ae0c4695f34768b0d59c53a29db7f95933c4a",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.iterutils": "boltons/iterutils.py",
+      "boltons.typeutils": "boltons/typeutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_b08d2746544d.py::test_backoff_iter_jitter_lower_bound_is_inclusive",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert 0 == 1\n +  where 0 = len([])",
+        "path": "tests/test_nightproof_b08d2746544d.py",
+        "line": 13,
+        "testLine": 13
+      }
+    ]
+  },
+  "elapsedMs": 261.2848749999539
+}

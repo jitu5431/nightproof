@@ -1,0 +1,198 @@
+Write only Python pytest code for one NEW test file. No markdown and no explanation.
+
+The existing tests of more_itertools.more.sliced miss one documented rule. Write the smallest regression test that fails if the rule is broken.
+
+RULE: The current, documented behaviour is correct, but the existing tests also pass after this change, which breaks it. The new test must fail after it.
+--- a/more_itertools/more.py
++++ b/more_itertools/more.py
+@@ -1559,7 +1559,7 @@
+     For non-sliceable iterables, see :func:`chunked`.
+ 
+     """
+-    if n < 0:
++    if n < 1:
+         raise ValueError('n must be at least 0')
+ 
+     iterator = takewhile(len, (seq[i : i + n] for i in count(0, n)))
+
+
+Import only public names defined in more_itertools.more, using "from more_itertools.more import ...", and pytest if needed.
+
+Define one or more undecorated test_ functions without arguments. Use plain assert statements, or "with pytest.raises(SomeError):" around exactly one statement.
+
+No other imports, fixtures, marks, skips, xfail, classes, helper functions, private names, files, network or printing.
+
+The current source is correct: every test must pass on it. Do not propose source changes.
+
+Do not use tools, delegate, run commands, modify files or call another agent.
+
+SOURCE:
+
+def sliced(seq, n, strict=False):
+    """Yield slices of length *n* from the sequence *seq*.
+
+    >>> list(sliced((1, 2, 3, 4, 5, 6), 3))
+    [(1, 2, 3), (4, 5, 6)]
+
+    By the default, the last yielded slice will have fewer than *n* elements
+    if the length of *seq* is not divisible by *n*:
+
+    >>> list(sliced((1, 2, 3, 4, 5, 6, 7, 8), 3))
+    [(1, 2, 3), (4, 5, 6), (7, 8)]
+
+    If the length of *seq* is not divisible by *n* and *strict* is
+    ``True``, then ``ValueError`` will be raised before the last
+    slice is yielded.
+
+    This function will only work for iterables that support slicing.
+    For non-sliceable iterables, see :func:`chunked`.
+
+    """
+    if n < 0:
+        raise ValueError('n must be at least 0')
+
+    iterator = takewhile(len, (seq[i : i + n] for i in count(0, n)))
+    if strict:
+
+        def ret():
+            for _slice in iterator:
+                if len(_slice) != n:
+                    raise ValueError("seq is not divisible by n.")
+                yield _slice
+
+        return ret()
+    else:
+        return iterator
+
+EXISTING TESTS:
+
+class ChunkedTests(TestCase):
+    """Tests for ``chunked()``"""
+
+    def test_even(self):
+        """Test when ``n`` divides evenly into the length of the iterable."""
+        self.assertEqual(
+            list(mi.chunked('ABCDEF', 3)), [['A', 'B', 'C'], ['D', 'E', 'F']]
+        )
+
+    def test_odd(self):
+        """Test when ``n`` does not divide evenly into the length of the
+        iterable.
+
+        """
+        self.assertEqual(
+            list(mi.chunked('ABCDE', 3)), [['A', 'B', 'C'], ['D', 'E']]
+        )
+
+    def test_none(self):
+        """Test when ``n`` has the value ``None``."""
+        self.assertEqual(
+            list(mi.chunked('ABCDE', None)), [['A', 'B', 'C', 'D', 'E']]
+        )
+
+    def test_negative(self):
+        """Test that a negative ``n`` raises a clear ``ValueError``, matching
+        the behavior of :func:`sliced`."""
+        self.assertRaisesRegex(
+            ValueError,
+            "n must be at least 0",
+            lambda: list(mi.chunked('ABCDE', -1)),
+        )
+
+    def test_strict_false(self):
+        """Test when ``n`` does not divide evenly into the length of the
+        iterable and strict is false.
+
+        """
+        self.assertEqual(
+            list(mi.chunked('ABCDE', 3, strict=False)),
+            [['A', 'B', 'C'], ['D', 'E']],
+        )
+
+    def test_strict_being_true(self):
+        """Test when ``n`` does not divide evenly into the length of the
+        iterable and strict is True (raising an exception).
+
+        """
+
+        def f():
+            return list(mi.chunked('ABCDE', 3, strict=True))
+
+        self.assertRaisesRegex(ValueError, "iterable is not divisible by n", f)
+        self.assertEqual(
+            list(mi.chunked('ABCDEF', 3, strict=True)),
+            [['A', 'B', 'C'], ['D', 'E', 'F']],
+        )
+
+    def test_strict_being_true_with_size_none(self):
+        """Test when ``n`` has value ``None`` and the keyword strict is True
+        (raising an exception).
+
+        """
+
+        def f():
+            return list(mi.chunked('ABCDE', None, strict=True))
+
+        self.assertRaisesRegex(
+            ValueError, "n must not be None when using strict mode.", f
+        )
+
+
+class SlicedTests(TestCase):
+    """Tests for ``sliced()``"""
+
+    def test_even(self):
+        """Test when the length of the sequence is divisible by *n*"""
+        seq = 'ABCDEFGHI'
+        self.assertEqual(list(mi.sliced(seq, 3)), ['ABC', 'DEF', 'GHI'])
+
+    def test_odd(self):
+        """Test when the length of the sequence is not divisible by *n*"""
+        seq = 'ABCDEFGHI'
+        self.assertEqual(list(mi.sliced(seq, 4)), ['ABCD', 'EFGH', 'I'])
+
+    def test_not_sliceable(self):
+        seq = (x for x in 'ABCDEFGHI')
+
+        with self.assertRaises(TypeError):
+            list(mi.sliced(seq, 3))
+
+    def test_odd_and_strict(self):
+        seq = [x for x in 'ABCDEFGHI']
+
+        with self.assertRaises(ValueError):
+            list(mi.sliced(seq, 4, strict=True))
+
+    def test_even_and_strict(self):
+        seq = 'ABCDEF'
+
+        self.assertEqual(list(mi.sliced(seq, 3, strict=True)), ['ABC', 'DEF'])
+
+    def test_negative(self):
+        """Negative slice sizes should raise instead of silently
+        yielding a wrong result."""
+        seq = 'ABCDEFG'
+        self.assertRaises(ValueError, lambda: list(mi.sliced(seq, -1)))
+        self.assertRaises(
+            ValueError, lambda: list(mi.sliced(seq, -1, strict=True))
+        )
+
+    def test_numpy_like_array(self):
+        # Numpy arrays don't behave like Python lists - calling bool()
+        # on them doesn't return False for empty lists and True for non-empty
+        # ones. Emulate that behavior.
+        class FalseList(list):
+            def __getitem__(self, key):
+                ret = super().__getitem__(key)
+                if isinstance(key, slice):
+                    return FalseList(ret)
+
+                return ret
+
+            def __bool__(self):
+                return False
+
+        seq = FalseList(range(9))
+        actual = list(mi.sliced(seq, 3))
+        expected = [[0, 1, 2], [3, 4, 5], [6, 7, 8]]
+        self.assertEqual(actual, expected)

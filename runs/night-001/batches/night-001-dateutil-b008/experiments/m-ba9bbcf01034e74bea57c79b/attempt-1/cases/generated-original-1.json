@@ -1,0 +1,72 @@
+{
+  "name": "generated-original-1",
+  "fingerprint": "31d5167dfce9e60b9da502594b9bdd261447e6031b1b852e675e4688895b411b",
+  "selection": [
+    "tests/test_nightproof_ba9bbcf01034.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b008/experiments/m-ba9bbcf01034e74bea57c79b/attempt-1/cases/generated-original-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_nightproof_ba9bbcf01034.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b008/work/generated-original-1-5aZC1e",
+    "startedAt": "2026-12-23T00:12:44.090Z",
+    "finishedAt": "2026-12-23T00:12:44.269Z",
+    "durationMs": 178.45766700059175,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "69aeb64fafa4acf40669d2da28449ca12c14b83eda4515255b1c1124414f069f"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "1ebc9a951a4cbee7960a63358f476b2e36186ad8218d5f3b9a1118c6a8d625f3",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "dateutil": "src/dateutil/__init__.py",
+      "dateutil._common": "src/dateutil/_common.py",
+      "dateutil._tzdata_impl": "src/dateutil/_tzdata_impl.py",
+      "dateutil.parser": "src/dateutil/parser/__init__.py",
+      "dateutil.parser._parser": "src/dateutil/parser/_parser.py",
+      "dateutil.parser.isoparser": "src/dateutil/parser/isoparser.py",
+      "dateutil.relativedelta": "src/dateutil/relativedelta.py",
+      "dateutil.tz": "src/dateutil/tz/__init__.py",
+      "dateutil.tz._common": "src/dateutil/tz/_common.py",
+      "dateutil.tz._factories": "src/dateutil/tz/_factories.py",
+      "dateutil.tz._tzfile": "src/dateutil/tz/_tzfile.py",
+      "dateutil.tz._tzpath": "src/dateutil/tz/_tzpath.py",
+      "dateutil.tz.tz": "src/dateutil/tz/tz.py"
+    },
+    "importsInsideCopy": true,
+    "problems": []
+  },
+  "elapsedMs": 265.15300000086427
+}

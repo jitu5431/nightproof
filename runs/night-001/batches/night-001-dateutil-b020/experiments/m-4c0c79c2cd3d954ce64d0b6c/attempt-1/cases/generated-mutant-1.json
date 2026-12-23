@@ -1,0 +1,83 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "e5700d9f151b3961eddf70744eddafb9cd0ea73ab349006dfecdfdcac4102dec",
+  "selection": [
+    "tests/test_nightproof_4c0c79c2cd3d.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b020/experiments/m-4c0c79c2cd3d954ce64d0b6c/attempt-1/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_nightproof_4c0c79c2cd3d.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b020/work/generated-mutant-1-y0od3X",
+    "startedAt": "2026-12-23T04:41:39.096Z",
+    "finishedAt": "2026-12-23T04:41:39.296Z",
+    "durationMs": 199.57712500169873,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________ test_compact_timestamp_keeps_both_minute_digits ________________\ntests/test_nightproof_4c0c79c2cd3d.py:7: in test_compact_timestamp_keeps_both_minute_digits\n    assert (result.hour, result.minute, result.second) == (10, 49, 41)\nE   assert (10, 9, 41) == (10, 49, 41)\nE     \nE     At index 1 diff: 9 != 49\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_4c0c79c2cd3d.py::test_compact_timestamp_keeps_both_minute_digits\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "1a1a2586699d17d751b9d49b2010fbf1b3076d6143f4daa23fa6b84915386a0c"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "88860dda6818760ace08d8812bfc9678600306646f5a966857a6167a53905bec",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "dateutil": "src/dateutil/__init__.py",
+      "dateutil._common": "src/dateutil/_common.py",
+      "dateutil._tzdata_impl": "src/dateutil/_tzdata_impl.py",
+      "dateutil.parser": "src/dateutil/parser/__init__.py",
+      "dateutil.parser._parser": "src/dateutil/parser/_parser.py",
+      "dateutil.parser.isoparser": "src/dateutil/parser/isoparser.py",
+      "dateutil.relativedelta": "src/dateutil/relativedelta.py",
+      "dateutil.tz": "src/dateutil/tz/__init__.py",
+      "dateutil.tz._common": "src/dateutil/tz/_common.py",
+      "dateutil.tz._factories": "src/dateutil/tz/_factories.py",
+      "dateutil.tz._tzfile": "src/dateutil/tz/_tzfile.py",
+      "dateutil.tz._tzpath": "src/dateutil/tz/_tzpath.py",
+      "dateutil.tz.tz": "src/dateutil/tz/tz.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_4c0c79c2cd3d.py::test_compact_timestamp_keeps_both_minute_digits",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert (10, 9, 41) == (10, 49, 41)\n  \n  At index 1 diff: 9 != 49\n  Use -v to get more diff",
+        "path": "tests/test_nightproof_4c0c79c2cd3d.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 287.2198330014944
+}

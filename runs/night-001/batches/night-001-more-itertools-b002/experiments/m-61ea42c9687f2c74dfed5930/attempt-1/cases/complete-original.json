@@ -1,0 +1,129 @@
+{
+  "name": "complete-original",
+  "fingerprint": "ca77e5302c0c9c64dd43780936fb89b7bb51ed9b0563d14772cecc8d8afb6b78",
+  "selection": [
+    "tests/test_more.py",
+    "tests/test_recipes.py",
+    "more_itertools/more.py",
+    "more_itertools/recipes.py",
+    "tests/test_nightproof_61ea42c9687f.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/experiments/m-61ea42c9687f2c74dfed5930/attempt-1/cases/complete-original.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--doctest-modules",
+      "--doctest-path=more_itertools/more.py",
+      "--doctest-path=more_itertools/recipes.py",
+      "--",
+      "tests/test_more.py",
+      "tests/test_recipes.py",
+      "more_itertools/more.py",
+      "more_itertools/recipes.py",
+      "tests/test_nightproof_61ea42c9687f.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/work/complete-original-rbQQ4M",
+    "startedAt": "2026-12-22T23:07:44.353Z",
+    "finishedAt": "2026-12-22T23:07:56.539Z",
+    "durationMs": 12186.75704099983,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "........................................... [  4%]\n........................ [  7%]\n........................................................... [ 13%]\n............................................................................................................. [ 24%]\n............................................... [ 29%]\n....................................................... [ 35%]\n....................................................................................................................................... [ 50%]\n.......................................................................................................................................... [ 64%]\n........................................................................................................................ [ 77%]\n..................... [ 79%]\n...................... [ 81%]\n.......................................... [ 86%]\n.........................................s.............................. [ 93%]\n................................ssss.....................                [100%]\n939 passed, 5 skipped, 5 deselected, 21217 subtests passed in 11.73s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "e76bb0f4b1ba847b3a7a4f3799c4e5591803ea4ec9f46c91a7e7bbc713d26b5b"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 944,
+    "doctestsOutsideScope": [
+      "tests/test_more.py::tests.test_more.IterOnlyRange",
+      "tests/test_more.py::tests.test_more._FrozenMultiset.__contains__",
+      "tests/test_more.py::tests.test_more._FrozenMultiset.__iter__",
+      "tests/test_more.py::tests.test_more._FrozenMultiset.__len__",
+      "tests/test_more.py::tests.test_more._FrozenMultiset.has_duplicates"
+    ],
+    "counts": {
+      "passed": 939,
+      "failed": 0,
+      "skipped": 5,
+      "incomplete": 0
+    },
+    "outcomesHash": "c1440dfacfa9632957b4d0139504d0df85a7f3853dc449e7e30dfa291c623890",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "more_itertools/more.py::more_itertools.more.powerset_of_sets",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/recipes.py::more_itertools.recipes.random_combination",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/recipes.py::more_itertools.recipes.random_combination_with_replacement",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/recipes.py::more_itertools.recipes.random_permutation",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/recipes.py::more_itertools.recipes.random_product",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      }
+    ]
+  },
+  "elapsedMs": 12287.616791999899
+}

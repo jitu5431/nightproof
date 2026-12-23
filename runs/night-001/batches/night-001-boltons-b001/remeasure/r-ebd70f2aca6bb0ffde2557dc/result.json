@@ -1,0 +1,19 @@
+{
+  "mutantId": "m-6c24cf15f4bd29e50121549b",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_6c24cf15f4bd.py::test_guiderator_accepts_minimum_size_20",
+      "exceptionType": "AssertionError",
+      "message": "assert [] == [20]\n  \n  Right contains one more item: 20\n  Use -v to get more diff"
+    },
+    {
+      "testId": "tests/test_nightproof_f0d09172ad68.py::test_guiderator_accepts_boundary_sizes",
+      "exceptionType": "ValueError",
+      "message": "expected 20 <= size <= 36"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4708.113125999982
+}

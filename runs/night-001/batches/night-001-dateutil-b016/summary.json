@@ -1,0 +1,1736 @@
+{
+  "runId": "night-001-dateutil-b016",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T03:16:22.885Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 31,
+    "survived": 9,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 3153.8825829960406,
+  "p90Ms": 3287.5272499993443,
+  "survivalRate": 0.225,
+  "results": [
+    {
+      "mutantId": "m-16fde85c7b413ec132fb1630",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(1994, 11, 5, 5, 0) == datetime.datetime(1994, 11, 5, 8, 15, 30)"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 3, 0, 0, 500000) == datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 3, 0) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 3, 0) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "AssertionError",
+          "message": "Tuples differ: (date[22 chars] 25, 3, 0), ('Today is ', 'of ', ', exactly at[24 chars]'.')) != (date[22 chars] 25, 10, 49, 41, tzinfo=tzoffset('BRST', -1080[62 chars]'.'))\n\nFirst differing element 0:\ndatetime.datetime(2003, 9, 25, 3, 0)\ndatetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))\n\n- (datetime.datetime(2003, 9, 25, 3, 0),\n+ (datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800)),\n-  ('Today is ', 'of ', ', exactly at ', ' with timezone -', '.')"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3287.5272499993443
+    },
+    {
+      "mutantId": "m-ca6fd6938c7bfbe695eb3c2b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parser[Thu Sep 25 10:36:28 2003-expected_datetime0-date command format strip]",
+          "exceptionType": "AssertionError",
+          "message": "date command format strip\nassert datetime.datetime(2026, 9, 25, 10, 36, 28, tzinfo=tzoffset(None, -72180)) == datetime.datetime(2003, 9, 25, 10, 36, 28)\n +  where datetime.datetime(2026, 9, 25, 10, 36, 28, tzinfo=tzoffset(None, -72180)) = parse('Thu Sep 25 10:36:28 2003')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[  July   4 ,  1976   12:01:02   am  -expected_datetime35-extra space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format:   July   4 ,  1976   12:01:02   am  "
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[1996.July.10 AD 12:08 PM-expected_datetime37-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1996.July.10 AD 12:08 PM"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0:01:02 on July 4, 1976-expected_datetime44-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 0:01:02 on July 4, 1976"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[July 4, 1976 12:01:02 am-expected_datetime45-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: July 4, 1976 12:01:02 am"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[Mon Jan  2 04:24:27 1995-expected_datetime46-random format]",
+          "exceptionType": "AssertionError",
+          "message": "random format\nassert datetime.datetime(2026, 1, 2, 4, 24, 27, tzinfo=tzoffset(None, -74100)) == datetime.datetime(1995, 1, 2, 4, 24, 27)\n +  where datetime.datetime(2026, 1, 2, 4, 24, 27, tzinfo=tzoffset(None, -74100)) = parse('Mon Jan  2 04:24:27 1995')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10 h 36-expected_datetime13-hour with letters strip]",
+          "exceptionType": "ValueError",
+          "message": "offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24)."
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10 h 36.5-expected_datetime14-hour with letter strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10 h 36.5"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10h am-expected_datetime19-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10h am"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10h pm-expected_datetime20-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10h pm"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10:00 am-expected_datetime23-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10:00 am"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10:00 pm-expected_datetime24-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10:00 pm"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10:00a.m-expected_datetime27-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10:00a.m"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10:00p.m-expected_datetime28-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10:00p.m"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10:00a.m.-expected_datetime29-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10:00a.m."
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10:00p.m.-expected_datetime30-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10:00p.m."
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[12h 01m02s am-expected_datetime36-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 12h 01m02s am"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[12:08 PM-expected_datetime37-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 12:08 PM"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Thu Sep 25 10:36:28 BRST 2003-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 BRST 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1996.07.10 AD at 15:08:56 PDT-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1996.07.10 AD at 15:08:56 PDT"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Tuesday, April 12, 1952 AD 3:30:42pm PST-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Tuesday, April 12, 1952 AD 3:30:42pm PST"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[November 5, 1994, 8:15:30 am EST-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: November 5, 1994, 8:15:30 am EST"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Tue Apr 4 00:22:12 PDT 1995-expected8]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Tue Apr 4 00:22:12 PDT 1995"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_tzinfo_dict_could_return_none",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2017-02-03 12:40 BRST"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_tzinfos_callable_could_return_none",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2017-02-03 12:40 BRST"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_invalid_tzinfo_input",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2014 January 19 09:00 UTC"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_valid_tzinfo_tzinfo_input",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2014 January 19 09:00 UTC"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_valid_tzinfo_unicode_input",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2014 January 19 09:00 UTC"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_valid_tzinfo_callable_input",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2014 January 19 09:00 UTC"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_valid_tzinfo_int_input",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2014 January 19 09:00 UTC"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testDateCommandFormat",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 BRST 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testDateCommandFormatReversed",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003 10:36:28 BRST 25 Sep Thu"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyAMPMProblem",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Meet me at the AM/PM on Sunset at 3:00 AM on December 3rd, 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyIgnoreAMPM",
+          "exceptionType": "Failed",
+          "message": "DID NOT WARN. No warnings of type (<class 'dateutil.parser._parser.UnknownTimezoneWarning'>,) were emitted.\n Emitted warnings: []."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testIncreasingCTime",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2026, 1, 1, 0, 0, tzinfo=tzoffset(None, -68400)) == datetime.datetime(1900, 1, 1, 0, 0)\n +  where datetime.datetime(2026, 1, 1, 0, 0, tzinfo=tzoffset(None, -68400)) = parse('Mon Jan  1 00:00:00 1900')\n +    where 'Mon Jan  1 00:00:00 1900' = <built-in method ctime of datetime.datetime object at 0x10b9ac7e0>()\n +      where <built-in method ctime of datetime.datetime object at 0x10b9ac7e0> = datetime.datetime(1900, 1, 1, 0, 0).ctime"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testRandomFormat24",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 0:00 PM, PST"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testRandomFormat26",
+          "exceptionType": "Failed",
+          "message": "DID NOT WARN. No warnings of type (<class 'dateutil.parser._parser.UnknownTimezoneWarning'>,) were emitted.\n Emitted warnings: []."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::test_idx_check",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2017-07-17 06:15:"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTZVar::test_parse_unambiguous_nonexistent_local",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2011-08-01T12:30 EST"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTZVar::test_tzlocal_in_gmt",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2004-05-01T12:00 GMT"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTZVar::test_tzlocal_parse_fold",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2011-11-06T01:30 EST"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_tzinfos_fold",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2011-11-06T01:30 EST"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4699.614375002682
+    },
+    {
+      "mutantId": "m-73b4c2b140b8255c7e023678",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parser[Thu Sep 25 10:36:28 2003-expected_datetime0-date command format strip]",
+          "exceptionType": "AssertionError",
+          "message": "date command format strip\nassert datetime.datetime(2026, 9, 25, 10, 36, 28, tzinfo=tzoffset(None, -72180)) == datetime.datetime(2003, 9, 25, 10, 36, 28)\n +  where datetime.datetime(2026, 9, 25, 10, 36, 28, tzinfo=tzoffset(None, -72180)) = parse('Thu Sep 25 10:36:28 2003')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[  July   4 ,  1976   12:01:02   am  -expected_datetime35-extra space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format:   July   4 ,  1976   12:01:02   am  "
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[1996.July.10 AD 12:08 PM-expected_datetime37-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1996.July.10 AD 12:08 PM"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0:01:02 on July 4, 1976-expected_datetime44-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 0:01:02 on July 4, 1976"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[July 4, 1976 12:01:02 am-expected_datetime45-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: July 4, 1976 12:01:02 am"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[Mon Jan  2 04:24:27 1995-expected_datetime46-random format]",
+          "exceptionType": "AssertionError",
+          "message": "random format\nassert datetime.datetime(2026, 1, 2, 4, 24, 27, tzinfo=tzoffset(None, -74100)) == datetime.datetime(1995, 1, 2, 4, 24, 27)\n +  where datetime.datetime(2026, 1, 2, 4, 24, 27, tzinfo=tzoffset(None, -74100)) = parse('Mon Jan  2 04:24:27 1995')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10 h 36-expected_datetime13-hour with letters strip]",
+          "exceptionType": "ValueError",
+          "message": "offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24)."
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10 h 36.5-expected_datetime14-hour with letter strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10 h 36.5"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10h am-expected_datetime19-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10h am"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10h pm-expected_datetime20-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10h pm"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10:00 am-expected_datetime23-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10:00 am"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10:00 pm-expected_datetime24-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10:00 pm"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10:00a.m-expected_datetime27-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10:00a.m"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10:00p.m-expected_datetime28-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10:00p.m"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10:00a.m.-expected_datetime29-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10:00a.m."
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10:00p.m.-expected_datetime30-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10:00p.m."
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[12h 01m02s am-expected_datetime36-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 12h 01m02s am"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[12:08 PM-expected_datetime37-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 12:08 PM"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Thu Sep 25 10:36:28 BRST 2003-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 BRST 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1996.07.10 AD at 15:08:56 PDT-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1996.07.10 AD at 15:08:56 PDT"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Tuesday, April 12, 1952 AD 3:30:42pm PST-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Tuesday, April 12, 1952 AD 3:30:42pm PST"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[November 5, 1994, 8:15:30 am EST-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: November 5, 1994, 8:15:30 am EST"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(1994, 11, 5, 5, 0) == datetime.datetime(1994, 11, 5, 8, 15, 30)"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Tue Apr 4 00:22:12 PDT 1995-expected8]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Tue Apr 4 00:22:12 PDT 1995"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 3, 0, 0, 500000) == datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 3, 0) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_tzinfo_dict_could_return_none",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2017-02-03 12:40 BRST"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_tzinfos_callable_could_return_none",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2017-02-03 12:40 BRST"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_invalid_tzinfo_input",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2014 January 19 09:00 UTC"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_valid_tzinfo_tzinfo_input",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2014 January 19 09:00 UTC"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_valid_tzinfo_unicode_input",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2014 January 19 09:00 UTC"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_valid_tzinfo_callable_input",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2014 January 19 09:00 UTC"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_valid_tzinfo_int_input",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2014 January 19 09:00 UTC"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testDateCommandFormat",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 BRST 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testDateCommandFormatReversed",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003 10:36:28 BRST 25 Sep Thu"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyAMPMProblem",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Meet me at the AM/PM on Sunset at 3:00 AM on December 3rd, 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyIgnoreAMPM",
+          "exceptionType": "Failed",
+          "message": "DID NOT WARN. No warnings of type (<class 'dateutil.parser._parser.UnknownTimezoneWarning'>,) were emitted.\n Emitted warnings: []."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testIncreasingCTime",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2026, 1, 1, 0, 0, tzinfo=tzoffset(None, -68400)) == datetime.datetime(1900, 1, 1, 0, 0)\n +  where datetime.datetime(2026, 1, 1, 0, 0, tzinfo=tzoffset(None, -68400)) = parse('Mon Jan  1 00:00:00 1900')\n +    where 'Mon Jan  1 00:00:00 1900' = <built-in method ctime of datetime.datetime object at 0x10bc0f3c0>()\n +      where <built-in method ctime of datetime.datetime object at 0x10bc0f3c0> = datetime.datetime(1900, 1, 1, 0, 0).ctime"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testRandomFormat24",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 0:00 PM, PST"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testRandomFormat26",
+          "exceptionType": "Failed",
+          "message": "DID NOT WARN. No warnings of type (<class 'dateutil.parser._parser.UnknownTimezoneWarning'>,) were emitted.\n Emitted warnings: []."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::test_idx_check",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2017-07-17 06:15:"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTZVar::test_parse_unambiguous_nonexistent_local",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2011-08-01T12:30 EST"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTZVar::test_tzlocal_in_gmt",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2004-05-01T12:00 GMT"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTZVar::test_tzlocal_parse_fold",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2011-11-06T01:30 EST"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_tzinfos_fold",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2011-11-06T01:30 EST"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4923.630166999996
+    },
+    {
+      "mutantId": "m-561494d3fa15f4d95e7e44e5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset(None, 10800)) == datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset(None, 10800)) == datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800)) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "AssertionError",
+          "message": "Tuples differ: (date[50 chars]fset(None, 10800)), ('Today is ', 'of ', ', ex[31 chars]'.')) != (date[50 chars]fset('BRST', -10800)), ('Today is ', 'of ', ',[34 chars]'.'))\n\nFirst differing element 0:\ndatetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800))\ndatetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))\n\n- (datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800)),\n?                                                             ^^^^\n\n+ (da"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3132.8127500005066
+    },
+    {
+      "mutantId": "m-0087a9a240baafb0759691fe",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset(None, 10800)) == datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset(None, 10800)) == datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800)) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "AssertionError",
+          "message": "Tuples differ: (date[50 chars]fset(None, 10800)), ('Today is ', 'of ', ', ex[31 chars]'.')) != (date[50 chars]fset('BRST', -10800)), ('Today is ', 'of ', ',[34 chars]'.'))\n\nFirst differing element 0:\ndatetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800))\ndatetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))\n\n- (datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800)),\n?                                                             ^^^^\n\n+ (da"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, -10800)) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, -10800)) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800))"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3162.4142080023885
+    },
+    {
+      "mutantId": "m-4159baa85837de609706ddc7",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3156.7494999989867
+    },
+    {
+      "mutantId": "m-46d076658525048167fd3f60",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1489.2142920009792
+    },
+    {
+      "mutantId": "m-0babea76bd5048a484926c30",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3148.0740829966962
+    },
+    {
+      "mutantId": "m-cb317deb7ff3fa867ce61eca",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3386.8958339989185
+    },
+    {
+      "mutantId": "m-698c43ea792cfe668ac7035e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3378.7585000023246
+    },
+    {
+      "mutantId": "m-9770d1ba1846e605cc9cc590",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3153.8825829960406
+    },
+    {
+      "mutantId": "m-13d6697821aac2aa30d8c228",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3162.601208001375
+    },
+    {
+      "mutantId": "m-833a00c88a76bb89d2f0d6ac",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, -36000)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset(None, -36000)) == datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 36000)) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800))"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3098.273791998625
+    },
+    {
+      "mutantId": "m-82360cd680e28d161eb7395c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3157.8009580001235
+    },
+    {
+      "mutantId": "m-450a0391ccf62d3b5c257eb5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3152.3372920006514
+    },
+    {
+      "mutantId": "m-5c0d1c82a4113ab506354efe",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzlocal()) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzlocal()) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzlocal()) == datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzlocal()) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800))"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3075.0444579981267
+    },
+    {
+      "mutantId": "m-130017fa689f249f85440d87",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ValueError",
+          "message": "offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24)."
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ValueError",
+          "message": "offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24)."
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ValueError",
+          "message": "offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24)."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ValueError",
+          "message": "offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24)."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3085.1694169975817
+    },
+    {
+      "mutantId": "m-71f0b950bed0574e8f9958b1",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ValueError",
+          "message": "offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24)."
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ValueError",
+          "message": "offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24)."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3116.6337080039084
+    },
+    {
+      "mutantId": "m-e53eda6a7ea33ba6641c2d1f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3187.1179159991443
+    },
+    {
+      "mutantId": "m-62d65ad5cffd181fc72c8564",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3161.8346670009196
+    },
+    {
+      "mutantId": "m-02d465882e3bc3e81d9374d0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, -28800)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, -28800)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset(None, -28800)) == datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 28800)) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800))"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3076.752125002444
+    },
+    {
+      "mutantId": "m-9fab5acb147c6cae5cf49607",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1499.6260000020266
+    },
+    {
+      "mutantId": "m-6c1efe686ae63c8d52354ce6",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1495.1540830023587
+    },
+    {
+      "mutantId": "m-82973ef84f1251f33d7677ad",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1504.0348750017583
+    },
+    {
+      "mutantId": "m-d8e9c7580ec6c8ca8ee3b2b5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3236.7927919998765
+    },
+    {
+      "mutantId": "m-f4a5c2935d6e308ee6f40619",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1502.9453330002725
+    },
+    {
+      "mutantId": "m-a0f3bac8defecff0121b9097",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1499.3915829993784
+    },
+    {
+      "mutantId": "m-3abe8cfe8566cf6128e8fc23",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1492.9161249995232
+    },
+    {
+      "mutantId": "m-0a1a0e15af41b05a230615b4",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1500.7796250022948
+    },
+    {
+      "mutantId": "m-e6dbb5337e02dba77d88a4ff",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3219.5731240026653
+    },
+    {
+      "mutantId": "m-656c20370afda20e52f5b8a4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3059.005541998893
+    },
+    {
+      "mutantId": "m-5091eb9f0a9454e70a730a72",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3238.855457998812
+    },
+    {
+      "mutantId": "m-ac3497db2d4471ea922c637a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3246.562625002116
+    },
+    {
+      "mutantId": "m-09896ac932d37f29f46d1fc6",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3237.567209005356
+    },
+    {
+      "mutantId": "m-b84842917d573ba31a2c00c7",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ValueError",
+          "message": "offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24)."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ValueError",
+          "message": "offset must be a timedelta strictly between -timedelta(hours=24) and timedelta(hours=24)."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3150.9433329999447
+    },
+    {
+      "mutantId": "m-49cc075ba02faf79d26c5e4b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3233.0659580007195
+    },
+    {
+      "mutantId": "m-777b6d4d45e788d2cf247274",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3236.9521259963512
+    },
+    {
+      "mutantId": "m-d7e327ee3308760c531635f7",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3244.039666004479
+    },
+    {
+      "mutantId": "m-42a041246d0409fcedbbfbd3",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3247.4028760008514
+    },
+    {
+      "mutantId": "m-3da2a1ea30b475bbdb3750e0",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1502.8262089975178
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-46d076658525048167fd3f60",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-9fab5acb147c6cae5cf49607",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-6c1efe686ae63c8d52354ce6",
+      "kind": "boolean-operand-removal",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-82973ef84f1251f33d7677ad",
+      "kind": "boolean-operator",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-f4a5c2935d6e308ee6f40619",
+      "kind": "arithmetic",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-a0f3bac8defecff0121b9097",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-3abe8cfe8566cf6128e8fc23",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-0a1a0e15af41b05a230615b4",
+      "kind": "comparison",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-3da2a1ea30b475bbdb3750e0",
+      "kind": "condition-negation",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

@@ -1,0 +1,4637 @@
+{
+  "runId": "rehearsal-001-dateutil-b002",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-22T21:23:41.794Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 9,
+    "survived": 1,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 3481.2978749999893,
+  "p90Ms": 9516.416083000018,
+  "survivalRate": 0.1,
+  "results": [
+    {
+      "mutantId": "m-d7cf960b1a21d11537842ec8",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayCallable",
+          "exceptionType": "AssertionError",
+          "message": "MO(+1) != MO(+1)"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEqualitySubclass",
+          "exceptionType": "AssertionError",
+          "message": "TU != <tests.test_rrule.WeekdayTest.testWeekday[57 chars]37a0>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3212.013832000026
+    },
+    {
+      "mutantId": "m-5c19fa8d3136183d6501f073",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date0]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date1]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date2]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date3]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date4]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date5]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date6]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date7]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date8]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date9]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date10]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date11]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date12]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date13]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date14]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date15]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date16]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date17]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date18]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date19]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date20]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date21]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date22]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date23]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date24]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date25]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date26]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date27]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date28]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date29]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date30]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date31]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date32]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date33]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date34]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date35]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date36]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date37]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date38]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date39]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date40]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date41]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date42]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date43]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date44]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date45]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date46]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date47]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date48]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date49]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date50]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date51]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date52]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date53]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date54]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date55]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date56]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date57]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date58]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date59]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date60]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date0]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date1]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date2]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date3]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date4]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date5]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date6]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date7]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date8]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date9]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date10]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date11]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date12]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date13]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date14]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date15]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date16]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date17]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date18]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date19]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date20]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date21]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date22]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date23]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date24]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date25]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date26]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date27]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date28]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date29]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date30]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date31]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date32]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date33]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date34]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date35]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date36]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date37]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date38]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date39]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date40]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date41]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date42]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date43]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date44]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date45]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date46]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date47]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date48]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date49]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date50]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date51]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date52]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date53]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date54]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date55]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date56]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date57]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date58]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date59]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date60]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date0]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date1]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date2]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date3]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date4]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date5]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date6]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date7]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date8]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date9]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date10]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date11]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date12]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date13]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date14]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date15]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date16]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date17]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date18]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date19]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date20]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date21]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date22]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date23]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date24]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date25]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date26]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date27]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date28]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date29]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date30]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date31]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date32]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date33]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date34]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date35]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date36]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date37]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date38]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date39]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_bad_method",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE ValueError"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 9516.416083000018
+    },
+    {
+      "mutantId": "m-393c99a5c923b991a57eab6a",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1534.4484159999993
+    },
+    {
+      "mutantId": "m-38c8177662ec4ba6cad597a7",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date0]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date1]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date2]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date3]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date4]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date5]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date6]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date7]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date8]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date9]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date10]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date11]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date12]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date13]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date14]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date15]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date16]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date17]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date18]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date19]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date20]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date21]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date22]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date23]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date24]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date25]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date26]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date27]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date28]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date29]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date30]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date31]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date32]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date33]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date34]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date35]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date36]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date37]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date38]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date39]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3451.8951259999885
+    },
+    {
+      "mutantId": "m-d3cac5187b9693f4861224f5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date0]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date1]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date2]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date3]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date4]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date5]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date6]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date7]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date8]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date9]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date10]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date11]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date12]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date13]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date14]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date15]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date16]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date17]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date18]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date19]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date20]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date21]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date22]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date23]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date24]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date25]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date26]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date27]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date28]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date29]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date30]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date31]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date32]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date33]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date34]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date35]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date36]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date37]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date38]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date39]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3481.2978749999893
+    },
+    {
+      "mutantId": "m-1796af45942e2a4aed2d394a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date0]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date1]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date2]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date3]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date4]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date5]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date6]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date7]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date8]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date9]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date10]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date11]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date12]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date13]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date14]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date15]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date16]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date17]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date18]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date19]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date20]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date21]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date22]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date23]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date24]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date25]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date26]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date27]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date28]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date29]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date30]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date31]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date32]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date33]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date34]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date35]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date36]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date37]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date38]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date39]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date40]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date41]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date42]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date43]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date44]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date45]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date46]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date47]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date48]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date49]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date50]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date51]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date52]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date53]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date54]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date55]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date56]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date57]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date58]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date59]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date60]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date0]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date1]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date2]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date3]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date4]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date5]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date6]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date7]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date8]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date9]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date10]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date11]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date12]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date13]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date14]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date15]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date16]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date17]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date18]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date19]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date20]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date21]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date22]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date23]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date24]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date25]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date26]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date27]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date28]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date29]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date30]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date31]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date32]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date33]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date34]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date35]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date36]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date37]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date38]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date39]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date40]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date41]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date42]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date43]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date44]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date45]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date46]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date47]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date48]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date49]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date50]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date51]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date52]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date53]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date54]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date55]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date56]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date57]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date58]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date59]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date60]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date0]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date1]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date2]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date3]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date4]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date5]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date6]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date7]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date8]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date9]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date10]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date11]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date12]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date13]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date14]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date15]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date16]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date17]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date18]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date19]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date20]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date21]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date22]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date23]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date24]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date25]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date26]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date27]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date28]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date29]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date30]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date31]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date32]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date33]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date34]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date35]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date36]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date37]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date38]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date39]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 9427.533875000081
+    },
+    {
+      "mutantId": "m-236a928c863f599b3064c548",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date0]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date1]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date2]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date3]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date4]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date5]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date6]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date7]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date8]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date9]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date10]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date11]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date12]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date13]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date14]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date15]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date16]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date17]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date18]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date19]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date20]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date21]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date22]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date23]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date24]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date25]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date26]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date27]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date28]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date29]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date30]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date31]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date32]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date33]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date34]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date35]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date36]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date37]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date38]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date39]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date40]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date41]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date42]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date43]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date44]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date45]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date46]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date47]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date48]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date49]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date50]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date51]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date52]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date53]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date54]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date55]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date56]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date57]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date58]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date59]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date60]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 8412.648791999964
+    },
+    {
+      "mutantId": "m-f8b293fbd8ccb198da0bdc69",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date0]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date1]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date2]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date3]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date4]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date5]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date6]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date7]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date8]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date9]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date10]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date11]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date12]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date13]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date14]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date15]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date16]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date17]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date18]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date19]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date20]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date21]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date22]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date23]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date24]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date25]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date26]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date27]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date28]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date29]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date30]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date31]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date32]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date33]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date34]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date35]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date36]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date37]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date38]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date39]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date40]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date41]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date42]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date43]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date44]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date45]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date46]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date47]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date48]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date49]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date50]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date51]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date52]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date53]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date54]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date55]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date56]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date57]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date58]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date59]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date60]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date0]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date1]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date2]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date3]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date4]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date5]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date6]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date7]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date8]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date9]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date10]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date11]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date12]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date13]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date14]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date15]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date16]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date17]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date18]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date19]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date20]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date21]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date22]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date23]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date24]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date25]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date26]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date27]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date28]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date29]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date30]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date31]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date32]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date33]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date34]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date35]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date36]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date37]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date38]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date39]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date40]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date41]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date42]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date43]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date44]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date45]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date46]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date47]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date48]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date49]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date50]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date51]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date52]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date53]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date54]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date55]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date56]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date57]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date58]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date59]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_orthodox[easter_date60]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date0]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date1]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date2]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date3]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date4]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date5]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date6]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date7]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date8]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date9]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date10]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date11]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date12]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date13]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date14]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date15]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date16]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date17]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date18]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date19]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date20]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date21]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date22]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date23]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date24]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date25]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date26]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date27]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date28]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date29]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date30]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date31]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date32]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date33]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date34]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date35]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date36]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date37]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date38]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_julian[easter_date39]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_bad_method",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE ValueError"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 10284.068708000064
+    },
+    {
+      "mutantId": "m-5712dfe6e09092ae2f8d0ca0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date0]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date1]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date2]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date3]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date4]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date5]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date6]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date7]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date8]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date9]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date10]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date11]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date12]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date13]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date14]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date15]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date16]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date17]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date18]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date19]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date20]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date21]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date22]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date23]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date24]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date25]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date26]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date27]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date28]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date29]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date30]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date31]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date32]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date33]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date34]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date35]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date36]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date37]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date38]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date39]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date40]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date41]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date42]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date43]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date44]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date45]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date46]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date47]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date48]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date49]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date50]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date51]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date52]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date53]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date54]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date55]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date56]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date57]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date58]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date59]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_easter.py::test_easter_western[easter_date60]",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testDailyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testHourlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMinutelyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testSecondlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrDailyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrHourlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMinutelyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrSecondlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrWeeklyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrYearlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testWeeklyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEaster",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEasterNeg",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByEasterPos",
+          "exceptionType": "ValueError",
+          "message": "invalid method"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 8689.668457999942
+    },
+    {
+      "mutantId": "m-38e68cc9a564edc8cacf841d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_easter.py::test_easter_bad_method",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE ValueError"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3372.0916669999715
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-393c99a5c923b991a57eab6a",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/easter.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

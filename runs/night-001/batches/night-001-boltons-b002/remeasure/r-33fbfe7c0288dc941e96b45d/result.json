@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-6b1cef36ef8799558f6a2cde",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_6b1cef36ef87.py::test_threshold_counter_rejects_zero_threshold",
+      "exceptionType": "ZeroDivisionError",
+      "message": "division by zero"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4851.806042000651
+}

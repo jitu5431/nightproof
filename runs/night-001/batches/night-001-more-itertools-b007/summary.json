@@ -1,0 +1,1385 @@
+{
+  "runId": "night-001-more-itertools-b007",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T03:05:17.849Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 37,
+    "survived": 1,
+    "uncertain": 0,
+    "invalid": 2
+  },
+  "medianMs": 25420.32591599971,
+  "p90Ms": 26261.670749995857,
+  "survivalRate": 0.025,
+  "results": [
+    {
+      "mutantId": "m-9993e404433e4964b6cea0ef",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_one",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_equal_lengths",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_manual_lengths",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_many_iters",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_not_proportional",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_proportional",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_three_iters",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.interleave_evenly",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.interleave_evenly from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-0qvNjk/more_itertools/more.py:1329 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26263.040458001196
+    },
+    {
+      "mutantId": "m-644d3fa7ad54501b6e15a055",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12232.6915410012
+    },
+    {
+      "mutantId": "m-3bb837e5af4b94a91e7b9e09",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_empty",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_one",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_equal_lengths",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_manual_lengths",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_many_iters",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_not_proportional",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_proportional",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_three_iters",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.interleave_evenly",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.interleave_evenly from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-cVGzu4/more_itertools/more.py:1329 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25758.008417002857
+    },
+    {
+      "mutantId": "m-ae568a38e26153a0cda202c6",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_empty",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 2, 3]"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_one",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [0, 1, 2, 5, 3, 4]\n\nSecond list contains 6 additional elements.\nFirst extra element 0:\n0\n\n- []\n+ [0, 1, 2, 5, 3, 4]"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_equal_lengths",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 5, 2, 6, 3, 7]\n\nSecond list contains 6 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 5, 2, 6, 3, 7]"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_manual_lengths",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 1), (0, 1, 2), (0, 2), (0, 3), (0, 1,[45 chars], 3)] != []\n\nFirst list contains 10 additional elements.\nFirst extra element 0:\n(0, 1)\n\n+ []\n- [(0, 1),\n-  (0, 1, 2),\n-  (0, 2),\n-  (0, 3),\n-  (0, 1, 3),\n-  (1, 2),\n-  (0, 2, 3),\n-  (1, 3),\n-  (2, 3),\n-  (1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_many_iters",
+          "exceptionType": "AssertionError",
+          "message": "assert 0 == 49\n +  where 0 = len(set())\n +    where set() = set([])\n +  and   49 = len(['a0', 'a1', 'a2', 'a3', 'a4', 'a5', ...])"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_not_proportional",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 2, 8, 3, 4, 9, 5, 6, 10, 7]\n\nSecond list contains 10 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 2, 8, 3, 4, 9, 5, 6, 10, 7]"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_proportional",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 2, 5, 3, 4, 6]\n\nSecond list contains 6 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 2, 5, 3, 4, 6]"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_three_iters",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['a1', 'b1', 'a2', 'c1', 'a3', 'b2', 'a4', 'b3', 'a5']\n\nSecond list contains 9 additional elements.\nFirst extra element 0:\n'a1'\n\n- []\n+ ['a1', 'b1', 'a2', 'c1', 'a3', 'b2', 'a4', 'b3', 'a5']"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.interleave_evenly",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.interleave_evenly from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-NbwML6/more_itertools/more.py:1329 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26462.695207998157
+    },
+    {
+      "mutantId": "m-24f90f8bb6b54e8d9fcf9357",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_empty",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_one",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_equal_lengths",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_manual_lengths",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_many_iters",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_not_proportional",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_proportional",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_three_iters",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.interleave_evenly",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.interleave_evenly from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-8HdaFc/more_itertools/more.py:1329 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25750.065166998655
+    },
+    {
+      "mutantId": "m-51f36c6ec57faef2fb33aefd",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_one",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_equal_lengths",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_manual_lengths",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_many_iters",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_not_proportional",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_proportional",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_three_iters",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.interleave_evenly",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.interleave_evenly from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-uyEfpd/more_itertools/more.py:1329 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25607.22012399882
+    },
+    {
+      "mutantId": "m-454eb527c2433a7a6d330066",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_empty",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_one",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_equal_lengths",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_manual_lengths",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_many_iters",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_not_proportional",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_proportional",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_three_iters",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.interleave_evenly",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.interleave_evenly from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-syYtDd/more_itertools/more.py:1329 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26674.278540998697
+    },
+    {
+      "mutantId": "m-05580f6161ad7c28305f3354",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_one",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0, 1, 5, 2, 3, 4] != [0, 1, 2, 5, 3, 4]\n\nFirst differing element 2:\n5\n2\n\n- [0, 1, 5, 2, 3, 4]\n?           ---\n\n+ [0, 1, 2, 5, 3, 4]\n?        +++\n"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_not_proportional",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 8, 2, 3, 4, 9, 5, 6, 10, 7] != [1, 2, 8, 3, 4, 9, 5, 6, 10, 7]\n\nFirst differing element 1:\n8\n2\n\n- [1, 8, 2, 3, 4, 9, 5, 6, 10, 7]\n?        ---\n\n+ [1, 2, 8, 3, 4, 9, 5, 6, 10, 7]\n?     +++\n"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_proportional",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 5, 2, 3, 6, 4] != [1, 2, 5, 3, 4, 6]\n\nFirst differing element 1:\n5\n2\n\n- [1, 5, 2, 3, 6, 4]\n+ [1, 2, 5, 3, 4, 6]"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_three_iters",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['a1', 'b1', 'c1', 'a2', 'b2', 'a3', 'a4', 'b3', 'a5'] != ['a1', 'b1', 'a2', 'c1', 'a3', 'b2', 'a4', 'b3', 'a5']\n\nFirst differing element 2:\n'c1'\n'a2'\n\n- ['a1', 'b1', 'c1', 'a2', 'b2', 'a3', 'a4', 'b3', 'a5']\n?                      ^         ------\n\n+ ['a1', 'b1', 'a2', 'c1', 'a3', 'b2', 'a4', 'b3', 'a5']\n?              ++++++        ^\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.interleave_evenly",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.interleave_evenly from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-NMZUwo/more_itertools/more.py:1329 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25493.943958003074
+    },
+    {
+      "mutantId": "m-f1c3cc69501ab9e32552e927",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_empty",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_one",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_equal_lengths",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_manual_lengths",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_many_iters",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_not_proportional",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_proportional",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_three_iters",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.interleave_evenly",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.interleave_evenly from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-dhmM5q/more_itertools/more.py:1329 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26399.434749998152
+    },
+    {
+      "mutantId": "m-32f7717478b5bfd6d5d8ad6f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_one",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0, 1, 2, 3, 5, 4] != [0, 1, 2, 5, 3, 4]\n\nFirst differing element 3:\n3\n5\n\n- [0, 1, 2, 3, 5, 4]\n?              ---\n\n+ [0, 1, 2, 5, 3, 4]\n?           +++\n"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_manual_lengths",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 1), (0, 1, 2), (0, 2), (0, 3), (0, 1, 3), (1, 2),[33 chars], 3)] != [(0, 1), (0, 2), (0, 1, 2), (0, 3), (0, 1, 3), (1, 2),[33 chars], 3)]\n\nFirst differing element 1:\n(0, 1, 2)\n(0, 2)\n\n  [(0, 1),\n+  (0, 2),\n   (0, 1, 2),\n-  (0, 2),\n   (0, 3),\n   (0, 1, 3),\n   (1, 2),\n+  (1, 3),\n   (0, 2, 3),\n-  (1, 3),\n   (2, 3),\n   (1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_not_proportional",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 2, 8, 3, 4, 9, 5, 6, 7, 10] != [1, 2, 8, 3, 4, 9, 5, 6, 10, 7]\n\nFirst differing element 8:\n7\n10\n\n- [1, 2, 8, 3, 4, 9, 5, 6, 7, 10]\n?                          ---\n\n+ [1, 2, 8, 3, 4, 9, 5, 6, 10, 7]\n?                            +++\n"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_three_iters",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['a1', 'b1', 'a2', 'a3', 'b2', 'c1', 'a4', 'a5', 'b3'] != ['a1', 'b1', 'a2', 'c1', 'a3', 'b2', 'a4', 'b3', 'a5']\n\nFirst differing element 3:\n'a3'\n'c1'\n\n- ['a1', 'b1', 'a2', 'a3', 'b2', 'c1', 'a4', 'a5', 'b3']\n?                                ------          ------\n\n+ ['a1', 'b1', 'a2', 'c1', 'a3', 'b2', 'a4', 'b3', 'a5']\n?                    ++++++                  ++++++\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.interleave_evenly",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.interleave_evenly from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-xWrvDn/more_itertools/more.py:1329 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24982.851041998714
+    },
+    {
+      "mutantId": "m-a2f94985661f8a658303816d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_one",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0, 1, 5, 2, 3, 4] != [0, 1, 2, 5, 3, 4]\n\nFirst differing element 2:\n5\n2\n\n- [0, 1, 5, 2, 3, 4]\n?           ---\n\n+ [0, 1, 2, 5, 3, 4]\n?        +++\n"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_not_proportional",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 8, 2, 3, 4, 9, 5, 6, 10, 7] != [1, 2, 8, 3, 4, 9, 5, 6, 10, 7]\n\nFirst differing element 1:\n8\n2\n\n- [1, 8, 2, 3, 4, 9, 5, 6, 10, 7]\n?        ---\n\n+ [1, 2, 8, 3, 4, 9, 5, 6, 10, 7]\n?     +++\n"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_proportional",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 5, 2, 3, 6, 4] != [1, 2, 5, 3, 4, 6]\n\nFirst differing element 1:\n5\n2\n\n- [1, 5, 2, 3, 6, 4]\n+ [1, 2, 5, 3, 4, 6]"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_three_iters",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['a1', 'b1', 'c1', 'a2', 'b2', 'a3', 'a4', 'b3', 'a5'] != ['a1', 'b1', 'a2', 'c1', 'a3', 'b2', 'a4', 'b3', 'a5']\n\nFirst differing element 2:\n'c1'\n'a2'\n\n- ['a1', 'b1', 'c1', 'a2', 'b2', 'a3', 'a4', 'b3', 'a5']\n?                      ^         ------\n\n+ ['a1', 'b1', 'a2', 'c1', 'a3', 'b2', 'a4', 'b3', 'a5']\n?              ++++++        ^\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.interleave_evenly",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.interleave_evenly from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-CDHSkB/more_itertools/more.py:1329 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25019.204375002533
+    },
+    {
+      "mutantId": "m-569a9577fe1bf530736df8cb",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_one",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_equal_lengths",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_manual_lengths",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_many_iters",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_not_proportional",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_proportional",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_three_iters",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.interleave_evenly",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.interleave_evenly from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-RlES4e/more_itertools/more.py:1329 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25964.574082996696
+    },
+    {
+      "mutantId": "m-15ea07f5fed7312e66fc65de",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_degenerate_one",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_manual_lengths",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_many_iters",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_not_proportional",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_proportional",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveEvenlyTests::test_three_iters",
+          "exceptionType": "RuntimeError",
+          "message": "generator raised StopIteration"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.interleave_evenly",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.interleave_evenly from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-Ayvli8/more_itertools/more.py:1329 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25510.73620799929
+    },
+    {
+      "mutantId": "m-d23d45e4f0841743c6e4f9a4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['a', 'b', 1, 'c', True, False, None, 2, 3]\n\nSecond list contains 9 additional elements.\nFirst extra element 0:\n'a'\n\n- []\n+ ['a', 'b', 1, 'c', True, False, None, 2, 3]"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_no_args",
+          "exceptionType": "ValueError",
+          "message": "empty range for randrange()"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_some_empty",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 2, 3]"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25420.32591599971
+    },
+    {
+      "mutantId": "m-09e6941feeb8597684edc32e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_all_empty",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_some_empty",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25419.29670799896
+    },
+    {
+      "mutantId": "m-8e78abcf8227a019dd703eed",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['a', 'b', 1, 'c', True, 2, 3] != ['a', 'b', 1, 'c', True, False, None, 2, 3]\n\nFirst differing element 5:\n2\nFalse\n\nSecond list contains 2 additional elements.\nFirst extra element 7:\n2\n\n- ['a', 'b', 1, 'c', True, 2, 3]\n+ ['a', 'b', 1, 'c', True, False, None, 2, 3]\n?                          +++++++++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_some_empty",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1] != [1, 2, 3]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n2\n\n- [1]\n+ [1, 2, 3]"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24835.600917000324
+    },
+    {
+      "mutantId": "m-b7f4a617f08e1a0eedd0b054",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_all_empty",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_some_empty",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24898.514499999583
+    },
+    {
+      "mutantId": "m-483d7a0b4d8e960874629ca0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_all_empty",
+          "exceptionType": "IndexError",
+          "message": "list assignment index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list assignment index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_some_empty",
+          "exceptionType": "IndexError",
+          "message": "list assignment index out of range"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25028.78541699797
+    },
+    {
+      "mutantId": "m-44b39a827948cc8ecb4de151",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['a', 'b', 1, 'c', True, False, None] != ['a', 'b', 1, 'c', True, False, None, 2, 3]\n\nSecond list contains 2 additional elements.\nFirst extra element 7:\n2\n\n- ['a', 'b', 1, 'c', True, False, None]\n+ ['a', 'b', 1, 'c', True, False, None, 2, 3]\n?                                     ++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_some_empty",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 2, 3]"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25148.465041000396
+    },
+    {
+      "mutantId": "m-8c1899ceb8dd75e28a8baf76",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_all_empty",
+          "exceptionType": "IndexError",
+          "message": "list assignment index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list assignment index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::InterleaveRandomlyTests::test_some_empty",
+          "exceptionType": "IndexError",
+          "message": "list assignment index out of range"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25051.689750000834
+    },
+    {
+      "mutantId": "m-0ae917ec1478fcc06f30061a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 2, 3, 4, 5]\n\nSecond list contains 5 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 2, 3, 4, 5]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_flatten",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 2, [3], 4, [[5]]]\n\nSecond list contains 5 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 2, [3], 4, [[5]]]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_bytes",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [b's1', b's2', b's3', b's4', b's5']\n\nSecond list contains 5 additional elements.\nFirst extra element 0:\nb's1'\n\n- []\n+ [b's1', b's2', b's3', b's4', b's5']"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_level",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 2, 3, 4, [5]]\n\nSecond list contains 5 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 2, 3, 4, [5]]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_list",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, [2], 3, [4, (5,)], 'ab']\n\nSecond list contains 5 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, [2], 3, [4, (5,)], 'ab']"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_string",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['s1', 's2', 's3', 's4', 's5']\n\nSecond list contains 5 additional elements.\nFirst extra element 0:\n's1'\n\n- []\n+ ['s1', 's2', 's3', 's4', 's5']"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-bdaKoV/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25445.36358300224
+    },
+    {
+      "mutantId": "m-45cc2fd25644ceb8c5974c8e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_bytes",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_list",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_string",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-oU4az1/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25058.49033400044
+    },
+    {
+      "mutantId": "m-ceadce67995adbab92cfcf6b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_flatten",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[1], [2], [[3], 4], [[[5]]]]] != [1, 2, [3], 4, [[5]]]\n\nFirst differing element 0:\n[[1], [2], [[3], 4], [[[5]]]]\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n2\n\n- [[[1], [2], [[3], 4], [[[5]]]]]\n? --  -  - -  -      -  -      --\n\n+ [1, 2, [3], 4, [[5]]]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_bytes",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_level",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[1], 2, [[3], 4], [[[5]]]]] != [1, 2, 3, 4, [5]]\n\nFirst differing element 0:\n[[1], 2, [[3], 4], [[[5]]]]\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n2\n\n- [[[1], 2, [[3], 4], [[[5]]]]]\n+ [1, 2, 3, 4, [5]]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_list",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_string",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-mN7zjW/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25352.7829580009
+    },
+    {
+      "mutantId": "m-10cc67fc3ae92325a56d0bfd",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[1], 2, [[3], 4], [[[5]]]]] != [1, 2, 3, 4, 5]\n\nFirst differing element 0:\n[[1], 2, [[3], 4], [[[5]]]]\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n2\n\n- [[[1], 2, [[3], 4], [[[5]]]]]\n+ [1, 2, 3, 4, 5]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_flatten",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[1], [2], [[3], 4], [[[5]]]]] != [1, 2, [3], 4, [[5]]]\n\nFirst differing element 0:\n[[1], [2], [[3], 4], [[[5]]]]\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n2\n\n- [[[1], [2], [[3], 4], [[[5]]]]]\n? --  -  - -  -      -  -      --\n\n+ [1, 2, [3], 4, [[5]]]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_bytes",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[b's1'], b's2', [[b's3'], b's4'], [[[b's5']]]]] != [b's1', b's2', b's3', b's4', b's5']\n\nFirst differing element 0:\n[[b's1'], b's2', [[b's3'], b's4'], [[[b's5']]]]\nb's1'\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\nb's2'\n\n- [[[b's1'], b's2', [[b's3'], b's4'], [[[b's5']]]]]\n? --      -         --     -       -  ---      ----\n\n+ [b's1', b's2', b's3', b's4', b's5']"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_level",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[1], 2, [[3], 4], [[[5]]]]] != [1, 2, 3, 4, [5]]\n\nFirst differing element 0:\n[[1], 2, [[3], 4], [[[5]]]]\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n2\n\n- [[[1], 2, [[3], 4], [[[5]]]]]\n+ [1, 2, 3, 4, [5]]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_list",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [2], (3, [4, (5,)], 'ab'))] != [1, [2], 3, [4, (5,)], 'ab']\n\nFirst differing element 0:\n(1, [2], (3, [4, (5,)], 'ab'))\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n[2]\n\n- [(1, [2], (3, [4, (5,)], 'ab'))]\n?  -        -                  --\n\n+ [1, [2], 3, [4, (5,)], 'ab']"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_string",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[['s1'], 's2', [['s3'], 's4'], [[['s5']]]]] != ['s1', 's2', 's3', 's4', 's5']\n\nFirst differing element 0:\n[['s1'], 's2', [['s3'], 's4'], [[['s5']]]]\n's1'\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n's2'\n\n- [[['s1'], 's2', [['s3'], 's4'], [[['s5']]]]]\n? --     -        --    -      -  ---     ----\n\n+ ['s1', 's2', 's3', 's4', 's5']"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-vCtaHf/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25823.888374999166
+    },
+    {
+      "mutantId": "m-e111c4f76279189cbcd84fe1",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_flatten",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 2, 3, 4, 5] != [1, 2, [3], 4, [[5]]]\n\nFirst differing element 2:\n3\n[3]\n\n- [1, 2, 3, 4, 5]\n+ [1, 2, [3], 4, [[5]]]\n?        + +     ++  ++\n"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_bytes",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_level",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 2, 3, 4, 5] != [1, 2, 3, 4, [5]]\n\nFirst differing element 4:\n5\n[5]\n\n- [1, 2, 3, 4, 5]\n+ [1, 2, 3, 4, [5]]\n?              +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_list",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_string",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-DoJt9r/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25557.40645799786
+    },
+    {
+      "mutantId": "m-543ebaef29e7204f85e96d48",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_flatten",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[1], [2], [[3], 4], [[[5]]]]] != [1, 2, [3], 4, [[5]]]\n\nFirst differing element 0:\n[[1], [2], [[3], 4], [[[5]]]]\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n2\n\n- [[[1], [2], [[3], 4], [[[5]]]]]\n? --  -  - -  -      -  -      --\n\n+ [1, 2, [3], 4, [[5]]]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_level",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[1], 2, [[3], 4], [[[5]]]]] != [1, 2, 3, 4, [5]]\n\nFirst differing element 0:\n[[1], 2, [[3], 4], [[[5]]]]\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n2\n\n- [[[1], 2, [[3], 4], [[[5]]]]]\n+ [1, 2, 3, 4, [5]]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-9tMtpd/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25671.880541998893
+    },
+    {
+      "mutantId": "m-386e7c9d5b8385747910857c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_flatten",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[1], [2], [[3], 4], [[[5]]]]] != [1, 2, [3], 4, [[5]]]\n\nFirst differing element 0:\n[[1], [2], [[3], 4], [[[5]]]]\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n2\n\n- [[[1], [2], [[3], 4], [[[5]]]]]\n? --  -  - -  -      -  -      --\n\n+ [1, 2, [3], 4, [[5]]]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_level",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[1], 2, [[3], 4], [[[5]]]]] != [1, 2, 3, 4, [5]]\n\nFirst differing element 0:\n[[1], 2, [[3], 4], [[[5]]]]\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n2\n\n- [[[1], 2, [[3], 4], [[[5]]]]]\n+ [1, 2, 3, 4, [5]]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-7BRx6m/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24894.569499999285
+    },
+    {
+      "mutantId": "m-8fd11a72b038cd9a371ec941",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_flatten",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1], [2], [[3], 4], [[[5]]]] != [1, 2, [3], 4, [[5]]]\n\nFirst differing element 0:\n[1]\n1\n\nSecond list contains 1 additional elements.\nFirst extra element 4:\n[[5]]\n\n- [[1], [2], [[3], 4], [[[5]]]]\n? -  -  - -  -      -  -      -\n\n+ [1, 2, [3], 4, [[5]]]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_level",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 2, [3], 4, [[5]]] != [1, 2, 3, 4, [5]]\n\nFirst differing element 2:\n[3]\n3\n\n- [1, 2, [3], 4, [[5]]]\n?        - -     -    -\n\n+ [1, 2, 3, 4, [5]]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-PkYxhm/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24880.550957001746
+    },
+    {
+      "mutantId": "m-dcf5b0396ebfad2da13064a0",
+      "outcome": "invalid",
+      "reason": "per-test timeout in tests/test_more.py::TestCollapse::test_collapse_to_list",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 16023.109916999936
+    },
+    {
+      "mutantId": "m-5e3164aaf6dac7a135cd13b3",
+      "outcome": "invalid",
+      "reason": "per-test timeout in tests/test_more.py::TestCollapse::test_collapse_to_list",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 16018.477458000183
+    },
+    {
+      "mutantId": "m-9f7dfd77b309b36877c45998",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[1], 2, [[3], 4], [[[5]]]]] != [1, 2, 3, 4, 5]\n\nFirst differing element 0:\n[[1], 2, [[3], 4], [[[5]]]]\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n2\n\n- [[[1], 2, [[3], 4], [[[5]]]]]\n+ [1, 2, 3, 4, 5]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_flatten",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[1], [2], [[3], 4], [[[5]]]]] != [1, 2, [3], 4, [[5]]]\n\nFirst differing element 0:\n[[1], [2], [[3], 4], [[[5]]]]\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n2\n\n- [[[1], [2], [[3], 4], [[[5]]]]]\n? --  -  - -  -      -  -      --\n\n+ [1, 2, [3], 4, [[5]]]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_bytes",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[b's1'], b's2', [[b's3'], b's4'], [[[b's5']]]]] != [b's1', b's2', b's3', b's4', b's5']\n\nFirst differing element 0:\n[[b's1'], b's2', [[b's3'], b's4'], [[[b's5']]]]\nb's1'\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\nb's2'\n\n- [[[b's1'], b's2', [[b's3'], b's4'], [[[b's5']]]]]\n? --      -         --     -       -  ---      ----\n\n+ [b's1', b's2', b's3', b's4', b's5']"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_level",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[[1], 2, [[3], 4], [[[5]]]]] != [1, 2, 3, 4, [5]]\n\nFirst differing element 0:\n[[1], 2, [[3], 4], [[[5]]]]\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n2\n\n- [[[1], 2, [[3], 4], [[[5]]]]]\n+ [1, 2, 3, 4, [5]]"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_list",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [2], (3, [4, (5,)], 'ab'))] != [1, [2], 3, [4, (5,)], 'ab']\n\nFirst differing element 0:\n(1, [2], (3, [4, (5,)], 'ab'))\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n[2]\n\n- [(1, [2], (3, [4, (5,)], 'ab'))]\n?  -        -                  --\n\n+ [1, [2], 3, [4, (5,)], 'ab']"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_string",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[['s1'], 's2', [['s3'], 's4'], [[['s5']]]]] != ['s1', 's2', 's3', 's4', 's5']\n\nFirst differing element 0:\n[['s1'], 's2', [['s3'], 's4'], [[['s5']]]]\n's1'\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n's2'\n\n- [[['s1'], 's2', [['s3'], 's4'], [[['s5']]]]]\n? --     -        --    -      -  ---     ----\n\n+ ['s1', 's2', 's3', 's4', 's5']"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-UNeO8y/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25731.538875002414
+    },
+    {
+      "mutantId": "m-363c41b58e7912ceff1a0dc4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_list",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 2, 3, 4, 5, 'ab'] != [1, [2], 3, [4, (5,)], 'ab']\n\nFirst differing element 1:\n2\n[2]\n\nFirst list contains 1 additional elements.\nFirst extra element 5:\n'ab'\n\n- [1, 2, 3, 4, 5, 'ab']\n+ [1, [2], 3, [4, (5,)], 'ab']\n?     + +     +   +  +++\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-6dEQm7/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24560.879124999046
+    },
+    {
+      "mutantId": "m-0be6a67fe373d55668a8791e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_flatten",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_bytes",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_level",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_string",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-vFXEOI/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26261.670749995857
+    },
+    {
+      "mutantId": "m-f26b9f3b25db5c8b2bca5aba",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_flatten",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_bytes",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_level",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_list",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [2], (3, [4, (5,)], 'ab'))] != [1, [2], 3, [4, (5,)], 'ab']\n\nFirst differing element 0:\n(1, [2], (3, [4, (5,)], 'ab'))\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n[2]\n\n- [(1, [2], (3, [4, (5,)], 'ab'))]\n?  -        -                  --\n\n+ [1, [2], 3, [4, (5,)], 'ab']"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_string",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-pivlGK/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25460.096000000834
+    },
+    {
+      "mutantId": "m-3eeadd98b5ce5d38d26a02c4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_flatten",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_bytes",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_level",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_list",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 2, 3, 4, 5, 'ab'] != [1, [2], 3, [4, (5,)], 'ab']\n\nFirst differing element 1:\n2\n[2]\n\nFirst list contains 1 additional elements.\nFirst extra element 5:\n'ab'\n\n- [1, 2, 3, 4, 5, 'ab']\n+ [1, [2], 3, [4, (5,)], 'ab']\n?     + +     +   +  +++\n"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_string",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-7JCmFK/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25921.450957998633
+    },
+    {
+      "mutantId": "m-fed7f02f89ace81dbec92487",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_list",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [2], (3, [4, (5,)], 'ab'))] != [1, [2], 3, [4, (5,)], 'ab']\n\nFirst differing element 0:\n(1, [2], (3, [4, (5,)], 'ab'))\n1\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n[2]\n\n- [(1, [2], (3, [4, (5,)], 'ab'))]\n?  -        -                  --\n\n+ [1, [2], 3, [4, (5,)], 'ab']"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-iF9h7o/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24939.33858299628
+    },
+    {
+      "mutantId": "m-176f75199a65b31bfd407b31",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_flatten",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 2, 3, 4, 5] != [1, 2, [3], 4, [[5]]]\n\nFirst differing element 2:\n3\n[3]\n\n- [1, 2, 3, 4, 5]\n+ [1, 2, [3], 4, [[5]]]\n?        + +     ++  ++\n"
+        },
+        {
+          "testId": "tests/test_more.py::TestCollapse::test_collapse_to_level",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 2, 3, 4, 5] != [1, 2, 3, 4, [5]]\n\nFirst differing element 4:\n5\n[5]\n\n- [1, 2, 3, 4, 5]\n+ [1, 2, 3, 4, [5]]\n?              +  +\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.collapse",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.collapse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-YNsZyX/more_itertools/more.py:1421 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24786.052875000983
+    },
+    {
+      "mutantId": "m-fa69f398021952aba669fe43",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_before_after",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['a\\n', 'a\\nb\\n'] != ['HEADER\\na\\n', 'HEADER\\na\\nb\\n']\n\nFirst differing element 0:\n'a\\n'\n'HEADER\\na\\n'\n\n- ['a\\n', 'a\\nb\\n']\n+ ['HEADER\\na\\n', 'HEADER\\na\\nb\\n']"
+        },
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_chunked",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_individual",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.side_effect",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.side_effect from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-azKFev/more_itertools/more.py:1481 (16 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25409.138749998063
+    },
+    {
+      "mutantId": "m-2467afe461223a4400916347",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_before_after",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['HEADER\\na\\n', 'HEADER\\na\\nb\\n']\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n'HEADER\\na\\n'\n\n- []\n+ ['HEADER\\na\\n', 'HEADER\\na\\nb\\n']"
+        },
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_chunked",
+          "exceptionType": "AssertionError",
+          "message": "10 != 5"
+        },
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_individual",
+          "exceptionType": "AssertionError",
+          "message": "1 != 10"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.side_effect",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.side_effect from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-lheAud/more_itertools/more.py:1481 (16 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25629.929375998676
+    },
+    {
+      "mutantId": "m-e2b90aa06187e312be6c0f85",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_before_after",
+          "exceptionType": "AssertionError",
+          "message": "False is not true"
+        },
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_before_fails",
+          "exceptionType": "AssertionError",
+          "message": "False is not true"
+        },
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_chunked",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_individual",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.side_effect",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.side_effect from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b007/work/existing-1-KTfxNF/more_itertools/more.py:1481 (16 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25820.787125002593
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-644d3fa7ad54501b6e15a055",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

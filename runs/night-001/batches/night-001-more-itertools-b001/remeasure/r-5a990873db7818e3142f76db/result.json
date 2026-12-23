@@ -1,0 +1,19 @@
+{
+  "mutantId": "m-058169b76c78978b8fe0181e",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_058169b76c78.py::test_slice_with_explicit_zero_start_does_not_exhaust_source",
+      "exceptionType": "AssertionError",
+      "message": "assert [] == [99]\n  \n  Right contains one more item: 99\n  Use -v to get more diff"
+    },
+    {
+      "testId": "tests/test_nightproof_79a0c4b91466.py::test_slice_from_explicit_zero_does_not_exhaust_source",
+      "exceptionType": "AssertionError",
+      "message": "assert 9 in []\n +  where [] = list(<range_iterator object at 0x10c0f2a00>)"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 24544.97466699779
+}

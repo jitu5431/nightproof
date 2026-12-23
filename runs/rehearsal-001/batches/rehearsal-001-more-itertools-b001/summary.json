@@ -1,0 +1,277 @@
+{
+  "runId": "rehearsal-001-more-itertools-b001",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-22T21:21:42.866Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 0,
+    "survived": 10,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 12304.298207999993,
+  "p90Ms": 12555.935499999992,
+  "survivalRate": 1,
+  "results": [
+    {
+      "mutantId": "m-01133f3e7fa869321adbac3a",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12555.935499999992
+    },
+    {
+      "mutantId": "m-87edbed5df32961ec43fb944",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12465.198250000016
+    },
+    {
+      "mutantId": "m-66da6891897e6552c3f58495",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12209.224792000023
+    },
+    {
+      "mutantId": "m-b7a14075681e3f34cc754019",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12728.222416000004
+    },
+    {
+      "mutantId": "m-7ba98809bb0a71b6b045e9fe",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12276.643917000009
+    },
+    {
+      "mutantId": "m-0c08ef73c3595829423908aa",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12204.924791999976
+    },
+    {
+      "mutantId": "m-93611aa94ce0b97c5d7feb3b",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12304.043041999976
+    },
+    {
+      "mutantId": "m-db641826f2f31d350d2cab1f",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12494.173832999979
+    },
+    {
+      "mutantId": "m-1242177e7712f7f5a9d1f16a",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12540.49016700001
+    },
+    {
+      "mutantId": "m-cbca53b05ca50594b21dd73c",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12304.298207999993
+    }
+  ],
+  "verdicts": [
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-22T21:21:42.783Z",
+      "verificationMs": 0.06729199999244884,
+      "testFile": "tests/test_nightproof_01133f3e7fa8.py",
+      "testHash": "c46fdca042626571c496293699c3c6da0e094dbf94874e1be0dad5bc253c0bc5",
+      "patchHash": null,
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-01133f3e7fa869321adbac3a",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-22T21:21:42.796Z",
+      "verificationMs": 0.01579100004164502,
+      "testFile": "tests/test_nightproof_87edbed5df32.py",
+      "testHash": "3e4676e2dba5658dd40722eb3446715778a0e04b9be69888675b9968cb5ba969",
+      "patchHash": null,
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-87edbed5df32961ec43fb944",
+      "attempt": 1
+    }
+  ],
+  "modelCalls": [
+    {
+      "mutantId": "m-01133f3e7fa869321adbac3a",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:21:23.865Z",
+      "durationMs": 9617.828708000015,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 13356,
+        "usage.turn.output_tokens": 510,
+        "usage.turn.reasoning_output_tokens": 438,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 10258,
+        "usage.turn.cache_write_1h_input_tokens": 10258,
+        "usage.turn.provider_requests.0.input_tokens": 13356,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 10258,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 10258,
+        "usage.turn.provider_requests.0.output_tokens": 510,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 438,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 11491,
+        "usage.turn.provider_requests.0.gate_input_tokens": 7263,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-87edbed5df32961ec43fb944",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:21:34.054Z",
+      "durationMs": 8556.672250000003,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 13319,
+        "usage.turn.output_tokens": 393,
+        "usage.turn.reasoning_output_tokens": 322,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 10221,
+        "usage.turn.cache_write_1h_input_tokens": 10221,
+        "usage.turn.provider_requests.0.input_tokens": 13319,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 10221,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 10221,
+        "usage.turn.provider_requests.0.output_tokens": 393,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 322,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 11478,
+        "usage.turn.provider_requests.0.gate_input_tokens": 7253,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    }
+  ],
+  "survivorCyclesMs": [
+    9617.896000000008,
+    8556.688041000045
+  ],
+  "survivors": [
+    {
+      "mutantId": "m-01133f3e7fa869321adbac3a",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 9617.896000000008
+    },
+    {
+      "mutantId": "m-87edbed5df32961ec43fb944",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 8556.688041000045
+    },
+    {
+      "mutantId": "m-66da6891897e6552c3f58495",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-b7a14075681e3f34cc754019",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-7ba98809bb0a71b6b045e9fe",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-0c08ef73c3595829423908aa",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-93611aa94ce0b97c5d7feb3b",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-db641826f2f31d350d2cab1f",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-1242177e7712f7f5a9d1f16a",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-cbca53b05ca50594b21dd73c",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

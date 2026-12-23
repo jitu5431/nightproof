@@ -1,0 +1,24 @@
+{
+  "mutantId": "m-32c0be0bf645ed60f68f3bc5",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_25b626e28866.py::test_single_zero_padded_year_is_resolved_as_year",
+      "exceptionType": "AssertionError",
+      "message": "assert 2026 == 15\n +  where 2026 = datetime.datetime(2026, 12, 15, 0, 0).year\n +    where datetime.datetime(2026, 12, 15, 0, 0) = parse('0015-')"
+    },
+    {
+      "testId": "tests/test_nightproof_32c0be0bf645.py::test_labelled_year_and_month_are_not_reinterpreted_as_day",
+      "exceptionType": "AssertionError",
+      "message": "assert (2026, 1) == (31, 1)\n  \n  At index 0 diff: 2026 != 31\n  Use -v to get more diff"
+    },
+    {
+      "testId": "tests/test_nightproof_8eaed9723b34.py::test_fully_labelled_year_and_month_keep_their_labels",
+      "exceptionType": "AssertionError",
+      "message": "assert (2026, 1) == (31, 1)\n  \n  At index 0 diff: 2026 != 31\n  Use -v to get more diff"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 3091.866166997701
+}

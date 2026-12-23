@@ -1,0 +1,49 @@
+{
+  "mutantId": "m-5a0043faa0c269362284a752",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_below_mean",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_5a0043faa0c2.py::test_get_zscore_below_mean_with_zero_std_dev",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_5dcc1feb7ef1.py::test_get_zscore_zero_std_dev_below_mean",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_6c1c1cebf449.py::test_get_zscore_zero_and_nonzero_std_dev",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_9846666bca05.py::test_get_zscore_zero_std_dev",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_a0486ee14894.py::test_get_zscore_zero_std_dev_value_above_mean",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_dd31c9e09770.py::test_get_zscore_zero_std_dev",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_zero_std_dev",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4915.192375000566
+}

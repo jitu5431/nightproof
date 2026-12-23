@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "67c4aa8f394ca2972a8cc0b4da86bfc0c4b61cc922ac6ed169eecb5e7d554ec2",
+  "selection": [
+    "tests/test_nightproof_a1f154b2798e.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/experiments/m-a1f154b2798e4b5b95fcb743/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_a1f154b2798e.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/work/generated-mutant-2-cXmqfl",
+    "startedAt": "2026-12-22T23:08:30.694Z",
+    "finishedAt": "2026-12-22T23:08:30.903Z",
+    "durationMs": 208.24283299967647,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________ test_peekable_index_minus_one_returns_last_remaining_item ___________\ntests/test_nightproof_a1f154b2798e.py:6: in test_peekable_index_minus_one_returns_last_remaining_item\n    assert p[-1] == 'c'\n           ^^^^^\nmore_itertools/more.py:498: in __getitem__\n    return self._cache[index]\n           ^^^^^^^^^^^^^^^^^^\nE   IndexError: deque index out of range\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_a1f154b2798e.py::test_peekable_index_minus_one_returns_last_remaining_item\n1 failed in 0.05s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "837ee2d0d442ea8b7e7bc3aa8018f173da791593d52bd616ec7851fb585686d4"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "de9eb9abfd68c795b5bab83c7dc55aa02c1915f13a15a61f2913f17ef942cc01",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_a1f154b2798e.py::test_peekable_index_minus_one_returns_last_remaining_item",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "IndexError",
+        "exceptionMessage": "deque index out of range",
+        "path": "more_itertools/more.py",
+        "line": 498,
+        "testLine": 6
+      }
+    ]
+  },
+  "elapsedMs": 295.37737500015646
+}

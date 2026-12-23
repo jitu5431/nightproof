@@ -1,0 +1,83 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "d224417db937606b2defb2c954e70e1550e4f90baf3ea844a3e6b6fbdad3f63f",
+  "selection": [
+    "tests/test_nightproof_ba9bbcf01034.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b008/experiments/m-ba9bbcf01034e74bea57c79b/attempt-1/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_nightproof_ba9bbcf01034.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b008/work/generated-mutant-1-dT7uN9",
+    "startedAt": "2026-12-23T00:12:45.034Z",
+    "finishedAt": "2026-12-23T00:12:45.241Z",
+    "durationMs": 207.8220830000937,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______ test_four_ymd_values_with_month_and_year_known_raise_parser_error _______\ntests/test_nightproof_ba9bbcf01034.py:7: in test_four_ymd_values_with_month_and_year_known_raise_parser_error\n    parse(\"Jan 2003 5 6\")\nsrc/dateutil/parser/_parser.py:1362: in parse\n    return DEFAULTPARSER.parse(timestr, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/dateutil/parser/_parser.py:634: in parse\n    res, skipped_tokens = self._parse(timestr, **kwargs)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/dateutil/parser/_parser.py:850: in _parse\n    year, month, day = ymd.resolve_ymd(yearfirst, dayfirst)\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/dateutil/parser/_parser.py:479: in resolve_ymd\n    return self._resolve_from_stridxs(strids)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nsrc/dateutil/parser/_parser.py:464: in _resolve_from_stridxs\n    assert len(self) == len(strids)  # otherwise this should not be called\n           ^^^^^^^^^^^^^^^^^^^^^^^^\nE   AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_ba9bbcf01034.py::test_four_ymd_values_with_month_and_year_known_raise_parser_error\n1 failed in 0.04s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "c8e6659ff02ca321024c69a8047201874c9e4975461e9fb141dc547242720414"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "6a2421da28b9d45d6e0e8f82f01d8a9abb49e44f01d137189506e21236470c85",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "dateutil": "src/dateutil/__init__.py",
+      "dateutil._common": "src/dateutil/_common.py",
+      "dateutil._tzdata_impl": "src/dateutil/_tzdata_impl.py",
+      "dateutil.parser": "src/dateutil/parser/__init__.py",
+      "dateutil.parser._parser": "src/dateutil/parser/_parser.py",
+      "dateutil.parser.isoparser": "src/dateutil/parser/isoparser.py",
+      "dateutil.relativedelta": "src/dateutil/relativedelta.py",
+      "dateutil.tz": "src/dateutil/tz/__init__.py",
+      "dateutil.tz._common": "src/dateutil/tz/_common.py",
+      "dateutil.tz._factories": "src/dateutil/tz/_factories.py",
+      "dateutil.tz._tzfile": "src/dateutil/tz/_tzfile.py",
+      "dateutil.tz._tzpath": "src/dateutil/tz/_tzpath.py",
+      "dateutil.tz.tz": "src/dateutil/tz/tz.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_ba9bbcf01034.py::test_four_ymd_values_with_month_and_year_known_raise_parser_error",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "",
+        "path": "src/dateutil/parser/_parser.py",
+        "line": 464,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 293.5480420012027
+}

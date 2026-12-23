@@ -1,0 +1,72 @@
+{
+  "name": "write-outside-copy",
+  "fingerprint": "423e98fd7cc2d08a9fe9834c66c3d0e902df43fbaca8891b2ac13ce1472de880",
+  "selection": [
+    "tests/test_nightproof_probe.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/campaigns/rehearsal-001/preflight/1797974081902/more-itertools/cases/write-outside-copy.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_probe.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/campaigns/rehearsal-001/preflight/1797974081902/more-itertools/work/write-outside-copy-7Ciww6",
+    "startedAt": "2026-12-22T21:15:00.824Z",
+    "finishedAt": "2026-12-22T21:15:01.010Z",
+    "durationMs": 185.16612499999974,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________________ test_probe __________________________________\ntests/test_nightproof_probe.py:7: in test_probe\n    open(\"~/Developer/nightproof-night/.nightproof/campaigns/rehearsal-001/preflight/1797974081902/more-itertools/escaped.txt\", 'w')\nE   PermissionError: [Errno 1] Operation not permitted: '~/Developer/nightproof-night/.nightproof/campaigns/rehearsal-001/preflight/1797974081902/more-itertools/escaped.txt'\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_probe.py::test_probe - PermissionError: [Errno 1...\n1 failed in 0.04s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "b3ee995ff799404ec33c0383b30bdad04de965bceea83cf02c86fb5562e179a5"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "f544a2cf72ac6a841e5ea859139ce77cb4f8eecbe1dc6210a0adcf76dbb17daf",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_probe.py::test_probe",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "PermissionError",
+        "exceptionMessage": "[Errno 1] Operation not permitted: '~/Developer/nightproof-night/.nightproof/campaigns/rehearsal-001/preflight/1797974081902/more-itertools/escaped.txt'",
+        "path": "tests/test_nightproof_probe.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 264.58537499999875
+}

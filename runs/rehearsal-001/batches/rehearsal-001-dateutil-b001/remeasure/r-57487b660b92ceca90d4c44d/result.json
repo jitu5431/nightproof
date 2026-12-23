@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-b7c418a457a8c267f40ecaac",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_b7c418a457a8.py::test_weekdays_with_same_n_but_different_day_are_not_equal",
+      "exceptionType": "AssertionError",
+      "message": "assert (MO(+1) == TU(+1)) is False\n +  where MO(+1) = weekday(0, 1)\n +  and   TU(+1) = weekday(1, 1)"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 3082.626040999996
+}

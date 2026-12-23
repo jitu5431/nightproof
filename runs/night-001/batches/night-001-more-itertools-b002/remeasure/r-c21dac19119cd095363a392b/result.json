@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-4316043677f8125326a9ef86",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_4316043677f8.py::test_fractional_positive_step_with_omitted_stop_caches_all_items",
+      "exceptionType": "AssertionError",
+      "message": "assert [1, 2] == []\n  \n  Left contains 2 more items, first extra item: 1\n  Use -v to get more diff"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 25795.724124998786
+}

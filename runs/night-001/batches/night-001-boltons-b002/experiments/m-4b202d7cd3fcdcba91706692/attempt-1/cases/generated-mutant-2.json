@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "6cd12505764e29218850663f8017a1b85d1eda196ba7c28439bec24e68d6ab55",
+  "selection": [
+    "tests/test_nightproof_4b202d7cd3fc.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/experiments/m-4b202d7cd3fcdcba91706692/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_4b202d7cd3fc.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/generated-mutant-2-SMYivQ",
+    "startedAt": "2026-12-23T02:26:49.594Z",
+    "finishedAt": "2026-12-23T02:26:49.761Z",
+    "durationMs": 167.22749999910593,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________ test_threshold_counter_rejects_threshold_of_one ________________\ntests/test_nightproof_4b202d7cd3fc.py:7: in test_threshold_counter_rejects_threshold_of_one\n    with pytest.raises(ValueError):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   Failed: DID NOT RAISE ValueError\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_4b202d7cd3fc.py::test_threshold_counter_rejects_threshold_of_one\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "8c211efbbb624e81b91b6eb727a5d8fad293cd6781ef53c2e320dd308b7245b1"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "9a606b63615c76001eb29d0c5e7cc45d175162f7f0ee161532fc394238c1332f",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.cacheutils": "boltons/cacheutils.py",
+      "boltons.typeutils": "boltons/typeutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_4b202d7cd3fc.py::test_threshold_counter_rejects_threshold_of_one",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "Failed",
+        "exceptionMessage": "DID NOT RAISE ValueError",
+        "path": "tests/test_nightproof_4b202d7cd3fc.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 255.26770799979568
+}

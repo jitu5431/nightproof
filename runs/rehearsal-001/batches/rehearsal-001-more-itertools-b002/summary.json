@@ -1,0 +1,421 @@
+{
+  "runId": "rehearsal-001-more-itertools-b002",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-22T21:27:52.511Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 6,
+    "survived": 4,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 26253.17729199998,
+  "p90Ms": 28295.544291999948,
+  "survivalRate": 0.4,
+  "results": [
+    {
+      "mutantId": "m-e2a543245f2468fd1302e417",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 14117.404624999966
+    },
+    {
+      "mutantId": "m-6a0544eb8dd6076b48ca20ac",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12268.896583000023
+    },
+    {
+      "mutantId": "m-b0a8faf6f4c026040d2988cd",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12733.784250000026
+    },
+    {
+      "mutantId": "m-48417a971d1c8c0901c9df93",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_none",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true_with_size_none",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 28295.544291999948
+    },
+    {
+      "mutantId": "m-18b83c3d11ce33a87231de52",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_even",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_none",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_odd",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true",
+          "exceptionType": "AssertionError",
+          "message": "\"iterable is not divisible by n\" does not match \"n must be at least 0\""
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true_with_size_none",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_false",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_chunked",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.chunked",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.chunked from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-yK280W/more_itertools/more.py:215 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.chunked_even",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.chunked_even from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-yK280W/more_itertools/more.py:4649 (4 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.intersperse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.intersperse from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-yK280W/more_itertools/more.py:980 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.make_decorator",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.make_decorator from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-yK280W/more_itertools/more.py:3283 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.side_effect",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.side_effect from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-yK280W/more_itertools/more.py:1481 (16 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26253.17729199998
+    },
+    {
+      "mutantId": "m-b830ce7dfa3fbdefda07bcf4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_even",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_negative",
+          "exceptionType": "AssertionError",
+          "message": "\"n must be at least 0\" does not match \"Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\""
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_none",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_odd",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true",
+          "exceptionType": "AssertionError",
+          "message": "\"iterable is not divisible by n\" does not match \"n must be at least 0\""
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true_with_size_none",
+          "exceptionType": "AssertionError",
+          "message": "\"n must not be None when using strict mode.\" does not match \"n must be at least 0\""
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_false",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_chunked",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.chunked",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.chunked from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-itxzlJ/more_itertools/more.py:215 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.chunked_even",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.chunked_even from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-itxzlJ/more_itertools/more.py:4649 (4 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.intersperse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.intersperse from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-itxzlJ/more_itertools/more.py:980 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.make_decorator",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.make_decorator from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-itxzlJ/more_itertools/more.py:3283 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.side_effect",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.side_effect from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-itxzlJ/more_itertools/more.py:1481 (16 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 30161.533915999928
+    },
+    {
+      "mutantId": "m-b2f0f242b65ce337addc39f9",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_negative",
+          "exceptionType": "AssertionError",
+          "message": "\"n must be at least 0\" does not match \"Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\""
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_none",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true_with_size_none",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27711.990416999906
+    },
+    {
+      "mutantId": "m-134f60d5e90f3fdf45483080",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_even",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_odd",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true",
+          "exceptionType": "AssertionError",
+          "message": "\"iterable is not divisible by n\" does not match \"n must be at least 0\""
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_false",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_chunked",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.chunked",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.chunked from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-c9VA5o/more_itertools/more.py:215 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.chunked_even",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.chunked_even from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-c9VA5o/more_itertools/more.py:4649 (4 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.intersperse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.intersperse from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-c9VA5o/more_itertools/more.py:980 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.make_decorator",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.make_decorator from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-c9VA5o/more_itertools/more.py:3283 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.side_effect",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.side_effect from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-c9VA5o/more_itertools/more.py:1481 (16 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27658.882166999974
+    },
+    {
+      "mutantId": "m-23ddf2913becded9a36d3e99",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 13355.17112500011
+    },
+    {
+      "mutantId": "m-c38d1937ef5f1bb56a31941d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_even",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_negative",
+          "exceptionType": "AssertionError",
+          "message": "\"n must be at least 0\" does not match \"Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\""
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_odd",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true",
+          "exceptionType": "AssertionError",
+          "message": "\"iterable is not divisible by n\" does not match \"n must be at least 0\""
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_false",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::SideEffectTests::test_chunked",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.chunked",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.chunked from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-fabja5/more_itertools/more.py:215 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.chunked_even",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.chunked_even from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-fabja5/more_itertools/more.py:4649 (4 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.intersperse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.intersperse from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-fabja5/more_itertools/more.py:980 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.make_decorator",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.make_decorator from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-fabja5/more_itertools/more.py:3283 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.side_effect",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.side_effect from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b002/work/existing-1-fabja5/more_itertools/more.py:1481 (16 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27753.302832999965
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-e2a543245f2468fd1302e417",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-6a0544eb8dd6076b48ca20ac",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-b0a8faf6f4c026040d2988cd",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-23ddf2913becded9a36d3e99",
+      "kind": "comparison",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

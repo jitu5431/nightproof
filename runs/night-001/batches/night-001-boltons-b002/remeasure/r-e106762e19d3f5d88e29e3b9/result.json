@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-f28c5c1ae25aa017f58a90ec",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_23f8d5a6e8f0.py::test_get_format_args_type_from_last_char_of_multichar_spec",
+      "exceptionType": "AssertionError",
+      "message": "assert ([(0, <class ...lass 'str'>)]) == ([(0, <class ...ss 'float'>)])\n  \n  At index 0 diff: [(0, <class 'str'>)] != [(0, <class 'int'>)]\n  Use -v to get more diff"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4564.589459000155
+}

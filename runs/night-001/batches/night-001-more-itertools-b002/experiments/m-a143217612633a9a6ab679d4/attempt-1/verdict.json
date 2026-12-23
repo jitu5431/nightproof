@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "reason": "the code is outside the allowed test grammar",
+  "decidedAt": "2026-12-22T23:07:58.009Z",
+  "verificationMs": 0.009750000201165676,
+  "testFile": "tests/test_nightproof_a14321761263.py",
+  "testHash": "81f5d643b5b15af06e4352e1a967eff572858ae1ad08e58e49b2ecba66ca83c3",
+  "patchHash": null,
+  "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools"
+}

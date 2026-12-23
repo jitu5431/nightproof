@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-b02da0a454270c56af8c4323",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_20aee3cc940a.py::test_getitem_caches_only_up_to_given_index",
+      "exceptionType": "StopIteration",
+      "message": ""
+    }
+  ],
+  "executions": 2,
+  "durationMs": 24718.398292000405
+}

@@ -1,0 +1,84 @@
+Write only Python pytest code for one NEW test file. No markdown and no explanation.
+
+The existing tests of boltons.formatutils.get_format_args miss one documented rule. Write the smallest regression test that fails if the rule is broken.
+
+RULE: The current, documented behaviour is correct, but the existing tests also pass after this change, which breaks it. The new test must fail after it.
+--- a/boltons/formatutils.py
++++ b/boltons/formatutils.py
+@@ -180,7 +180,7 @@
+             if len(fname_list) > 1:
+                 raise ValueError('encountered compound format arg: %r' % fname)
+             try:
+-                base_fname = fname_list[0]
++                base_fname = fname_list[-1]
+                 assert base_fname
+             except (IndexError, AssertionError):
+                 raise ValueError('encountered anonymous positional argument')
+
+
+Import only public names defined in boltons.formatutils, using "from boltons.formatutils import ...", and pytest if needed.
+
+Define one or more undecorated test_ functions without arguments. Use plain assert statements, or "with pytest.raises(SomeError):" around exactly one statement.
+
+No other imports, fixtures, marks, skips, xfail, classes, helper functions, private names, files, network or printing.
+
+The current source is correct: every test must pass on it. Do not propose source changes.
+
+Do not use tools, delegate, run commands, modify files or call another agent.
+
+SOURCE:
+
+def get_format_args(fstr):
+    """
+    Turn a format string into two lists of arguments referenced by the
+    format string. One is positional arguments, and the other is named
+    arguments. Each element of the list includes the name and the
+    nominal type of the field.
+
+    # >>> get_format_args("{noun} is {1:d} years old{punct}")
+    # ([(1, <type 'int'>)], [('noun', <type 'str'>), ('punct', <type 'str'>)])
+
+    # XXX: Py3k
+    >>> get_format_args("{noun} is {1:d} years old{punct}") == \
+        ([(1, int)], [('noun', str), ('punct', str)])
+    True
+    """
+    # TODO: memoize
+    formatter = Formatter()
+    fargs, fkwargs, _dedup = [], [], set()
+
+    def _add_arg(argname, type_char='s'):
+        if argname not in _dedup:
+            _dedup.add(argname)
+            argtype = _TYPE_MAP.get(type_char, str)  # TODO: unicode
+            try:
+                fargs.append((int(argname), argtype))
+            except ValueError:
+                fkwargs.append((argname, argtype))
+
+    for lit, fname, fspec, conv in formatter.parse(fstr):
+        if fname is not None:
+            type_char = fspec[-1:]
+            fname_list = re.split('[.[]', fname)
+            if len(fname_list) > 1:
+                raise ValueError('encountered compound format arg: %r' % fname)
+            try:
+                base_fname = fname_list[0]
+                assert base_fname
+            except (IndexError, AssertionError):
+                raise ValueError('encountered anonymous positional argument')
+            _add_arg(fname, type_char)
+            for sublit, subfname, _, _ in formatter.parse(fspec):
+                # TODO: positional and anon args not allowed here.
+                if subfname is not None:
+                    _add_arg(subfname)
+    return fargs, fkwargs
+
+EXISTING TESTS:
+
+def test_get_fstr_args():
+    results = []
+    for t in _TEST_TMPLS:
+        inferred_t = infer_positional_format_args(t)
+        res = get_format_args(inferred_t)
+        assert res

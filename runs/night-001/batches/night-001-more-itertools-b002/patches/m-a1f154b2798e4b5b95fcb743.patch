@@ -1,0 +1,10 @@
+--- /dev/null
++++ b/tests/test_nightproof_a1f154b2798e.py
+@@ -0,0 +1,7 @@
++from more_itertools.more import peekable
++
++
++def test_peekable_index_minus_one_returns_last_remaining_item():
++    p = peekable(['a', 'b', 'c'])
++    assert p[-1] == 'c'
++    assert list(p) == ['a', 'b', 'c']

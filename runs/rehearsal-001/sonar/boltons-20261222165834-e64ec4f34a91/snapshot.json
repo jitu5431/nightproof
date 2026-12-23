@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "boltons-20261222165834-e64ec4f34a91",
+  "target": "boltons",
+  "projectKey": "jitu5431_boltons",
+  "fetchedAt": "2026-12-22T19:34:25.481Z",
+  "commit": "d31d821d56c8f7756af9c30a864077f2e5855321",
+  "analysis": {
+    "key": "cf7b29b3-7856-44d8-8084-8dc2b3b7310f",
+    "date": "2026-12-22T16:58:34+0000",
+    "revision": "d31d821d56c8f7756af9c30a864077f2e5855321"
+  },
+  "binding": "VERIFIED",
+  "files": {
+    "analyses-1.json": "8d1b56631f1ddce7162ffa9c2505587dad4f23bac3c4bb877831698639b1f844",
+    "issues-1.json": "dbb5764e146c6fdd6ca5dc593955bdc95c6bf4b7b3e2d4244382bbfb6ca799dc",
+    "measures-1.json": "109ef4e55c6cb046d317e5e0ff3ee5000edaf1a432fa09c36f9689e9ee1adf3c"
+  },
+  "counts": {
+    "issues": 22,
+    "measuredFiles": 70,
+    "ncloc": 14328
+  },
+  "unmatched": []
+}

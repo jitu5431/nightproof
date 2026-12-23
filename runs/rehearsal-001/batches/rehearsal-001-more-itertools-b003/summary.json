@@ -1,0 +1,307 @@
+{
+  "runId": "rehearsal-001-more-itertools-b003",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-22T21:34:11.276Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 9,
+    "survived": 1,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 25349.473707999918,
+  "p90Ms": 27124.905665999977,
+  "survivalRate": 0.1,
+  "results": [
+    {
+      "mutantId": "m-5e340569871ed8caf7ea7fed",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_negative",
+          "exceptionType": "AssertionError",
+          "message": "\"n must be at least 0\" does not match \"Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize.\""
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25683.248666999978
+    },
+    {
+      "mutantId": "m-ac9e1367a359aff54931a0db",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 14686.001332999906
+    },
+    {
+      "mutantId": "m-1c0b25f4bd821b7a10937ade",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_none",
+          "exceptionType": "ValueError",
+          "message": "n must not be None when using strict mode."
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_odd",
+          "exceptionType": "ValueError",
+          "message": "iterable is not divisible by n."
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by f"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true_with_size_none",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by f"
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_false",
+          "exceptionType": "ValueError",
+          "message": "iterable is not divisible by n."
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n",
+          "exceptionType": "ValueError",
+          "message": "iterable is not divisible by n."
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.chunked",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.chunked from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b003/work/existing-1-mVHknK/more_itertools/more.py:215 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.chunked_even",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.chunked_even from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b003/work/existing-1-mVHknK/more_itertools/more.py:4649 (4 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.intersperse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.intersperse from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b003/work/existing-1-mVHknK/more_itertools/more.py:980 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27124.905665999977
+    },
+    {
+      "mutantId": "m-483f4457c4a250eac4aa6cd9",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true",
+          "exceptionType": "AssertionError",
+          "message": "\"iterable is not divisible by n\" does not match \"n must not be None when using strict mode.\""
+        },
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true_with_size_none",
+          "exceptionType": "AssertionError",
+          "message": "\"n must not be None when using strict mode.\" does not match \"iterable is not divisible by n.\""
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25307.075334000052
+    },
+    {
+      "mutantId": "m-bf75e064733018f6cf1ef12e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true",
+          "exceptionType": "ValueError",
+          "message": "iterable is not divisible by n."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26041.290750999935
+    },
+    {
+      "mutantId": "m-4f984c32a45d2d2233522487",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::ChunkedTests::test_strict_being_true",
+          "exceptionType": "ValueError",
+          "message": "iterable is not divisible by n."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25224.01120800001
+    },
+    {
+      "mutantId": "m-892fbecbe6ded1908abb7090",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::FirstTests::test_many",
+          "exceptionType": "AssertionError",
+          "message": "None != 0"
+        },
+        {
+          "testId": "tests/test_more.py::FirstTests::test_one",
+          "exceptionType": "AssertionError",
+          "message": "None != 3"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.first",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.first from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b003/work/existing-1-YXMtJk/more_itertools/more.py:253 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25349.473707999918
+    },
+    {
+      "mutantId": "m-23bd749e882cfd5433656cd5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::FirstTests::test_default",
+          "exceptionType": "ValueError",
+          "message": "first() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::FirstTests::test_empty",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.first",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.first from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b003/work/existing-1-M3ASKl/more_itertools/more.py:253 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27124.18829099997
+    },
+    {
+      "mutantId": "m-d882bb32deaf392e07c2e2b3",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::FirstTests::test_default",
+          "exceptionType": "AssertionError",
+          "message": "None != 'boo'"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.first",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.first from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b003/work/existing-1-Ok4D2C/more_itertools/more.py:253 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25012.226582999923
+    },
+    {
+      "mutantId": "m-4ae7fabdf74fc7fb13ed59b4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "'range_iterator' object is not reversible"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "'range_iterator' object is not reversible"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "'IterOnlyRange' object is not reversible"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_default",
+          "exceptionType": "TypeError",
+          "message": "'list_iterator' object is not reversible"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_empty",
+          "exceptionType": "TypeError",
+          "message": "'range_iterator' object is not reversible"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_reversed_is_none",
+          "exceptionType": "TypeError",
+          "message": "'ReversedIsNone' object is not reversible"
+        },
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "'itertools.islice' object is not reversible"
+        },
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_default_value",
+          "exceptionType": "TypeError",
+          "message": "'itertools.islice' object is not reversible"
+        },
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_empty_iterable_no_default",
+          "exceptionType": "TypeError",
+          "message": "'itertools.islice' object is not reversible"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_long",
+          "exceptionType": "TypeError",
+          "message": "'enumerate' object is not reversible"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_multiplicity",
+          "exceptionType": "TypeError",
+          "message": "'enumerate' object is not reversible"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_r_equal_to_n",
+          "exceptionType": "TypeError",
+          "message": "'enumerate' object is not reversible"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_r_less_than_n",
+          "exceptionType": "TypeError",
+          "message": "'enumerate' object is not reversible"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.combination_index",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.combination_index from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b003/work/existing-1-ZkF0aa/more_itertools/more.py:4508 (1 example)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.nth_or_last",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.nth_or_last from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b003/work/existing-1-ZkF0aa/more_itertools/more.py:305 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27302.600666999933
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-ac9e1367a359aff54931a0db",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "a93b5eb6ac1078aad0f391e1f5927b4b60a1f3459daabf0ce72122fb790a1600",
+  "selection": [
+    "tests/test_nightproof_6b1cef36ef87.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/experiments/m-6b1cef36ef8799558f6a2cde/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_6b1cef36ef87.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/generated-mutant-2-iohhyu",
+    "startedAt": "2026-12-23T02:26:53.157Z",
+    "finishedAt": "2026-12-23T02:26:53.329Z",
+    "durationMs": 172.18554200045764,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________ test_threshold_counter_rejects_zero_threshold _________________\ntests/test_nightproof_6b1cef36ef87.py:8: in test_threshold_counter_rejects_zero_threshold\n    ThresholdCounter(threshold=0)\nboltons/cacheutils.py:693: in __init__\n    self._thresh_count = math.ceil(1 / threshold)\n                                   ^^^^^^^^^^^^^\nE   ZeroDivisionError: division by zero\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_6b1cef36ef87.py::test_threshold_counter_rejects_zero_threshold\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "4f497288a4b537e406773b7621f781860bcc7c73862fa3ad0b855736f8e9a75f"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "23ed2e2c138207a81e5b5e7725f129d62eb630cd3ff22b15d77fdd55b6af9728",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.cacheutils": "boltons/cacheutils.py",
+      "boltons.typeutils": "boltons/typeutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_6b1cef36ef87.py::test_threshold_counter_rejects_zero_threshold",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "ZeroDivisionError",
+        "exceptionMessage": "division by zero",
+        "path": "boltons/cacheutils.py",
+        "line": 693,
+        "testLine": 8
+      }
+    ]
+  },
+  "elapsedMs": 262.2329999990761
+}

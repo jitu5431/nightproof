@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "2579318cbdb01824e43a4b6a2361b24b4c6f84db826a08429a8199cfef0104e5",
+  "selection": [
+    "tests/test_nightproof_058169b76c78.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/experiments/m-058169b76c78978b8fe0181e/attempt-1/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_058169b76c78.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/generated-mutant-1-iDcnU3",
+    "startedAt": "2026-12-23T03:40:18.925Z",
+    "finishedAt": "2026-12-23T03:40:19.110Z",
+    "durationMs": 184.56174999848008,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________ test_slice_with_explicit_zero_start_does_not_exhaust_source __________\ntests/test_nightproof_058169b76c78.py:8: in test_slice_with_explicit_zero_start_does_not_exhaust_source\n    assert list(source)[-1:] == [99]\nE   assert [] == [99]\nE     \nE     Right contains one more item: 99\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_058169b76c78.py::test_slice_with_explicit_zero_start_does_not_exhaust_source\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "d67f5a99007aaa864d077e130e63e90c7500a8a0099f12990fa4d27cdc764755"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "25de7bef9836f0a83e475b0290d74518089ce27d700a0100a924408ce41d6ad9",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_058169b76c78.py::test_slice_with_explicit_zero_start_does_not_exhaust_source",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert [] == [99]\n  \n  Right contains one more item: 99\n  Use -v to get more diff",
+        "path": "tests/test_nightproof_058169b76c78.py",
+        "line": 8,
+        "testLine": 8
+      }
+    ]
+  },
+  "elapsedMs": 273.6049170009792
+}

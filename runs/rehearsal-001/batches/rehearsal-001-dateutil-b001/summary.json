@@ -1,0 +1,543 @@
+{
+  "runId": "rehearsal-001-dateutil-b001",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-22T21:18:50.271Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 9,
+    "survived": 1,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 3242.2553330000082,
+  "p90Ms": 4985.845791,
+  "survivalRate": 0.1,
+  "results": [
+    {
+      "mutantId": "m-8ff1f478ed8f3e7852ba8432",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_relativedelta.py::RelativeDeltaTest::test15thISOYearWeek",
+          "exceptionType": "AssertionError",
+          "message": "datetime.date(2003, 4, 14) != datetime.date(2003, 4, 7)"
+        },
+        {
+          "testId": "tests/test_relativedelta.py::RelativeDeltaTest::testInequalityWeekdays",
+          "exceptionType": "AssertionError",
+          "message": "True is not false"
+        },
+        {
+          "testId": "tests/test_relativedelta.py::RelativeDeltaTest::testLastFridayInThisMonth",
+          "exceptionType": "AssertionError",
+          "message": "datetime.date(2003, 10, 3) != datetime.date(2003, 9, 26)"
+        },
+        {
+          "testId": "tests/test_relativedelta.py::RelativeDeltaTest::testRelativeDeltaRepr",
+          "exceptionType": "AssertionError",
+          "message": "'relativedelta(month=3, weekday=SU, hour=3)' != 'relativedelta(month=3, weekday=SU(+3), hour=3)'\n- relativedelta(month=3, weekday=SU, hour=3)\n+ relativedelta(month=3, weekday=SU(+3), hour=3)\n?                                  ++++\n"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByMonthAndNWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[18 chars], 1, 1, 9, 0), datetime.datetime(1998, 1, 6, 9[37 chars], 0)] != [date[18 chars], 1, 6, 9, 0), datetime.datetime(1998, 1, 29, [38 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1998, 1, 1, 9, 0)\ndatetime.datetime(1998, 1, 6, 9, 0)\n\n- [datetime.datetime(1998, 1, 1, 9, 0),\n?                             ^\n\n+ [datetime.datetime(1998, 1, 6, 9, 0),\n?                             ^\n\n-  datetime.datetime(1998, 1, 6, 9, 0),\n?                             ^^^\n\n+  date"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByMonthAndNWeekDayLarge",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[19 chars] 1, 1, 9, 0), datetime.datetime(1998, 1, 6, 9,[36 chars], 0)] != [date[19 chars] 1, 15, 9, 0), datetime.datetime(1998, 1, 20, [39 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1998, 1, 1, 9, 0)\ndatetime.datetime(1998, 1, 15, 9, 0)\n\n- [datetime.datetime(1998, 1, 1, 9, 0),\n+ [datetime.datetime(1998, 1, 15, 9, 0),\n?                              +\n\n-  datetime.datetime(1998, 1, 6, 9, 0),\n?                             ^\n\n+  datetime.datetime(1998, 1, 20, 9, 0)"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByNWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[45 chars]etime(1997, 9, 4, 9, 0), datetime.datetime(1997, 9, 9, 9, 0)] != [date[45 chars]etime(1997, 9, 25, 9, 0), datetime.datetime(1997, 10, 7, 9, 0)]\n\nFirst differing element 1:\ndatetime.datetime(1997, 9, 4, 9, 0)\ndatetime.datetime(1997, 9, 25, 9, 0)\n\n  [datetime.datetime(1997, 9, 2, 9, 0),\n-  datetime.datetime(1997, 9, 4, 9, 0),\n?                             ^\n\n+  datetime.datetime(1997, 9, 25, 9, 0),\n?                             ^^\n\n-  datetime.datetime(1997, 9, 9, 9, 0"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByNWeekDayLarge",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[18 chars], 9, 2, 9, 0), datetime.datetime(1997, 9, 4, 9[37 chars], 0)] != [date[18 chars], 9, 11, 9, 0), datetime.datetime(1997, 9, 16,[41 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 2, 9, 0)\ndatetime.datetime(1997, 9, 11, 9, 0)\n\n- [datetime.datetime(1997, 9, 2, 9, 0),\n?                             ^\n\n+ [datetime.datetime(1997, 9, 11, 9, 0),\n?                             ^^\n\n-  datetime.datetime(1997, 9, 4, 9, 0),\n?                             ^\n\n+  dat"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[18 chars], 9, 8, 0, 0), datetime.datetime(1997, 9, 15, [387 chars], 0)] != [date[18 chars], 9, 15, 0, 0), datetime.datetime(1997, 10, 20[42 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 8, 0, 0)\ndatetime.datetime(1997, 9, 15, 0, 0)\n\nFirst list contains 9 additional elements.\nFirst extra element 3:\ndatetime.datetime(1997, 9, 29, 0, 0)\n\nDiff is 676 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testStrNWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[15 chars]997, 9, 2, 9, 0), datetime.datetime(1997, 9, 4[40 chars], 0)] != [date[15 chars]997, 12, 25, 9, 0), datetime.datetime(1998, 1,[44 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 2, 9, 0)\ndatetime.datetime(1997, 12, 25, 9, 0)\n\n- [datetime.datetime(1997, 9, 2, 9, 0),\n?                            ------\n\n+ [datetime.datetime(1997, 12, 25, 9, 0),\n?                          ++++++++\n\n-  datetime.datetime(1997, 9, 4, 9, 0),\n?                       ^    -"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testStrUntil",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[15 chars]997, 9, 2, 9, 0), datetime.datetime(1997, 9, 4[5260 chars], 0)] != [date[15 chars]997, 12, 25, 9, 0), datetime.datetime(1998, 1,[44 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 2, 9, 0)\ndatetime.datetime(1997, 12, 25, 9, 0)\n\nFirst list contains 137 additional elements.\nFirst extra element 3:\ndatetime.datetime(1997, 9, 11, 9, 0)\n\nDiff is 5803 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[18 chars], 9, 8, 0, 0), datetime.datetime(1997, 9, 15, [387 chars], 0)] != [date[18 chars], 9, 15, 0, 0), datetime.datetime(1997, 10, 20[42 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 8, 0, 0)\ndatetime.datetime(1997, 9, 15, 0, 0)\n\nFirst list contains 9 additional elements.\nFirst extra element 3:\ndatetime.datetime(1997, 9, 29, 0, 0)\n\nDiff is 676 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByMonthAndNWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[18 chars], 1, 1, 9, 0), datetime.datetime(1998, 1, 6, 9[37 chars], 0)] != [date[18 chars], 1, 6, 9, 0), datetime.datetime(1998, 1, 29, [38 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1998, 1, 1, 9, 0)\ndatetime.datetime(1998, 1, 6, 9, 0)\n\n- [datetime.datetime(1998, 1, 1, 9, 0),\n?                             ^\n\n+ [datetime.datetime(1998, 1, 6, 9, 0),\n?                             ^\n\n-  datetime.datetime(1998, 1, 6, 9, 0),\n?                             ^^^\n\n+  date"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByMonthAndNWeekDayLarge",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[19 chars] 1, 1, 9, 0), datetime.datetime(1998, 1, 6, 9,[36 chars], 0)] != [date[19 chars] 1, 15, 9, 0), datetime.datetime(1998, 1, 20, [39 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1998, 1, 1, 9, 0)\ndatetime.datetime(1998, 1, 15, 9, 0)\n\n- [datetime.datetime(1998, 1, 1, 9, 0),\n+ [datetime.datetime(1998, 1, 15, 9, 0),\n?                              +\n\n-  datetime.datetime(1998, 1, 6, 9, 0),\n?                             ^\n\n+  datetime.datetime(1998, 1, 20, 9, 0)"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByNWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[15 chars]997, 9, 2, 9, 0), datetime.datetime(1997, 9, 4[40 chars], 0)] != [date[15 chars]997, 12, 25, 9, 0), datetime.datetime(1998, 1,[44 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 2, 9, 0)\ndatetime.datetime(1997, 12, 25, 9, 0)\n\n- [datetime.datetime(1997, 9, 2, 9, 0),\n?                            ------\n\n+ [datetime.datetime(1997, 12, 25, 9, 0),\n?                          ++++++++\n\n-  datetime.datetime(1997, 9, 4, 9, 0),\n?                       ^    -"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByNWeekDayLarge",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[15 chars]997, 9, 2, 9, 0), datetime.datetime(1997, 9, 4[40 chars], 0)] != [date[15 chars]997, 12, 11, 9, 0), datetime.datetime(1998, 1,[45 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 2, 9, 0)\ndatetime.datetime(1997, 12, 11, 9, 0)\n\n- [datetime.datetime(1997, 9, 2, 9, 0),\n?                            ------\n\n+ [datetime.datetime(1997, 12, 11, 9, 0),\n?                          ++++++++\n\n-  datetime.datetime(1997, 9, 4, 9, 0),\n?                       ^    -"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testInvalidNthWeekday",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayCallable",
+          "exceptionType": "AssertionError",
+          "message": "MO != MO(+1)"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEquality",
+          "exceptionType": "AssertionError",
+          "message": "TH == TH"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEqualitySubclass",
+          "exceptionType": "AssertionError",
+          "message": "TU == <tests.test_rrule.WeekdayTest.testWeekdayEqualitySubclass.<locals>.BasicNWeekday object at 0x1074ffd10>"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayReprWithN",
+          "exceptionType": "AssertionError",
+          "message": "'WE' != 'WE(+1)'\n- WE\n+ WE(+1)\n"
+        },
+        {
+          "testId": "tests/test_rrule.py::test_cached_rule_preserves_options_and_timezone[deepcopy]",
+          "exceptionType": "AssertionError",
+          "message": "assert [datetime.dat...info=tzutc())] == [datetime.dat...info=tzutc())]\n  \n  At index 1 diff: datetime.datetime(2024, 1, 8, 9, 0, tzinfo=tzutc()) != datetime.datetime(2024, 2, 5, 9, 0, tzinfo=tzutc())\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_rrule.py::test_cached_rule_preserves_options_and_timezone[pickle-2]",
+          "exceptionType": "AssertionError",
+          "message": "assert [datetime.dat...info=tzutc())] == [datetime.dat...info=tzutc())]\n  \n  At index 1 diff: datetime.datetime(2024, 1, 8, 9, 0, tzinfo=tzutc()) != datetime.datetime(2024, 2, 5, 9, 0, tzinfo=tzutc())\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_rrule.py::test_cached_rule_preserves_options_and_timezone[pickle-3]",
+          "exceptionType": "AssertionError",
+          "message": "assert [datetime.dat...info=tzutc())] == [datetime.dat...info=tzutc())]\n  \n  At index 1 diff: datetime.datetime(2024, 1, 8, 9, 0, tzinfo=tzutc()) != datetime.datetime(2024, 2, 5, 9, 0, tzinfo=tzutc())\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_rrule.py::test_cached_rule_preserves_options_and_timezone[pickle-4]",
+          "exceptionType": "AssertionError",
+          "message": "assert [datetime.dat...info=tzutc())] == [datetime.dat...info=tzutc())]\n  \n  At index 1 diff: datetime.datetime(2024, 1, 8, 9, 0, tzinfo=tzutc()) != datetime.datetime(2024, 2, 5, 9, 0, tzinfo=tzutc())\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_rrule.py::test_cached_rule_preserves_options_and_timezone[pickle-5]",
+          "exceptionType": "AssertionError",
+          "message": "assert [datetime.dat...info=tzutc())] == [datetime.dat...info=tzutc())]\n  \n  At index 1 diff: datetime.datetime(2024, 1, 8, 9, 0, tzinfo=tzutc()) != datetime.datetime(2024, 2, 5, 9, 0, tzinfo=tzutc())\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4985.845791
+    },
+    {
+      "mutantId": "m-2a1a4d663c10e2d9c523dad0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_relativedelta.py::RelativeDeltaTest::test15thISOYearWeek",
+          "exceptionType": "AssertionError",
+          "message": "datetime.date(2003, 4, 14) != datetime.date(2003, 4, 7)"
+        },
+        {
+          "testId": "tests/test_relativedelta.py::RelativeDeltaTest::testInequalityWeekdays",
+          "exceptionType": "AssertionError",
+          "message": "True is not false"
+        },
+        {
+          "testId": "tests/test_relativedelta.py::RelativeDeltaTest::testLastFridayInThisMonth",
+          "exceptionType": "AssertionError",
+          "message": "datetime.date(2003, 10, 3) != datetime.date(2003, 9, 26)"
+        },
+        {
+          "testId": "tests/test_relativedelta.py::RelativeDeltaTest::testRelativeDeltaRepr",
+          "exceptionType": "AssertionError",
+          "message": "'relativedelta(month=3, weekday=SU, hour=3)' != 'relativedelta(month=3, weekday=SU(+3), hour=3)'\n- relativedelta(month=3, weekday=SU, hour=3)\n+ relativedelta(month=3, weekday=SU(+3), hour=3)\n?                                  ++++\n"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByMonthAndNWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[18 chars], 1, 1, 9, 0), datetime.datetime(1998, 1, 6, 9[37 chars], 0)] != [date[18 chars], 1, 6, 9, 0), datetime.datetime(1998, 1, 29, [38 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1998, 1, 1, 9, 0)\ndatetime.datetime(1998, 1, 6, 9, 0)\n\n- [datetime.datetime(1998, 1, 1, 9, 0),\n?                             ^\n\n+ [datetime.datetime(1998, 1, 6, 9, 0),\n?                             ^\n\n-  datetime.datetime(1998, 1, 6, 9, 0),\n?                             ^^^\n\n+  date"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByMonthAndNWeekDayLarge",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[19 chars] 1, 1, 9, 0), datetime.datetime(1998, 1, 6, 9,[36 chars], 0)] != [date[19 chars] 1, 15, 9, 0), datetime.datetime(1998, 1, 20, [39 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1998, 1, 1, 9, 0)\ndatetime.datetime(1998, 1, 15, 9, 0)\n\n- [datetime.datetime(1998, 1, 1, 9, 0),\n+ [datetime.datetime(1998, 1, 15, 9, 0),\n?                              +\n\n-  datetime.datetime(1998, 1, 6, 9, 0),\n?                             ^\n\n+  datetime.datetime(1998, 1, 20, 9, 0)"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByNWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[45 chars]etime(1997, 9, 4, 9, 0), datetime.datetime(1997, 9, 9, 9, 0)] != [date[45 chars]etime(1997, 9, 25, 9, 0), datetime.datetime(1997, 10, 7, 9, 0)]\n\nFirst differing element 1:\ndatetime.datetime(1997, 9, 4, 9, 0)\ndatetime.datetime(1997, 9, 25, 9, 0)\n\n  [datetime.datetime(1997, 9, 2, 9, 0),\n-  datetime.datetime(1997, 9, 4, 9, 0),\n?                             ^\n\n+  datetime.datetime(1997, 9, 25, 9, 0),\n?                             ^^\n\n-  datetime.datetime(1997, 9, 9, 9, 0"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByNWeekDayLarge",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[18 chars], 9, 2, 9, 0), datetime.datetime(1997, 9, 4, 9[37 chars], 0)] != [date[18 chars], 9, 11, 9, 0), datetime.datetime(1997, 9, 16,[41 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 2, 9, 0)\ndatetime.datetime(1997, 9, 11, 9, 0)\n\n- [datetime.datetime(1997, 9, 2, 9, 0),\n?                             ^\n\n+ [datetime.datetime(1997, 9, 11, 9, 0),\n?                             ^^\n\n-  datetime.datetime(1997, 9, 4, 9, 0),\n?                             ^\n\n+  dat"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testMonthlyByWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[18 chars], 9, 8, 0, 0), datetime.datetime(1997, 9, 15, [387 chars], 0)] != [date[18 chars], 9, 15, 0, 0), datetime.datetime(1997, 10, 20[42 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 8, 0, 0)\ndatetime.datetime(1997, 9, 15, 0, 0)\n\nFirst list contains 9 additional elements.\nFirst extra element 3:\ndatetime.datetime(1997, 9, 29, 0, 0)\n\nDiff is 676 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testStrNWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[15 chars]997, 9, 2, 9, 0), datetime.datetime(1997, 9, 4[40 chars], 0)] != [date[15 chars]997, 12, 25, 9, 0), datetime.datetime(1998, 1,[44 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 2, 9, 0)\ndatetime.datetime(1997, 12, 25, 9, 0)\n\n- [datetime.datetime(1997, 9, 2, 9, 0),\n?                            ------\n\n+ [datetime.datetime(1997, 12, 25, 9, 0),\n?                          ++++++++\n\n-  datetime.datetime(1997, 9, 4, 9, 0),\n?                       ^    -"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testStrUntil",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[15 chars]997, 9, 2, 9, 0), datetime.datetime(1997, 9, 4[5260 chars], 0)] != [date[15 chars]997, 12, 25, 9, 0), datetime.datetime(1998, 1,[44 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 2, 9, 0)\ndatetime.datetime(1997, 12, 25, 9, 0)\n\nFirst list contains 137 additional elements.\nFirst extra element 3:\ndatetime.datetime(1997, 9, 11, 9, 0)\n\nDiff is 5803 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testToStrMonthlyByWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[18 chars], 9, 8, 0, 0), datetime.datetime(1997, 9, 15, [387 chars], 0)] != [date[18 chars], 9, 15, 0, 0), datetime.datetime(1997, 10, 20[42 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 8, 0, 0)\ndatetime.datetime(1997, 9, 15, 0, 0)\n\nFirst list contains 9 additional elements.\nFirst extra element 3:\ndatetime.datetime(1997, 9, 29, 0, 0)\n\nDiff is 676 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByMonthAndNWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[18 chars], 1, 1, 9, 0), datetime.datetime(1998, 1, 6, 9[37 chars], 0)] != [date[18 chars], 1, 6, 9, 0), datetime.datetime(1998, 1, 29, [38 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1998, 1, 1, 9, 0)\ndatetime.datetime(1998, 1, 6, 9, 0)\n\n- [datetime.datetime(1998, 1, 1, 9, 0),\n?                             ^\n\n+ [datetime.datetime(1998, 1, 6, 9, 0),\n?                             ^\n\n-  datetime.datetime(1998, 1, 6, 9, 0),\n?                             ^^^\n\n+  date"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByMonthAndNWeekDayLarge",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[19 chars] 1, 1, 9, 0), datetime.datetime(1998, 1, 6, 9,[36 chars], 0)] != [date[19 chars] 1, 15, 9, 0), datetime.datetime(1998, 1, 20, [39 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1998, 1, 1, 9, 0)\ndatetime.datetime(1998, 1, 15, 9, 0)\n\n- [datetime.datetime(1998, 1, 1, 9, 0),\n+ [datetime.datetime(1998, 1, 15, 9, 0),\n?                              +\n\n-  datetime.datetime(1998, 1, 6, 9, 0),\n?                             ^\n\n+  datetime.datetime(1998, 1, 20, 9, 0)"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByNWeekDay",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[15 chars]997, 9, 2, 9, 0), datetime.datetime(1997, 9, 4[40 chars], 0)] != [date[15 chars]997, 12, 25, 9, 0), datetime.datetime(1998, 1,[44 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 2, 9, 0)\ndatetime.datetime(1997, 12, 25, 9, 0)\n\n- [datetime.datetime(1997, 9, 2, 9, 0),\n?                            ------\n\n+ [datetime.datetime(1997, 12, 25, 9, 0),\n?                          ++++++++\n\n-  datetime.datetime(1997, 9, 4, 9, 0),\n?                       ^    -"
+        },
+        {
+          "testId": "tests/test_rrule.py::RRuleTest::testYearlyByNWeekDayLarge",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [date[15 chars]997, 9, 2, 9, 0), datetime.datetime(1997, 9, 4[40 chars], 0)] != [date[15 chars]997, 12, 11, 9, 0), datetime.datetime(1998, 1,[45 chars], 0)]\n\nFirst differing element 0:\ndatetime.datetime(1997, 9, 2, 9, 0)\ndatetime.datetime(1997, 12, 11, 9, 0)\n\n- [datetime.datetime(1997, 9, 2, 9, 0),\n?                            ------\n\n+ [datetime.datetime(1997, 12, 11, 9, 0),\n?                          ++++++++\n\n-  datetime.datetime(1997, 9, 4, 9, 0),\n?                       ^    -"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testInvalidNthWeekday",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayCallable",
+          "exceptionType": "AssertionError",
+          "message": "MO != MO(+1)"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEquality",
+          "exceptionType": "AssertionError",
+          "message": "TH == TH"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEqualitySubclass",
+          "exceptionType": "AssertionError",
+          "message": "TU == <tests.test_rrule.WeekdayTest.testWeekdayEqualitySubclass.<locals>.BasicNWeekday object at 0x1094ca8a0>"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayReprWithN",
+          "exceptionType": "AssertionError",
+          "message": "'WE' != 'WE(+1)'\n- WE\n+ WE(+1)\n"
+        },
+        {
+          "testId": "tests/test_rrule.py::test_cached_rule_preserves_options_and_timezone[deepcopy]",
+          "exceptionType": "AssertionError",
+          "message": "assert [datetime.dat...info=tzutc())] == [datetime.dat...info=tzutc())]\n  \n  At index 1 diff: datetime.datetime(2024, 1, 8, 9, 0, tzinfo=tzutc()) != datetime.datetime(2024, 2, 5, 9, 0, tzinfo=tzutc())\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_rrule.py::test_cached_rule_preserves_options_and_timezone[pickle-2]",
+          "exceptionType": "AssertionError",
+          "message": "assert [datetime.dat...info=tzutc())] == [datetime.dat...info=tzutc())]\n  \n  At index 1 diff: datetime.datetime(2024, 1, 8, 9, 0, tzinfo=tzutc()) != datetime.datetime(2024, 2, 5, 9, 0, tzinfo=tzutc())\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_rrule.py::test_cached_rule_preserves_options_and_timezone[pickle-3]",
+          "exceptionType": "AssertionError",
+          "message": "assert [datetime.dat...info=tzutc())] == [datetime.dat...info=tzutc())]\n  \n  At index 1 diff: datetime.datetime(2024, 1, 8, 9, 0, tzinfo=tzutc()) != datetime.datetime(2024, 2, 5, 9, 0, tzinfo=tzutc())\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_rrule.py::test_cached_rule_preserves_options_and_timezone[pickle-4]",
+          "exceptionType": "AssertionError",
+          "message": "assert [datetime.dat...info=tzutc())] == [datetime.dat...info=tzutc())]\n  \n  At index 1 diff: datetime.datetime(2024, 1, 8, 9, 0, tzinfo=tzutc()) != datetime.datetime(2024, 2, 5, 9, 0, tzinfo=tzutc())\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_rrule.py::test_cached_rule_preserves_options_and_timezone[pickle-5]",
+          "exceptionType": "AssertionError",
+          "message": "assert [datetime.dat...info=tzutc())] == [datetime.dat...info=tzutc())]\n  \n  At index 1 diff: datetime.datetime(2024, 1, 8, 9, 0, tzinfo=tzutc()) != datetime.datetime(2024, 2, 5, 9, 0, tzinfo=tzutc())\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 5009.361292000001
+    },
+    {
+      "mutantId": "m-b7c418a457a8c267f40ecaac",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1509.7817910000012
+    },
+    {
+      "mutantId": "m-63e7380bb4f4a662ea6d8c93",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEquality",
+          "exceptionType": "AssertionError",
+          "message": "TH == TH(-1)"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEqualitySubclass",
+          "exceptionType": "AssertionError",
+          "message": "MO == <tests.test_rrule.WeekdayTest.testWeekdayEqualitySubclass.<locals>.BasicWeekday object at 0x10bbd8b30>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3242.2553330000082
+    },
+    {
+      "mutantId": "m-3e26f1a1f6bb1fff5c912ca2",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayCallable",
+          "exceptionType": "AssertionError",
+          "message": "MO(+1) != MO(+1)"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEquality",
+          "exceptionType": "AssertionError",
+          "message": "TH == TH(-1)"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEqualitySubclass",
+          "exceptionType": "AssertionError",
+          "message": "TU != <tests.test_rrule.WeekdayTest.testWeekday[57 chars]0b00>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3310.0135840000003
+    },
+    {
+      "mutantId": "m-80567605c12cc4f36296fa86",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayCallable",
+          "exceptionType": "AssertionError",
+          "message": "MO(+1) != MO(+1)"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEqualitySubclass",
+          "exceptionType": "AssertionError",
+          "message": "TU != <tests.test_rrule.WeekdayTest.testWeekday[57 chars]39b0>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3285.9005000000034
+    },
+    {
+      "mutantId": "m-73566c172d38e73abe9fd0bf",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEquality",
+          "exceptionType": "AssertionError",
+          "message": "TH == TH(-1)"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEqualitySubclass",
+          "exceptionType": "AssertionError",
+          "message": "MO == <tests.test_rrule.WeekdayTest.testWeekdayEqualitySubclass.<locals>.BasicWeekday object at 0x107cac6b0>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3201.120956999992
+    },
+    {
+      "mutantId": "m-6a51c0ae41c97c70f9c153ce",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayCallable",
+          "exceptionType": "AssertionError",
+          "message": "MO(+1) != MO(+1)"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEquality",
+          "exceptionType": "AssertionError",
+          "message": "TH == TH(-1)"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEqualitySubclass",
+          "exceptionType": "AssertionError",
+          "message": "TU != <tests.test_rrule.WeekdayTest.testWeekday[57 chars]4440>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3520.520166999995
+    },
+    {
+      "mutantId": "m-5ee1e041fb779c74689b0f46",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEquality",
+          "exceptionType": "AssertionError",
+          "message": "TH == TH(-1)"
+        },
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEqualitySubclass",
+          "exceptionType": "AssertionError",
+          "message": "TU(+3) == <tests.test_rrule.WeekdayTest.testWeekdayEqualitySubclass.<locals>.BasicNWeekday object at 0x107b5bcb0>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3175.270457999999
+    },
+    {
+      "mutantId": "m-2869ca7c87391fead17998c0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_rrule.py::WeekdayTest::testWeekdayEqualitySubclass",
+          "exceptionType": "AssertionError",
+          "message": "MO == <tests.test_rrule.WeekdayTest.testWeekdayEqualitySubclass.<locals>.BasicWeekday object at 0x10bff3fe0>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3151.409541999994
+    }
+  ],
+  "verdicts": [
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-22T21:18:45.450Z",
+      "verificationMs": 2994.870916999993,
+      "testFile": "tests/test_nightproof_b7c418a457a8.py",
+      "testHash": "1d341b5b6d028b9948b7fde60ff11cff5b8f3750c9f9318966a5cba8ab8e284f",
+      "patchHash": "8dbedd58882791b679f3f036cf85f3ee8f30d6af5051a90bd0c060540bbf6605",
+      "licence": "Written against dateutil (Apache-2.0 OR BSD-3-Clause); see LICENSE.dateutil",
+      "mutantId": "m-b7c418a457a8c267f40ecaac",
+      "attempt": 1
+    }
+  ],
+  "modelCalls": [
+    {
+      "mutantId": "m-b7c418a457a8c267f40ecaac",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:18:36.288Z",
+      "durationMs": 6074.952166999996,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 10339,
+        "usage.turn.output_tokens": 68,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 0,
+        "usage.turn.cache_write_input_tokens": 10337,
+        "usage.turn.cache_write_1h_input_tokens": 10337,
+        "usage.turn.provider_requests.0.input_tokens": 10339,
+        "usage.turn.provider_requests.0.cached_input_tokens": 0,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 10337,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 10337,
+        "usage.turn.provider_requests.0.output_tokens": 68,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9123,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5441,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    }
+  ],
+  "survivorCyclesMs": [
+    9069.823083999989
+  ],
+  "survivors": [
+    {
+      "mutantId": "m-b7c418a457a8c267f40ecaac",
+      "kind": "boolean-operand-removal",
+      "file": "src/dateutil/_common.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 9069.823083999989
+    }
+  ],
+  "remeasure": {
+    "tests": [
+      {
+        "file": "tests/test_nightproof_b7c418a457a8.py",
+        "hash": "1d341b5b6d028b9948b7fde60ff11cff5b8f3750c9f9318966a5cba8ab8e284f"
+      }
+    ],
+    "durationMs": 3082.626040999996,
+    "results": [
+      {
+        "mutantId": "m-b7c418a457a8c267f40ecaac",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_b7c418a457a8.py::test_weekdays_with_same_n_but_different_day_are_not_equal",
+            "exceptionType": "AssertionError",
+            "message": "assert (MO(+1) == TU(+1)) is False\n +  where MO(+1) = weekday(0, 1)\n +  and   TU(+1) = weekday(1, 1)"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 3082.626040999996,
+        "id": "r-57487b660b92ceca90d4c44d",
+        "before": "survived"
+      }
+    ],
+    "possiblyEquivalentExcluded": 0,
+    "before": {
+      "killed": 9,
+      "survived": 1,
+      "uncertain": 0,
+      "invalid": 0,
+      "timeouts": 0,
+      "detection": 0.9
+    },
+    "after": {
+      "killed": 10,
+      "survived": 0,
+      "uncertain": 0,
+      "invalid": 0,
+      "timeouts": 0,
+      "detection": 1
+    }
+  },
+  "waitingMs": 0
+}

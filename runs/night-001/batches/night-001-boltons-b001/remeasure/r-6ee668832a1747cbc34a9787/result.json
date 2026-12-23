@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-b358d728d176c79928c14c41",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_b358d728d176.py::test_backoff_iter_positive_jitter_stays_within_base_curve",
+      "exceptionType": "AssertionError",
+      "message": "assert False\n +  where False = all(<generator object test_backoff_iter_positive_jitter_stays_within_base_curve.<locals>.<genexpr> at 0x10ab6a5e0>)"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4677.9005829999805
+}

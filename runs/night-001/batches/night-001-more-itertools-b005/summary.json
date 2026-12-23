@@ -1,0 +1,3211 @@
+{
+  "runId": "night-001-more-itertools-b005",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T01:54:28.148Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 36,
+    "survived": 4,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 25270.909041998908,
+  "p90Ms": 30852.201167000458,
+  "survivalRate": 0.1,
+  "results": [
+    {
+      "mutantId": "m-c63fa2175e1c4a15452db948",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_even",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n_zero",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_nested",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_not_iterable",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_odd",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.intersperse",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.intersperse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-wdbPM9/more_itertools/more.py:980 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25374.962791999802
+    },
+    {
+      "mutantId": "m-2020feed6842448069fe027a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['0', '_', '1', '_', '2', '_', '3', '_', '4', '_', '5'] != ['0', '1', '_', '2', '3', '_', '4', '5']\n\nFirst differing element 1:\n'_'\n'1'\n\nFirst list contains 3 additional elements.\nFirst extra element 8:\n'4'\n\n- ['0', '_', '1', '_', '2', '_', '3', '_', '4', '_', '5']\n+ ['0', '1', '_', '2', '3', '_', '4', '5']"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.intersperse",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.intersperse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-ES8QUh/more_itertools/more.py:980 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24597.309541000053
+    },
+    {
+      "mutantId": "m-364de62d57cedaac68913b41",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['0', '_', '1', '_', '2', '_', '3', '_', '4', '_', '5'] != ['0', '1', '_', '2', '3', '_', '4', '5']\n\nFirst differing element 1:\n'_'\n'1'\n\nFirst list contains 3 additional elements.\nFirst extra element 8:\n'4'\n\n- ['0', '_', '1', '_', '2', '_', '3', '_', '4', '_', '5']\n+ ['0', '1', '_', '2', '3', '_', '4', '5']"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.intersperse",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.intersperse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-xyvnsr/more_itertools/more.py:980 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24739.86812500097
+    },
+    {
+      "mutantId": "m-8b41b480889d5840921158d5",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12219.566207999364
+    },
+    {
+      "mutantId": "m-cb017e94ddea9ed85780aa3d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::IntersperseTest::test_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['0', '_', '1', '_', '2', '_', '3', '_', '4', '_', '5'] != ['0', '1', '_', '2', '3', '_', '4', '5']\n\nFirst differing element 1:\n'_'\n'1'\n\nFirst list contains 3 additional elements.\nFirst extra element 8:\n'4'\n\n- ['0', '_', '1', '_', '2', '_', '3', '_', '4', '_', '5']\n+ ['0', '1', '_', '2', '3', '_', '4', '5']"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.intersperse",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.intersperse from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-CCPLqy/more_itertools/more.py:980 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24522.262707998976
+    },
+    {
+      "mutantId": "m-0eb511c5503aff7c8e5602e4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::UniqueToEachTests::test_all_unique",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[], [], []] != [[1, 2], [3, 4, 5], [6, 7, 8]]\n\nFirst differing element 0:\n[]\n[1, 2]\n\n- [[], [], []]\n+ [[1, 2], [3, 4, 5], [6, 7, 8]]"
+        },
+        {
+          "testId": "tests/test_more.py::UniqueToEachTests::test_duplicates",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['m', 'i', 's', 's', 'i', 's', 's', 'i', 'i'], ['m', 'i', 's', 's', 'i']] != [['p', 'p'], ['o', 'u', 'r']]\n\nFirst differing element 0:\n['m', 'i', 's', 's', 'i', 's', 's', 'i', 'i']\n['p', 'p']\n\n- [['m', 'i', 's', 's', 'i', 's', 's', 'i', 'i'], ['m', 'i', 's', 's', 'i']]\n+ [['p', 'p'], ['o', 'u', 'r']]"
+        },
+        {
+          "testId": "tests/test_more.py::UniqueToEachTests::test_mixed",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[], [1, 2], [1, 2], []] != [['x'], [0], [3], []]\n\nFirst differing element 0:\n[]\n['x']\n\n- [[], [1, 2], [1, 2], []]\n+ [['x'], [0], [3], []]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.unique_to_each",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.unique_to_each from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-k538Ut/more_itertools/more.py:1006 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24924.498084001243
+    },
+    {
+      "mutantId": "m-94c96568dc1957a3e998d532",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::UniqueToEachTests::test_all_unique",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[], [], []] != [[1, 2], [3, 4, 5], [6, 7, 8]]\n\nFirst differing element 0:\n[]\n[1, 2]\n\n- [[], [], []]\n+ [[1, 2], [3, 4, 5], [6, 7, 8]]"
+        },
+        {
+          "testId": "tests/test_more.py::UniqueToEachTests::test_duplicates",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[], []] != [['p', 'p'], ['o', 'u', 'r']]\n\nFirst differing element 0:\n[]\n['p', 'p']\n\n- [[], []]\n+ [['p', 'p'], ['o', 'u', 'r']]"
+        },
+        {
+          "testId": "tests/test_more.py::UniqueToEachTests::test_mixed",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[], [], [], []] != [['x'], [0], [3], []]\n\nFirst differing element 0:\n[]\n['x']\n\n- [[], [], [], []]\n+ [['x'], [0], [3], []]\n?   +++    +    +\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.unique_to_each",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.unique_to_each from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-6VVJK1/more_itertools/more.py:1006 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25057.0214169994
+    },
+    {
+      "mutantId": "m-efa993725e1ab230333fb304",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::UniqueToEachTests::test_all_unique",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[], [], []] != [[1, 2], [3, 4, 5], [6, 7, 8]]\n\nFirst differing element 0:\n[]\n[1, 2]\n\n- [[], [], []]\n+ [[1, 2], [3, 4, 5], [6, 7, 8]]"
+        },
+        {
+          "testId": "tests/test_more.py::UniqueToEachTests::test_duplicates",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['m', 'i', 's', 's', 'i', 's', 's', 'i', 'i'], ['m', 'i', 's', 's', 'i']] != [['p', 'p'], ['o', 'u', 'r']]\n\nFirst differing element 0:\n['m', 'i', 's', 's', 'i', 's', 's', 'i', 'i']\n['p', 'p']\n\n- [['m', 'i', 's', 's', 'i', 's', 's', 'i', 'i'], ['m', 'i', 's', 's', 'i']]\n+ [['p', 'p'], ['o', 'u', 'r']]"
+        },
+        {
+          "testId": "tests/test_more.py::UniqueToEachTests::test_mixed",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[], [1, 2], [1, 2], []] != [['x'], [0], [3], []]\n\nFirst differing element 0:\n[]\n['x']\n\n- [[], [1, 2], [1, 2], []]\n+ [['x'], [0], [3], []]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.unique_to_each",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.unique_to_each from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-IgQD2K/more_itertools/more.py:1006 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24895.06220900081
+    },
+    {
+      "mutantId": "m-bf00b4c52b079c3d051942f4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::UniqueToEachTests::test_all_unique",
+          "exceptionType": "AssertionError",
+          "message": "None != [[1, 2], [3, 4, 5], [6, 7, 8]]"
+        },
+        {
+          "testId": "tests/test_more.py::UniqueToEachTests::test_duplicates",
+          "exceptionType": "AssertionError",
+          "message": "None != [['p', 'p'], ['o', 'u', 'r']]"
+        },
+        {
+          "testId": "tests/test_more.py::UniqueToEachTests::test_mixed",
+          "exceptionType": "AssertionError",
+          "message": "None != [['x'], [0], [3], []]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.unique_to_each",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.unique_to_each from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-bqhpQd/more_itertools/more.py:1006 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25270.909041998908
+    },
+    {
+      "mutantId": "m-c5836012edda2d6c9455217a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_empty_seq",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_invalid_n",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_empty_iterable",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_count",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size_match",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_iterable_substitutes",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_count",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_end",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-w2o1np/more_itertools/more.py:2187 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.locate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.locate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-w2o1np/more_itertools/more.py:2562 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.replace",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.replace from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-w2o1np/more_itertools/more.py:3472 (13 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.rlocate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.rlocate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-w2o1np/more_itertools/more.py:3429 (7 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-w2o1np/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 32640.334291001782
+    },
+    {
+      "mutantId": "m-f6152acf4d51fa2351f13c33",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_invalid_n",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24997.743291998282
+    },
+    {
+      "mutantId": "m-602c5c8323e6fd44772315b4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_empty_seq",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_invalid_n",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_empty_iterable",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_count",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size_match",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_iterable_substitutes",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_count",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_end",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-G2dcc6/more_itertools/more.py:2187 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.locate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.locate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-G2dcc6/more_itertools/more.py:2562 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.replace",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.replace from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-G2dcc6/more_itertools/more.py:3472 (13 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.rlocate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.rlocate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-G2dcc6/more_itertools/more.py:3429 (7 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-G2dcc6/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 31778.760749999434
+    },
+    {
+      "mutantId": "m-940b84d27f635830deda4aa4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_invalid_n",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25155.1358329989
+    },
+    {
+      "mutantId": "m-5ae4acf452ab3bc044d427dd",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_count",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_iterable_substitutes",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.replace",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.replace from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-HxVZ8g/more_itertools/more.py:3472 (13 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26223.256292000413
+    },
+    {
+      "mutantId": "m-96733e0b12baf46cf633f708",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_empty_seq",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_empty_iterable",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_count",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size_match",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_iterable_substitutes",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_count",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_end",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-NFRh8r/more_itertools/more.py:2187 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.locate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.locate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-NFRh8r/more_itertools/more.py:2562 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.replace",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.replace from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-NFRh8r/more_itertools/more.py:3472 (13 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.rlocate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.rlocate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-NFRh8r/more_itertools/more.py:3429 (7 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-NFRh8r/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 32632.353832999244
+    },
+    {
+      "mutantId": "m-fed2003f584c892840d61505",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_empty_seq",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_empty_iterable",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_count",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size_match",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_iterable_substitutes",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_count",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_end",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-iejnDe/more_itertools/more.py:2187 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.locate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.locate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-iejnDe/more_itertools/more.py:2562 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.replace",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.replace from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-iejnDe/more_itertools/more.py:3472 (13 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.rlocate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.rlocate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-iejnDe/more_itertools/more.py:3429 (7 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-iejnDe/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 30852.201167000458
+    },
+    {
+      "mutantId": "m-9d406a3cf4813d7a077a69fe",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_empty_seq",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_empty_iterable",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_count",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size_match",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_iterable_substitutes",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_count",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_end",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-nyjy3w/more_itertools/more.py:2187 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.locate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.locate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-nyjy3w/more_itertools/more.py:2562 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.replace",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.replace from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-nyjy3w/more_itertools/more.py:3472 (13 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.rlocate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.rlocate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-nyjy3w/more_itertools/more.py:3429 (7 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-nyjy3w/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 31922.77595799975
+    },
+    {
+      "mutantId": "m-f0cb0dabec262d8dfc9dfa1d",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12423.574709000066
+    },
+    {
+      "mutantId": "m-9b4a4cf5246b3f6e3ae43351",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_empty_seq",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_empty_iterable",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_count",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size_match",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_iterable_substitutes",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_count",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_end",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_large",
+          "exceptionType": "ValueError",
+          "message": "step must be >= 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-XvIWsa/more_itertools/more.py:2187 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.locate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.locate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-XvIWsa/more_itertools/more.py:2562 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.replace",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.replace from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-XvIWsa/more_itertools/more.py:3472 (13 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.rlocate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.rlocate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-XvIWsa/more_itertools/more.py:3429 (7 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-XvIWsa/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 30421.67479199916
+    },
+    {
+      "mutantId": "m-d0927bca2f9d0622140b1e35",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3, 4, 5, None)]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n(1, 2, 3, 4, 5, None)\n\n- []\n+ [(1, 2, 3, 4, 5, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3, 4, 5)]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n(1, 2, 3, 4, 5)\n\n- []\n+ [(1, 2, 3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3, 4), (2, 3, 4, 5)]\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n(1, 2, 3, 4)\n\n- []\n+ [(1, 2, 3, 4), (2, 3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nSecond list contains 3 additional elements.\nFirst extra element 0:\n(1, 2, 3)\n\n- []\n+ [(1, 2, 3), (2, 3, 4), (3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2), (2, 3), (3, 4), (4, 5)]\n\nSecond list contains 4 additional elements.\nFirst extra element 0:\n(1, 2)\n\n- []\n+ [(1, 2), (2, 3), (3, 4), (4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1,), (2,), (3,), (4,), (5,)]\n\nSecond list contains 5 additional elements.\nFirst extra element 0:\n(1,)\n\n- []\n+ [(1,), (2,), (3,), (4,), (5,)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_empty_seq",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(None, None, None)] != []\n\nFirst list contains 1 additional elements.\nFirst extra element 0:\n(None, None, None)\n\n- [(None, None, None)]\n+ []"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3, 4, 5, '!')]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n(1, 2, 3, 4, 5, '!')\n\n- []\n+ [(1, 2, 3, 4, 5, '!')]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3), (4, 5, '!')]\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n(1, 2, 3)\n\n- []\n+ [(1, 2, 3), (4, 5, '!')]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3), (3, 4, 5), (5, 6, 7)]\n\nSecond list contains 3 additional elements.\nFirst extra element 0:\n(1, 2, 3)\n\n- []\n+ [(1, 2, 3), (3, 4, 5), (5, 6, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3), (4, 5, 6), (7, None, None)]\n\nSecond list contains 3 additional elements.\nFirst extra element 0:\n(1, 2, 3)\n\n- []\n+ [(1, 2, 3), (4, 5, 6), (7, None, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3), (5, 6, 7)]\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n(1, 2, 3)\n\n- []\n+ [(1, 2, 3), (5, 6, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3), (6, 7, None)]\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n(1, 2, 3)\n\n- []\n+ [(1, 2, 3), (6, 7, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3), (7, None, None)]\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n(1, 2, 3)\n\n- []\n+ [(1, 2, 3), (7, None, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3)]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n(1, 2, 3)\n\n- []\n+ [(1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3, 4, 5, 6, 7)]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n(1, 2, 3, 4, 5, 6, 7)\n\n- []\n+ [(1, 2, 3, 4, 5, 6, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(True, 0), (True, 1), (True, 2), (True, 3[63 chars], 9)]\n\nSecond list contains 10 additional elements.\nFirst extra element 0:\n(True, 0)\n\n- []\n+ [(True, 0),\n+  (True, 1),\n+  (True, 2),\n+  (True, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (True, 8),\n+  (True, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(True, 0), (True, 1), (True, 2), (False, [66 chars], 9)]\n\nSecond list contains 10 additional elements.\nFirst extra element 0:\n(True, 0)\n\n- []\n+ [(True, 0),\n+  (True, 1),\n+  (True, 2),\n+  (False, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (False, 8),\n+  (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(True, 0), (True, 1), (True, 2), (True, 3[65 chars], 9)]\n\nSecond list contains 10 additional elements.\nFirst extra element 0:\n(True, 0)\n\n- []\n+ [(True, 0),\n+  (True, 1),\n+  (True, 2),\n+  (True, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (False, 8),\n+  (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(True, [0, 1]), (False, [2, 3]), (True, [4, 5, 6]), (False, [7, 8, 9])]\n\nSecond list contains 4 additional elements.\nFirst extra element 0:\n(True, [0, 1])\n\n- []\n+ [(True, [0, 1]), (False, [2, 3]), (True, [4, 5, 6]), (False, [7, 8, 9])]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(True, 0), (True, 1), (True, 2), (True, 3[63 chars], 9)]\n\nSecond list contains 10 additional elements.\nFirst extra element 0:\n(True, 0)\n\n- []\n+ [(True, 0),\n+  (True, 1),\n+  (True, 2),\n+  (True, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (True, 8),\n+  (True, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(True, 0)]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n(True, 0)\n\n- []\n+ [(True, 0)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(True, 0), (True, 1), (False, 2), (False,[68 chars], 9)]\n\nSecond list contains 10 additional elements.\nFirst extra element 0:\n(True, 0)\n\n- []\n+ [(True, 0),\n+  (True, 1),\n+  (False, 2),\n+  (False, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (False, 7),\n+  (False, 8),\n+  (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [0, 3]\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n0\n\n- []\n+ [0, 3]"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size_large",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [0]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n0\n\n- []\n+ [0]\n?  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [3, 0]\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n3\n\n- []\n+ [3, 0]"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size_large",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [0]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n0\n\n- []\n+ [0]\n?  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 3, 5, 7, 9]\n\nSecond list contains 5 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 3, 5, 7, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_count",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 3, 5, 7, 8, 9]\n\nSecond list contains 6 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 3, 5, 7, 8, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_iterable_substitutes",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['_', '_', 1, '_', '_', 3, '_', '_']\n\nSecond list contains 8 additional elements.\nFirst extra element 0:\n'_'\n\n- []\n+ ['_', '_', 1, '_', '_', 3, '_', '_']"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [3, 4, 5, 6, 7, 8, 9]\n\nSecond list contains 7 additional elements.\nFirst extra element 0:\n3\n\n- []\n+ [3, 4, 5, 6, 7, 8, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_count",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [3, 4, 5, 6, 7, 8, 9]\n\nSecond list contains 7 additional elements.\nFirst extra element 0:\n3\n\n- []\n+ [3, 4, 5, 6, 7, 8, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_end",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [0, 1, 2, 3, 4, 5, 6]\n\nSecond list contains 7 additional elements.\nFirst extra element 0:\n0\n\n- []\n+ [0, 1, 2, 3, 4, 5, 6]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_large",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [5, 6, 7]\n\nSecond list contains 3 additional elements.\nFirst extra element 0:\n5\n\n- []\n+ [5, 6, 7]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-KbRgaZ/more_itertools/more.py:2187 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.locate",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.locate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-KbRgaZ/more_itertools/more.py:2562 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.replace",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.replace from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-KbRgaZ/more_itertools/more.py:3472 (13 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.rlocate",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.rlocate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-KbRgaZ/more_itertools/more.py:3429 (7 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-KbRgaZ/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 28940.37441799976
+    },
+    {
+      "mutantId": "m-aa8085e08a2eb894fbe41145",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4, 5)] != [(1, 2, 3, 4, 5, None)]\n\nFirst differing element 0:\n(1, 2, 3, 4, 5)\n(1, 2, 3, 4, 5, None)\n\n- [(1, 2, 3, 4, 5)]\n+ [(1, 2, 3, 4, 5, None)]\n?                ++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4)] != [(1, 2, 3, 4), (2, 3, 4, 5)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(2, 3, 4, 5)\n\n- [(1, 2, 3, 4)]\n+ [(1, 2, 3, 4), (2, 3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n(2, 3, 4)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (2, 3, 4), (3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2)] != [(1, 2), (2, 3), (3, 4), (4, 5)]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n(2, 3)\n\n- [(1, 2)]\n+ [(1, 2), (2, 3), (3, 4), (4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,)] != [(1,), (2,), (3,), (4,), (5,)]\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n(2,)\n\n- [(1,)]\n+ [(1,), (2,), (3,), (4,), (5,)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4, 5)] != [(1, 2, 3, 4, 5, '!')]\n\nFirst differing element 0:\n(1, 2, 3, 4, 5)\n(1, 2, 3, 4, 5, '!')\n\n- [(1, 2, 3, 4, 5)]\n+ [(1, 2, 3, 4, 5, '!')]\n?                +++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (4, 5, '!')]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(4, 5, '!')\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (4, 5, '!')]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (3, 4, 5), (5, 6, 7)]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n(3, 4, 5)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (3, 4, 5), (5, 6, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (4, 5, 6), (7, None, None)]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n(4, 5, 6)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (4, 5, 6), (7, None, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (5, 6, 7)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(5, 6, 7)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (5, 6, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (6, 7, None)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(6, 7, None)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (6, 7, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (7, None, None)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(7, None, None)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (7, None, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (True, 2), (True, 3), (True,[54 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (True, 2),\n+  (True, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (True, 8),\n+  (True, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (True, 2), (False, 3), (True[57 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (True, 2),\n+  (False, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (False, 8),\n+  (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (True, 2), (True, 3), (True,[56 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (True, 2),\n+  (True, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (False, 8),\n+  (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, [0])] != [(True, [0, 1]), (False, [2, 3]), (True, [4, 5, 6]), (False, [7, 8, 9])]\n\nFirst differing element 0:\n(True, [0])\n(True, [0, 1])\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n(False, [2, 3])\n\n- [(True, [0])]\n+ [(True, [0, 1]), (False, [2, 3]), (True, [4, 5, 6]), (False, [7, 8, 9])]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (True, 2), (True, 3), (True,[54 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (True, 2),\n+  (True, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (True, 8),\n+  (True, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (False, 2), (False, 3), (Tru[59 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (False, 2),\n+  (False, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (False, 7),\n+  (False, 8),\n+  (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0] != [0, 3]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n3\n\n- [0]\n+ [0, 3]"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0] != [3, 0]\n\nFirst differing element 0:\n0\n3\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n0\n\n- [0]\n+ [3, 0]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 3, 5, 7, 9]\n\nSecond list contains 5 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 3, 5, 7, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_count",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 3, 5, 7, 8, 9]\n\nSecond list contains 6 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 3, 5, 7, 8, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_iterable_substitutes",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['_', '_'] != ['_', '_', 1, '_', '_', 3, '_', '_']\n\nSecond list contains 6 additional elements.\nFirst extra element 2:\n1\n\n- ['_', '_']\n+ ['_', '_', 1, '_', '_', 3, '_', '_']"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [3, 4, 5, 6, 7, 8, 9]\n\nSecond list contains 7 additional elements.\nFirst extra element 0:\n3\n\n- []\n+ [3, 4, 5, 6, 7, 8, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_count",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [3, 4, 5, 6, 7, 8, 9]\n\nSecond list contains 7 additional elements.\nFirst extra element 0:\n3\n\n- []\n+ [3, 4, 5, 6, 7, 8, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_end",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0] != [0, 1, 2, 3, 4, 5, 6]\n\nSecond list contains 6 additional elements.\nFirst extra element 1:\n1\n\n- [0]\n+ [0, 1, 2, 3, 4, 5, 6]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-1MnfLu/more_itertools/more.py:2187 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.locate",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.locate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-1MnfLu/more_itertools/more.py:2562 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.replace",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.replace from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-1MnfLu/more_itertools/more.py:3472 (13 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.rlocate",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.rlocate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-1MnfLu/more_itertools/more.py:3429 (7 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-1MnfLu/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27909.92041699961
+    },
+    {
+      "mutantId": "m-b2420e1426ce731e6d7cbed9",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4)] != [(1, 2, 3, 4), (2, 3, 4, 5)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(2, 3, 4, 5)\n\n- [(1, 2, 3, 4)]\n+ [(1, 2, 3, 4), (2, 3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n(2, 3, 4)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (2, 3, 4), (3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2)] != [(1, 2), (2, 3), (3, 4), (4, 5)]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n(2, 3)\n\n- [(1, 2)]\n+ [(1, 2), (2, 3), (3, 4), (4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,)] != [(1,), (2,), (3,), (4,), (5,)]\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n(2,)\n\n- [(1,)]\n+ [(1,), (2,), (3,), (4,), (5,)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (4, 5, '!')]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(4, 5, '!')\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (4, 5, '!')]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (3, 4, 5), (5, 6, 7)]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n(3, 4, 5)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (3, 4, 5), (5, 6, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (4, 5, 6), (7, None, None)]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n(4, 5, 6)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (4, 5, 6), (7, None, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (5, 6, 7)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(5, 6, 7)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (5, 6, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (6, 7, None)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(6, 7, None)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (6, 7, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (7, None, None)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(7, None, None)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (7, None, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (True, 2), (True, 3), (True,[54 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (True, 2),\n+  (True, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (True, 8),\n+  (True, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (True, 2), (False, 3), (True[57 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (True, 2),\n+  (False, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (False, 8),\n+  (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (True, 2), (True, 3), (True,[56 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (True, 2),\n+  (True, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (False, 8),\n+  (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, [0])] != [(True, [0, 1]), (False, [2, 3]), (True, [4, 5, 6]), (False, [7, 8, 9])]\n\nFirst differing element 0:\n(True, [0])\n(True, [0, 1])\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n(False, [2, 3])\n\n- [(True, [0])]\n+ [(True, [0, 1]), (False, [2, 3]), (True, [4, 5, 6]), (False, [7, 8, 9])]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (True, 2), (True, 3), (True,[54 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (True, 2),\n+  (True, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (True, 8),\n+  (True, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (False, 2), (False, 3), (Tru[59 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (False, 2),\n+  (False, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (False, 7),\n+  (False, 8),\n+  (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0] != [0, 3]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n3\n\n- [0]\n+ [0, 3]"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0] != [3, 0]\n\nFirst differing element 0:\n0\n3\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n0\n\n- [0]\n+ [3, 0]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 3, 5, 7, 9]\n\nSecond list contains 5 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 3, 5, 7, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_count",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 3, 5, 7, 8, 9]\n\nSecond list contains 6 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 3, 5, 7, 8, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_iterable_substitutes",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['_', '_'] != ['_', '_', 1, '_', '_', 3, '_', '_']\n\nSecond list contains 6 additional elements.\nFirst extra element 2:\n1\n\n- ['_', '_']\n+ ['_', '_', 1, '_', '_', 3, '_', '_']"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [3, 4, 5, 6, 7, 8, 9]\n\nSecond list contains 7 additional elements.\nFirst extra element 0:\n3\n\n- []\n+ [3, 4, 5, 6, 7, 8, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_count",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [3, 4, 5, 6, 7, 8, 9]\n\nSecond list contains 7 additional elements.\nFirst extra element 0:\n3\n\n- []\n+ [3, 4, 5, 6, 7, 8, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_end",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0] != [0, 1, 2, 3, 4, 5, 6]\n\nSecond list contains 6 additional elements.\nFirst extra element 1:\n1\n\n- [0]\n+ [0, 1, 2, 3, 4, 5, 6]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-9f1OI4/more_itertools/more.py:2187 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.locate",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.locate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-9f1OI4/more_itertools/more.py:2562 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.replace",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.replace from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-9f1OI4/more_itertools/more.py:3472 (13 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.rlocate",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.rlocate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-9f1OI4/more_itertools/more.py:3429 (7 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-9f1OI4/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 28123.358041998
+    },
+    {
+      "mutantId": "m-42b06b68cc9030638a4e5c03",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4, 5)] != [(1, 2, 3, 4, 5, None)]\n\nFirst differing element 0:\n(1, 2, 3, 4, 5)\n(1, 2, 3, 4, 5, None)\n\n- [(1, 2, 3, 4, 5)]\n+ [(1, 2, 3, 4, 5, None)]\n?                ++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4)] != [(1, 2, 3, 4), (2, 3, 4, 5)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(2, 3, 4, 5)\n\n- [(1, 2, 3, 4)]\n+ [(1, 2, 3, 4), (2, 3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n(2, 3, 4)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (2, 3, 4), (3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2)] != [(1, 2), (2, 3), (3, 4), (4, 5)]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n(2, 3)\n\n- [(1, 2)]\n+ [(1, 2), (2, 3), (3, 4), (4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,)] != [(1,), (2,), (3,), (4,), (5,)]\n\nSecond list contains 4 additional elements.\nFirst extra element 1:\n(2,)\n\n- [(1,)]\n+ [(1,), (2,), (3,), (4,), (5,)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4, 5)] != [(1, 2, 3, 4, 5, '!')]\n\nFirst differing element 0:\n(1, 2, 3, 4, 5)\n(1, 2, 3, 4, 5, '!')\n\n- [(1, 2, 3, 4, 5)]\n+ [(1, 2, 3, 4, 5, '!')]\n?                +++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (4, 5, '!')]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(4, 5, '!')\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (4, 5, '!')]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (3, 4, 5), (5, 6, 7)]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n(3, 4, 5)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (3, 4, 5), (5, 6, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (4, 5, 6), (7, None, None)]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n(4, 5, 6)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (4, 5, 6), (7, None, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (5, 6, 7)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(5, 6, 7)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (5, 6, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (6, 7, None)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(6, 7, None)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (6, 7, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (7, None, None)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(7, None, None)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (7, None, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (True, 2), (True, 3), (True,[54 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (True, 2),\n+  (True, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (True, 8),\n+  (True, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (True, 2), (False, 3), (True[57 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (True, 2),\n+  (False, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (False, 8),\n+  (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (True, 2), (True, 3), (True,[56 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (True, 2),\n+  (True, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (False, 8),\n+  (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, [0])] != [(True, [0, 1]), (False, [2, 3]), (True, [4, 5, 6]), (False, [7, 8, 9])]\n\nFirst differing element 0:\n(True, [0])\n(True, [0, 1])\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n(False, [2, 3])\n\n- [(True, [0])]\n+ [(True, [0, 1]), (False, [2, 3]), (True, [4, 5, 6]), (False, [7, 8, 9])]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (True, 2), (True, 3), (True,[54 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (True, 2),\n+  (True, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (True, 7),\n+  (True, 8),\n+  (True, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0)] != [(True, 0), (True, 1), (False, 2), (False, 3), (Tru[59 chars], 9)]\n\nSecond list contains 9 additional elements.\nFirst extra element 1:\n(True, 1)\n\n- [(True, 0)]\n?           ^\n\n+ [(True, 0),\n?           ^\n\n+  (True, 1),\n+  (False, 2),\n+  (False, 3),\n+  (True, 4),\n+  (True, 5),\n+  (True, 6),\n+  (False, 7),\n+  (False, 8),\n+  (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0] != [0, 3]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n3\n\n- [0]\n+ [0, 3]"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0] != [3, 0]\n\nFirst differing element 0:\n0\n3\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n0\n\n- [0]\n+ [3, 0]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 3, 5, 7, 9]\n\nSecond list contains 5 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 3, 5, 7, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_count",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 3, 5, 7, 8, 9]\n\nSecond list contains 6 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 3, 5, 7, 8, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_iterable_substitutes",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['_', '_'] != ['_', '_', 1, '_', '_', 3, '_', '_']\n\nSecond list contains 6 additional elements.\nFirst extra element 2:\n1\n\n- ['_', '_']\n+ ['_', '_', 1, '_', '_', 3, '_', '_']"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [3, 4, 5, 6, 7, 8, 9]\n\nSecond list contains 7 additional elements.\nFirst extra element 0:\n3\n\n- []\n+ [3, 4, 5, 6, 7, 8, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_count",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [3, 4, 5, 6, 7, 8, 9]\n\nSecond list contains 7 additional elements.\nFirst extra element 0:\n3\n\n- []\n+ [3, 4, 5, 6, 7, 8, 9]"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_end",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0] != [0, 1, 2, 3, 4, 5, 6]\n\nSecond list contains 6 additional elements.\nFirst extra element 1:\n1\n\n- [0]\n+ [0, 1, 2, 3, 4, 5, 6]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-Yxp1XW/more_itertools/more.py:2187 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.locate",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.locate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-Yxp1XW/more_itertools/more.py:2562 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.replace",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.replace from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-Yxp1XW/more_itertools/more.py:3472 (13 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.rlocate",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.rlocate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-Yxp1XW/more_itertools/more.py:3429 (7 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-Yxp1XW/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 28652.90075000003
+    },
+    {
+      "mutantId": "m-9ad52a7f4ddebb26cf19939a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_empty_iterable",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size_large",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size_large",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size_match",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-LBG6RE/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26257.493250001222
+    },
+    {
+      "mutantId": "m-340637603b3122563417995d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_empty_iterable",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size_large",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size_large",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_empty_iterable_window_size_match",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-c7LS8A/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26468.019040999934
+    },
+    {
+      "mutantId": "m-301462bce9377508aa877e73",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4, 5, None, None, None, None, None, None, None, Non[16 chars]one)] != [(1, 2, 3, 4, 5, None)]\n\nFirst differing element 0:\n(1, 2, 3, 4, 5, None, None, None, None, None, None, None, Non[15 chars]None)\n(1, 2, 3, 4, 5, None)\n\n+ [(1, 2, 3, 4, 5, None)]\n- [(1,\n-   2,\n-   3,\n-   4,\n-   5,\n-   None,\n-   None,\n-   None,\n-   None,\n-   None,\n-   None,\n-   None,\n-   None,\n-   None,\n-   None,\n-   None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4, 5, '!', '!', '!', '!', '!', '!', '!', '!', '!', '!', '!')] != [(1, 2, 3, 4, 5, '!')]\n\nFirst differing element 0:\n(1, 2, 3, 4, 5, '!', '!', '!', '!', '!', '!', '!', '!', '!', '!', '!')\n(1, 2, 3, 4, 5, '!')\n\n- [(1, 2, 3, 4, 5, '!', '!', '!', '!', '!', '!', '!', '!', '!', '!', '!')]\n+ [(1, 2, 3, 4, 5, '!')]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-ksxYId/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24640.38524999842
+    },
+    {
+      "mutantId": "m-7840e461ef7bae52afacf6f8",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue_step",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_count",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_iterable_substitutes",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_count",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_end",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_large",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'tuple' and 'int'"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-d9jymy/more_itertools/more.py:2187 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.locate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.locate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-d9jymy/more_itertools/more.py:2562 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.replace",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.replace from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-d9jymy/more_itertools/more.py:3472 (13 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.rlocate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.rlocate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-d9jymy/more_itertools/more.py:3429 (7 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-d9jymy/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 30113.734249999747
+    },
+    {
+      "mutantId": "m-3a44c7d1ac21c290791a7f91",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,), (2,), (3,), (4,), (5,), (None,), (None,)] != [(1,), (2,), (3,), (4,), (5,)]\n\nFirst list contains 2 additional elements.\nFirst extra element 5:\n(None,)\n\n- [(1,), (2,), (3,), (4,), (5,), (None,), (None,)]\n?                              ------------------\n\n+ [(1,), (2,), (3,), (4,), (5,)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (4, 5, '!'), ('!', '!', '!')] != [(1, 2, 3), (4, 5, '!')]\n\nFirst list contains 1 additional elements.\nFirst extra element 2:\n('!', '!', '!')\n\n- [(1, 2, 3), (4, 5, '!'), ('!', '!', '!')]\n+ [(1, 2, 3), (4, 5, '!')]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (5, 6, 7), (None, None, None)] != [(1, 2, 3), (5, 6, 7)]\n\nFirst list contains 1 additional elements.\nFirst extra element 2:\n(None, None, None)\n\n- [(1, 2, 3), (5, 6, 7), (None, None, None)]\n+ [(1, 2, 3), (5, 6, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (None, None, None)] != [(1, 2, 3)]\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n(None, None, None)\n\n- [(1, 2, 3), (None, None, None)]\n+ [(1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4, 5, 6, 7), (None, None, None, None, None, None, None)] != [(1, 2, 3, 4, 5, 6, 7)]\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n(None, None, None, None, None, None, None)\n\n- [(1, 2, 3, 4, 5, 6, 7), (None, None, None, None, None, None, None)]\n+ [(1, 2, 3, 4, 5, 6, 7)]"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25515.335541998968
+    },
+    {
+      "mutantId": "m-ff7021d5f8affbf30da7b70e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4, 5), (2, 3, 4, 5, None), (3, 4, 5, None, Non[53 chars]one)] != [(1, 2, 3, 4, 5)]\n\nFirst list contains 4 additional elements.\nFirst extra element 1:\n(2, 3, 4, 5, None)\n\n- [(1, 2, 3, 4, 5),\n?                 ^\n\n+ [(1, 2, 3, 4, 5)]\n?                 ^\n\n-  (2, 3, 4, 5, None),\n-  (3, 4, 5, None, None),\n-  (4, 5, None, None, None),\n-  (5, None, None, None, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [17 chars]4, 5), (3, 4, 5, None), (4, 5, None, None), (5[15 chars]one)] != [(1, [17 chars]4, 5)]\n\nFirst list contains 3 additional elements.\nFirst extra element 2:\n(3, 4, 5, None)\n\n+ [(1, 2, 3, 4), (2, 3, 4, 5)]\n- [(1, 2, 3, 4),\n-  (2, 3, 4, 5),\n-  (3, 4, 5, None),\n-  (4, 5, None, None),\n-  (5, None, None, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (2, 3, 4), (3, 4, 5), (4, 5, None), (5, None, None)] != [(1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nFirst list contains 2 additional elements.\nFirst extra element 3:\n(4, 5, None)\n\n- [(1, 2, 3), (2, 3, 4), (3, 4, 5), (4, 5, None), (5, None, None)]\n+ [(1, 2, 3), (2, 3, 4), (3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (2, 3), (3, 4), (4, 5), (5, None)] != [(1, 2), (2, 3), (3, 4), (4, 5)]\n\nFirst list contains 1 additional elements.\nFirst extra element 4:\n(5, None)\n\n- [(1, 2), (2, 3), (3, 4), (4, 5), (5, None)]\n?                                -----------\n\n+ [(1, 2), (2, 3), (3, 4), (4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (3, 4, 5), (5, 6, 7), (7, None, None)] != [(1, 2, 3), (3, 4, 5), (5, 6, 7)]\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n(7, None, None)\n\n- [(1, 2, 3), (3, 4, 5), (5, 6, 7), (7, None, None)]\n?                                 -----------------\n\n+ [(1, 2, 3), (3, 4, 5), (5, 6, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (None, None, None)] != [(1, 2, 3)]\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n(None, None, None)\n\n- [(1, 2, 3), (None, None, None)]\n+ [(1, 2, 3)]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-8cToRc/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25710.962749999017
+    },
+    {
+      "mutantId": "m-d1565b0eaf39891673419657",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4, 5), (2, 3, 4, 5, None), (3, 4, 5, None, Non[53 chars]one)] != [(1, 2, 3, 4, 5)]\n\nFirst list contains 4 additional elements.\nFirst extra element 1:\n(2, 3, 4, 5, None)\n\n- [(1, 2, 3, 4, 5),\n?                 ^\n\n+ [(1, 2, 3, 4, 5)]\n?                 ^\n\n-  (2, 3, 4, 5, None),\n-  (3, 4, 5, None, None),\n-  (4, 5, None, None, None),\n-  (5, None, None, None, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [17 chars]4, 5), (3, 4, 5, None), (4, 5, None, None), (5[15 chars]one)] != [(1, [17 chars]4, 5)]\n\nFirst list contains 3 additional elements.\nFirst extra element 2:\n(3, 4, 5, None)\n\n+ [(1, 2, 3, 4), (2, 3, 4, 5)]\n- [(1, 2, 3, 4),\n-  (2, 3, 4, 5),\n-  (3, 4, 5, None),\n-  (4, 5, None, None),\n-  (5, None, None, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (2, 3, 4), (3, 4, 5), (4, 5, None), (5, None, None)] != [(1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nFirst list contains 2 additional elements.\nFirst extra element 3:\n(4, 5, None)\n\n- [(1, 2, 3), (2, 3, 4), (3, 4, 5), (4, 5, None), (5, None, None)]\n+ [(1, 2, 3), (2, 3, 4), (3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (2, 3), (3, 4), (4, 5), (5, None)] != [(1, 2), (2, 3), (3, 4), (4, 5)]\n\nFirst list contains 1 additional elements.\nFirst extra element 4:\n(5, None)\n\n- [(1, 2), (2, 3), (3, 4), (4, 5), (5, None)]\n?                                -----------\n\n+ [(1, 2), (2, 3), (3, 4), (4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (3, 4, 5), (5, 6, 7), (7, None, None)] != [(1, 2, 3), (3, 4, 5), (5, 6, 7)]\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n(7, None, None)\n\n- [(1, 2, 3), (3, 4, 5), (5, 6, 7), (7, None, None)]\n?                                 -----------------\n\n+ [(1, 2, 3), (3, 4, 5), (5, 6, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (None, None, None)] != [(1, 2, 3)]\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n(None, None, None)\n\n- [(1, 2, 3), (None, None, None)]\n+ [(1, 2, 3)]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-zNvwr1/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25211.90508300066
+    },
+    {
+      "mutantId": "m-ac8ee8e158360768ff78fc66",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12626.086166998371
+    },
+    {
+      "mutantId": "m-c74b44cdc71eec49a4484857",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4, 5), (2, 3, 4, 5, None), (3, 4, 5, None, None)] != [(1, 2, 3, 4, 5)]\n\nFirst list contains 2 additional elements.\nFirst extra element 1:\n(2, 3, 4, 5, None)\n\n- [(1, 2, 3, 4, 5), (2, 3, 4, 5, None), (3, 4, 5, None, None)]\n+ [(1, 2, 3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4), (2, 3, 4, 5), (3, 4, 5, None), (4, 5, None, None)] != [(1, 2, 3, 4), (2, 3, 4, 5)]\n\nFirst list contains 2 additional elements.\nFirst extra element 2:\n(3, 4, 5, None)\n\n- [(1, 2, 3, 4), (2, 3, 4, 5), (3, 4, 5, None), (4, 5, None, None)]\n+ [(1, 2, 3, 4), (2, 3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (2, 3, 4), (3, 4, 5), (4, 5, None), (5, None, None)] != [(1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nFirst list contains 2 additional elements.\nFirst extra element 3:\n(4, 5, None)\n\n- [(1, 2, 3), (2, 3, 4), (3, 4, 5), (4, 5, None), (5, None, None)]\n+ [(1, 2, 3), (2, 3, 4), (3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (2, 3), (3, 4), (4, 5), (5, None), (None, None)] != [(1, 2), (2, 3), (3, 4), (4, 5)]\n\nFirst list contains 2 additional elements.\nFirst extra element 4:\n(5, None)\n\n- [(1, 2), (2, 3), (3, 4), (4, 5), (5, None), (None, None)]\n+ [(1, 2), (2, 3), (3, 4), (4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (3, 4, 5), (5, 6, 7), (7, None, None)] != [(1, 2, 3), (3, 4, 5), (5, 6, 7)]\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n(7, None, None)\n\n- [(1, 2, 3), (3, 4, 5), (5, 6, 7), (7, None, None)]\n?                                 -----------------\n\n+ [(1, 2, 3), (3, 4, 5), (5, 6, 7)]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-ezeaZ2/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25197.187499998137
+    },
+    {
+      "mutantId": "m-1c73f4d68a769d6e2ff857ee",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4)] != [(1, 2, 3, 4), (2, 3, 4, 5)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(2, 3, 4, 5)\n\n- [(1, 2, 3, 4)]\n+ [(1, 2, 3, 4), (2, 3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n(2, 3, 4)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (2, 3, 4), (3, 4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2), (4, 5)] != [(1, 2), (2, 3), (3, 4), (4, 5)]\n\nFirst differing element 1:\n(4, 5)\n(2, 3)\n\nSecond list contains 2 additional elements.\nFirst extra element 2:\n(3, 4)\n\n- [(1, 2), (4, 5)]\n+ [(1, 2), (2, 3), (3, 4), (4, 5)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1,), (4,), (5,)] != [(1,), (2,), (3,), (4,), (5,)]\n\nFirst differing element 1:\n(4,)\n(2,)\n\nSecond list contains 2 additional elements.\nFirst extra element 3:\n(4,)\n\n- [(1,), (4,), (5,)]\n+ [(1,), (2,), (3,), (4,), (5,)]\n?        ++++++++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_fillvalue_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (4, 5, '!')]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(4, 5, '!')\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (4, 5, '!')]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (5, 6, 7)] != [(1, 2, 3), (3, 4, 5), (5, 6, 7)]\n\nFirst differing element 1:\n(5, 6, 7)\n(3, 4, 5)\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n(5, 6, 7)\n\n- [(1, 2, 3), (5, 6, 7)]\n+ [(1, 2, 3), (3, 4, 5), (5, 6, 7)]\n?             +++++++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (6, 7, None)] != [(1, 2, 3), (4, 5, 6), (7, None, None)]\n\nFirst differing element 1:\n(6, 7, None)\n(4, 5, 6)\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n(7, None, None)\n\n- [(1, 2, 3), (6, 7, None)]\n+ [(1, 2, 3), (4, 5, 6), (7, None, None)]\n?              ++++++ +  +  ++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3), (7, None, None)] != [(1, 2, 3), (5, 6, 7)]\n\nFirst differing element 1:\n(7, None, None)\n(5, 6, 7)\n\n- [(1, 2, 3), (7, None, None)]\n+ [(1, 2, 3), (5, 6, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (6, 7, None)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(6, 7, None)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (6, 7, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::WindowedTests::test_step",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3)] != [(1, 2, 3), (7, None, None)]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n(7, None, None)\n\n- [(1, 2, 3)]\n+ [(1, 2, 3), (7, None, None)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(Tru[42 chars]rue, 4), (True, 5), (True, 6), (True, 7)] != [(Tru[42 chars]rue, 4), (True, 5), (True, 6), (True, 7), (True, 8), (True, 9)]\n\nSecond list contains 2 additional elements.\nFirst extra element 8:\n(True, 8)\n\n  [(True, 0),\n   (True, 1),\n   (True, 2),\n   (True, 3),\n   (True, 4),\n   (True, 5),\n   (True, 6),\n-  (True, 7)]\n?           ^\n\n+  (True, 7),\n?           ^\n\n+  (True, 8),\n+  (True, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0), (False, 1), (True, 2), (True, 3), (True, 4[32 chars], 7)] != [(True, 0), (True, 1), (True, 2), (False, 3), (True, 4[54 chars], 9)]\n\nFirst differing element 1:\n(False, 1)\n(True, 1)\n\nSecond list contains 2 additional elements.\nFirst extra element 8:\n(False, 8)\n\n  [(True, 0),\n-  (False, 1),\n+  (True, 1),\n   (True, 2),\n-  (True, 3),\n+  (False, 3),\n   (True, 4),\n   (True, 5),\n+  (True, 6),\n+  (True, 7),\n-  (False, 6),\n?          ^\n\n+  (False, 8),\n?          ^\n\n-  (False, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(Tru[44 chars]e, 4), (True, 5), (False, 6), (False, 7)] != [(Tru[44 chars]e, 4), (True, 5), (True, 6), (True, 7), (False, 8), (False, 9)]\n\nFirst differing element 6:\n(False, 6)\n(True, 6)\n\nSecond list contains 2 additional elements.\nFirst extra element 8:\n(False, 8)\n\n  [(True, 0),\n   (True, 1),\n   (True, 2),\n   (True, 3),\n   (True, 4),\n   (True, 5),\n+  (True, 6),\n+  (True, 7),\n-  (False, 6),\n?          ^\n\n+  (False, 8),\n?          ^\n\n-  (False, 7)]\n?          ^\n\n+  (False, 9)]\n?   "
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, [0]), (False, [1]), (True, [2, 3, 4]), (False, [5, 6, 7])] != [(True, [0, 1]), (False, [2, 3]), (True, [4, 5, 6]), (False, [7, 8, 9])]\n\nFirst differing element 0:\n(True, [0])\n(True, [0, 1])\n\n- [(True, [0]), (False, [1]), (True, [2, 3, 4]), (False, [5, 6, 7])]\n?                        ^            ^  ^  ^             ^  ^  ^\n\n+ [(True, [0, 1]), (False, [2, 3]), (True, [4, 5, 6]), (False, [7, 8, 9])]\n?           +++             ^^^^            ^  ^  ^             ^  ^  ^\n"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(Tru[42 chars]rue, 4), (True, 5), (True, 6), (True, 7)] != [(Tru[42 chars]rue, 4), (True, 5), (True, 6), (True, 7), (True, 8), (True, 9)]\n\nSecond list contains 2 additional elements.\nFirst extra element 8:\n(True, 8)\n\n  [(True, 0),\n   (True, 1),\n   (True, 2),\n   (True, 3),\n   (True, 4),\n   (True, 5),\n   (True, 6),\n-  (True, 7)]\n?           ^\n\n+  (True, 7),\n?           ^\n\n+  (True, 8),\n+  (True, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, 0), (False, 1), (True, 2), (True, 3), (True, 4[33 chars], 7)] != [(True, 0), (True, 1), (False, 2), (False, 3), (True, [56 chars], 9)]\n\nFirst differing element 1:\n(False, 1)\n(True, 1)\n\nSecond list contains 2 additional elements.\nFirst extra element 8:\n(False, 8)\n\n  [(True, 0),\n+  (True, 1),\n-  (False, 1),\n?          ^\n\n+  (False, 2),\n?          ^\n\n+  (False, 3),\n-  (True, 2),\n-  (True, 3),\n   (True, 4),\n+  (True, 5),\n+  (True, 6),\n-  (False, 5),\n?          ^\n\n+  (False, 7),"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "AssertionError",
+          "message": "False is not true"
+        },
+        {
+          "testId": "tests/test_more.py::LocateTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0, 1] != [0, 3]\n\nFirst differing element 1:\n1\n3\n\n- [0, 1]\n?     ^\n\n+ [0, 3]\n?     ^\n"
+        },
+        {
+          "testId": "tests/test_more.py::RlocateTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 0] != [3, 0]\n\nFirst differing element 0:\n1\n3\n\n- [1, 0]\n?  ^\n\n+ [3, 0]\n?  ^\n"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [3, 5, 7, 9] != [1, 3, 5, 7, 9]\n\nFirst differing element 0:\n3\n1\n\nSecond list contains 1 additional elements.\nFirst extra element 4:\n9\n\n- [3, 5, 7, 9]\n+ [1, 3, 5, 7, 9]\n?  +++\n"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_count",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [3, 5, 7, 9] != [1, 3, 5, 7, 8, 9]\n\nFirst differing element 0:\n3\n1\n\nSecond list contains 2 additional elements.\nFirst extra element 4:\n8\n\n- [3, 5, 7, 9]\n+ [1, 3, 5, 7, 8, 9]\n?  +++         +++\n"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_iterable_substitutes",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['_', '_', 3, '_', '_'] != ['_', '_', 1, '_', '_', 3, '_', '_']\n\nFirst differing element 2:\n3\n1\n\nSecond list contains 3 additional elements.\nFirst extra element 5:\n3\n\n- ['_', '_', 3, '_', '_']\n+ ['_', '_', 1, '_', '_', 3, '_', '_']"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [5, 6, 7, 8, 9] != [3, 4, 5, 6, 7, 8, 9]\n\nFirst differing element 0:\n5\n3\n\nSecond list contains 2 additional elements.\nFirst extra element 5:\n8\n\n- [5, 6, 7, 8, 9]\n+ [3, 4, 5, 6, 7, 8, 9]\n?  ++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_count",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [5, 6, 7, 8, 9] != [3, 4, 5, 6, 7, 8, 9]\n\nFirst differing element 0:\n5\n3\n\nSecond list contains 2 additional elements.\nFirst extra element 5:\n8\n\n- [5, 6, 7, 8, 9]\n+ [3, 4, 5, 6, 7, 8, 9]\n?  ++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::ReplaceTests::test_window_size_end",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0, 3, 4, 5, 6] != [0, 1, 2, 3, 4, 5, 6]\n\nFirst differing element 1:\n3\n1\n\nSecond list contains 2 additional elements.\nFirst extra element 5:\n5\n\n- [0, 3, 4, 5, 6]\n+ [0, 1, 2, 3, 4, 5, 6]\n?     ++++++\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-28kRNo/more_itertools/more.py:2187 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.locate",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.locate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-28kRNo/more_itertools/more.py:2562 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.replace",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.replace from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-28kRNo/more_itertools/more.py:3472 (13 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.rlocate",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.rlocate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-28kRNo/more_itertools/more.py:3429 (7 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.windowed",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.windowed from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-28kRNo/more_itertools/more.py:1039 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 28195.27591600269
+    },
+    {
+      "mutantId": "m-d3161a4523cf386a100dce64",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(), (), (), (), (0,), (1,), (2,), (3,), (0[52 chars], 3)] != [(0,), (1,), (2,), (3,), (0, 1), (1, 2), (2[36 chars], 3)]\n\nFirst differing element 0:\n()\n(0,)\n\nFirst list contains 4 additional elements.\nFirst extra element 10:\n(2, 3)\n\n- [(),\n-  (),\n-  (),\n-  (),\n-  (0,),\n? ^\n\n+ [(0,),\n? ^\n\n   (1,),\n   (2,),\n   (3,),\n   (0, 1),\n   (1, 2),\n   (2, 3),\n   (0, 1, 2),\n   (1, 2, 3),\n   (0, 1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_order",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(), (), (), (2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)] != [(2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)]\n\nFirst differing element 0:\n()\n(2,)\n\nFirst list contains 3 additional elements.\nFirst extra element 6:\n(2, 0)\n\n- [(), (), (), (2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)]\n?  ------------\n\n+ [(2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_strings",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(), (), (), ('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')] != [('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]\n\nFirst differing element 0:\n()\n('a',)\n\nFirst list contains 3 additional elements.\nFirst extra element 6:\n('a', 'b')\n\n- [(), (), (), ('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]\n?  ------------\n\n+ [('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.substrings",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.substrings from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-pzLQNh/more_itertools/more.py:1094 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25052.350833000615
+    },
+    {
+      "mutantId": "m-15c98930e0d5f038ca5000af",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 1), (1, 2), (2, 3), (0, 1, 2), (1, 2, 3), (0, 1, 2, 3)] != [(0,), (1,), (2,), (3,), (0, 1), (1, 2), (2, [34 chars], 3)]\n\nFirst differing element 0:\n(0, 1)\n(0,)\n\nSecond list contains 4 additional elements.\nFirst extra element 6:\n(2, 3)\n\n- [(0, 1), (1, 2), (2, 3), (0, 1, 2), (1, 2, 3), (0, 1, 2, 3)]\n+ [(0,),\n+  (1,),\n+  (2,),\n+  (3,),\n+  (0, 1),\n+  (1, 2),\n+  (2, 3),\n+  (0, 1, 2),\n+  (1, 2, 3),\n+  (0, 1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_order",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(2, 0), (0, 1), (2, 0, 1)] != [(2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)]\n\nFirst differing element 0:\n(2, 0)\n(2,)\n\nSecond list contains 3 additional elements.\nFirst extra element 3:\n(2, 0)\n\n- [(2, 0), (0, 1), (2, 0, 1)]\n+ [(2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)]\n?     ++++++++++++++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_strings",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('a', 'b'), ('b', 'c'), ('a', 'b', 'c')] != [('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]\n\nFirst differing element 0:\n('a', 'b')\n('a',)\n\nSecond list contains 3 additional elements.\nFirst extra element 3:\n('a', 'b')\n\n- [('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]\n+ [('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]\n?       ++++++++++++++++++++++++\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.substrings",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.substrings from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-CE9Xcf/more_itertools/more.py:1094 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25324.903332998976
+    },
+    {
+      "mutantId": "m-781ef40a8e60a16867692af5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0,)[16 chars],), (0, 1), (1, 2), (2, 3)] != [(0,)[16 chars],), (0, 1), (1, 2), (2, 3), (0, 1, 2), (1, 2, 3), (0, 1, 2, 3)]\n\nSecond list contains 3 additional elements.\nFirst extra element 7:\n(0, 1, 2)\n\n- [(0,), (1,), (2,), (3,), (0, 1), (1, 2), (2, 3)]\n+ [(0,),\n+  (1,),\n+  (2,),\n+  (3,),\n+  (0, 1),\n+  (1, 2),\n+  (2, 3),\n+  (0, 1, 2),\n+  (1, 2, 3),\n+  (0, 1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_order",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(2,), (0,), (1,)] != [(2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)]\n\nSecond list contains 3 additional elements.\nFirst extra element 3:\n(2, 0)\n\n- [(2,), (0,), (1,)]\n+ [(2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_strings",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('a',), ('b',), ('c',)] != [('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]\n\nSecond list contains 3 additional elements.\nFirst extra element 3:\n('a', 'b')\n\n- [('a',), ('b',), ('c',)]\n+ [('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.substrings",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.substrings from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-K4Jbx4/more_itertools/more.py:1094 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25139.55370800011
+    },
+    {
+      "mutantId": "m-10b4a5a2bb0c2fd7b0ba7a1e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0,)[16 chars],), (0, 1), (1, 2), (2, 3), (0, 1, 2), (1, 2, 3)] != [(0,)[16 chars],), (0, 1), (1, 2), (2, 3), (0, 1, 2), (1, 2, 3), (0, 1, 2, 3)]\n\nSecond list contains 1 additional elements.\nFirst extra element 9:\n(0, 1, 2, 3)\n\n- [(0,), (1,), (2,), (3,), (0, 1), (1, 2), (2, 3), (0, 1, 2), (1, 2, 3)]\n+ [(0,),\n+  (1,),\n+  (2,),\n+  (3,),\n+  (0, 1),\n+  (1, 2),\n+  (2, 3),\n+  (0, 1, 2),\n+  (1, 2, 3),\n+  (0, 1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_order",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(2,), (0,), (1,), (2, 0), (0, 1)] != [(2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)]\n\nSecond list contains 1 additional elements.\nFirst extra element 5:\n(2, 0, 1)\n\n- [(2,), (0,), (1,), (2, 0), (0, 1)]\n+ [(2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)]\n?                                +++++++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_strings",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c')] != [('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]\n\nSecond list contains 1 additional elements.\nFirst extra element 5:\n('a', 'b', 'c')\n\n- [('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c')]\n+ [('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]\n?                                            +++++++++++++++++\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.substrings",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.substrings from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-lCYF6z/more_itertools/more.py:1094 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25336.97483299859
+    },
+    {
+      "mutantId": "m-7a19272ba811878bada36dff",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12271.52333300002
+    },
+    {
+      "mutantId": "m-e78eaf4572983ccab159ace4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0,), (1,), (0, 1)] != [(0,), (1,), (2,), (3,), (0, 1), (1, 2), (2, 3), (0, 1,[24 chars], 3)]\n\nFirst differing element 2:\n(0, 1)\n(2,)\n\nSecond list contains 7 additional elements.\nFirst extra element 3:\n(3,)\n\n- [(0,), (1,), (0, 1)]\n+ [(0,),\n+  (1,),\n+  (2,),\n+  (3,),\n+  (0, 1),\n+  (1, 2),\n+  (2, 3),\n+  (0, 1, 2),\n+  (1, 2, 3),\n+  (0, 1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_order",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(2,)] != [(2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)]\n\nSecond list contains 5 additional elements.\nFirst extra element 1:\n(0,)\n\n- [(2,)]\n+ [(2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_strings",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('a',)] != [('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]\n\nSecond list contains 5 additional elements.\nFirst extra element 1:\n('b',)\n\n- [('a',)]\n+ [('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.substrings",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.substrings from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-BCPsQQ/more_itertools/more.py:1094 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25125.29320700094
+    },
+    {
+      "mutantId": "m-80550b547aee2d761ce77462",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0,)[40 chars]3), (3,), (0, 1, 2), (1, 2, 3), (2, 3), (0, 1,[13 chars], 3)] != [(0,)[40 chars]3), (0, 1, 2), (1, 2, 3), (0, 1, 2, 3)]\n\nFirst differing element 7:\n(3,)\n(0, 1, 2)\n\nFirst list contains 3 additional elements.\nFirst extra element 10:\n(2, 3)\n\n  [(0,),\n   (1,),\n   (2,),\n   (3,),\n   (0, 1),\n   (1, 2),\n   (2, 3),\n-  (3,),\n   (0, 1, 2),\n   (1, 2, 3),\n-  (2, 3),\n-  (0, 1, 2, 3),\n?              ^\n\n+  (0, 1, 2, 3)]\n?              ^\n\n-  (1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_order",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(2,), (0,), (1,), (2, 0), (0, 1), (1,), (2, 0, 1), (0, 1)] != [(2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)]\n\nFirst differing element 5:\n(1,)\n(2, 0, 1)\n\nFirst list contains 2 additional elements.\nFirst extra element 6:\n(2, 0, 1)\n\n- [(2,), (0,), (1,), (2, 0), (0, 1), (1,), (2, 0, 1), (0, 1)]\n?                                    ------      --------\n\n+ [(2,), (0,), (1,), (2, 0), (0, 1), (2, 0, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::SubstringsTests::test_strings",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('a'[17 chars]), ('a', 'b'), ('b', 'c'), ('c',), ('a', 'b', 'c'), ('b', 'c')] != [('a'[17 chars]), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]\n\nFirst differing element 5:\n('c',)\n('a', 'b', 'c')\n\nFirst list contains 2 additional elements.\nFirst extra element 6:\n('a', 'b', 'c')\n\n+ [('a',), ('b',), ('c',), ('a', 'b'), ('b', 'c'), ('a', 'b', 'c')]\n- [('a',),\n-  ('b',),\n-  ('c',),\n-  ('a', 'b'),\n-  ('b', 'c'),\n-  ('c',),\n-  ('a', 'b', 'c'),\n-  ('b', 'c')]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.substrings",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.substrings from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b005/work/existing-1-xvWHQ6/more_itertools/more.py:1094 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25082.347626002505
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-8b41b480889d5840921158d5",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-f0cb0dabec262d8dfc9dfa1d",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-ac8ee8e158360768ff78fc66",
+      "kind": "comparison",
+      "file": "more_itertools/more.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-7a19272ba811878bada36dff",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

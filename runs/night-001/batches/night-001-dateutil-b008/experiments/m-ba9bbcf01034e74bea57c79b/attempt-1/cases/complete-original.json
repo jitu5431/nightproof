@@ -1,0 +1,251 @@
+{
+  "name": "complete-original",
+  "fingerprint": "f8bca5807242c1b045ec5d6e38db3ce075f0aa08a7499f215b7cda0a3fd08738",
+  "selection": [
+    "tests/test_easter.py",
+    "tests/test_internals.py",
+    "tests/test_isoparser.py",
+    "tests/test_parser.py",
+    "tests/test_relativedelta.py",
+    "tests/test_rrule.py",
+    "tests/test_utils.py",
+    "tests/test_nightproof_ba9bbcf01034.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b008/experiments/m-ba9bbcf01034e74bea57c79b/attempt-1/cases/complete-original.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_easter.py",
+      "tests/test_internals.py",
+      "tests/test_isoparser.py",
+      "tests/test_parser.py",
+      "tests/test_relativedelta.py",
+      "tests/test_rrule.py",
+      "tests/test_utils.py",
+      "tests/test_nightproof_ba9bbcf01034.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b008/work/complete-original-kCB3Ti",
+    "startedAt": "2026-12-23T00:12:45.656Z",
+    "finishedAt": "2026-12-23T00:12:47.054Z",
+    "durationMs": 1398.1177500002086,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "........................................................................ [  3%]\n........................................................................ [  7%]\n........................................................................ [ 11%]\n........................................................................ [ 15%]\n........................................................................ [ 19%]\n........................................................................ [ 23%]\n........................................................................ [ 27%]\n....x................................................................... [ 31%]\n........................................................................ [ 35%]\n........................................................................ [ 39%]\n........................................................................ [ 43%]\n........................................................................ [ 47%]\n........................................................................ [ 50%]\n.....................................xxxxxxxxxxxxxx..................... [ 54%]\n........................................................................ [ 58%]\n........................................................................ [ 62%]\n........................................................................ [ 66%]\n........................................................................ [ 70%]\n........................................................................ [ 74%]\n........................................................................ [ 78%]\n........................................................................ [ 82%]\n........................................................................ [ 86%]\n............................................x........................... [ 90%]\n........................................................................ [ 94%]\n........................................................................ [ 98%]\n....................................                                     [100%]\n1820 passed, 16 xfailed in 1.16s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "4fd808e4cf75426ca20d9da0628e76744cadcff918ba3b284d76bb9356a36cdf"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 1836,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 1820,
+      "failed": 0,
+      "skipped": 16,
+      "incomplete": 0
+    },
+    "outcomesHash": "adbb26c3e7bff7609933cec44e880b30c899b9b4d6f2996cc32395a93cf6d4b5",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "dateutil": "src/dateutil/__init__.py",
+      "dateutil._common": "src/dateutil/_common.py",
+      "dateutil._tzdata_impl": "src/dateutil/_tzdata_impl.py",
+      "dateutil.easter": "src/dateutil/easter.py",
+      "dateutil.parser": "src/dateutil/parser/__init__.py",
+      "dateutil.parser._parser": "src/dateutil/parser/_parser.py",
+      "dateutil.parser.isoparser": "src/dateutil/parser/isoparser.py",
+      "dateutil.relativedelta": "src/dateutil/relativedelta.py",
+      "dateutil.rrule": "src/dateutil/rrule.py",
+      "dateutil.tz": "src/dateutil/tz/__init__.py",
+      "dateutil.tz._common": "src/dateutil/tz/_common.py",
+      "dateutil.tz._factories": "src/dateutil/tz/_factories.py",
+      "dateutil.tz._tzfile": "src/dateutil/tz/_tzfile.py",
+      "dateutil.tz._tzpath": "src/dateutil/tz/_tzpath.py",
+      "dateutil.tz.tz": "src/dateutil/tz/tz.py",
+      "dateutil.utils": "src/dateutil/utils.py",
+      "dateutil.zoneinfo": "src/dateutil/zoneinfo/__init__.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_isoparser.py::test_isoparser_byte_sep",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "'in <string>' requires string as left operand, not bytes",
+        "path": "src/dateutil/parser/isoparser.py",
+        "line": 49,
+        "testLine": 307
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_somewhat_ambiguous_string",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "AttributeError",
+        "exceptionMessage": "'TestParseUnimplementedCases' object has no attribute 'tzinfos'",
+        "path": "tests/test_parser.py",
+        "line": 782,
+        "testLine": 782
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_YmdH_M_S",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "ParserError",
+        "exceptionMessage": "hour must be in 0..23: 1991041310:19:24",
+        "path": "src/dateutil/parser/_parser.py",
+        "line": 645,
+        "testLine": 790
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_first_century",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "ParserError",
+        "exceptionMessage": "day is out of range for month: 0031 Nov 03",
+        "path": "src/dateutil/parser/_parser.py",
+        "line": 645,
+        "testLine": 797
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_era_trailing_year_with_dots",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "ParserError",
+        "exceptionMessage": "Unknown string format: A.D.2001",
+        "path": "src/dateutil/parser/_parser.py",
+        "line": 637,
+        "testLine": 803
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_ad_nospace",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "(' 6AD May 19', datetime.datetime(2019, 5, 6, 0, 0))\nassert datetime.datetime(2019, 5, 6, 0, 0) == datetime.datetime(6, 5, 19, 0, 0)",
+        "path": "tests/test_parser.py",
+        "line": 812,
+        "testLine": 812
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_four_letter_day",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "ParserError",
+        "exceptionMessage": "Unknown string format: Frid Dec 30, 2016",
+        "path": "src/dateutil/parser/_parser.py",
+        "line": 637,
+        "testLine": 818
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_non_date_number",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Failed",
+        "exceptionMessage": "DID NOT RAISE ParserError",
+        "path": "tests/test_parser.py",
+        "line": 824,
+        "testLine": 824
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_on_era",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "ParserError",
+        "exceptionMessage": "hour must be in 0..23: 2:15 PM on January 2nd 1973 A.D.",
+        "path": "src/dateutil/parser/_parser.py",
+        "line": 645,
+        "testLine": 833
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_extraneous_year",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert (datetime.datetime(2011, 11, 7, 20, 12), (\"MARTIN CHILDREN'S IRREVOCABLE TRUST u/a/d \", ' ', ' ')) == datetime.datetime(2012, 11, 7, 0, 0)",
+        "path": "tests/test_parser.py",
+        "line": 842,
+        "testLine": 842
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_extraneous_year_tokens",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert datetime.datetime(2012, 11, 7, 20, 12) == datetime.datetime(2012, 11, 7, 0, 0)",
+        "path": "tests/test_parser.py",
+        "line": 853,
+        "testLine": 853
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_extraneous_year2",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "ParserError",
+        "exceptionMessage": "minute must be in 0..59: Berylson Amy Smith 1998 Grantor Retained Annuity Trust u/d/t November 2, 1998 f/b/o Jennifer L Berylson",
+        "path": "src/dateutil/parser/_parser.py",
+        "line": 645,
+        "testLine": 861
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_extraneous_year3",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "ParserError",
+        "exceptionMessage": "Unknown string format: SMITH R &  WEISS D 94 CHILD TR FBO M W SMITH UDT 12/1/1994",
+        "path": "src/dateutil/parser/_parser.py",
+        "line": 637,
+        "testLine": 869
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_unambiguous_YYYYMM",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "ParserError",
+        "exceptionMessage": "month must be in 1..12: 201712",
+        "path": "src/dateutil/parser/_parser.py",
+        "line": 645,
+        "testLine": 878
+      },
+      {
+        "nodeId": "tests/test_parser.py::TestParseUnimplementedCases::test_extraneous_numerical_content",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert datetime.datetime(2014, 4, 25, 20, 0) == datetime.datetime(2000, 4, 20, 0, 0)",
+        "path": "tests/test_parser.py",
+        "line": 889,
+        "testLine": 889
+      },
+      {
+        "nodeId": "tests/test_rrule.py::test_generated_aware_dtstart_rrulestr",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert [FakeDatetime... 3, 6, 7, 36)] == [FakeDatetime...info=tzutc())]\n  \n  At index 0 diff: FakeDatetime(2018, 3, 6, 5, 36) != FakeDatetime(2018, 3, 6, 5, 36, tzinfo=tzutc())\n  Use -v to get more diff",
+        "path": "tests/test_rrule.py",
+        "line": 4631,
+        "testLine": 4631
+      }
+    ]
+  },
+  "elapsedMs": 1483.7758329994977
+}

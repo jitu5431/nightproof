@@ -1,0 +1,112 @@
+Write only Python pytest code for one NEW test file. No markdown and no explanation.
+
+The existing tests of boltons.iterutils.chunk_ranges miss one documented rule. Write the smallest regression test that fails if the rule is broken.
+
+RULE: The current, documented behaviour is correct, but the existing tests also pass after this change, which breaks it. The new test must fail after it.
+--- a/boltons/iterutils.py
++++ b/boltons/iterutils.py
+@@ -438,7 +438,7 @@
+ 
+     if align:
+         initial_chunk_len = chunk_size - \
+-            input_offset % (chunk_size - overlap_size)
++            input_offset % (chunk_size + overlap_size)
+         if initial_chunk_len != overlap_size:
+             yield (input_offset, min(input_offset + initial_chunk_len, input_stop))
+             if input_offset + initial_chunk_len >= input_stop:
+
+
+Import only public names defined in boltons.iterutils, using "from boltons.iterutils import ...", and pytest if needed.
+
+Define one or more undecorated test_ functions without arguments. Use plain assert statements, or "with pytest.raises(SomeError):" around exactly one statement.
+
+No other imports, fixtures, marks, skips, xfail, classes, helper functions, private names, files, network or printing.
+
+The current source is correct: every test must pass on it. Do not propose source changes.
+
+Do not use tools, delegate, run commands, modify files or call another agent.
+
+SOURCE:
+
+def chunk_ranges(input_size, chunk_size, input_offset=0, overlap_size=0, align=False):
+    """Generates *chunk_size*-sized chunk ranges for an input with length *input_size*.
+    Optionally, a start of the input can be set via *input_offset*, and
+    and overlap between the chunks may be specified via *overlap_size*.
+    Also, if *align* is set to *True*, any items with *i % (chunk_size-overlap_size) == 0*
+    are always at the beginning of the chunk.
+
+    Returns an iterator of (start, end) tuples, one tuple per chunk.
+
+    >>> list(chunk_ranges(input_offset=10, input_size=10, chunk_size=5))
+    [(10, 15), (15, 20)]
+    >>> list(chunk_ranges(input_offset=10, input_size=10, chunk_size=5, overlap_size=1))
+    [(10, 15), (14, 19), (18, 20)]
+    >>> list(chunk_ranges(input_offset=10, input_size=10, chunk_size=5, overlap_size=2))
+    [(10, 15), (13, 18), (16, 20)]
+
+    >>> list(chunk_ranges(input_offset=4, input_size=15, chunk_size=5, align=False))
+    [(4, 9), (9, 14), (14, 19)]
+    >>> list(chunk_ranges(input_offset=4, input_size=15, chunk_size=5, align=True))
+    [(4, 5), (5, 10), (10, 15), (15, 19)]
+
+    >>> list(chunk_ranges(input_offset=2, input_size=15, chunk_size=5, overlap_size=1, align=False))
+    [(2, 7), (6, 11), (10, 15), (14, 17)]
+    >>> list(chunk_ranges(input_offset=2, input_size=15, chunk_size=5, overlap_size=1, align=True))
+    [(2, 5), (4, 9), (8, 13), (12, 17)]
+    >>> list(chunk_ranges(input_offset=3, input_size=15, chunk_size=5, overlap_size=1, align=True))
+    [(3, 5), (4, 9), (8, 13), (12, 17), (16, 18)]
+    """
+    input_size = _validate_positive_int(
+        input_size, 'input_size', strictly_positive=False)
+    chunk_size = _validate_positive_int(chunk_size, 'chunk_size')
+    input_offset = _validate_positive_int(
+        input_offset, 'input_offset', strictly_positive=False)
+    overlap_size = _validate_positive_int(
+        overlap_size, 'overlap_size', strictly_positive=False)
+    if overlap_size >= chunk_size:
+        raise ValueError('expected overlap_size < chunk_size, not %r'
+                         % overlap_size)
+    if input_size == 0:
+        return
+    input_stop = input_offset + input_size
+
+    if align:
+        initial_chunk_len = chunk_size - \
+            input_offset % (chunk_size - overlap_size)
+        if initial_chunk_len != overlap_size:
+            yield (input_offset, min(input_offset + initial_chunk_len, input_stop))
+            if input_offset + initial_chunk_len >= input_stop:
+                return
+            input_offset = input_offset + initial_chunk_len - overlap_size
+
+    for i in range(input_offset, input_stop, chunk_size - overlap_size):
+        yield (i, min(i + chunk_size, input_stop))
+
+        if i + chunk_size >= input_stop:
+            return
+
+EXISTING TESTS:
+
+def test_chunk_ranges():
+    from boltons.iterutils import chunk_ranges
+
+    assert list(chunk_ranges(input_offset=10, input_size=10, chunk_size=5)) == [(10, 15), (15, 20)]
+    assert list(chunk_ranges(input_offset=10, input_size=10, chunk_size=5, overlap_size=1)) == [(10, 15), (14, 19), (18, 20)]
+    assert list(chunk_ranges(input_offset=10, input_size=10, chunk_size=5, overlap_size=2)) == [(10, 15), (13, 18), (16, 20)]
+
+    assert list(chunk_ranges(input_offset=4, input_size=15, chunk_size=5, align=False)) == [(4, 9), (9, 14), (14, 19)]
+    assert list(chunk_ranges(input_offset=4, input_size=15, chunk_size=5, align=True)) == [(4, 5), (5, 10), (10, 15), (15, 19)]
+
+    assert list(chunk_ranges(input_offset=2, input_size=15, chunk_size=5, overlap_size=1, align=False)) == [(2, 7), (6, 11), (10, 15), (14, 17)]
+    assert list(chunk_ranges(input_offset=2, input_size=15, chunk_size=5, overlap_size=1, align=True)) == [(2, 5), (4, 9), (8, 13), (12, 17)]
+    assert list(chunk_ranges(input_offset=3, input_size=15, chunk_size=5, overlap_size=1, align=True)) == [(3, 5), (4, 9), (8, 13), (12, 17), (16, 18)]
+    assert list(chunk_ranges(input_offset=3, input_size=2, chunk_size=5, overlap_size=1, align=True)) == [(3, 5)]
+
+
+def test_chunk_ranges_edges():
+    # see #569
+    from boltons.iterutils import chunk_ranges
+
+    assert list(chunk_ranges(0, 5, align=True)) == []
+    with pytest.raises(ValueError):
+        list(chunk_ranges(10, 2, overlap_size=2))

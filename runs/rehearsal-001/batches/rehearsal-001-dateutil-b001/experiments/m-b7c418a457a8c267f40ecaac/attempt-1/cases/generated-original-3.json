@@ -1,0 +1,68 @@
+{
+  "name": "generated-original-3",
+  "fingerprint": "c965b91bebd67090bb4a606b895335f8aece8387ba26716dd643abc8965b9346",
+  "selection": [
+    "tests/test_nightproof_b7c418a457a8.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-dateutil-b001/experiments/m-b7c418a457a8c267f40ecaac/attempt-1/cases/generated-original-3.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_nightproof_b7c418a457a8.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-dateutil-b001/work/generated-original-3-aqffli",
+    "startedAt": "2026-12-22T21:18:43.080Z",
+    "finishedAt": "2026-12-22T21:18:43.250Z",
+    "durationMs": 170.48666599999706,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "8c71fedfaf34361db90cad6b9e2e9f770ad75b00597e2621fd24f964f2a4c766"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "0215ee9650213f43b1f96b90d2811c78d610f2be422a38a5fc75ac1880842325",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "dateutil": "src/dateutil/__init__.py",
+      "dateutil._common": "src/dateutil/_common.py",
+      "dateutil._tzdata_impl": "src/dateutil/_tzdata_impl.py",
+      "dateutil.tz": "src/dateutil/tz/__init__.py",
+      "dateutil.tz._common": "src/dateutil/tz/_common.py",
+      "dateutil.tz._factories": "src/dateutil/tz/_factories.py",
+      "dateutil.tz._tzfile": "src/dateutil/tz/_tzfile.py",
+      "dateutil.tz._tzpath": "src/dateutil/tz/_tzpath.py",
+      "dateutil.tz.tz": "src/dateutil/tz/tz.py"
+    },
+    "importsInsideCopy": true,
+    "problems": []
+  },
+  "elapsedMs": 246.3504580000008
+}

@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "a014bf0d2de307fe464771c7075a97390dca6741ae4bd049a2a2c054962bec8e",
+  "selection": [
+    "tests/test_nightproof_0d0828ebd1c2.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/experiments/m-0d0828ebd1c2b04d8565a82b/attempt-1/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_0d0828ebd1c2.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/generated-mutant-1-wUhq5M",
+    "startedAt": "2026-12-23T01:15:44.840Z",
+    "finishedAt": "2026-12-23T01:15:45.048Z",
+    "durationMs": 207.6966249998659,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________ test_zero_length_with_float_zero_yields_one_empty_permutation _________\ntests/test_nightproof_0d0828ebd1c2.py:11: in test_zero_length_with_float_zero_yields_one_empty_permutation\n    assert list(distinct_permutations([1, 2], r=0.0)) == [()]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nmore_itertools/more.py:838: in _partial\n    head, tail = A[:r], A[r:]\n                 ^^^^^\nE   TypeError: slice indices must be integers or None or have an __index__ method\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_0d0828ebd1c2.py::test_zero_length_with_float_zero_yields_one_empty_permutation\n1 failed in 0.05s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "6338fd0c87dae7786299a8d04fb8b5fe02fc258705ee0f12753d6999caf4762a"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "fd9179d67d4a2c38e74e1d4de57371c8158c8519c76ab4a0476cf444a5f67417",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_0d0828ebd1c2.py::test_zero_length_with_float_zero_yields_one_empty_permutation",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "slice indices must be integers or None or have an __index__ method",
+        "path": "more_itertools/more.py",
+        "line": 838,
+        "testLine": 11
+      }
+    ]
+  },
+  "elapsedMs": 292.58854199945927
+}

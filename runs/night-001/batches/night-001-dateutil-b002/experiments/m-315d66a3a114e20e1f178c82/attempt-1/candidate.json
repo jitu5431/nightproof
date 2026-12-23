@@ -1,0 +1,101 @@
+{
+  "source": "# NOTE: this test cannot fail after the given change, because that change does not\n# alter behaviour for any valid integer year. p + 26 is always positive, so\n# int(3 + (p + 26)/30) == 3 + (p + 26)//30: the int(m) call in the return\n# statement already truncates the fraction. No legitimate regression test can\n# tell the two versions apart. The test below only pins the month boundaries\n# that this line computes.\nfrom dateutil.easter import easter, EASTER_ORTHODOX, EASTER_WESTERN\n\n\ndef test_easter_month_boundaries():\n    western_march = easter(2024, EASTER_WESTERN)\n    assert (western_march.month, western_march.day) == (3, 31)\n\n    western_april = easter(2018, EASTER_WESTERN)\n    assert (western_april.month, western_april.day) == (4, 1)\n\n    orthodox_april = easter(2000, EASTER_ORTHODOX)\n    assert (orthodox_april.month, orthodox_april.day) == (4, 30)\n\n    orthodox_may = easter(2021, EASTER_ORTHODOX)\n    assert (orthodox_may.month, orthodox_may.day) == (5, 2)\n",
+  "origin": "tirion",
+  "usage": {
+    "effective_restrictions.max_model_requests": 1,
+    "usage.pricing_status.0.reference_input_usd_micros_per_mtok": 4000000,
+    "usage.pricing_status.0.reference_output_usd_micros_per_mtok": 20000000,
+    "usage.turn.input_tokens": 11275,
+    "usage.turn.output_tokens": 1220,
+    "usage.turn.reasoning_output_tokens": 816,
+    "usage.turn.cached_input_tokens": 3096,
+    "usage.turn.cache_write_input_tokens": 8177,
+    "usage.turn.cache_write_1h_input_tokens": 8177,
+    "usage.turn.estimated_usd_micros": 90443,
+    "usage.turn.subscription_covered_usd_micros": 90443,
+    "usage.turn.applied_pricing.0.metadata.reference_source.captured_at": 1797944335,
+    "usage.turn.applied_pricing.0.metadata.provider_fetched_at": 1797931254,
+    "usage.turn.applied_pricing.0.metadata.rates.input": 4000000,
+    "usage.turn.applied_pricing.0.metadata.rates.output": 20000000,
+    "usage.turn.applied_pricing.0.metadata.rates.cache_read": 200000,
+    "usage.turn.applied_pricing.0.metadata.rates.cache_write": 5000000,
+    "usage.turn.applied_pricing.0.metadata.rates.cache_write_1h": 8000000,
+    "usage.turn.priced_provider_calls": 1,
+    "usage.turn.provider_request_attempts": 1,
+    "usage.turn.provider_requests.0.sequence": 1,
+    "usage.turn.provider_requests.0.logical_request_sequence": 1,
+    "usage.turn.provider_requests.0.attempt": 1,
+    "usage.turn.provider_requests.0.input_tokens": 11275,
+    "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+    "usage.turn.provider_requests.0.cache_write_input_tokens": 8177,
+    "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 8177,
+    "usage.turn.provider_requests.0.output_tokens": 1220,
+    "usage.turn.provider_requests.0.reasoning_output_tokens": 816,
+    "usage.turn.provider_requests.0.estimated_input_tokens": 9755,
+    "usage.turn.provider_requests.0.gate_input_tokens": 5928,
+    "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+    "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+    "usage.turn.provider_requests.0.requested_output_tokens": 1500,
+    "usage.turn.provider_requests.0.estimated_context_utilization_millionths": 11255,
+    "usage.turn.provider_requests.0.actual_context_utilization_millionths": 12495,
+    "usage.turn.provider_requests.0.estimated_usd_micros": 90443,
+    "usage.session.input_tokens": 11275,
+    "usage.session.output_tokens": 1220,
+    "usage.session.reasoning_output_tokens": 816,
+    "usage.session.cached_input_tokens": 3096,
+    "usage.session.cache_write_input_tokens": 8177,
+    "usage.session.cache_write_1h_input_tokens": 8177,
+    "usage.session.estimated_usd_micros": 90443,
+    "usage.session.subscription_covered_usd_micros": 90443,
+    "usage.session.applied_pricing.0.metadata.reference_source.captured_at": 1797944335,
+    "usage.session.applied_pricing.0.metadata.provider_fetched_at": 1797931254,
+    "usage.session.applied_pricing.0.metadata.rates.input": 4000000,
+    "usage.session.applied_pricing.0.metadata.rates.output": 20000000,
+    "usage.session.applied_pricing.0.metadata.rates.cache_read": 200000,
+    "usage.session.applied_pricing.0.metadata.rates.cache_write": 5000000,
+    "usage.session.applied_pricing.0.metadata.rates.cache_write_1h": 8000000,
+    "usage.session.priced_provider_calls": 1,
+    "usage.session.provider_request_attempts": 1,
+    "usage.session.provider_requests.0.sequence": 1,
+    "usage.session.provider_requests.0.logical_request_sequence": 1,
+    "usage.session.provider_requests.0.attempt": 1,
+    "usage.session.provider_requests.0.input_tokens": 11275,
+    "usage.session.provider_requests.0.cached_input_tokens": 3096,
+    "usage.session.provider_requests.0.cache_write_input_tokens": 8177,
+    "usage.session.provider_requests.0.cache_write_1h_input_tokens": 8177,
+    "usage.session.provider_requests.0.output_tokens": 1220,
+    "usage.session.provider_requests.0.reasoning_output_tokens": 816,
+    "usage.session.provider_requests.0.estimated_input_tokens": 9755,
+    "usage.session.provider_requests.0.gate_input_tokens": 5928,
+    "usage.session.provider_requests.0.raw_context_window_tokens": 1000000,
+    "usage.session.provider_requests.0.effective_input_window_tokens": 938000,
+    "usage.session.provider_requests.0.requested_output_tokens": 1500,
+    "usage.session.provider_requests.0.estimated_context_utilization_millionths": 11255,
+    "usage.session.provider_requests.0.actual_context_utilization_millionths": 12495,
+    "usage.session.provider_requests.0.estimated_usd_micros": 90443
+  },
+  "sourceHash": "f8436bc959bfb74590a1365e0914e03b219bc8b2b391460c27743cf78aec28a4",
+  "tests": {
+    "testNames": [
+      "test_easter_month_boundaries"
+    ],
+    "assertions": [
+      [
+        12,
+        12
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        18,
+        18
+      ],
+      [
+        21,
+        21
+      ]
+    ]
+  }
+}

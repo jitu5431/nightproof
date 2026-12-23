@@ -1,0 +1,19 @@
+{
+  "mutantId": "m-c856da6e1bdba499f2b97e10",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_c856da6e1bdb.py::test_negative_step_slice_caches_through_explicit_stop",
+      "exceptionType": "AssertionError",
+      "message": "assert 2 == 5\n +  where 2 = next(<range_iterator object at 0x10dbceeb0>)"
+    },
+    {
+      "testId": "tests/test_nightproof_ef9f4e00aae4.py::test_negative_step_slice_caches_up_to_explicit_stop",
+      "exceptionType": "AssertionError",
+      "message": "assert 3 == 6\n +  where 3 = next(<range_iterator object at 0x10dbcc900>)"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 25599.839374999516
+}

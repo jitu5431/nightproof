@@ -1,0 +1,71 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "7ddaf19243a03fe50955b99eec66bebcfb061353af7576008e205f2a209bc629",
+  "selection": [
+    "tests/test_nightproof_68c036fa3289.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/experiments/m-68c036fa328989173cb580cc/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_68c036fa3289.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/generated-mutant-2-hHqk5z",
+    "startedAt": "2026-12-23T01:20:17.322Z",
+    "finishedAt": "2026-12-23T01:20:17.495Z",
+    "durationMs": 173.78595799952745,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_get_zscore_returns_fractional_value ___________________\ntests/test_nightproof_68c036fa3289.py:7: in test_get_zscore_returns_fractional_value\n    assert stats.get_zscore(3) == 0.5\nE   assert 0.0 == 0.5\nE    +  where 0.0 = get_zscore(3)\nE    +    where get_zscore = <boltons.statsutils.Stats object at 0x10736ef30>.get_zscore\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_68c036fa3289.py::test_get_zscore_returns_fractional_value\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "7cfa345edea05ba3c3d91d1379a1731d0fbb176f64bb37cc5bc6cc51c65bf80e"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "e8d63e3a81109530b5f0033b85a12340e6193ccdb8ca1dc7db47ca51ea61a10a",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.statsutils": "boltons/statsutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_68c036fa3289.py::test_get_zscore_returns_fractional_value",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert 0.0 == 0.5\n +  where 0.0 = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10736ef30>.get_zscore",
+        "path": "tests/test_nightproof_68c036fa3289.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 259.663708999753
+}

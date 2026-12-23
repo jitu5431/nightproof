@@ -1,0 +1,10 @@
+--- /dev/null
++++ b/tests/test_nightproof_1549772ea2e1.py
+@@ -0,0 +1,7 @@
++from boltons.iterutils import chunked
++import pytest
++
++
++def test_chunked_rejects_zero_size():
++    with pytest.raises(ValueError):
++        chunked([1, 2, 3], 0)

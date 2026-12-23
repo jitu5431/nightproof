@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "b65d506e09d259f76e5ea96c0ed3a5c583d0782566d52fffb2dd13fcd788921e",
+  "selection": [
+    "tests/test_nightproof_4316043677f8.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/experiments/m-4316043677f8125326a9ef86/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_4316043677f8.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/work/generated-mutant-2-soPsfd",
+    "startedAt": "2026-12-22T23:07:59.521Z",
+    "finishedAt": "2026-12-22T23:07:59.708Z",
+    "durationMs": 187.0099169993773,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______ test_fractional_positive_step_with_omitted_stop_caches_all_items _______\ntests/test_nightproof_4316043677f8.py:15: in test_fractional_positive_step_with_omitted_stop_caches_all_items\n    assert list(source) == []\nE   assert [1, 2] == []\nE     \nE     Left contains 2 more items, first extra item: 1\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_4316043677f8.py::test_fractional_positive_step_with_omitted_stop_caches_all_items\n1 failed in 0.04s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "85eb5c262376f9a01b03d50a65d2495de50bbedf809e9ddfa2d74cf79edc3a04"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "b29d59806ba4e6b88fa9b25e2023ca4b192d843917378117cd96c6d89492c376",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_4316043677f8.py::test_fractional_positive_step_with_omitted_stop_caches_all_items",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert [1, 2] == []\n  \n  Left contains 2 more items, first extra item: 1\n  Use -v to get more diff",
+        "path": "tests/test_nightproof_4316043677f8.py",
+        "line": 15,
+        "testLine": 15
+      }
+    ]
+  },
+  "elapsedMs": 276.13879199977964
+}

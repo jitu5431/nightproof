@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "27d2e1452e9721994e00df8576fe776530ce9926254bcb06393d29a016d13c6b",
+  "selection": [
+    "tests/test_nightproof_79a0c4b91466.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/experiments/m-79a0c4b914667aa34de52ccb/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_79a0c4b91466.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/generated-mutant-2-uhUb3F",
+    "startedAt": "2026-12-23T03:40:33.435Z",
+    "finishedAt": "2026-12-23T03:40:33.620Z",
+    "durationMs": 184.9371670000255,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_slice_from_explicit_zero_does_not_exhaust_source _____________\ntests/test_nightproof_79a0c4b91466.py:8: in test_slice_from_explicit_zero_does_not_exhaust_source\n    assert 9 in list(source)\nE   assert 9 in []\nE    +  where [] = list(<range_iterator object at 0x10ab3dc80>)\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_79a0c4b91466.py::test_slice_from_explicit_zero_does_not_exhaust_source\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "b6eb7add5537e3e2c452bfb089a03363ae52be8062e892f14587238677be0d1b"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "244e8bace7117744f0e0d8fef4454bd83918c3f387bd127777e9cbe427c22259",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_79a0c4b91466.py::test_slice_from_explicit_zero_does_not_exhaust_source",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert 9 in []\n +  where [] = list(<range_iterator object at 0x10ab3dc80>)",
+        "path": "tests/test_nightproof_79a0c4b91466.py",
+        "line": 8,
+        "testLine": 8
+      }
+    ]
+  },
+  "elapsedMs": 277.9092909991741
+}

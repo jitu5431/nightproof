@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "7f424b02cdefaa6e1c9cfb6c87b8246375c50f40f6334f6e5f37e3eea22910a8",
+  "selection": [
+    "tests/test_nightproof_426cf4d11c78.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/experiments/m-426cf4d11c788312e5c719a9/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_426cf4d11c78.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/generated-mutant-2-YQwMdo",
+    "startedAt": "2026-12-22T21:56:05.989Z",
+    "finishedAt": "2026-12-22T21:56:06.159Z",
+    "durationMs": 169.44954100000905,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________ test_guiderator_rejects_size_just_below_minimum ________________\ntests/test_nightproof_426cf4d11c78.py:7: in test_guiderator_rejects_size_just_below_minimum\n    with pytest.raises(ValueError):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   Failed: DID NOT RAISE ValueError\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_426cf4d11c78.py::test_guiderator_rejects_size_just_below_minimum\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "f904f2040ab3df0426d75875b13e58cf0bb2feabef6e355927dff3dfcaa3f366"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "cad5e3bbd8ac555c429233f67cbdaf5eb2a42837e640e17d0e00adbfcaadc719",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.iterutils": "boltons/iterutils.py",
+      "boltons.typeutils": "boltons/typeutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_426cf4d11c78.py::test_guiderator_rejects_size_just_below_minimum",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "Failed",
+        "exceptionMessage": "DID NOT RAISE ValueError",
+        "path": "tests/test_nightproof_426cf4d11c78.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 258.36216699998477
+}

@@ -1,0 +1,62 @@
+{
+  "version": "campaign-v1/omega-1.9.0",
+  "id": "rehearsal-001",
+  "createdAt": "2026-12-22T21:17:04.028Z",
+  "windowStartedAt": "2026-12-22T21:17:04.028Z",
+  "windowEndsAt": "2026-12-22T21:37:04.028Z",
+  "commit": "6961768c342351544ca328e6feaff84ef98b6cad",
+  "worktree": "~/Developer/nightproof-night/",
+  "mode": "live",
+  "config": {
+    "version": 1,
+    "id": "rehearsal-001",
+    "windowMinutes": 20,
+    "batchSize": 10,
+    "maxCallsPerHour": 20,
+    "maxCallsTotal": 3,
+    "maxAttempts": 2,
+    "backoffMs": 900000,
+    "maxBackoffMs": 3600000,
+    "thresholdSet": "rehearsal",
+    "targets": [
+      "boltons",
+      "dateutil",
+      "more-itertools"
+    ],
+    "ordering": {
+      "alternate": [
+        "boltons",
+        "dateutil"
+      ],
+      "insert": "more-itertools",
+      "insertEvery": 2
+    },
+    "sonar": {
+      "mode": "snapshot",
+      "target": "boltons",
+      "projectKey": "jitu5431_boltons",
+      "snapshotId": "boltons-20261222165834-e64ec4f34a91",
+      "sha256": "6237801776eba783b51d7ffdc1398ee59213ef6111531939e59bb237a8e41a2a"
+    },
+    "benchmarks": {
+      "boltons": {
+        "run": "boltons-expanded-001",
+        "summarySha256": "7b4ca782197cfab7a4001b5aef6f1e469b7b2cc3cfd7ad49595eca943b454be8"
+      },
+      "dateutil": {
+        "run": "dateutil-expanded-001",
+        "summarySha256": "ac97c3c4db16fe95394adcec2e350097b48b29575022091a9c82d59fd01050a3"
+      },
+      "more-itertools": {
+        "run": "more-itertools-expanded-001",
+        "summarySha256": "680e651e7dfce152625c3c7b7fd910a5eb87316d66241724c1d6b5b50c9c7e5d"
+      }
+    },
+    "disclosures": [
+      "Two boltons mutants from the unstored Step 4 trial run cannot be excluded by ID and may repeat. Their combined measured cost was under 10 s."
+    ]
+  },
+  "configHash": "e00250bf00b08d7d75f7dc2133410ee88a711a16d7f4cf91e4af59b6e391d2c3",
+  "driverHash": "b6e7bfe6ee19bfa6aa5a19681371aba10edd260a1f7033c52f4a63170183f64a",
+  "exclusionsSha256": "ac4456801b3ed3e13c48a63b879414b9117300276b4fb64a38448203421c9b81"
+}

@@ -1,0 +1,122 @@
+Write only Python pytest code for one NEW test file. No markdown and no explanation.
+
+The existing tests of boltons.iterutils.GUIDerator.__init__ miss one documented rule. Write the smallest regression test that fails if the rule is broken.
+
+RULE: The current, documented behaviour is correct, but the existing tests also pass after this change, which breaks it. The new test must fail after it.
+--- a/boltons/iterutils.py
++++ b/boltons/iterutils.py
+@@ -1527,7 +1527,7 @@
+ 
+     def __init__(self, size=24):
+         self.size = size
+-        if size < 20 or size > 36:
++        if size <= 20 or size > 36:
+             raise ValueError('expected 20 <= size <= 36')
+         import hashlib
+         self._sha1 = hashlib.sha1
+
+
+Import only public names defined in boltons.iterutils, using "from boltons.iterutils import ...", and pytest if needed.
+
+Define one or more undecorated test_ functions without arguments. Use plain assert statements, or "with pytest.raises(SomeError):" around exactly one statement.
+
+No other imports, fixtures, marks, skips, xfail, classes, helper functions, private names, files, network or printing.
+
+The current source is correct: every test must pass on it. Do not propose source changes.
+
+Do not use tools, delegate, run commands, modify files or call another agent.
+
+SOURCE:
+
+class GUIDerator:
+    """The GUIDerator is an iterator that yields a globally-unique
+    identifier (GUID) on every iteration. The GUIDs produced are
+    hexadecimal strings.
+
+    Testing shows it to be around 12x faster than the uuid module. By
+    default it is also more compact, partly due to its default 96-bit
+    (24-hexdigit) length. 96 bits of randomness means that there is a
+    1 in 2 ^ 32 chance of collision after 2 ^ 64 iterations. If more
+    or less uniqueness is desired, the *size* argument can be adjusted
+    accordingly.
+
+    Args:
+        size (int): character length of the GUID, defaults to 24. Lengths
+                    between 20 and 36 are considered valid.
+
+    The GUIDerator has built-in fork protection that causes it to
+    detect a fork on next iteration and reseed accordingly.
+
+    """
+
+    def __init__(self, size=24):
+        self.size = size
+        if size < 20 or size > 36:
+            raise ValueError('expected 20 <= size <= 36')
+        import hashlib
+        self._sha1 = hashlib.sha1
+        self.count = itertools.count()
+        self.reseed()
+
+    def reseed(self):
+        import socket
+        self.pid = os.getpid()
+        self.salt = '-'.join([str(self.pid),
+                              socket.gethostname() or '<nohostname>',
+                              str(time.time()),
+                              os.urandom(6).hex()])
+        return
+
+    def __iter__(self):
+        return self
+
+    def __next__(self):
+        if os.getpid() != self.pid:
+            self.reseed()
+        target_bytes = (self.salt + str(next(self.count))).encode('utf8')
+        hash_text = self._sha1(target_bytes).hexdigest()[:self.size]
+        return hash_text
+
+    next = __next__
+
+EXISTING TESTS:
+
+def test_guiderator():
+    import string
+    from boltons.iterutils import GUIDerator
+
+    guid_iter = GUIDerator()
+
+    guid = next(guid_iter)
+    assert guid
+    assert len(guid) == guid_iter.size
+    assert all([c in string.hexdigits for c in guid])
+
+    guid2 = next(guid_iter)
+
+    assert guid != guid2
+
+    # custom size
+    guid_iter = GUIDerator(size=26)
+    assert len(next(guid_iter)) == 26
+
+
+def test_seqguiderator():
+    import string
+    from boltons.iterutils import SequentialGUIDerator as GUIDerator
+
+    guid_iter = GUIDerator()
+
+    guid = next(guid_iter)
+    assert guid
+    assert len(guid) == guid_iter.size
+    assert all([c in string.hexdigits for c in guid])
+
+    guid2 = next(guid_iter)
+
+    assert guid != guid2
+
+    # custom size
+    for x in range(10000):
+        guid_iter = GUIDerator(size=26)
+        assert len(next(guid_iter)) == 26

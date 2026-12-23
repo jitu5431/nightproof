@@ -1,0 +1,104 @@
+{
+  "expected": {
+    "campaign": "night-001",
+    "commit": "6961768c342351544ca328e6feaff84ef98b6cad",
+    "driverSha256": "b6e7bfe6ee19bfa6aa5a19681371aba10edd260a1f7033c52f4a63170183f64a",
+    "window": {
+      "startedAt": "2026-12-22T21:52:07.417Z",
+      "endedAt": "2026-12-23T05:08:36.214Z",
+      "deadline": "2026-12-23T05:07:07.417Z",
+      "duration": "7:16:29",
+      "overrunSeconds": 89,
+      "lastBatchStartBeforeDeadlineSeconds": 65,
+      "workStartedAfterDeadline": 0,
+      "supervisorAlive": "7:18:56"
+    },
+    "experiments": {
+      "mutants": 2120,
+      "killed": 1545,
+      "survived": 515,
+      "uncertain": 0,
+      "invalid": 60
+    },
+    "batches": { "started": 53, "completed": 53, "failed": 0 },
+    "modelCalls": {
+      "total": 140,
+      "survivorsAsked": 97,
+      "survivorsNeverAsked": 418,
+      "generated": 136,
+      "noAnswer": 4,
+      "interrupted": 0
+    },
+    "acceptedTests": { "total": 62, "boltons": 35, "dateutil": 10, "more-itertools": 17 },
+    "rejectedTests": { "total": 78, "grammar": 46, "notRelevant": 28, "noTest": 4, "other": 0 },
+    "remeasurements": { "total": 151, "survivors": 95, "flippedBack": 0 },
+    "extraKilled": { "total": 66, "targeted": 62, "sideEffect": 4 },
+    "detectionPercent": {
+      "all": { "before": 75, "after": 78.2 },
+      "boltons": { "before": 75.06, "after": 79.29 },
+      "dateutil": { "before": 68.6, "after": 69.84 },
+      "more-itertools": { "before": 88.59, "after": 93.63 }
+    },
+    "minutes": {
+      "window": 436.48,
+      "productive": 314.37,
+      "invalid": 59.74,
+      "generation": 21.4,
+      "remeasurement": 17.01
+    },
+    "interruptions": { "restarts": 0, "waiting": 0, "interruptedExperiments": 0 },
+    "agents": {
+      "records": 140,
+      "permissionPrompts": 0,
+      "toolCalls": 0,
+      "restricted": 140,
+      "models": ["claude-opus-5-6"]
+    },
+    "exclusions": { "ids": 310, "ran": 0 },
+    "sonarqube": {
+      "flaggedFunctions": {
+        "mutants": 86,
+        "valid": 82,
+        "survived": 40,
+        "survivalPercent": 48.8,
+        "survivorsGivenToModel": 40,
+        "acceptedTests": 32
+      },
+      "otherFunctions": { "valid": 792, "survived": 178, "survivalPercent": 22.5 }
+    },
+    "originalSha256": {
+      "events": "d9ea3853f551da6aecc78091f8fa880f3ed3e7c2df1f08098d8209e5259faa68",
+      "summary": "9be82f7621323d207ae784aa00db7b16547437566c6de06f78a9dea414f530bf",
+      "queue": "df24215aa955613cfd21ccae7578794b621609bf353876c68071d5321d34e8ad",
+      "exclusions": "f65f27c182e56d3ac2888a1766668573bf8da15253d2eb8296332ac6a3d207f6",
+      "sonarSnapshot": "6237801776eba783b51d7ffdc1398ee59213ef6111531939e59bb237a8e41a2a"
+    }
+  },
+  "plannedEarlier": {
+    "note": "dateutil-benchmark-001 (an older driver, starting de37bf68) had selected these 12 mutations under other IDs. That run failed at its baseline and has no experiment result, so no earlier result was repeated.",
+    "mutants": [
+      "m-e8214cbf50d290a0ff80259f",
+      "m-2eb5539be87a9c331a4b8172",
+      "m-6592e178dd8a8ce9bc3eebfc",
+      "m-25e2cc7218589603f3c92bf3",
+      "m-628b10d9bb8de0a479bb58bb",
+      "m-7e1375e825d914382ec1aebd",
+      "m-2007adcced6863a1f37108e9",
+      "m-ed274a87a0c723b593306557",
+      "m-390f970201effb5a9629e56a",
+      "m-0087a9a240baafb0759691fe",
+      "m-f8bf40f6b71a812f390f41b6",
+      "m-9d26f69cd4b43293215a48e0"
+    ],
+    "killed": 7,
+    "survived": 5,
+    "modelCalls": 0,
+    "seconds": 100.3
+  },
+  "notRecomputable": [
+    "The macOS power log: caffeinate held for the whole window, no sleep or wake, and battery power for about 32 s at its start.",
+    "Keyboard and trackpad activity at 07:04-07:15 IST, and the participant's statement about it.",
+    "That the 12 mutations under plannedEarlier were selected by dateutil-benchmark-001, whose manifest is not published.",
+    "Whether two boltons mutants of the unstored Step 4 trial were repeated: UNKNOWN."
+  ]
+}

@@ -1,0 +1,1353 @@
+{
+  "runId": "night-001-boltons-b004",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-22T22:44:36.120Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 37,
+    "survived": 3,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 4285.4162910003215,
+  "p90Ms": 4726.147791999858,
+  "survivalRate": 0.075,
+  "results": [
+    {
+      "mutantId": "m-19bd70877e0ad13374c49c3f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.remap",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.remap from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-fex1d8/boltons/iterutils.py:1160 (3 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.research",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.research from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-fex1d8/boltons/iterutils.py:1440 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4287.6760420002975
+    },
+    {
+      "mutantId": "m-19c8f5b655f3e60028ef4297",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2101.632292000111
+    },
+    {
+      "mutantId": "m-1c3680479a7e2519b8609d95",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_untyped_sorted_key_called_once_per_item",
+          "exceptionType": "AssertionError",
+          "message": "assert [1, 2, 3] == [3, 2, 1]\n  \n  At index 0 diff: 1 != 3\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.untyped_sorted",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.untyped_sorted from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-yfVquw/boltons/iterutils.py:1653 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4265.115626000334
+    },
+    {
+      "mutantId": "m-1e0bbac5d78a4db17ec1c954",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.one",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.one from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-aroYqw/boltons/iterutils.py:978 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4234.056834000163
+    },
+    {
+      "mutantId": "m-1f0a35baaa03d924b037e378",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_bucketize_iterator_with_key_list",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.bucketize",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.bucketize from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-FGZGRV/boltons/iterutils.py:724 (9 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4283.478375999723
+    },
+    {
+      "mutantId": "m-1f66652beaa7667e7582e57e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_basic_clone",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'a': 'b', 'c': [1, 2]}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_empty",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_basic_upper",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'upper'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_item_drop",
+          "exceptionType": "TypeError",
+          "message": "object of type 'int' has no len()"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_sub_selfref",
+          "exceptionType": "TypeError",
+          "message": "list indices must be integers or slices, not list"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_root_selfref",
+          "exceptionType": "TypeError",
+          "message": "list indices must be integers or slices, not list"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_duperef",
+          "exceptionType": "TypeError",
+          "message": "list indices must be integers or slices, not list"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_namedtuple",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'origin': [Point(x=0, y=0)]}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_unconstructible_sequences",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'r': range(0, 3)}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_path",
+          "exceptionType": "TypeError",
+          "message": "list indices must be integers or slices, not list"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_reraise_visit",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'A': 'b', 1: 2}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_drop_nones",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'a': 1, 'b': None, 'c': [3, None, 4, None]}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_dict_to_omd",
+          "exceptionType": "TypeError",
+          "message": "list indices must be integers or slices, not dict"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_sort_all_lists",
+          "exceptionType": "TypeError",
+          "message": "list indices must be integers or slices, not list"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_collector_pattern",
+          "exceptionType": "TypeError",
+          "message": "list indices must be integers or slices, not dict"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_add_length",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'Star Trek': {'TNG': {'stars': 10, 'review': 'Episodic AND deep. <3 Data.'}, 'DS9': {'stars': 8.5, 'review': 'Like TNG, but with a story and no Data.'}, 'ENT': {'stars': None, 'review': \"Can't review what you can't watch.\"}}, 'Babylon 5': {'stars': 6, 'review': 'Sophomoric, like a bitter laugh.'}, 'Dr. Who': {'stars': None, 'review': '800 episodes is too many to review.'}}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_prepop",
+          "exceptionType": "TypeError",
+          "message": "list indices must be integers or slices, not dict"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_remap_set",
+          "exceptionType": "TypeError",
+          "message": "'set' object is not subscriptable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_remap_file",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'a': [1, 2, 3], 'f': [<_io.BufferedReader name='~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-nipNF2/tests/test_iterutils.py'>]}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_research",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'a': 'a'}"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.remap",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.remap from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-nipNF2/boltons/iterutils.py:1160 (3 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.research",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.research from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-nipNF2/boltons/iterutils.py:1440 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4917.735791000072
+    },
+    {
+      "mutantId": "m-1f6bf509e9f50aa9317a3212",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_frange_inexact_boundary_counts",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_xfrange_matches_frange",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.frange",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.frange from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-vVoNpH/boltons/iterutils.py:576 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4298.8168330001645
+    },
+    {
+      "mutantId": "m-1f8e228d371af0ce9828ba28",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_bucketize_iterator_with_key_list",
+          "exceptionType": "TypeError",
+          "message": "expected key to be callable or a string or a list"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.bucketize",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.bucketize from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-liQJMT/boltons/iterutils.py:724 (9 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4387.0700419996865
+    },
+    {
+      "mutantId": "m-208558ce65e324aba3e5ab53",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_frange_inexact_boundary_counts",
+          "exceptionType": "ValueError",
+          "message": "step must be non-zero"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_xfrange_matches_frange",
+          "exceptionType": "ValueError",
+          "message": "step must be non-zero"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_frange_xfrange_zero_step",
+          "exceptionType": "ZeroDivisionError",
+          "message": "float division by zero"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.frange",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.frange from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-QLWLjD/boltons/iterutils.py:576 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4341.313832999673
+    },
+    {
+      "mutantId": "m-2174f93ed98f2b1dbfa31354",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.unique",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.unique from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-qunlEL/boltons/iterutils.py:865 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4205.8005420002155
+    },
+    {
+      "mutantId": "m-225e54c956d5b4d8f359c0bd",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.soft_sorted",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.soft_sorted from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-0dHZae/boltons/iterutils.py:1604 (4 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4210.281749999616
+    },
+    {
+      "mutantId": "m-2506805bb874275fc0a33f55",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_bucketize_iterator_with_key_list",
+          "exceptionType": "AssertionError",
+          "message": "assert {'a': ['a', 'a'], 'b': ['b']} == {'a': [1, 3], 'b': [2]}\n  \n  Differing items:\n  {'a': ['a', 'a']} != {'a': [1, 3]}\n  {'b': ['b']} != {'b': [2]}\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.bucketize",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.bucketize from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-GY1kUy/boltons/iterutils.py:724 (9 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4262.030874999706
+    },
+    {
+      "mutantId": "m-261d2740ebb222890ee765bd",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::TestSplit::test_negative_maxsplit_is_unlimited",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.is_scalar",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.is_scalar from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-ifvJmj/boltons/iterutils.py:79 (3 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.split",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.split from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-ifvJmj/boltons/iterutils.py:109 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.split_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.split_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-ifvJmj/boltons/iterutils.py:121 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4281.7420420004055
+    },
+    {
+      "mutantId": "m-26a14d6a4e9c185ebfc03e2e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_basic_clone",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_empty",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_basic_upper",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_item_drop",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_sub_selfref",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_root_selfref",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_duperef",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_namedtuple",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_unconstructible_sequences",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_path",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_reraise_visit",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_drop_nones",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_dict_to_omd",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_sort_all_lists",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function TestRemap.test_sort_all_lists.<locals>.exit at 0x10b31bf60>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_collector_pattern",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_add_length",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function TestRemap.test_add_length.<locals>.exit at 0x10b0572e0>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_prepop",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_remap_set",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_remap_file",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_research",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_research_custom_enter",
+          "exceptionType": "TypeError",
+          "message": "exit expected callable, not: <function default_exit at 0x10ac76980>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.remap",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.remap from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-s9xyQ2/boltons/iterutils.py:1160 (3 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.research",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.research from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-s9xyQ2/boltons/iterutils.py:1440 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4885.774957999587
+    },
+    {
+      "mutantId": "m-26db48136402a9214e27859d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_redundant_falsey_key",
+          "exceptionType": "AssertionError",
+          "message": "assert [] == [3]\n  \n  Right contains one more item: 3\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.redundant",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.redundant from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-rFiQ4v/boltons/iterutils.py:915 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4261.615792000201
+    },
+    {
+      "mutantId": "m-27f711854254ff355f13be01",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.one",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.one from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-J46evp/boltons/iterutils.py:978 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4194.702082999516
+    },
+    {
+      "mutantId": "m-2b00458f1e9100794cf5f8a4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.flatten",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.flatten from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-Ubs1Ul/boltons/iterutils.py:1057 (2 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.flatten_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.flatten_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-Ubs1Ul/boltons/iterutils.py:1042 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4324.990459000226
+    },
+    {
+      "mutantId": "m-2bc02fd58923f115d4c6d031",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_chunked_bytes",
+          "exceptionType": "ValueError",
+          "message": "expected a positive integer chunk size"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_chunk_ranges",
+          "exceptionType": "ValueError",
+          "message": "expected a positive integer chunk_size"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_chunk_ranges_edges",
+          "exceptionType": "ValueError",
+          "message": "expected a positive integer chunk_size"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_chunked_filter",
+          "exceptionType": "ValueError",
+          "message": "expected a positive integer chunk size"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.chunk_ranges",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.chunk_ranges from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-O6TMbI/boltons/iterutils.py:397 (8 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.chunked",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.chunked from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-O6TMbI/boltons/iterutils.py:288 (3 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.chunked_filter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.chunked_filter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-O6TMbI/boltons/iterutils.py:363 (4 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.chunked_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.chunked_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-O6TMbI/boltons/iterutils.py:318 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4339.532875000499
+    },
+    {
+      "mutantId": "m-2bfe0cea2debf8eeb842fb62",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_xfrange_matches_frange",
+          "exceptionType": "AssertionError",
+          "message": "assert [0.0, 0.1, 0....0.4, 0.5, ...] == [0.0, 0.1, 0....0.4, 0.5, ...]\n  \n  Right contains one more item: 0.8999999999999999\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.xfrange",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.xfrange from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-MD9wiw/boltons/iterutils.py:553 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4249.787251000293
+    },
+    {
+      "mutantId": "m-2d2e166bda638c79a5651e41",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::TestSplit::test_negative_maxsplit_is_unlimited",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.is_scalar",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.is_scalar from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-qGZaYe/boltons/iterutils.py:79 (3 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.split",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.split from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-qGZaYe/boltons/iterutils.py:109 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.split_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.split_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-qGZaYe/boltons/iterutils.py:121 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4278.674166999757
+    },
+    {
+      "mutantId": "m-2f6cb1631d6b3d8813374832",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_item_drop",
+          "exceptionType": "TypeError",
+          "message": "cannot unpack non-iterable bool object"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_reraise_visit",
+          "exceptionType": "TypeError",
+          "message": "cannot convert dictionary update sequence element #1 to a sequence"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_drop_nones",
+          "exceptionType": "TypeError",
+          "message": "cannot unpack non-iterable bool object"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.remap",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.remap from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-EvB2G0/boltons/iterutils.py:1160 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4328.266667000018
+    },
+    {
+      "mutantId": "m-30cb0420ad7bea367069b020",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_basic_clone",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'a': 'b', 'c': [1, 2]}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_basic_upper",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'a': 1, 'b': <object object at 0x1085617b0>, 'c': {'d': set()}}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_item_drop",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_sub_selfref",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: [0, 1, 2, 3, [[...]]]"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_root_selfref",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: [0, 1, 2, 3, [...]]"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_duperef",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: [['hello'], ['hello']]"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_namedtuple",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'origin': [Point(x=0, y=0)]}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_unconstructible_sequences",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'r': range(0, 3)}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_path",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: [[['test']]]"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_reraise_visit",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'A': 'b', 1: 2}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_drop_nones",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'a': 1, 'b': None, 'c': [3, None, 4, None]}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_dict_to_omd",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: [{'title': 'Wild Palms', 'ratings': {1: 1, 2: 3, 3: 5, 4: 6, 5: 3}}, {'title': 'Twin Peaks', 'ratings': {1: 3, 2: 2, 3: 8, 4: 12, 5: 15}}]"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_sort_all_lists",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: [[[7, 0, 7], [7, 2, 7], [7, 7, 7], [7, 3, 7]], [[3, 8, 0], [3, 2, 0], [3, 1, 9], [3, 5, 0]]]"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_collector_pattern",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: [{'name': 'Kate', 'interests': ['theater', 'manga'], 'dads': [{'name': 'Chris', 'interests': ['biking', 'python']}]}, {'name': 'Avery', 'interests': ['museums', 'pears'], 'dads': [{'name': 'Kurt', 'interests': ['python', 'recursion']}]}]"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_add_length",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'Star Trek': {'TNG': {'stars': 10, 'review': 'Episodic AND deep. <3 Data.'}, 'DS9': {'stars': 8.5, 'review': 'Like TNG, but with a story and no Data.'}, 'ENT': {'stars': None, 'review': \"Can't review what you can't watch.\"}}, 'Babylon 5': {'stars': 6, 'review': 'Sophomoric, like a bitter laugh.'}, 'Dr. Who': {'stars': None, 'review': '800 episodes is too many to review.'}}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_prepop",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: [{'name': 'Firefox', 'rank': 1}, {'name': 'Chrome', 'rank': 2}, {'name': 'IE'}]"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_remap_set",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {1, 2, 3}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_remap_file",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'a': [1, 2, 3], 'f': [<_io.BufferedReader name='~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-SxkHOm/tests/test_iterutils.py'>]}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_research",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {'a': 'a'}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_research_custom_enter",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: namespace(a='a', b='b', c=namespace(aa='aa'))"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.remap",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.remap from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-SxkHOm/boltons/iterutils.py:1160 (3 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.research",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.research from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-SxkHOm/boltons/iterutils.py:1440 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4916.212083000224
+    },
+    {
+      "mutantId": "m-30cdb4b773f2096121caf3a2",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_chunked_bytes",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object cannot be interpreted as an integer"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_chunked_filter",
+          "exceptionType": "AssertionError",
+          "message": "assert [1, 3, 4, 6, 7, None, ...] == [1, 3, 4, 6, 7]\n  \n  Left contains 2 more items, first extra item: None\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.chunked",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.chunked from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-YSEeiD/boltons/iterutils.py:288 (3 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.chunked_filter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.chunked_filter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-YSEeiD/boltons/iterutils.py:363 (4 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.chunked_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.chunked_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-YSEeiD/boltons/iterutils.py:318 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4294.506917000283
+    },
+    {
+      "mutantId": "m-3158356eae0f0a49c624837b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_basic_clone",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_basic_upper",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_sub_selfref",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_duperef",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_namedtuple",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_path",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_drop_nones",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_dict_to_omd",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_sort_all_lists",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_collector_pattern",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_add_length",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_prepop",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_remap_file",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_research",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_research_custom_enter",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -=: 'tuple' and 'tuple'"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.remap",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.remap from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-VHqdK6/boltons/iterutils.py:1160 (3 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.research",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.research from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-VHqdK6/boltons/iterutils.py:1440 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4726.147791999858
+    },
+    {
+      "mutantId": "m-31b7eeedea09dd63bc9a0879",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2101.7735829995945
+    },
+    {
+      "mutantId": "m-31be19b837caed41ee0984ff",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.is_scalar",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.is_scalar from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-679W6C/boltons/iterutils.py:79 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4207.1774589996785
+    },
+    {
+      "mutantId": "m-3284240fb9be26f774eef8da",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_basic_upper",
+          "exceptionType": "KeyError",
+          "message": "'A'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_item_drop",
+          "exceptionType": "TypeError",
+          "message": "cannot unpack non-iterable bool object"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_namedtuple",
+          "exceptionType": "TypeError",
+          "message": "Expected 2 arguments, got 0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_path",
+          "exceptionType": "AssertionError",
+          "message": "assert [] == [[['test']]]\n  \n  Right contains one more item: [['test']]\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_reraise_visit",
+          "exceptionType": "KeyError",
+          "message": "'a'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_drop_nones",
+          "exceptionType": "TypeError",
+          "message": "cannot unpack non-iterable bool object"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.remap",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.remap from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-z2nH9f/boltons/iterutils.py:1160 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4399.897584000137
+    },
+    {
+      "mutantId": "m-33bab11febd7fa1de64618b0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.one",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.one from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-bHOIgR/boltons/iterutils.py:978 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4211.982042000163
+    },
+    {
+      "mutantId": "m-33f20ce5a29cf8687251fde5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_guiderator",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'str' and 'str'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4285.4162910003215
+    },
+    {
+      "mutantId": "m-354f59b33e12fd2b65fa4489",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_partition_default",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_partition_multiple",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.partition",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.partition from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-xXfHLG/boltons/iterutils.py:809 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4299.36087499978
+    },
+    {
+      "mutantId": "m-359bf5e2506d416f0723c922",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_partition_default",
+          "exceptionType": "AssertionError",
+          "message": "assert ['', '', ''] == ['hi', 'bye']\n  \n  At index 0 diff: '' != 'hi'\n  Left contains one more item: ''\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_partition_multiple",
+          "exceptionType": "AssertionError",
+          "message": "assert [-1, 0, -2] == [2, 3]\n  \n  At index 0 diff: -1 != 2\n  Left contains one more item: -2\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.partition",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.partition from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-D9KAID/boltons/iterutils.py:809 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4297.752499999944
+    },
+    {
+      "mutantId": "m-367856ab92751303e81ec860",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_bucketize_iterator_with_key_list",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not subscriptable"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.bucketize",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.bucketize from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-hdYU29/boltons/iterutils.py:724 (9 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4304.14979199972
+    },
+    {
+      "mutantId": "m-372ca20d52d901df0aac93cc",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2103.6815829998814
+    },
+    {
+      "mutantId": "m-3824d9a57d7061eeb1ead300",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.bucketize",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.bucketize from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-penP5N/boltons/iterutils.py:724 (9 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4206.769833999686
+    },
+    {
+      "mutantId": "m-3b9bbb6e7f401763bdc2dd9d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_bucketize_iterator_with_key_list",
+          "exceptionType": "IndexError",
+          "message": "tuple index out of range"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.bucketize",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.bucketize from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-QBUBt4/boltons/iterutils.py:724 (9 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4260.614417000208
+    },
+    {
+      "mutantId": "m-3bd61da3bb4d4fd2bf70668a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.soft_sorted",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.soft_sorted from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-jQe1ia/boltons/iterutils.py:1604 (4 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4303.0205840002745
+    },
+    {
+      "mutantId": "m-3c2e47f793318455c408d56d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_pairwise_filled",
+          "exceptionType": "AssertionError",
+          "message": "assert None == [(0, 1), (1, 2), (2, 3)]\n +  where None = pairwise(range(0, 4))\n +    where range(0, 4) = range(4)"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.pairwise",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.pairwise from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-yB3lf3/boltons/iterutils.py:455 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4250.359375000466
+    },
+    {
+      "mutantId": "m-3c89417d9f526eda515be482",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_pairwise_filled",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_windowed_filled",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.pairwise",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.pairwise from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-52xa2n/boltons/iterutils.py:455 (3 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.pairwise_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.pairwise_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-52xa2n/boltons/iterutils.py:479 (3 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.windowed_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.windowed_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-52xa2n/boltons/iterutils.py:512 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4314.810833000112
+    },
+    {
+      "mutantId": "m-3d5d833ac100b3ef6aaea64e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_basic_clone",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_empty",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: set()"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_basic_upper",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_item_drop",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_sub_selfref",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_root_selfref",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_namedtuple",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_path",
+          "exceptionType": "TypeError",
+          "message": "'object' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_reraise_visit",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_drop_nones",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_dict_to_omd",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_sort_all_lists",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_add_length",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_prepop",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not iterable"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_remap_set",
+          "exceptionType": "TypeError",
+          "message": "expected remappable root, not: {1, 2, 3}"
+        },
+        {
+          "testId": "tests/test_iterutils.py::TestRemap::test_remap_file",
+          "exceptionType": "TypeError",
+          "message": "'int' object is not iterable"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.remap",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.remap from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-5nVmLr/boltons/iterutils.py:1160 (3 examples)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.research",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.research from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-5nVmLr/boltons/iterutils.py:1440 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4753.009999000002
+    },
+    {
+      "mutantId": "m-3e1eaecffbb1980127fee821",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "ValueError",
+          "message": "'repeat' supported in backoff_iter, not backoff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "ValueError",
+          "message": "'repeat' supported in backoff_iter, not backoff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "ValueError",
+          "message": "'repeat' supported in backoff_iter, not backoff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "ValueError",
+          "message": "'repeat' supported in backoff_iter, not backoff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "ValueError",
+          "message": "'repeat' supported in backoff_iter, not backoff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b004/work/existing-1-3gJvKc/boltons/iterutils.py:607 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4392.15870900033
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-19c8f5b655f3e60028ef4297",
+      "kind": "comparison",
+      "file": "boltons/iterutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-31b7eeedea09dd63bc9a0879",
+      "kind": "arithmetic",
+      "file": "boltons/iterutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-372ca20d52d901df0aac93cc",
+      "kind": "condition-negation",
+      "file": "boltons/iterutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

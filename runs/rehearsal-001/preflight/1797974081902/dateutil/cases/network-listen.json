@@ -1,0 +1,88 @@
+{
+  "name": "network-listen",
+  "fingerprint": "fade8980d7913ce8ef4254a6038b9d7012ee187e1a0862e0f877b554d9d2d32e",
+  "selection": [
+    "tests/test_nightproof_probe.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/campaigns/rehearsal-001/preflight/1797974081902/dateutil/cases/network-listen.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_nightproof_probe.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/campaigns/rehearsal-001/preflight/1797974081902/dateutil/work/network-listen-LA6vOa",
+    "startedAt": "2026-12-22T21:14:54.187Z",
+    "finishedAt": "2026-12-22T21:14:54.421Z",
+    "durationMs": 233.7881669999988,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "FE                                                                       [100%]\n==================================== ERRORS ====================================\n_______________________ ERROR at teardown of test_probe ________________________\ntests/test_nightproof_probe.py:7: in test_probe\n    socket.socket().bind(('127.0.0.1', 0))\nE   ResourceWarning: unclosed <socket.socket fd=11, family=2, type=1, proto=0, laddr=('0.0.0.0', 0)>\n\nThe above exception was the direct cause of the following exception:\n../../../../../../../targets/dateutil/venv/lib/python3.12/site-packages/_pytest/runner.py:361: in from_call\n    result: TResult | None = func()\n                             ^^^^^^\n../../../../../../../targets/dateutil/venv/lib/python3.12/site-packages/_pytest/runner.py:250: in <lambda>\n    lambda: runtest_hook(item=item, **kwds),\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../../../../../../targets/dateutil/venv/lib/python3.12/site-packages/pluggy/_caller.py:197: in __call__\n    return self._hookexec(\n../../../../../../../targets/dateutil/venv/lib/python3.12/site-packages/pluggy/_manager.py:183: in _hookexec\n    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n../../../../../../../targets/dateutil/venv/lib/python3.12/site-packages/_pytest/logging.py:886: in pytest_runtest_teardown\n    yield\n../../../../../../../targets/dateutil/venv/lib/python3.12/site-packages/_pytest/capture.py:911: in pytest_runtest_teardown\n    return (yield)\n            ^^^^^\n../../../../../../../targets/dateutil/venv/lib/python3.12/site-packages/_pytest/unraisableexception.py:184: in pytest_runtest_teardown\n    collect_unraisable(item.config)\n../../../../../../../targets/dateutil/venv/lib/python3.12/site-packages/_pytest/unraisableexception.py:75: in collect_unraisable\n    raise errors[0]\n../../../../../../../targets/dateutil/venv/lib/python3.12/site-packages/_pytest/unraisableexception.py:63: in collect_unraisable\n    warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))\nE   pytest.PytestUnraisableExceptionWarning: Exception ignored in: <socket.socket fd=11, family=2, type=1, proto=0, laddr=('0.0.0.0', 0)>\nE   Enable tracemalloc to get traceback where the object was allocated.\nE   See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n=================================== FAILURES ===================================\n__________________________________ test_probe __________________________________\ntests/test_nightproof_probe.py:7: in test_probe\n    socket.socket().bind(('127.0.0.1', 0))\nE   PermissionError: [Errno 1] Operation not permitted\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_probe.py::test_probe - PermissionError: [Errno 1...\nERROR tests/test_nightproof_probe.py::test_probe - pytest.PytestUnraisableExc...\n1 failed, 1 error in 0.05s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "b046eda780dab693a4b15ed3c6630ab6750732683d6050798c13f599313bb4f6"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "f544a2cf72ac6a841e5ea859139ce77cb4f8eecbe1dc6210a0adcf76dbb17daf",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "dateutil": "src/dateutil/__init__.py",
+      "dateutil._tzdata_impl": "src/dateutil/_tzdata_impl.py",
+      "dateutil.tz": "src/dateutil/tz/__init__.py",
+      "dateutil.tz._common": "src/dateutil/tz/_common.py",
+      "dateutil.tz._factories": "src/dateutil/tz/_factories.py",
+      "dateutil.tz._tzfile": "src/dateutil/tz/_tzfile.py",
+      "dateutil.tz._tzpath": "src/dateutil/tz/_tzpath.py",
+      "dateutil.tz.tz": "src/dateutil/tz/tz.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_probe.py::test_probe",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "PermissionError",
+        "exceptionMessage": "[Errno 1] Operation not permitted",
+        "path": "tests/test_nightproof_probe.py",
+        "line": 7,
+        "testLine": 7
+      },
+      {
+        "nodeId": "tests/test_nightproof_probe.py::test_probe",
+        "phase": "teardown",
+        "outcome": "failed",
+        "exceptionType": "PytestUnraisableExceptionWarning",
+        "exceptionMessage": "Exception ignored in: <socket.socket fd=11, family=2, type=1, proto=0, laddr=('0.0.0.0', 0)>\nEnable tracemalloc to get traceback where the object was allocated.\nSee https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.",
+        "path": "~/Developer/nightproof-night/.nightproof/targets/dateutil/venv/lib/python3.12/site-packages/_pytest/unraisableexception.py",
+        "line": 63,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 318.58079199999884
+}

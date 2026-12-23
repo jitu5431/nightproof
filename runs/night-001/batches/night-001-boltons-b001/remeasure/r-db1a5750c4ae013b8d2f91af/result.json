@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-25faad4c9847d0cf97579c5f",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_f0d09172ad68.py::test_guiderator_accepts_boundary_sizes",
+      "exceptionType": "ValueError",
+      "message": "expected 20 <= size <= 36"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4689.547250000003
+}

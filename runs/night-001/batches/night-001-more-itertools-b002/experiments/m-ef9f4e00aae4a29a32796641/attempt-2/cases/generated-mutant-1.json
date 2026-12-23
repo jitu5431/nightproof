@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "5bfb6d9e62972ad1af18bfc89a5c14d35d60cff09fca118954669b56c62253a6",
+  "selection": [
+    "tests/test_nightproof_ef9f4e00aae4.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/experiments/m-ef9f4e00aae4a29a32796641/attempt-2/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_ef9f4e00aae4.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/work/generated-mutant-1-H3xzK8",
+    "startedAt": "2026-12-22T23:09:55.365Z",
+    "finishedAt": "2026-12-22T23:09:55.559Z",
+    "durationMs": 194.1249590003863,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________ test_negative_step_slice_caches_up_to_explicit_stop ______________\ntests/test_nightproof_ef9f4e00aae4.py:8: in test_negative_step_slice_caches_up_to_explicit_stop\n    assert next(source) == 6\nE   assert 3 == 6\nE    +  where 3 = next(<range_iterator object at 0x109469e30>)\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_ef9f4e00aae4.py::test_negative_step_slice_caches_up_to_explicit_stop\n1 failed in 0.04s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "7d94f1ef0bad60da66a6060a2fcdd2ff2544cbbdc5d0a257fb49b0f5c6d565d3"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "56f284fbceef2b37c045aac0c2fcb43d23f40602875b263901ca4755b4f782bc",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_ef9f4e00aae4.py::test_negative_step_slice_caches_up_to_explicit_stop",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert 3 == 6\n +  where 3 = next(<range_iterator object at 0x109469e30>)",
+        "path": "tests/test_nightproof_ef9f4e00aae4.py",
+        "line": 8,
+        "testLine": 8
+      }
+    ]
+  },
+  "elapsedMs": 286.115333000198
+}

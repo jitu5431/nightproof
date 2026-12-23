@@ -1,0 +1,19 @@
+{
+  "mutantId": "m-050f102a2d1d26548b0a9296",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_050f102a2d1d.py::test_chunked_zero_size_raises_value_error",
+      "exceptionType": "TypeError",
+      "message": "unsupported operand type(s) for -: 'str' and 'str'"
+    },
+    {
+      "testId": "tests/test_nightproof_1549772ea2e1.py::test_chunked_rejects_zero_size",
+      "exceptionType": "TypeError",
+      "message": "unsupported operand type(s) for -: 'str' and 'str'"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4364.594791997224
+}

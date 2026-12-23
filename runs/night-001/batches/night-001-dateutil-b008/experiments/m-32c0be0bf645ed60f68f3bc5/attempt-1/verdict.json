@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "reason": "no test was returned within the output token limit",
+  "decidedAt": "2026-12-23T00:12:36.471Z",
+  "verificationMs": 0.012000000104308128,
+  "testFile": "tests/test_nightproof_32c0be0bf645.py",
+  "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "patchHash": null,
+  "licence": "Written against dateutil (Apache-2.0 OR BSD-3-Clause); see LICENSE.dateutil"
+}

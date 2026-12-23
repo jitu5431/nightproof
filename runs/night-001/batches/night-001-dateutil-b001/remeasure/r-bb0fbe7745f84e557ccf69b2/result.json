@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-fbd0b69c26e69d701019bb09",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_ec914d4ff352.py::test_easter_western_latest_possible_date",
+      "exceptionType": "ZeroDivisionError",
+      "message": "division by zero"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 3074.1382079999894
+}

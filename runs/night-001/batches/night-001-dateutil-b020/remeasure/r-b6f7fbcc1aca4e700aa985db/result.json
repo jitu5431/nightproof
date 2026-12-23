@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-2d65c66ca45ee2a15dd727e6",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_2d65c66ca45e.py::test_yyyymmdd_token_uses_both_month_digits",
+      "exceptionType": "AssertionError",
+      "message": "assert (2003, 2, 25) == (2003, 12, 25)\n  \n  At index 1 diff: 2 != 12\n  Use -v to get more diff"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 3081.7155420035124
+}

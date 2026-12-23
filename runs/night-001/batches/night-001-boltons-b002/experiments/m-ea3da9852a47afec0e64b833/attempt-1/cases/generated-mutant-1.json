@@ -1,0 +1,81 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "288b676a431a3700baabbd85c9f6b21072da8a2ef8ea2103a247062b3b48a54f",
+  "selection": [
+    "tests/test_nightproof_ea3da9852a47.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/experiments/m-ea3da9852a47afec0e64b833/attempt-1/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_ea3da9852a47.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/generated-mutant-1-lV4n8d",
+    "startedAt": "2026-12-23T02:26:38.682Z",
+    "finishedAt": "2026-12-23T02:26:38.856Z",
+    "durationMs": 174.9095419999212,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________________ test_get_zscore_nonzero_std_dev ________________________\ntests/test_nightproof_ea3da9852a47.py:6: in test_get_zscore_nonzero_std_dev\n    assert stats.get_zscore(4) == 2.0\nE   assert inf == 2.0\nE    +  where inf = get_zscore(4)\nE    +    where get_zscore = <boltons.statsutils.Stats object at 0x109127590>.get_zscore\n_________________________ test_get_zscore_zero_std_dev _________________________\ntests/test_nightproof_ea3da9852a47.py:12: in test_get_zscore_zero_std_dev\n    assert stats.get_zscore(5) == 0\n           ^^^^^^^^^^^^^^^^^^^\nboltons/statsutils.py:530: in get_zscore\n    return (float(value) - mean) / self.std_dev\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ZeroDivisionError: float division by zero\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_ea3da9852a47.py::test_get_zscore_nonzero_std_dev\nFAILED tests/test_nightproof_ea3da9852a47.py::test_get_zscore_zero_std_dev - ...\n2 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "631fbfa1da27791c248172ddcd315e3f0e64588f1aa3723700dfb915093b2227"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 2,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 2,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "db38913fe77908976bf582f967e7a8bff39b03c66ce90b9f373bbfa5be20c191",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.statsutils": "boltons/statsutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_nonzero_std_dev",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert inf == 2.0\n +  where inf = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x109127590>.get_zscore",
+        "path": "tests/test_nightproof_ea3da9852a47.py",
+        "line": 6,
+        "testLine": 6
+      },
+      {
+        "nodeId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_zero_std_dev",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "ZeroDivisionError",
+        "exceptionMessage": "float division by zero",
+        "path": "boltons/statsutils.py",
+        "line": 530,
+        "testLine": 12
+      }
+    ]
+  },
+  "elapsedMs": 273.76758299954236
+}

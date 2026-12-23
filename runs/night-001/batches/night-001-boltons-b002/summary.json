@@ -1,0 +1,2954 @@
+{
+  "runId": "night-001-boltons-b002",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T03:37:52.893Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 16,
+    "survived": 24,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 2110.034708000021,
+  "p90Ms": 4269.337874999968,
+  "survivalRate": 0.6,
+  "results": [
+    {
+      "mutantId": "m-1e5be5c7336f9ee8e3f77816",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2106.515250000055
+    },
+    {
+      "mutantId": "m-209873c1eb34a4843f308009",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2087.032666000072
+    },
+    {
+      "mutantId": "m-22f2065a5f4eebca81a6c6fc",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_formatutils.py::test_get_fstr_args",
+          "exceptionType": "ValueError",
+          "message": "encountered compound format arg: 'hello'"
+        },
+        {
+          "testId": "boltons/formatutils.py::boltons.formatutils.get_format_args",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.formatutils.get_format_args from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-Vex2Xs/boltons/formatutils.py:148 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4252.165999999968
+    },
+    {
+      "mutantId": "m-23f8d5a6e8f0c1c5861f2c65",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2110.034708000021
+    },
+    {
+      "mutantId": "m-383fed1639962c6a974ae6f6",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_formatutils.py::test_get_fstr_args",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not subscriptable"
+        },
+        {
+          "testId": "boltons/formatutils.py::boltons.formatutils.get_format_args",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.formatutils.get_format_args from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-L53mHz/boltons/formatutils.py:148 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4241.244290999952
+    },
+    {
+      "mutantId": "m-4fcd95c9e49e6cc7ba365109",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_formatutils.py::test_get_fstr_args",
+          "exceptionType": "TypeError",
+          "message": "int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+        },
+        {
+          "testId": "boltons/formatutils.py::boltons.formatutils.get_format_args",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.formatutils.get_format_args from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-bbUEnw/boltons/formatutils.py:148 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4245.526041000034
+    },
+    {
+      "mutantId": "m-562dba9e32d63949e08e4e18",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "boltons/formatutils.py::boltons.formatutils.get_format_args",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.formatutils.get_format_args from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-Tw841Q/boltons/formatutils.py:148 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4202.454458999913
+    },
+    {
+      "mutantId": "m-5a0043faa0c269362284a752",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2100.56487500004
+    },
+    {
+      "mutantId": "m-5dcc1feb7ef1759bd324e5a9",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2094.9286660000216
+    },
+    {
+      "mutantId": "m-68c036fa328989173cb580cc",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2109.426916999975
+    },
+    {
+      "mutantId": "m-6c1c1cebf449713770de5f34",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2103.067625000025
+    },
+    {
+      "mutantId": "m-863abe391215d4c194f6dd48",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2089.047583000036
+    },
+    {
+      "mutantId": "m-89b37a89a24b77d02f98176b",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2097.096917000017
+    },
+    {
+      "mutantId": "m-9846666bca05bfea8840060c",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2116.128165999893
+    },
+    {
+      "mutantId": "m-999bffd6f1e6396c627e8f78",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_formatutils.py::test_get_fstr_args",
+          "exceptionType": "ValueError",
+          "message": "encountered compound format arg: 'hello'"
+        },
+        {
+          "testId": "boltons/formatutils.py::boltons.formatutils.get_format_args",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.formatutils.get_format_args from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-zTE1pe/boltons/formatutils.py:148 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4266.825124999974
+    },
+    {
+      "mutantId": "m-9f5da1ba91f1a1cbf1b33d1c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_formatutils.py::test_get_fstr_args",
+          "exceptionType": "ValueError",
+          "message": "encountered anonymous positional argument"
+        },
+        {
+          "testId": "boltons/formatutils.py::boltons.formatutils.get_format_args",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.formatutils.get_format_args from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-Wjlx3r/boltons/formatutils.py:148 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4220.801750999875
+    },
+    {
+      "mutantId": "m-a0486ee148946cdd7019edc7",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2106.912624999997
+    },
+    {
+      "mutantId": "m-d71e9e8a523fbd786edec03d",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2111.6675420000684
+    },
+    {
+      "mutantId": "m-dd31c9e09770359a67fcb61e",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2096.927832999965
+    },
+    {
+      "mutantId": "m-ea3da9852a47afec0e64b833",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2102.456957999966
+    },
+    {
+      "mutantId": "m-f28c5c1ae25aa017f58a90ec",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2110.6878750000615
+    },
+    {
+      "mutantId": "m-fd7905d4afe09e4ccc5ed46d",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2103.947584000067
+    },
+    {
+      "mutantId": "m-23a9ea30f9fd3bbbbc2fc96a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_untyped_sorted_key_called_once_per_item",
+          "exceptionType": "AssertionError",
+          "message": "assert None == [3, 2, 1]\n +  where None = <function untyped_sorted at 0x10760f420>([3, 1, 2], key=<tests.test_iterutils._FalseyCallable object at 0x107d58b90>)"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.untyped_sorted",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.untyped_sorted from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-YGvV9D/boltons/iterutils.py:1653 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4248.428124999977
+    },
+    {
+      "mutantId": "m-5051169f6c6c2a3632781105",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.untyped_sorted",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.untyped_sorted from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-itIlmk/boltons/iterutils.py:1653 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4217.118167000008
+    },
+    {
+      "mutantId": "m-5206db55f12ca0b99645ef5f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_untyped_sorted_key_called_once_per_item",
+          "exceptionType": "TypeError",
+          "message": "expected function or callable object for key, not: <tests.test_iterutils._FalseyCallable object at 0x107a5d070>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.untyped_sorted",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.untyped_sorted from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-RG8LN9/boltons/iterutils.py:1653 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4266.542874999926
+    },
+    {
+      "mutantId": "m-53a417e9a54954936232432d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_untyped_sorted_key_called_once_per_item",
+          "exceptionType": "TypeError",
+          "message": "expected function or callable object for key, not: <tests.test_iterutils._FalseyCallable object at 0x107c11460>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4326.486624000012
+    },
+    {
+      "mutantId": "m-6ea31456246f86daeaea109b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_untyped_sorted_key_called_once_per_item",
+          "exceptionType": "TypeError",
+          "message": "expected function or callable object for key, not: <tests.test_iterutils._FalseyCallable object at 0x1092b9220>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4269.337874999968
+    },
+    {
+      "mutantId": "m-9e5e5a08c5c3171614ad6755",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_untyped_sorted_key_called_once_per_item",
+          "exceptionType": "TypeError",
+          "message": "expected function or callable object for key, not: <tests.test_iterutils._FalseyCallable object at 0x109cc1220>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.untyped_sorted",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.untyped_sorted from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-VsMVET/boltons/iterutils.py:1653 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4267.951291999896
+    },
+    {
+      "mutantId": "m-e956f01b446204d568a0604e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.untyped_sorted",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.untyped_sorted from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-z7CZWI/boltons/iterutils.py:1653 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4216.113583000144
+    },
+    {
+      "mutantId": "m-18c2617ec6621a83fd8bd738",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.1"
+        },
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter_update_mapping_counts",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.001"
+        },
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter_update_keyword_counts",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.001"
+        },
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter_update_mapping_compaction",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.1"
+        },
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter_non_reciprocal_threshold",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.6"
+        },
+        {
+          "testId": "boltons/cacheutils.py::boltons.cacheutils.ThresholdCounter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.cacheutils.ThresholdCounter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-7TXwHm/boltons/cacheutils.py:641 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4331.573500000173
+    },
+    {
+      "mutantId": "m-2e2d1fefcfc37417f0297ccf",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.1"
+        },
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter_update_mapping_counts",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.001"
+        },
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter_update_keyword_counts",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.001"
+        },
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter_update_mapping_compaction",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.1"
+        },
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter_non_reciprocal_threshold",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.6"
+        },
+        {
+          "testId": "boltons/cacheutils.py::boltons.cacheutils.ThresholdCounter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.cacheutils.ThresholdCounter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-anaOjf/boltons/cacheutils.py:641 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4336.747625000076
+    },
+    {
+      "mutantId": "m-43699ca0449e61ed392770c6",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2128.7849169999827
+    },
+    {
+      "mutantId": "m-4b202d7cd3fcdcba91706692",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2101.0685419999063
+    },
+    {
+      "mutantId": "m-4b8121cc2cae968ffeae2a08",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.1"
+        },
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter_update_mapping_counts",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.001"
+        },
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter_update_keyword_counts",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.001"
+        },
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter_update_mapping_compaction",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.1"
+        },
+        {
+          "testId": "tests/test_cacheutils.py::test_threshold_counter_non_reciprocal_threshold",
+          "exceptionType": "ValueError",
+          "message": "expected threshold between 0 and 1, not: 0.6"
+        },
+        {
+          "testId": "boltons/cacheutils.py::boltons.cacheutils.ThresholdCounter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.cacheutils.ThresholdCounter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/existing-1-KGptMC/boltons/cacheutils.py:641 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4336.152042000089
+    },
+    {
+      "mutantId": "m-5525b11e1ede8bba80d46639",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2102.615749999997
+    },
+    {
+      "mutantId": "m-6b1cef36ef8799558f6a2cde",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2093.5896250000224
+    },
+    {
+      "mutantId": "m-6dd4c83178d4f5db66e658f9",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2089.345874999999
+    },
+    {
+      "mutantId": "m-7025598d038f11da7ad6c0f5",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2090.681291999994
+    },
+    {
+      "mutantId": "m-81323cadb3e0cda257e20d54",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2104.5058329999447
+    },
+    {
+      "mutantId": "m-a198a851768d7548ceabe4a4",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2106.5956250000745
+    }
+  ],
+  "verdicts": [
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T01:20:01.839Z",
+      "verificationMs": 3591.611583000049,
+      "testFile": "tests/test_nightproof_1e5be5c7336f.py",
+      "testHash": "d182af49a209669a306c2168ac4e74fc18632db58c0023a2f55cd9b0d834fc78",
+      "patchHash": "bd5ea07c88ebad452df7e119b98437740eefa4cfc9e374d196e9fa839dd05524",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-1e5be5c7336f9ee8e3f77816",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T01:20:05.397Z",
+      "verificationMs": 3543.5723330006003,
+      "testFile": "tests/test_nightproof_209873c1eb34.py",
+      "testHash": "a62e75897b0c06e9ca0fbb204d3b314249c0006f28d310e85409d396a44510d1",
+      "patchHash": "367f45b2cf03c0b5f90be8ac751e707d38e113f0b883febca7fe569f52eb1e00",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-209873c1eb34a4843f308009",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T01:20:08.919Z",
+      "verificationMs": 3509.1567499991506,
+      "testFile": "tests/test_nightproof_23f8d5a6e8f0.py",
+      "testHash": "a7020ba32962d9a69e92316aff7c2f47dc96ab7b74a24de6274a729b45956822",
+      "patchHash": "4ddfeb2a525dbd1a734b5da72bd96636db43e98ce330e84a682999ec47643c62",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-23f8d5a6e8f0c1c5861f2c65",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T01:20:12.549Z",
+      "verificationMs": 3616.2926249988377,
+      "testFile": "tests/test_nightproof_5a0043faa0c2.py",
+      "testHash": "9c6d49efbea9626fd3f26522018f31ec4dd355970d4391276b168aad7630ad20",
+      "patchHash": "f32c063261a354398f16c1205d887444f20d78f40fc747a775c2b7b40c599199",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-5a0043faa0c269362284a752",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T01:20:16.086Z",
+      "verificationMs": 3521.2482079993933,
+      "testFile": "tests/test_nightproof_5dcc1feb7ef1.py",
+      "testHash": "c1c4ac8056ea1d04ffa686b8edbaca700fec9537dd8fd157e3d204511d5eae50",
+      "patchHash": "7d5bb75cd1d1647d50a43d14b1af765ae4ec50f721a353f76550abf612ce8658",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-5dcc1feb7ef1759bd324e5a9",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T01:20:19.632Z",
+      "verificationMs": 3532.6224589999765,
+      "testFile": "tests/test_nightproof_68c036fa3289.py",
+      "testHash": "9ff5aa781f3935a238af651a03bf1a834e9e35e6124c39ceeeb2a74a7af1e57c",
+      "patchHash": "8390e4aa56c9f05cb2d9d998639adef0d9f3cc0e683533d51b2eec71dc443ac2",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-68c036fa328989173cb580cc",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T01:20:23.179Z",
+      "verificationMs": 3532.046790998429,
+      "testFile": "tests/test_nightproof_6c1c1cebf449.py",
+      "testHash": "4e9ccc7343f9e8ab2c773ccc369def8f183693ccc13500c6dc7c34096556d24d",
+      "patchHash": "ad86e7eef6f7cde37127ff845ee15fca6b47c25422fb0d52f3fffcc62339a440",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-6c1c1cebf449713770de5f34",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "it does not fail at one of its assertions when the rule is broken",
+      "decidedAt": "2026-12-23T01:20:24.302Z",
+      "verificationMs": 1108.4864160008729,
+      "testFile": "tests/test_nightproof_863abe391215.py",
+      "testHash": "8180ebdc44102279e7eac40179c659eaed97642293117b9f83549df84c6addad",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-863abe391215d4c194f6dd48",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "it does not fail at one of its assertions when the rule is broken",
+      "decidedAt": "2026-12-23T02:27:48.485Z",
+      "verificationMs": 1155.4610409997404,
+      "testFile": "tests/test_nightproof_863abe391215.py",
+      "testHash": "6b3dbe074a83d78260d9b1906ea33a19186eb40be8fcebedfacf7e57237b9cee",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-863abe391215d4c194f6dd48",
+      "attempt": 2
+    },
+    {
+      "accepted": false,
+      "reason": "it does not fail at one of its assertions when the rule is broken",
+      "decidedAt": "2026-12-23T01:20:25.428Z",
+      "verificationMs": 1112.1782499998808,
+      "testFile": "tests/test_nightproof_89b37a89a24b.py",
+      "testHash": "2e6cfa80bdb09254d29927bb5104e5626ede79c5d4d12692cd6ea06a85670d26",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-89b37a89a24b77d02f98176b",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "it does not fail at one of its assertions when the rule is broken",
+      "decidedAt": "2026-12-23T02:27:49.606Z",
+      "verificationMs": 1106.8214999996126,
+      "testFile": "tests/test_nightproof_89b37a89a24b.py",
+      "testHash": "f191ffde38b42c7288780b333a4f21590dd8dcb983cfe8d1c2e1729f347a27c2",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-89b37a89a24b77d02f98176b",
+      "attempt": 2
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T01:20:28.995Z",
+      "verificationMs": 3554.382166000083,
+      "testFile": "tests/test_nightproof_9846666bca05.py",
+      "testHash": "b99af20b03fdfe1327024099e8e190ef079f3549e4bf4b0a1799e0a7ddf24cdb",
+      "patchHash": "fcba4c1b71d556234d3c994d5fcd9b4f1c7523f4355e40324c9e3182bdce9564",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-9846666bca05bfea8840060c",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T01:20:32.548Z",
+      "verificationMs": 3537.152333000675,
+      "testFile": "tests/test_nightproof_a0486ee14894.py",
+      "testHash": "a1d408773c377385a957db6eba3fc6104c80ea383a4b9637c2bb0d54fa41daa6",
+      "patchHash": "e15fc7e92975fa7a5ebd51edbdd068acfb06f5093a8586bca6c6bbfb1e05a355",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-a0486ee148946cdd7019edc7",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "it does not fail at one of its assertions when the rule is broken",
+      "decidedAt": "2026-12-23T02:26:34.034Z",
+      "verificationMs": 1173.5153339989483,
+      "testFile": "tests/test_nightproof_d71e9e8a523f.py",
+      "testHash": "ea2386de704df896adc067d761892bfd45cbb99ab95cadee4f0b138046d7d8ca",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-d71e9e8a523fbd786edec03d",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-23T02:27:49.619Z",
+      "verificationMs": 0.009042000398039818,
+      "testFile": "tests/test_nightproof_d71e9e8a523f.py",
+      "testHash": "af538273d4008334fcd14a818c298e1c3cc028fc0811d148b9d0612cc54894a3",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-d71e9e8a523fbd786edec03d",
+      "attempt": 2
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T02:26:37.699Z",
+      "verificationMs": 3650.960291998461,
+      "testFile": "tests/test_nightproof_dd31c9e09770.py",
+      "testHash": "b99af20b03fdfe1327024099e8e190ef079f3549e4bf4b0a1799e0a7ddf24cdb",
+      "patchHash": "c354a7faca2571345886a680fd87ae68a6a158bade769afd0e80620651a6f6af",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-dd31c9e09770359a67fcb61e",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T02:26:41.285Z",
+      "verificationMs": 3570.821583999321,
+      "testFile": "tests/test_nightproof_ea3da9852a47.py",
+      "testHash": "f8048d549d4968c19146cff211a1117b8baf43578dc880c8fb867192ed66ee0c",
+      "patchHash": "4e3a584082de06b7ae4e1ef45907a3382da97aadac2c1381adc72c3faee2cc7f",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-ea3da9852a47afec0e64b833",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T02:26:44.809Z",
+      "verificationMs": 3507.8580830004066,
+      "testFile": "tests/test_nightproof_f28c5c1ae25a.py",
+      "testHash": "c6efc95e4def851d04ec3d5f7a3a5a98982f1cc3bb3e1a53b699c399cd5f4a67",
+      "patchHash": "38e4ed3cb8a849ffa5b9d0d07dc438ad219d83c47a1bbeb56e509173e21580eb",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-f28c5c1ae25aa017f58a90ec",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T02:26:48.344Z",
+      "verificationMs": 3521.4073330014944,
+      "testFile": "tests/test_nightproof_fd7905d4afe0.py",
+      "testHash": "0b4cf44a05d09751d7afde3208e6fe30a6028a73b4b06702deb14f1a29a7482b",
+      "patchHash": "67e1a26e345ad07ba8f1c4f18080b1e56ecd9c91e24d1f1f8d45b8ea19b8641b",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-fd7905d4afe09e4ccc5ed46d",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-23T02:26:48.357Z",
+      "verificationMs": 0.010459000244736671,
+      "testFile": "tests/test_nightproof_43699ca0449e.py",
+      "testHash": "d3cc5b95bd4c9fadc563a5bdbb5abd49449d9893949cc2f141c1d84b3ac3df90",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-43699ca0449e61ed392770c6",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T02:27:53.181Z",
+      "verificationMs": 3547.0857500005513,
+      "testFile": "tests/test_nightproof_43699ca0449e.py",
+      "testHash": "172e17fbebdae36b2076db4e6df2410ae2198a7998a25adeef9bfeff756a8959",
+      "patchHash": "b63b103268d0deb7958ccd80d10e55a221c0726badb6279daf1e330b139b347f",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-43699ca0449e61ed392770c6",
+      "attempt": 2
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T02:26:51.893Z",
+      "verificationMs": 3523.062792001292,
+      "testFile": "tests/test_nightproof_4b202d7cd3fc.py",
+      "testHash": "0e7c40c9139df666a37acb6bad2ac083e466a3418e4792a541e5baa96ac89b47",
+      "patchHash": "50509661b5a0332a2fd5ad4eadf113110072057889c9e6f29c04d2e74cad6f47",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-4b202d7cd3fcdcba91706692",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-23T02:26:51.908Z",
+      "verificationMs": 0.010540999472141266,
+      "testFile": "tests/test_nightproof_5525b11e1ede.py",
+      "testHash": "7cf090e76546557fa20ed26de170a8cc34970fd6dfc2cc5ee90d5517a5e73fe2",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-5525b11e1ede8bba80d46639",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-23T02:27:53.196Z",
+      "verificationMs": 0.00895800068974495,
+      "testFile": "tests/test_nightproof_5525b11e1ede.py",
+      "testHash": "117ba2869216d7e984f7824eaea7fc957a183a0b06ae1d1ab1f52ef6f90bfa04",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-5525b11e1ede8bba80d46639",
+      "attempt": 2
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T02:26:55.457Z",
+      "verificationMs": 3536.363583000377,
+      "testFile": "tests/test_nightproof_6b1cef36ef87.py",
+      "testHash": "3a1533b60b2f8723ce3dc383965b8a81025d2c70f873d4ed9b18cb7c1397e42a",
+      "patchHash": "d99a7ab1cb300fce8cbff378c15b453b5603e93e0e1b3811167e74a3edfde0f3",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-6b1cef36ef8799558f6a2cde",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-23T02:26:55.470Z",
+      "verificationMs": 0.0100840013474226,
+      "testFile": "tests/test_nightproof_6dd4c83178d4.py",
+      "testHash": "96f792be651011848e7b6ef9757f79a00dc5fec0b0190c4918ad0b813f6c243f",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-6dd4c83178d4f5db66e658f9",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T03:35:50.080Z",
+      "verificationMs": 3582.1207919977605,
+      "testFile": "tests/test_nightproof_6dd4c83178d4.py",
+      "testHash": "e5abb4bf8a64bba3cf0336b7f355f2228806e34ec1f29570e111b0d15e0601a3",
+      "patchHash": "f6de2150563e31e3bdb68290e94f3cc150d551b6d3c7c3a609b115f3ad440ed7",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-6dd4c83178d4f5db66e658f9",
+      "attempt": 2
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-23T02:26:55.483Z",
+      "verificationMs": 0.006500000134110451,
+      "testFile": "tests/test_nightproof_7025598d038f.py",
+      "testHash": "bc949bdaf2d32a4dc149d9d86e0b78c057b3df7ac4ed11e3e1e2e4be2e81a133",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-7025598d038f11da7ad6c0f5",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-23T03:35:50.094Z",
+      "verificationMs": 0.00962500274181366,
+      "testFile": "tests/test_nightproof_7025598d038f.py",
+      "testHash": "a975827926323d43996f48bc0f4f72f27a518f5459fc20d54bf06d8e55bdf203",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-7025598d038f11da7ad6c0f5",
+      "attempt": 2
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-23T02:26:55.497Z",
+      "verificationMs": 0.007709000259637833,
+      "testFile": "tests/test_nightproof_81323cadb3e0.py",
+      "testHash": "30298c238e15674434ef65650159df7635365e71069e583210db79980981bd50",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-81323cadb3e0cda257e20d54",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T03:35:53.654Z",
+      "verificationMs": 3547.889958001673,
+      "testFile": "tests/test_nightproof_81323cadb3e0.py",
+      "testHash": "21f964567f995a5358d594538be0313d9cb6d3f81d4390a2e21225e9514497e8",
+      "patchHash": "945cc0d48bff2a49323675341d6003525991769e9576a1fc4066ce22468c28a0",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-81323cadb3e0cda257e20d54",
+      "attempt": 2
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-23T02:26:55.510Z",
+      "verificationMs": 0.008834000676870346,
+      "testFile": "tests/test_nightproof_a198a851768d.py",
+      "testHash": "a1e9e5cd28277a55f0702d043f592dce01cb214fa862b36e938e7b0fd9110a44",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-a198a851768d7548ceabe4a4",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T03:35:57.194Z",
+      "verificationMs": 3529.069292001426,
+      "testFile": "tests/test_nightproof_a198a851768d.py",
+      "testHash": "1fa98a6497e19f8ce79973adaeefa30b1d2e2892b09cdad252b7276cacc83986",
+      "patchHash": "4f6d17544aa7095f1ed051d7d31eccbbb930d3d8f2e7354197ba2ce1118d501f",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-a198a851768d7548ceabe4a4",
+      "attempt": 2
+    }
+  ],
+  "modelCalls": [
+    {
+      "mutantId": "m-1e5be5c7336f9ee8e3f77816",
+      "attempt": 1,
+      "startedAt": "2026-12-23T01:18:58.065Z",
+      "durationMs": 3881.4740410000086,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14303,
+        "usage.turn.output_tokens": 112,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11205,
+        "usage.turn.cache_write_1h_input_tokens": 11205,
+        "usage.turn.provider_requests.0.input_tokens": 14303,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11205,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11205,
+        "usage.turn.provider_requests.0.output_tokens": 112,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12485,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8028,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-209873c1eb34a4843f308009",
+      "attempt": 1,
+      "startedAt": "2026-12-23T01:19:02.109Z",
+      "durationMs": 4051.4298340007663,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14244,
+        "usage.turn.output_tokens": 128,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11146,
+        "usage.turn.cache_write_1h_input_tokens": 11146,
+        "usage.turn.provider_requests.0.input_tokens": 14244,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11146,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11146,
+        "usage.turn.provider_requests.0.output_tokens": 128,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12460,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8009,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-23f8d5a6e8f0c1c5861f2c65",
+      "attempt": 1,
+      "startedAt": "2026-12-23T01:19:06.321Z",
+      "durationMs": 5448.315415998921,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 10844,
+        "usage.turn.output_tokens": 272,
+        "usage.turn.reasoning_output_tokens": 188,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7746,
+        "usage.turn.cache_write_1h_input_tokens": 7746,
+        "usage.turn.provider_requests.0.input_tokens": 10844,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7746,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7746,
+        "usage.turn.provider_requests.0.output_tokens": 272,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 188,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9524,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5750,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-5a0043faa0c269362284a752",
+      "attempt": 1,
+      "startedAt": "2026-12-23T01:19:11.939Z",
+      "durationMs": 5336.131916999817,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14251,
+        "usage.turn.output_tokens": 199,
+        "usage.turn.reasoning_output_tokens": 127,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11153,
+        "usage.turn.cache_write_1h_input_tokens": 11153,
+        "usage.turn.provider_requests.0.input_tokens": 14251,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11153,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11153,
+        "usage.turn.provider_requests.0.output_tokens": 199,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 127,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12457,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8006,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-5dcc1feb7ef1759bd324e5a9",
+      "attempt": 1,
+      "startedAt": "2026-12-23T01:19:17.446Z",
+      "durationMs": 5012.376167001203,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14273,
+        "usage.turn.output_tokens": 222,
+        "usage.turn.reasoning_output_tokens": 152,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11175,
+        "usage.turn.cache_write_1h_input_tokens": 11175,
+        "usage.turn.provider_requests.0.input_tokens": 14273,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11175,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11175,
+        "usage.turn.provider_requests.0.output_tokens": 222,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 152,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12458,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8007,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-68c036fa328989173cb580cc",
+      "attempt": 1,
+      "startedAt": "2026-12-23T01:19:22.613Z",
+      "durationMs": 3535.268667001277,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14282,
+        "usage.turn.output_tokens": 89,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11184,
+        "usage.turn.cache_write_1h_input_tokens": 11184,
+        "usage.turn.provider_requests.0.input_tokens": 14282,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11184,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11184,
+        "usage.turn.provider_requests.0.output_tokens": 89,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12485,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8028,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-6c1c1cebf449713770de5f34",
+      "attempt": 1,
+      "startedAt": "2026-12-23T01:19:26.314Z",
+      "durationMs": 5842.117875000462,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14270,
+        "usage.turn.output_tokens": 383,
+        "usage.turn.reasoning_output_tokens": 166,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11172,
+        "usage.turn.cache_write_1h_input_tokens": 11172,
+        "usage.turn.provider_requests.0.input_tokens": 14270,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11172,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11172,
+        "usage.turn.provider_requests.0.output_tokens": 383,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 166,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12459,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8007,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-863abe391215d4c194f6dd48",
+      "attempt": 1,
+      "startedAt": "2026-12-23T01:19:32.326Z",
+      "durationMs": 3592.209041999653,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14252,
+        "usage.turn.output_tokens": 71,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11154,
+        "usage.turn.cache_write_1h_input_tokens": 11154,
+        "usage.turn.provider_requests.0.input_tokens": 14252,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11154,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11154,
+        "usage.turn.provider_requests.0.output_tokens": 71,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12457,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8006,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-863abe391215d4c194f6dd48",
+      "attempt": 2,
+      "startedAt": "2026-12-23T02:26:55.617Z",
+      "durationMs": 14339.677958000451,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14299,
+        "usage.turn.output_tokens": 1010,
+        "usage.turn.reasoning_output_tokens": 737,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11201,
+        "usage.turn.cache_write_1h_input_tokens": 11201,
+        "usage.turn.provider_requests.0.input_tokens": 14299,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11201,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11201,
+        "usage.turn.provider_requests.0.output_tokens": 1010,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 737,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12489,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8031,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-89b37a89a24b77d02f98176b",
+      "attempt": 1,
+      "startedAt": "2026-12-23T01:19:36.083Z",
+      "durationMs": 11478.647416999564,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14256,
+        "usage.turn.output_tokens": 969,
+        "usage.turn.reasoning_output_tokens": 671,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11158,
+        "usage.turn.cache_write_1h_input_tokens": 11158,
+        "usage.turn.provider_requests.0.input_tokens": 14256,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11158,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11158,
+        "usage.turn.provider_requests.0.output_tokens": 969,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 671,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12459,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8008,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-89b37a89a24b77d02f98176b",
+      "attempt": 2,
+      "startedAt": "2026-12-23T02:27:10.123Z",
+      "durationMs": 16043.178124999627,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14304,
+        "usage.turn.output_tokens": 1401,
+        "usage.turn.reasoning_output_tokens": 1107,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11206,
+        "usage.turn.cache_write_1h_input_tokens": 11206,
+        "usage.turn.provider_requests.0.input_tokens": 14304,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11206,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11206,
+        "usage.turn.provider_requests.0.output_tokens": 1401,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 1107,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12491,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8033,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-9846666bca05bfea8840060c",
+      "attempt": 1,
+      "startedAt": "2026-12-23T01:19:47.722Z",
+      "durationMs": 6133.342041999102,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14251,
+        "usage.turn.output_tokens": 285,
+        "usage.turn.reasoning_output_tokens": 174,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11153,
+        "usage.turn.cache_write_1h_input_tokens": 11153,
+        "usage.turn.provider_requests.0.input_tokens": 14251,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11153,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11153,
+        "usage.turn.provider_requests.0.output_tokens": 285,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 174,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12457,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8006,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-a0486ee148946cdd7019edc7",
+      "attempt": 1,
+      "startedAt": "2026-12-23T01:19:54.026Z",
+      "durationMs": 3997.8632909990847,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14256,
+        "usage.turn.output_tokens": 118,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11158,
+        "usage.turn.cache_write_1h_input_tokens": 11158,
+        "usage.turn.provider_requests.0.input_tokens": 14256,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11158,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11158,
+        "usage.turn.provider_requests.0.output_tokens": 118,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12459,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8008,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-d71e9e8a523fbd786edec03d",
+      "attempt": 1,
+      "startedAt": "2026-12-23T02:25:14.232Z",
+      "durationMs": 8828.824707999825,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 10814,
+        "usage.turn.output_tokens": 585,
+        "usage.turn.reasoning_output_tokens": 277,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7716,
+        "usage.turn.cache_write_1h_input_tokens": 7716,
+        "usage.turn.provider_requests.0.input_tokens": 10814,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7716,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7716,
+        "usage.turn.provider_requests.0.output_tokens": 585,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 277,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9543,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5764,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-d71e9e8a523fbd786edec03d",
+      "attempt": 2,
+      "startedAt": "2026-12-23T02:27:26.333Z",
+      "durationMs": 8685.200541999191,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 10859,
+        "usage.turn.output_tokens": 588,
+        "usage.turn.reasoning_output_tokens": 257,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7761,
+        "usage.turn.cache_write_1h_input_tokens": 7761,
+        "usage.turn.provider_requests.0.input_tokens": 10859,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7761,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7761,
+        "usage.turn.provider_requests.0.output_tokens": 588,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 257,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9575,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5789,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-dd31c9e09770359a67fcb61e",
+      "attempt": 1,
+      "startedAt": "2026-12-23T02:25:23.229Z",
+      "durationMs": 4220.132249999791,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14252,
+        "usage.turn.output_tokens": 111,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11154,
+        "usage.turn.cache_write_1h_input_tokens": 11154,
+        "usage.turn.provider_requests.0.input_tokens": 14252,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11154,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11154,
+        "usage.turn.provider_requests.0.output_tokens": 111,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12451,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8002,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-ea3da9852a47afec0e64b833",
+      "attempt": 1,
+      "startedAt": "2026-12-23T02:25:27.616Z",
+      "durationMs": 6357.139625001699,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14263,
+        "usage.turn.output_tokens": 343,
+        "usage.turn.reasoning_output_tokens": 158,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11165,
+        "usage.turn.cache_write_1h_input_tokens": 11165,
+        "usage.turn.provider_requests.0.input_tokens": 14263,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11165,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11165,
+        "usage.turn.provider_requests.0.output_tokens": 343,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 158,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12457,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8006,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-f28c5c1ae25aa017f58a90ec",
+      "attempt": 1,
+      "startedAt": "2026-12-23T02:25:34.133Z",
+      "durationMs": 6110.974790999666,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 10832,
+        "usage.turn.output_tokens": 261,
+        "usage.turn.reasoning_output_tokens": 174,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7734,
+        "usage.turn.cache_write_1h_input_tokens": 7734,
+        "usage.turn.provider_requests.0.input_tokens": 10832,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7734,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7734,
+        "usage.turn.provider_requests.0.output_tokens": 261,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 174,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9524,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5750,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-fd7905d4afe09e4ccc5ed46d",
+      "attempt": 1,
+      "startedAt": "2026-12-23T02:25:40.404Z",
+      "durationMs": 4012.2105000000447,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 10827,
+        "usage.turn.output_tokens": 125,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7729,
+        "usage.turn.cache_write_1h_input_tokens": 7729,
+        "usage.turn.provider_requests.0.input_tokens": 10827,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7729,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7729,
+        "usage.turn.provider_requests.0.output_tokens": 125,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9525,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5751,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-43699ca0449e61ed392770c6",
+      "attempt": 1,
+      "startedAt": "2026-12-23T02:25:44.583Z",
+      "durationMs": 6840.662457998842,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14280,
+        "usage.turn.output_tokens": 313,
+        "usage.turn.reasoning_output_tokens": 222,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11182,
+        "usage.turn.cache_write_1h_input_tokens": 11182,
+        "usage.turn.provider_requests.0.input_tokens": 14280,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11182,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11182,
+        "usage.turn.provider_requests.0.output_tokens": 313,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 222,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12461,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8010,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-43699ca0449e61ed392770c6",
+      "attempt": 2,
+      "startedAt": "2026-12-23T02:27:35.180Z",
+      "durationMs": 7888.66241700016,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14317,
+        "usage.turn.output_tokens": 430,
+        "usage.turn.reasoning_output_tokens": 339,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11219,
+        "usage.turn.cache_write_1h_input_tokens": 11219,
+        "usage.turn.provider_requests.0.input_tokens": 14317,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11219,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11219,
+        "usage.turn.provider_requests.0.output_tokens": 430,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 339,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12487,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8029,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-4b202d7cd3fcdcba91706692",
+      "attempt": 1,
+      "startedAt": "2026-12-23T02:25:51.597Z",
+      "durationMs": 4620.790667001158,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 12984,
+        "usage.turn.output_tokens": 81,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 9886,
+        "usage.turn.cache_write_1h_input_tokens": 9886,
+        "usage.turn.provider_requests.0.input_tokens": 12984,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 9886,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 9886,
+        "usage.turn.provider_requests.0.output_tokens": 81,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 11383,
+        "usage.turn.provider_requests.0.gate_input_tokens": 7180,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-5525b11e1ede8bba80d46639",
+      "attempt": 1,
+      "startedAt": "2026-12-23T02:25:56.386Z",
+      "durationMs": 4613.15162499994,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14283,
+        "usage.turn.output_tokens": 206,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11185,
+        "usage.turn.cache_write_1h_input_tokens": 11185,
+        "usage.turn.provider_requests.0.input_tokens": 14283,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11185,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11185,
+        "usage.turn.provider_requests.0.output_tokens": 206,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12469,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8015,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-5525b11e1ede8bba80d46639",
+      "attempt": 2,
+      "startedAt": "2026-12-23T02:27:43.235Z",
+      "durationMs": 3946.1657919995487,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14318,
+        "usage.turn.output_tokens": 88,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11220,
+        "usage.turn.cache_write_1h_input_tokens": 11220,
+        "usage.turn.provider_requests.0.input_tokens": 14318,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11220,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11220,
+        "usage.turn.provider_requests.0.output_tokens": 88,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12495,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8035,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-6b1cef36ef8799558f6a2cde",
+      "attempt": 1,
+      "startedAt": "2026-12-23T02:26:01.167Z",
+      "durationMs": 5427.187165999785,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 12986,
+        "usage.turn.output_tokens": 151,
+        "usage.turn.reasoning_output_tokens": 71,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 9888,
+        "usage.turn.cache_write_1h_input_tokens": 9888,
+        "usage.turn.provider_requests.0.input_tokens": 12986,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 9888,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 9888,
+        "usage.turn.provider_requests.0.output_tokens": 151,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 71,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 11383,
+        "usage.turn.provider_requests.0.gate_input_tokens": 7180,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-6dd4c83178d4f5db66e658f9",
+      "attempt": 1,
+      "startedAt": "2026-12-23T02:26:06.764Z",
+      "durationMs": 6817.36320900172,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14292,
+        "usage.turn.output_tokens": 373,
+        "usage.turn.reasoning_output_tokens": 204,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11194,
+        "usage.turn.cache_write_1h_input_tokens": 11194,
+        "usage.turn.provider_requests.0.input_tokens": 14292,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11194,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11194,
+        "usage.turn.provider_requests.0.output_tokens": 373,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 204,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12460,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8009,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-6dd4c83178d4f5db66e658f9",
+      "attempt": 2,
+      "startedAt": "2026-12-23T03:35:14.269Z",
+      "durationMs": 8423.502417001873,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14326,
+        "usage.turn.output_tokens": 427,
+        "usage.turn.reasoning_output_tokens": 348,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11228,
+        "usage.turn.cache_write_1h_input_tokens": 11228,
+        "usage.turn.provider_requests.0.input_tokens": 14326,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11228,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11228,
+        "usage.turn.provider_requests.0.output_tokens": 427,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 348,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12486,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8029,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-7025598d038f11da7ad6c0f5",
+      "attempt": 1,
+      "startedAt": "2026-12-23T02:26:13.741Z",
+      "durationMs": 5774.174750000238,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14287,
+        "usage.turn.output_tokens": 161,
+        "usage.turn.reasoning_output_tokens": 71,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11189,
+        "usage.turn.cache_write_1h_input_tokens": 11189,
+        "usage.turn.provider_requests.0.input_tokens": 14287,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11189,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11189,
+        "usage.turn.provider_requests.0.output_tokens": 161,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 71,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12461,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8010,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-7025598d038f11da7ad6c0f5",
+      "attempt": 2,
+      "startedAt": "2026-12-23T03:35:22.859Z",
+      "durationMs": 5485.018458001316,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14318,
+        "usage.turn.output_tokens": 231,
+        "usage.turn.reasoning_output_tokens": 146,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11220,
+        "usage.turn.cache_write_1h_input_tokens": 11220,
+        "usage.turn.provider_requests.0.input_tokens": 14318,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11220,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11220,
+        "usage.turn.provider_requests.0.output_tokens": 231,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 146,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12487,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8029,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-81323cadb3e0cda257e20d54",
+      "attempt": 1,
+      "startedAt": "2026-12-23T02:26:19.679Z",
+      "durationMs": 4796.397707998753,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14303,
+        "usage.turn.output_tokens": 123,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11205,
+        "usage.turn.cache_write_1h_input_tokens": 11205,
+        "usage.turn.provider_requests.0.input_tokens": 14303,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11205,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11205,
+        "usage.turn.provider_requests.0.output_tokens": 123,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12487,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8029,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-81323cadb3e0cda257e20d54",
+      "attempt": 2,
+      "startedAt": "2026-12-23T03:35:28.511Z",
+      "durationMs": 9002.236749999225,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14343,
+        "usage.turn.output_tokens": 564,
+        "usage.turn.reasoning_output_tokens": 442,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11245,
+        "usage.turn.cache_write_1h_input_tokens": 11245,
+        "usage.turn.provider_requests.0.input_tokens": 14343,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11245,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11245,
+        "usage.turn.provider_requests.0.output_tokens": 564,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 442,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12513,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8049,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-a198a851768d7548ceabe4a4",
+      "attempt": 1,
+      "startedAt": "2026-12-23T02:26:24.644Z",
+      "durationMs": 8008.660791998729,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14282,
+        "usage.turn.output_tokens": 543,
+        "usage.turn.reasoning_output_tokens": 434,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11184,
+        "usage.turn.cache_write_1h_input_tokens": 11184,
+        "usage.turn.provider_requests.0.input_tokens": 14282,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11184,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11184,
+        "usage.turn.provider_requests.0.output_tokens": 543,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 434,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12462,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8010,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-a198a851768d7548ceabe4a4",
+      "attempt": 2,
+      "startedAt": "2026-12-23T03:35:37.676Z",
+      "durationMs": 8678.519875001162,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14316,
+        "usage.turn.output_tokens": 568,
+        "usage.turn.reasoning_output_tokens": 482,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11218,
+        "usage.turn.cache_write_1h_input_tokens": 11218,
+        "usage.turn.provider_requests.0.input_tokens": 14316,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11218,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11218,
+        "usage.turn.provider_requests.0.output_tokens": 568,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 482,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12488,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8030,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    }
+  ],
+  "survivorCyclesMs": [
+    7473.085624000058,
+    7595.002167001367,
+    8957.472165998071,
+    8952.424541998655,
+    8533.624375000596,
+    7067.891126001254,
+    9374.164665998891,
+    20195.834457000718,
+    29740.825291998684,
+    9687.724207999185,
+    7535.01562399976,
+    18687.549625998363,
+    7871.092541998252,
+    9927.96120900102,
+    9618.832874000072,
+    7533.617833001539,
+    18276.421083999798,
+    8143.85345900245,
+    8559.336915999651,
+    8963.550749000162,
+    18822.9965020027,
+    11259.20933300443,
+    17346.53212499991,
+    20216.258793001994
+  ],
+  "survivors": [
+    {
+      "mutantId": "m-1e5be5c7336f9ee8e3f77816",
+      "kind": "arithmetic",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 7473.085624000058
+    },
+    {
+      "mutantId": "m-209873c1eb34a4843f308009",
+      "kind": "condition-negation",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 7595.002167001367
+    },
+    {
+      "mutantId": "m-23f8d5a6e8f0c1c5861f2c65",
+      "kind": "constant-boundary",
+      "file": "boltons/formatutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 8957.472165998071
+    },
+    {
+      "mutantId": "m-5a0043faa0c269362284a752",
+      "kind": "comparison",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 8952.424541998655
+    },
+    {
+      "mutantId": "m-5dcc1feb7ef1759bd324e5a9",
+      "kind": "condition-negation",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 8533.624375000596
+    },
+    {
+      "mutantId": "m-68c036fa328989173cb580cc",
+      "kind": "arithmetic",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 7067.891126001254
+    },
+    {
+      "mutantId": "m-6c1c1cebf449713770de5f34",
+      "kind": "condition-negation",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 9374.164665998891
+    },
+    {
+      "mutantId": "m-863abe391215d4c194f6dd48",
+      "kind": "comparison",
+      "file": "boltons/statsutils.py",
+      "resolution": "possibly-equivalent",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 20195.834457000718
+    },
+    {
+      "mutantId": "m-89b37a89a24b77d02f98176b",
+      "kind": "comparison",
+      "file": "boltons/statsutils.py",
+      "resolution": "possibly-equivalent",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 29740.825291998684
+    },
+    {
+      "mutantId": "m-9846666bca05bfea8840060c",
+      "kind": "constant-boundary",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 9687.724207999185
+    },
+    {
+      "mutantId": "m-a0486ee148946cdd7019edc7",
+      "kind": "comparison",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 7535.01562399976
+    },
+    {
+      "mutantId": "m-d71e9e8a523fbd786edec03d",
+      "kind": "constant-boundary",
+      "file": "boltons/formatutils.py",
+      "resolution": "possibly-equivalent",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 18687.549625998363
+    },
+    {
+      "mutantId": "m-dd31c9e09770359a67fcb61e",
+      "kind": "condition-negation",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 7871.092541998252
+    },
+    {
+      "mutantId": "m-ea3da9852a47afec0e64b833",
+      "kind": "comparison",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 9927.96120900102
+    },
+    {
+      "mutantId": "m-f28c5c1ae25aa017f58a90ec",
+      "kind": "constant-boundary",
+      "file": "boltons/formatutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 9618.832874000072
+    },
+    {
+      "mutantId": "m-fd7905d4afe09e4ccc5ed46d",
+      "kind": "constant-boundary",
+      "file": "boltons/formatutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 7533.617833001539
+    },
+    {
+      "mutantId": "m-43699ca0449e61ed392770c6",
+      "kind": "comparison",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 18276.421083999798
+    },
+    {
+      "mutantId": "m-4b202d7cd3fcdcba91706692",
+      "kind": "comparison",
+      "file": "boltons/cacheutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 8143.85345900245
+    },
+    {
+      "mutantId": "m-5525b11e1ede8bba80d46639",
+      "kind": "comparison",
+      "file": "boltons/statsutils.py",
+      "resolution": "possibly-equivalent",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 8559.336915999651
+    },
+    {
+      "mutantId": "m-6b1cef36ef8799558f6a2cde",
+      "kind": "comparison",
+      "file": "boltons/cacheutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 8963.550749000162
+    },
+    {
+      "mutantId": "m-6dd4c83178d4f5db66e658f9",
+      "kind": "not-removal",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 18822.9965020027
+    },
+    {
+      "mutantId": "m-7025598d038f11da7ad6c0f5",
+      "kind": "comparison",
+      "file": "boltons/statsutils.py",
+      "resolution": "possibly-equivalent",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 11259.20933300443
+    },
+    {
+      "mutantId": "m-81323cadb3e0cda257e20d54",
+      "kind": "arithmetic",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 17346.53212499991
+    },
+    {
+      "mutantId": "m-a198a851768d7548ceabe4a4",
+      "kind": "comparison",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 20216.258793001994
+    }
+  ],
+  "remeasure": {
+    "tests": [
+      {
+        "file": "tests/test_nightproof_1e5be5c7336f.py",
+        "hash": "d182af49a209669a306c2168ac4e74fc18632db58c0023a2f55cd9b0d834fc78"
+      },
+      {
+        "file": "tests/test_nightproof_209873c1eb34.py",
+        "hash": "a62e75897b0c06e9ca0fbb204d3b314249c0006f28d310e85409d396a44510d1"
+      },
+      {
+        "file": "tests/test_nightproof_23f8d5a6e8f0.py",
+        "hash": "a7020ba32962d9a69e92316aff7c2f47dc96ab7b74a24de6274a729b45956822"
+      },
+      {
+        "file": "tests/test_nightproof_43699ca0449e.py",
+        "hash": "172e17fbebdae36b2076db4e6df2410ae2198a7998a25adeef9bfeff756a8959"
+      },
+      {
+        "file": "tests/test_nightproof_4b202d7cd3fc.py",
+        "hash": "0e7c40c9139df666a37acb6bad2ac083e466a3418e4792a541e5baa96ac89b47"
+      },
+      {
+        "file": "tests/test_nightproof_5a0043faa0c2.py",
+        "hash": "9c6d49efbea9626fd3f26522018f31ec4dd355970d4391276b168aad7630ad20"
+      },
+      {
+        "file": "tests/test_nightproof_5dcc1feb7ef1.py",
+        "hash": "c1c4ac8056ea1d04ffa686b8edbaca700fec9537dd8fd157e3d204511d5eae50"
+      },
+      {
+        "file": "tests/test_nightproof_68c036fa3289.py",
+        "hash": "9ff5aa781f3935a238af651a03bf1a834e9e35e6124c39ceeeb2a74a7af1e57c"
+      },
+      {
+        "file": "tests/test_nightproof_6b1cef36ef87.py",
+        "hash": "3a1533b60b2f8723ce3dc383965b8a81025d2c70f873d4ed9b18cb7c1397e42a"
+      },
+      {
+        "file": "tests/test_nightproof_6c1c1cebf449.py",
+        "hash": "4e9ccc7343f9e8ab2c773ccc369def8f183693ccc13500c6dc7c34096556d24d"
+      },
+      {
+        "file": "tests/test_nightproof_6dd4c83178d4.py",
+        "hash": "e5abb4bf8a64bba3cf0336b7f355f2228806e34ec1f29570e111b0d15e0601a3"
+      },
+      {
+        "file": "tests/test_nightproof_81323cadb3e0.py",
+        "hash": "21f964567f995a5358d594538be0313d9cb6d3f81d4390a2e21225e9514497e8"
+      },
+      {
+        "file": "tests/test_nightproof_9846666bca05.py",
+        "hash": "b99af20b03fdfe1327024099e8e190ef079f3549e4bf4b0a1799e0a7ddf24cdb"
+      },
+      {
+        "file": "tests/test_nightproof_a0486ee14894.py",
+        "hash": "a1d408773c377385a957db6eba3fc6104c80ea383a4b9637c2bb0d54fa41daa6"
+      },
+      {
+        "file": "tests/test_nightproof_a198a851768d.py",
+        "hash": "1fa98a6497e19f8ce79973adaeefa30b1d2e2892b09cdad252b7276cacc83986"
+      },
+      {
+        "file": "tests/test_nightproof_dd31c9e09770.py",
+        "hash": "b99af20b03fdfe1327024099e8e190ef079f3549e4bf4b0a1799e0a7ddf24cdb"
+      },
+      {
+        "file": "tests/test_nightproof_ea3da9852a47.py",
+        "hash": "f8048d549d4968c19146cff211a1117b8baf43578dc880c8fb867192ed66ee0c"
+      },
+      {
+        "file": "tests/test_nightproof_f28c5c1ae25a.py",
+        "hash": "c6efc95e4def851d04ec3d5f7a3a5a98982f1cc3bb3e1a53b699c399cd5f4a67"
+      },
+      {
+        "file": "tests/test_nightproof_fd7905d4afe0.py",
+        "hash": "0b4cf44a05d09751d7afde3208e6fe30a6028a73b4b06702deb14f1a29a7482b"
+      }
+    ],
+    "durationMs": 109879.34570497647,
+    "results": [
+      {
+        "mutantId": "m-1e5be5c7336f9ee8e3f77816",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_1e5be5c7336f.py::test_get_zscore_subtracts_nonzero_mean",
+            "exceptionType": "AssertionError",
+            "message": "assert 5.0 == 1.0\n +  where 5.0 = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10c1a10a0>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_68c036fa3289.py::test_get_zscore_returns_fractional_value",
+            "exceptionType": "AssertionError",
+            "message": "assert 2.5 == 0.5\n +  where 2.5 = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10c1a0cb0>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_6c1c1cebf449.py::test_get_zscore_zero_and_nonzero_std_dev",
+            "exceptionType": "AssertionError",
+            "message": "assert 5.0 == 1.0\n +  where 5.0 = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10c1a1ac0>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_nonzero_std_dev",
+            "exceptionType": "AssertionError",
+            "message": "assert 6.0 == 2.0\n +  where 6.0 = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10c1a2900>.get_zscore"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4977.678334001452,
+        "id": "r-076368eb99a947534b198eb9",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-209873c1eb34a4843f308009",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_below_mean",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == -inf\n +  where inf = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x109b24e60>.get_zscore\n +      where <boltons.statsutils.Stats object at 0x109b24e60> = Stats([5, 5, 5])\n +  and   -inf = float('-inf')"
+          },
+          {
+            "testId": "tests/test_nightproof_5a0043faa0c2.py::test_get_zscore_below_mean_with_zero_std_dev",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == -inf\n +  where inf = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x109b255e0>.get_zscore\n +      where <boltons.statsutils.Stats object at 0x109b255e0> = Stats([5, 5, 5])\n +  and   -inf = float('-inf')"
+          },
+          {
+            "testId": "tests/test_nightproof_5dcc1feb7ef1.py::test_get_zscore_zero_std_dev_below_mean",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == -inf\n +  where inf = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x109b25f40>.get_zscore\n +      where <boltons.statsutils.Stats object at 0x109b25f40> = Stats([5, 5, 5])\n +  and   -inf = float('-inf')"
+          },
+          {
+            "testId": "tests/test_nightproof_6c1c1cebf449.py::test_get_zscore_zero_and_nonzero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_9846666bca05.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_a0486ee14894.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_dd31c9e09770.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 5037.331874996424,
+        "id": "r-2759adaa1e719c48d28e1331",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-23f8d5a6e8f0c1c5861f2c65",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_23f8d5a6e8f0.py::test_get_format_args_type_from_last_char_of_multichar_spec",
+            "exceptionType": "AssertionError",
+            "message": "assert ([(0, <class ...lass 'str'>)]) == ([(0, <class ...ss 'float'>)])\n  \n  At index 0 diff: [(0, <class 'str'>)] != [(0, <class 'int'>)]\n  Use -v to get more diff"
+          },
+          {
+            "testId": "tests/test_nightproof_f28c5c1ae25a.py::test_get_format_args_type_from_last_char_of_spec",
+            "exceptionType": "AssertionError",
+            "message": "assert ([(0, <class ...lass 'str'>)]) == ([(0, <class ...ss 'float'>)])\n  \n  At index 0 diff: [(0, <class 'str'>)] != [(0, <class 'int'>)]\n  Use -v to get more diff"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4964.928832996637,
+        "id": "r-1d47cb2d55b7d0b1f06c8ad9",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-5a0043faa0c269362284a752",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_below_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_5a0043faa0c2.py::test_get_zscore_below_mean_with_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_5dcc1feb7ef1.py::test_get_zscore_zero_std_dev_below_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_6c1c1cebf449.py::test_get_zscore_zero_and_nonzero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_9846666bca05.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_a0486ee14894.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_dd31c9e09770.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 5069.433541998267,
+        "id": "r-51589fc462484c2dd648dcca",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-5dcc1feb7ef1759bd324e5a9",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_below_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_5a0043faa0c2.py::test_get_zscore_below_mean_with_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_5dcc1feb7ef1.py::test_get_zscore_zero_std_dev_below_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_6c1c1cebf449.py::test_get_zscore_zero_and_nonzero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_9846666bca05.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_a0486ee14894.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_dd31c9e09770.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 5060.141541998833,
+        "id": "r-524a17c86a917cc710c2479e",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-68c036fa328989173cb580cc",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_68c036fa3289.py::test_get_zscore_returns_fractional_value",
+            "exceptionType": "AssertionError",
+            "message": "assert 0.0 == 0.5\n +  where 0.0 = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x107a28d40>.get_zscore"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4998.886957999319,
+        "id": "r-7e8e8b9434d18635708fc908",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-6c1c1cebf449713770de5f34",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_1e5be5c7336f.py::test_get_zscore_subtracts_nonzero_mean",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == 1.0\n +  where inf = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x108248ce0>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_below_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_5a0043faa0c2.py::test_get_zscore_below_mean_with_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_5dcc1feb7ef1.py::test_get_zscore_zero_std_dev_below_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_68c036fa3289.py::test_get_zscore_returns_fractional_value",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == 0.5\n +  where inf = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10824b260>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_6c1c1cebf449.py::test_get_zscore_zero_and_nonzero_std_dev",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == 1.0\n +  where inf = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10824bb60>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_9846666bca05.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_a0486ee14894.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_dd31c9e09770.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_nonzero_std_dev",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == 2.0\n +  where inf = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x1082ff800>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 5096.791250001639,
+        "id": "r-32869fbe535a08b463dab6ad",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-863abe391215d4c194f6dd48",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 2456.0465830005705,
+        "id": "r-ffaf86432934207cd078711e",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-89b37a89a24b77d02f98176b",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 2470.0244999974966,
+        "id": "r-be769c13227c113c0aee6008",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-9846666bca05bfea8840060c",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_1e5be5c7336f.py::test_get_zscore_subtracts_nonzero_mean",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == 1.0\n +  where inf = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10744cb00>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_below_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_5a0043faa0c2.py::test_get_zscore_below_mean_with_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_5dcc1feb7ef1.py::test_get_zscore_zero_std_dev_below_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_6c1c1cebf449.py::test_get_zscore_zero_and_nonzero_std_dev",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == 1.0\n +  where inf = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10744f020>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_9846666bca05.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_a0486ee14894.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_dd31c9e09770.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_nonzero_std_dev",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == 2.0\n +  where inf = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x107508980>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 5082.192165996879,
+        "id": "r-995de26324902808de6144ba",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-a0486ee148946cdd7019edc7",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_below_mean",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == -inf\n +  where inf = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10b531310>.get_zscore\n +      where <boltons.statsutils.Stats object at 0x10b531310> = Stats([5, 5, 5])\n +  and   -inf = float('-inf')"
+          },
+          {
+            "testId": "tests/test_nightproof_5a0043faa0c2.py::test_get_zscore_below_mean_with_zero_std_dev",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == -inf\n +  where inf = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10b531670>.get_zscore\n +      where <boltons.statsutils.Stats object at 0x10b531670> = Stats([5, 5, 5])\n +  and   -inf = float('-inf')"
+          },
+          {
+            "testId": "tests/test_nightproof_5dcc1feb7ef1.py::test_get_zscore_zero_std_dev_below_mean",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == -inf\n +  where inf = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10b531fa0>.get_zscore\n +      where <boltons.statsutils.Stats object at 0x10b531fa0> = Stats([5, 5, 5])\n +  and   -inf = float('-inf')"
+          },
+          {
+            "testId": "tests/test_nightproof_6c1c1cebf449.py::test_get_zscore_zero_and_nonzero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_9846666bca05.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_a0486ee14894.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_dd31c9e09770.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 5054.896291002631,
+        "id": "r-bf120a88743f468571b8ec7f",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-d71e9e8a523fbd786edec03d",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 2453.1328749991953,
+        "id": "r-4877dfea89ce53a99c766ad3",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-dd31c9e09770359a67fcb61e",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "AssertionError",
+            "message": "assert 0 == inf\n +  where 0 = get_zscore(6)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x109e28a40>.get_zscore\n +      where <boltons.statsutils.Stats object at 0x109e28a40> = Stats([5, 5, 5])\n +  and   inf = float('inf')"
+          },
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_below_mean",
+            "exceptionType": "AssertionError",
+            "message": "assert 0 == -inf\n +  where 0 = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x109e29970>.get_zscore\n +      where <boltons.statsutils.Stats object at 0x109e29970> = Stats([5, 5, 5])\n +  and   -inf = float('-inf')"
+          },
+          {
+            "testId": "tests/test_nightproof_5a0043faa0c2.py::test_get_zscore_below_mean_with_zero_std_dev",
+            "exceptionType": "AssertionError",
+            "message": "assert 0 == -inf\n +  where 0 = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x109e29700>.get_zscore\n +      where <boltons.statsutils.Stats object at 0x109e29700> = Stats([5, 5, 5])\n +  and   -inf = float('-inf')"
+          },
+          {
+            "testId": "tests/test_nightproof_5dcc1feb7ef1.py::test_get_zscore_zero_std_dev_below_mean",
+            "exceptionType": "AssertionError",
+            "message": "assert 0 == -inf\n +  where 0 = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x109e2a5d0>.get_zscore\n +      where <boltons.statsutils.Stats object at 0x109e2a5d0> = Stats([5, 5, 5])\n +  and   -inf = float('-inf')"
+          },
+          {
+            "testId": "tests/test_nightproof_6c1c1cebf449.py::test_get_zscore_zero_and_nonzero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_9846666bca05.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_a0486ee14894.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "AssertionError",
+            "message": "assert 0 == inf\n +  where 0 = get_zscore(6)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x109e29550>.get_zscore\n +  and   inf = float('inf')"
+          },
+          {
+            "testId": "tests/test_nightproof_dd31c9e09770.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 5039.775458995253,
+        "id": "r-8ac1d58726c722fe4478e6cb",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-ea3da9852a47afec0e64b833",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_1e5be5c7336f.py::test_get_zscore_subtracts_nonzero_mean",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == 1.0\n +  where inf = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x1079d0950>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_209873c1eb34.py::test_get_zscore_zero_std_dev_value_below_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_5a0043faa0c2.py::test_get_zscore_below_mean_with_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_5dcc1feb7ef1.py::test_get_zscore_zero_std_dev_below_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_68c036fa3289.py::test_get_zscore_returns_fractional_value",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == 0.5\n +  where inf = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x1079d2c60>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_6c1c1cebf449.py::test_get_zscore_zero_and_nonzero_std_dev",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == 1.0\n +  where inf = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x1079d3560>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_9846666bca05.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_a0486ee14894.py::test_get_zscore_zero_std_dev_value_above_mean",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_dd31c9e09770.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_nonzero_std_dev",
+            "exceptionType": "AssertionError",
+            "message": "assert inf == 2.0\n +  where inf = get_zscore(4)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x107a34830>.get_zscore"
+          },
+          {
+            "testId": "tests/test_nightproof_ea3da9852a47.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 5075.331374999136,
+        "id": "r-e645ef84c7b46030cc4fd91e",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-f28c5c1ae25aa017f58a90ec",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_23f8d5a6e8f0.py::test_get_format_args_type_from_last_char_of_multichar_spec",
+            "exceptionType": "AssertionError",
+            "message": "assert ([(0, <class ...lass 'str'>)]) == ([(0, <class ...ss 'float'>)])\n  \n  At index 0 diff: [(0, <class 'str'>)] != [(0, <class 'int'>)]\n  Use -v to get more diff"
+          },
+          {
+            "testId": "tests/test_nightproof_f28c5c1ae25a.py::test_get_format_args_type_from_last_char_of_spec",
+            "exceptionType": "AssertionError",
+            "message": "assert ([(0, <class ...lass 'str'>)]) == ([(0, <class ...ss 'float'>)])\n  \n  At index 0 diff: [(0, <class 'str'>)] != [(0, <class 'int'>)]\n  Use -v to get more diff"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4942.293915998191,
+        "id": "r-94b5b69500d1bf838ff731fd",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-fd7905d4afe09e4ccc5ed46d",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_fd7905d4afe0.py::test_get_format_args_rejects_single_attribute_access",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_fd7905d4afe0.py::test_get_format_args_rejects_single_index_access",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4971.607040993869,
+        "id": "r-32a72607bbea400f6325cfd0",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-43699ca0449e61ed392770c6",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_43699ca0449e.py::test_trim_relative_rejects_negative_amount",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_81323cadb3e0.py::test_trim_relative_removes_fraction_from_each_end",
+            "exceptionType": "ValueError",
+            "message": "expected amount between 0.0 and 0.5, not 0.2"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4972.448332998902,
+        "id": "r-7a5790251f1eb6a3e3a31c85",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-4b202d7cd3fcdcba91706692",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_4b202d7cd3fc.py::test_threshold_counter_rejects_threshold_of_one",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4947.989833001047,
+        "id": "r-3d6f63da702516bd3750d897",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-5525b11e1ede8bba80d46639",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_81323cadb3e0.py::test_trim_relative_removes_fraction_from_each_end",
+            "exceptionType": "AssertionError",
+            "message": "assert [0, 1, 2, 3, 4, 5, ...] == [2, 3, 4, 5, 6, 7]\n  \n  At index 0 diff: 0 != 2\n  Left contains 4 more items, first extra item: 6\n  Use -v to get more diff"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4958.9467500038445,
+        "id": "r-4ef740999a9f53e0d9436159",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-6b1cef36ef8799558f6a2cde",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_6b1cef36ef87.py::test_threshold_counter_rejects_zero_threshold",
+            "exceptionType": "ZeroDivisionError",
+            "message": "division by zero"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4947.744791995734,
+        "id": "r-402b42db9b67b240e9f38de2",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-6dd4c83178d4f5db66e658f9",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_43699ca0449e.py::test_trim_relative_rejects_negative_amount",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_6dd4c83178d4.py::test_trim_relative_rejects_half",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_81323cadb3e0.py::test_trim_relative_removes_fraction_from_each_end",
+            "exceptionType": "ValueError",
+            "message": "expected amount between 0.0 and 0.5, not 0.2"
+          },
+          {
+            "testId": "tests/test_nightproof_a198a851768d.py::test_trim_relative_rejects_half",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4950.675833001733,
+        "id": "r-3d05314e21e22b2e6c56bada",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-7025598d038f11da7ad6c0f5",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 2454.2690410017967,
+        "id": "r-4fde22defaaefc3921cffc5a",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-81323cadb3e0cda257e20d54",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_81323cadb3e0.py::test_trim_relative_removes_fraction_from_each_end",
+            "exceptionType": "AssertionError",
+            "message": "assert [] == [2, 3, 4, 5, 6, 7]\n  \n  Right contains 6 more items, first extra item: 2\n  Use -v to get more diff"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4926.555957995355,
+        "id": "r-93479ff9536ada982aa30f52",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-a198a851768d7548ceabe4a4",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_6dd4c83178d4.py::test_trim_relative_rejects_half",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_81323cadb3e0.py::test_trim_relative_removes_fraction_from_each_end",
+            "exceptionType": "ValueError",
+            "message": "expected amount between 0.0 and 0.5, not 0.2"
+          },
+          {
+            "testId": "tests/test_nightproof_a198a851768d.py::test_trim_relative_rejects_half",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4970.222625002265,
+        "id": "r-57fe93c164fcbb6a56a4e754",
+        "before": "survived"
+      }
+    ],
+    "possiblyEquivalentExcluded": 4,
+    "before": {
+      "killed": 16,
+      "survived": 20,
+      "uncertain": 0,
+      "invalid": 0,
+      "timeouts": 0,
+      "detection": 0.4444444444444444
+    },
+    "after": {
+      "killed": 36,
+      "survived": 0,
+      "uncertain": 0,
+      "invalid": 0,
+      "timeouts": 0,
+      "detection": 1
+    }
+  },
+  "waitingMs": 0
+}

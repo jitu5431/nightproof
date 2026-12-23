@@ -1,0 +1,365 @@
+{
+  "runId": "rehearsal-001-boltons-b004",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-22T21:34:58.830Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 8,
+    "survived": 2,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 4446.099291000166,
+  "p90Ms": 4671.647501000203,
+  "survivalRate": 0.2,
+  "results": [
+    {
+      "mutantId": "m-8134d7e4a1759cb81ee162e3",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "AssertionError",
+          "message": "assert [1.0, 2.0, 4....0, 16.0, 16.0] == [1.0, 2.0, 4.0, 8.0, 16.0]\n  \n  Left contains one more item: 16.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "AssertionError",
+          "message": "assert [0.0, 1, 2.0,....0, 16.0, ...] == [0.0, 1.0, 2.....0, 8.0, 16.0]\n  \n  Left contains one more item: 16.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "AssertionError",
+          "message": "assert [0.0, 0.5, 0.5] == [0.0, 0.5]\n  \n  Left contains one more item: 0.5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "AssertionError",
+          "message": "assert [1.0, 1.0, 1.0, 1.0, 1.0, 1.0] == [1.0, 1.0, 1.0, 1.0, 1.0]\n  \n  Left contains one more item: 1.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "AssertionError",
+          "message": "assert 6 == 5\n +  where 6 = len([201.8007390295151, 79.14865208251476, 160.83508314695027, 53.01463006735975, 40.98446543215596, 32.40006327763706])"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-boltons-b004/work/existing-1-ZvHBRj/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-boltons-b004/work/existing-1-ZvHBRj/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4446.099291000166
+    },
+    {
+      "mutantId": "m-83688b51dc1cfc58f28c4310",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2122.253625000012
+    },
+    {
+      "mutantId": "m-8433927f880c5614a0bc335a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 5"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_repeat",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'str' and 'int'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 6"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 2"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 5"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 9"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-boltons-b004/work/existing-1-oz1FOg/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-boltons-b004/work/existing-1-oz1FOg/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4481.494874999975
+    },
+    {
+      "mutantId": "m-9173b7a59220f86fb17cbb7c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "AssertionError",
+          "message": "assert [] == [1.0, 2.0, 4.0, 8.0, 16.0]\n  \n  Right contains 5 more items, first extra item: 1.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "AssertionError",
+          "message": "assert [] == [0.0, 1.0, 2.....0, 8.0, 16.0]\n  \n  Right contains 6 more items, first extra item: 0.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "AssertionError",
+          "message": "assert [] == [0.0, 0.5]\n  \n  Right contains 2 more items, first extra item: 0.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "AssertionError",
+          "message": "assert [] == [1.0, 1.0, 1.0, 1.0, 1.0]\n  \n  Right contains 5 more items, first extra item: 1.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "AssertionError",
+          "message": "assert []"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-boltons-b004/work/existing-1-OhAKFL/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-boltons-b004/work/existing-1-OhAKFL/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4383.98612399993
+    },
+    {
+      "mutantId": "m-957757e9b0c7df6ea962fa8c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 5"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 6"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 2"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 5"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 9"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-boltons-b004/work/existing-1-kBXeII/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-boltons-b004/work/existing-1-kBXeII/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4671.647501000203
+    },
+    {
+      "mutantId": "m-974a8d95c8676f12e59b5469",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 0.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 0.0"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4461.415792000014
+    },
+    {
+      "mutantId": "m-99da076a75b577c23db8392e",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2436.0551670000423
+    },
+    {
+      "mutantId": "m-a798e374a08664faf185af02",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "ValueError",
+          "message": "expected stop >= start, not 16.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_repeat",
+          "exceptionType": "ValueError",
+          "message": "expected stop >= start, not 5.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "ValueError",
+          "message": "expected stop >= start, not 16.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "ValueError",
+          "message": "expected stop >= start, not 0.5"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "ValueError",
+          "message": "expected stop >= start, not 10.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "ValueError",
+          "message": "expected stop >= start, not 256.0"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-boltons-b004/work/existing-1-AMFnQM/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-boltons-b004/work/existing-1-AMFnQM/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4943.875958000077
+    },
+    {
+      "mutantId": "m-a8ed26b2d5ed6f161c52a08a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "AssertionError",
+          "message": "assert [1.0, 1, 1, 1, 1] == [1.0, 2.0, 4.0, 8.0, 16.0]\n  \n  At index 1 diff: 1 != 2.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_repeat",
+          "exceptionType": "AssertionError",
+          "message": "assert [5.0, 1, 1, 1, 1, 1, ...] == [5, 5, 5, 5, 5, 5, ...]\n  \n  At index 1 diff: 1 != 5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "AssertionError",
+          "message": "assert [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] == [0.0, 1.0, 2.....0, 8.0, 16.0]\n  \n  At index 1 diff: 0.0 != 1.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "AssertionError",
+          "message": "assert [0.0, 0.0] == [0.0, 0.5]\n  \n  At index 1 diff: 0.0 != 0.5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "AssertionError",
+          "message": "assert [2.0, 1, 1] == [2.0, 2.0, 2.0]\n  \n  At index 1 diff: 1 != 2.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-boltons-b004/work/existing-1-nla9pD/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-boltons-b004/work/existing-1-nla9pD/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4457.456251000054
+    },
+    {
+      "mutantId": "m-aa36ad8a708099a400aef655",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_repeat",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'str' and 'int'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4308.198124999879
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-83688b51dc1cfc58f28c4310",
+      "kind": "comparison",
+      "file": "boltons/iterutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-99da076a75b577c23db8392e",
+      "kind": "arithmetic",
+      "file": "boltons/iterutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

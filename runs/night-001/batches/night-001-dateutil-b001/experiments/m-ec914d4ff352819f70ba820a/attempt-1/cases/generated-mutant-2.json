@@ -1,0 +1,79 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "063a44c12b2fb3a20394393b1d0f59edb5e86ac41f2f191ed00d9e8d2745e483",
+  "selection": [
+    "tests/test_nightproof_ec914d4ff352.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b001/experiments/m-ec914d4ff352819f70ba820a/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_nightproof_ec914d4ff352.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b001/work/generated-mutant-2-fMRZ27",
+    "startedAt": "2026-12-23T00:15:41.427Z",
+    "finishedAt": "2026-12-23T00:15:41.612Z",
+    "durationMs": 185.83050000108778,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_easter_western_latest_possible_date ___________________\ntests/test_nightproof_ec914d4ff352.py:6: in test_easter_western_latest_possible_date\n    assert (result.year, result.month, result.day) == (1886, 4, 25)\nE   assert (1886, 4, 18) == (1886, 4, 25)\nE     \nE     At index 2 diff: 18 != 25\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_ec914d4ff352.py::test_easter_western_latest_possible_date\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "9bef57d5c1bd8844242bf8f468f067ec6c0dee2fe08bd1671673c78f5a4b80bd"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "cf9bb15a5146bce684a735c5e799e00ff11e6989b8ca655f566abd548a22a560",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "dateutil": "src/dateutil/__init__.py",
+      "dateutil._tzdata_impl": "src/dateutil/_tzdata_impl.py",
+      "dateutil.easter": "src/dateutil/easter.py",
+      "dateutil.tz": "src/dateutil/tz/__init__.py",
+      "dateutil.tz._common": "src/dateutil/tz/_common.py",
+      "dateutil.tz._factories": "src/dateutil/tz/_factories.py",
+      "dateutil.tz._tzfile": "src/dateutil/tz/_tzfile.py",
+      "dateutil.tz._tzpath": "src/dateutil/tz/_tzpath.py",
+      "dateutil.tz.tz": "src/dateutil/tz/tz.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_ec914d4ff352.py::test_easter_western_latest_possible_date",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert (1886, 4, 18) == (1886, 4, 25)\n  \n  At index 2 diff: 18 != 25\n  Use -v to get more diff",
+        "path": "tests/test_nightproof_ec914d4ff352.py",
+        "line": 6,
+        "testLine": 6
+      }
+    ]
+  },
+  "elapsedMs": 272.67083399929106
+}

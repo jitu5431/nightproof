@@ -1,0 +1,467 @@
+{
+  "runId": "rehearsal-001-more-itertools-b004",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-22T21:40:21.427Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 9,
+    "survived": 1,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 26370.910124000162,
+  "p90Ms": 27036.180915999692,
+  "survivalRate": 0.1,
+  "results": [
+    {
+      "mutantId": "m-669779f71cb1977b2e72940a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "None != 3"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "None != 0"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "None != 4"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "None != 2"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_default",
+          "exceptionType": "AssertionError",
+          "message": "None != 0"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_empty",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.last",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.last from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-Xv0gAH/more_itertools/more.py:280 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26395.23737400002
+    },
+    {
+      "mutantId": "m-76f37732a6932a7a1500affd",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "None != 3"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "None != 0"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "None != 4"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_empty",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_reversed_is_none",
+          "exceptionType": "AssertionError",
+          "message": "None != 1"
+        },
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "None != 1"
+        },
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_default_value",
+          "exceptionType": "AssertionError",
+          "message": "None != 42"
+        },
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_empty_iterable_no_default",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_long",
+          "exceptionType": "TypeError",
+          "message": "cannot unpack non-iterable NoneType object"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_multiplicity",
+          "exceptionType": "TypeError",
+          "message": "cannot unpack non-iterable NoneType object"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_r_equal_to_n",
+          "exceptionType": "TypeError",
+          "message": "cannot unpack non-iterable NoneType object"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_r_less_than_n",
+          "exceptionType": "TypeError",
+          "message": "cannot unpack non-iterable NoneType object"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.combination_index",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.combination_index from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-NSVCZD/more_itertools/more.py:4508 (1 example)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.nth_or_last",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.nth_or_last from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-NSVCZD/more_itertools/more.py:305 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26370.910124000162
+    },
+    {
+      "mutantId": "m-c22f5e4d69d4414e0dbcc310",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_reversed_is_none",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_long",
+          "exceptionType": "AssertionError",
+          "message": "708814 != 2000000"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_multiplicity",
+          "exceptionType": "AssertionError",
+          "message": "2 != 4"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_r_less_than_n",
+          "exceptionType": "AssertionError",
+          "message": "2 != 4"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.combination_index",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.combination_index from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-yWv6Jd/more_itertools/more.py:4508 (1 example)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.nth_or_last",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.nth_or_last from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-yWv6Jd/more_itertools/more.py:305 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25857.194625000004
+    },
+    {
+      "mutantId": "m-20625870c1296264f8ad8052",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12365.176082999911
+    },
+    {
+      "mutantId": "m-0c619d8757d1bdcda0b73b5d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_reversed_is_none",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_long",
+          "exceptionType": "AssertionError",
+          "message": "708814 != 2000000"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_multiplicity",
+          "exceptionType": "AssertionError",
+          "message": "2 != 4"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_r_less_than_n",
+          "exceptionType": "AssertionError",
+          "message": "2 != 4"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.combination_index",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.combination_index from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-J4GqsI/more_itertools/more.py:4508 (1 example)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.nth_or_last",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.nth_or_last from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-J4GqsI/more_itertools/more.py:305 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25982.049416000023
+    },
+    {
+      "mutantId": "m-cee662849c1757b0bc584318",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::LastTests::test_default",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_default",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_default",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_empty",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "tests/test_more.py::LastTests::test_empty",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_default_value",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_empty_iterable_no_default",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_multiplicity",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_r_equal_to_n",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_r_less_than_n",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.last",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.last from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-uMWDB4/more_itertools/more.py:280 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.nth_or_last",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.nth_or_last from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-uMWDB4/more_itertools/more.py:305 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27036.180915999692
+    },
+    {
+      "mutantId": "m-026871d48bfff76ced1969a5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_default_value",
+          "exceptionType": "AssertionError",
+          "message": "None != 42"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_multiplicity",
+          "exceptionType": "TypeError",
+          "message": "cannot unpack non-iterable NoneType object"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_r_equal_to_n",
+          "exceptionType": "TypeError",
+          "message": "cannot unpack non-iterable NoneType object"
+        },
+        {
+          "testId": "tests/test_more.py::CombinationIndexTests::test_r_less_than_n",
+          "exceptionType": "TypeError",
+          "message": "cannot unpack non-iterable NoneType object"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.last",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.last from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-DzYtyr/more_itertools/more.py:280 (2 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.nth_or_last",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.nth_or_last from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-DzYtyr/more_itertools/more.py:305 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25564.62041600002
+    },
+    {
+      "mutantId": "m-59ec67a39dabc06622290b4d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "None != 1"
+        },
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_default_value",
+          "exceptionType": "AssertionError",
+          "message": "None != 42"
+        },
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_empty_iterable_no_default",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.nth_or_last",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.nth_or_last from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-8X1lID/more_itertools/more.py:305 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26831.86862500012
+    },
+    {
+      "mutantId": "m-f93376bbbe9bf79e873fb462",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NthOrLastTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "last() was called on an empty iterable, and no default value was provided."
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.nth_or_last",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.nth_or_last from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-xtTTtP/more_itertools/more.py:305 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26867.22737500025
+    },
+    {
+      "mutantId": "m-d8348e7cb55b50d2d16f63ce",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_multi_prepend_peek",
+          "exceptionType": "AssertionError",
+          "message": "<more_itertools.more.peekable object at 0x10912b0b0> is not false"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_truthiness",
+          "exceptionType": "AssertionError",
+          "message": "<more_itertools.more.peekable object at 0x10911b230> is not false"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_truthiness",
+          "exceptionType": "AssertionError",
+          "message": "<more_itertools.more.peekable object at 0x109118080> is not false"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.peekable",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.peekable from ~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-more-itertools-b004/work/existing-1-taLEVM/more_itertools/more.py:322 (17 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 28930.64266599994
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-20625870c1296264f8ad8052",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

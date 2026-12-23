@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "0898e4160bbeb2e3683d2657245081c887249790bfd966538599b79f5b13887b",
+  "selection": [
+    "tests/test_nightproof_2f461cab2e32.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b006/experiments/m-2f461cab2e32c2949e972628/attempt-2/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_2f461cab2e32.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b006/work/generated-mutant-2-JLRXKk",
+    "startedAt": "2026-12-23T02:24:24.114Z",
+    "finishedAt": "2026-12-23T02:24:24.300Z",
+    "durationMs": 185.914416000247,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________ test_substring_lengths_are_fixed_at_call_time _________________\ntests/test_nightproof_2f461cab2e32.py:12: in test_substring_lengths_are_fixed_at_call_time\n    assert list(items) == [([0], 0, 1), ([1], 1, 2)]\nE   assert [([0], 0, 1),...[0, 1], 0, 2)] == [([0], 0, 1), ([1], 1, 2)]\nE     \nE     Left contains one more item: ([0, 1], 0, 2)\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_2f461cab2e32.py::test_substring_lengths_are_fixed_at_call_time\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "1fa5ef645f9541c677fc33df13206e60e33961135d7cf392626022002171ed96"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "ec834bbb4016660f1766948ddbae43670bbc9570240cc21066d4c05df1c4729e",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_2f461cab2e32.py::test_substring_lengths_are_fixed_at_call_time",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert [([0], 0, 1),...[0, 1], 0, 2)] == [([0], 0, 1), ([1], 1, 2)]\n  \n  Left contains one more item: ([0, 1], 0, 2)\n  Use -v to get more diff",
+        "path": "tests/test_nightproof_2f461cab2e32.py",
+        "line": 12,
+        "testLine": 12
+      }
+    ]
+  },
+  "elapsedMs": 279.9652089998126
+}

@@ -1,0 +1,2023 @@
+{
+  "runId": "night-001-more-itertools-b003",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-22T23:46:06.994Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 30,
+    "survived": 0,
+    "uncertain": 0,
+    "invalid": 10
+  },
+  "medianMs": 25610.107417000458,
+  "p90Ms": 26656.393749999814,
+  "survivalRate": 0,
+  "results": [
+    {
+      "mutantId": "m-bc50dba46f8d2ea4366f6146",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::IterateTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 2, 4, 8, 16, 32, 64, 128, 256, 512]\n\nSecond list contains 10 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 2, 4, 8, 16, 32, 64, 128, 256, 512]"
+        },
+        {
+          "testId": "tests/test_more.py::IterateTests::test_func_controls_iteration_stop",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1, 2, 4, 8, 16, 32, 64, 128]\n\nSecond list contains 8 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1, 2, 4, 8, 16, 32, 64, 128]"
+        },
+        {
+          "testId": "tests/test_more.py::TakewhileInclusiveTests::test_collatz_sequence",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [11, 34, 17, 52, 26, 13, 40, 20, 10, 5, 16, 8, 4, 2, 1]\n\nSecond list contains 15 additional elements.\nFirst extra element 0:\n11\n\n- []\n+ [11, 34, 17, 52, 26, 13, 40, 20, 10, 5, 16, 8, 4, 2, 1]"
+        },
+        {
+          "testId": "tests/test_more.py::ExtractTests::test_monotonic",
+          "exceptionType": "IndexError",
+          "message": "0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.iterate",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.iterate from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-4JKOTJ/more_itertools/more.py:558 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25593.358457999304
+    },
+    {
+      "mutantId": "m-e4819fed3b0fd0986ea682b6",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::OneTests::test_falsy_custom_exception",
+          "exceptionType": "ValueError",
+          "message": "Expected exactly one item in iterable, but got 0, 1, and perhaps more."
+        },
+        {
+          "testId": "tests/test_more.py::OneTests::test_too_long",
+          "exceptionType": "TypeError",
+          "message": "exceptions must derive from BaseException"
+        },
+        {
+          "testId": "tests/test_more.py::OneTests::test_too_long_default_message",
+          "exceptionType": "TypeError",
+          "message": "exceptions must derive from BaseException"
+        },
+        {
+          "testId": "tests/test_more.py::OneTests::test_too_long_does_not_evaluate_repr",
+          "exceptionType": "RuntimeError",
+          "message": "repr should not be called"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.one",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.one from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-aZ5dUc/more_itertools/more.py:626 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25632.735582999885
+    },
+    {
+      "mutantId": "m-f6fae9ff10ef3d550c3898c5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::OneTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "None != 'item'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25471.181166000664
+    },
+    {
+      "mutantId": "m-e225fd2cca73a88f6ee66330",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::OneTests::test_falsy_custom_exception",
+          "exceptionType": "ValueError",
+          "message": "too few items in iterable (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::OneTests::test_too_short_new",
+          "exceptionType": "TypeError",
+          "message": "exceptions must derive from BaseException"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.one",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.one from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-P2QbMY/more_itertools/more.py:626 (8 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25085.80516699981
+    },
+    {
+      "mutantId": "m-b7cbb0b4c12c1e3c1ec41f06",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_short_custom",
+          "exceptionType": "ValueError",
+          "message": "Too few items in iterable (got 4)"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_short_default",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.strictly_n",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.strictly_n from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-0ciIhg/more_itertools/more.py:689 (11 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25885.974875999615
+    },
+    {
+      "mutantId": "m-ab3c270684c6115c1a81f0d5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_long_custom",
+          "exceptionType": "ValueError",
+          "message": "Too many items in iterable (got at least 3)"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_long_default",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.strictly_n",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.strictly_n from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-MC31E4/more_itertools/more.py:689 (11 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25092.938624999486
+    },
+    {
+      "mutantId": "m-ae12dad64d386f58fb448855",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "Too few items in iterable (got -4)"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_long_custom",
+          "exceptionType": "ValueError",
+          "message": "Too few items in iterable (got -2)"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_long_default",
+          "exceptionType": "AssertionError",
+          "message": "'Too many items in iterable (got at least 4)' != 'Too few items in iterable (got -3)'\n- Too many items in iterable (got at least 4)\n?     ^^^^                        ^^^^^^^^^^\n+ Too few items in iterable (got -3)\n?     ^^^                        ^^\n"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_short_default",
+          "exceptionType": "AssertionError",
+          "message": "'Too few items in iterable (got 4)' != 'Too few items in iterable (got -4)'\n- Too few items in iterable (got 4)\n+ Too few items in iterable (got -4)\n?                                +\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.strictly_n",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.strictly_n from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-RIuuY4/more_itertools/more.py:689 (11 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25559.008750000037
+    },
+    {
+      "mutantId": "m-bd1b067064385f3230d46eef",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "Too few items in iterable (got 4)"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_long_custom",
+          "exceptionType": "ValueError",
+          "message": "Too few items in iterable (got 2)"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_long_default",
+          "exceptionType": "AssertionError",
+          "message": "'Too many items in iterable (got at least 4)' != 'Too few items in iterable (got 3)'\n- Too many items in iterable (got at least 4)\n?     ^^^^                        ^^^^^^^^^^\n+ Too few items in iterable (got 3)\n?     ^^^                        ^\n"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_short_custom",
+          "exceptionType": "AssertionError",
+          "message": "0 != 1"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_short_default",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.strictly_n",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.strictly_n from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-JpzX9A/more_itertools/more.py:689 (11 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25220.72233300004
+    },
+    {
+      "mutantId": "m-f3a15af4ff6c823817223d0f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "Too few items in iterable (got 4)"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_long_custom",
+          "exceptionType": "ValueError",
+          "message": "Too few items in iterable (got 2)"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_long_default",
+          "exceptionType": "AssertionError",
+          "message": "'Too many items in iterable (got at least 4)' != 'Too few items in iterable (got 3)'\n- Too many items in iterable (got at least 4)\n?     ^^^^                        ^^^^^^^^^^\n+ Too few items in iterable (got 3)\n?     ^^^                        ^\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.strictly_n",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.strictly_n from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-8KIZqg/more_itertools/more.py:689 (11 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25111.574375000782
+    },
+    {
+      "mutantId": "m-2984e54edf6f7c85779a1204",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "Too few items in iterable (got 4)"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_long_custom",
+          "exceptionType": "ValueError",
+          "message": "Too few items in iterable (got 2)"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_long_default",
+          "exceptionType": "AssertionError",
+          "message": "'Too many items in iterable (got at least 4)' != 'Too few items in iterable (got 3)'\n- Too many items in iterable (got at least 4)\n?     ^^^^                        ^^^^^^^^^^\n+ Too few items in iterable (got 3)\n?     ^^^                        ^\n"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_short_custom",
+          "exceptionType": "AssertionError",
+          "message": "0 != 1"
+        },
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_short_default",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.strictly_n",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.strictly_n from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-D4gckn/more_itertools/more.py:689 (11 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25304.266541000456
+    },
+    {
+      "mutantId": "m-edf1436adb0a5b5803ad445f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StrictlyNTests::test_too_long_default",
+          "exceptionType": "AssertionError",
+          "message": "'Too many items in iterable (got at least 4)' != 'Too many items in iterable (got at least 2)'\n- Too many items in iterable (got at least 4)\n?                                          ^\n+ Too many items in iterable (got at least 2)\n?                                          ^\n"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25252.42620899994
+    },
+    {
+      "mutantId": "m-c3cdd5912a2e737afb8a24e1",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 26879 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0, 1)\nFirst has 0, Second has 1:  (0, 0, 1, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('a',)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4),[289 chars], 1)]\n\nSecond list contains 24 additional elements.\nFirst extra element 0:\n(1, 2, 3, 4)\n\n- []\n+ [(1, 2, 3, 4),\n+  (1, 2, 4, 3),\n+  (1, 3, 2, 4),\n+  (1, 3, 4, 2),\n+  (1, 4, 2, 3),\n+  (1, 4, 3, 2),\n+  (2, 1, 3, 4),\n+  (2, 1, 4, 3),\n+  (2, 3, 1, 4),\n+  (2, 3, 4, 1),\n+  (2, 4, 1, 3),\n+  (2, 4, 3, 1),\n+  (3, 1, 2, 4),\n+  (3, 1, 4, 2),\n+  (3, 2, 1, 4),\n+  (3, 2, 4, 1),\n+  (3, 4, 1, 2),\n+  (3, 4, 2, 1),\n+  (4, 1, 2, 3),\n+  (4, 1, "
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2),[121 chars], 1)]\n\nSecond list contains 12 additional elements.\nFirst extra element 0:\n(1, 2, 2, 3)\n\n- []\n+ [(1, 2, 2, 3),\n+  (1, 2, 3, 2),\n+  (1, 3, 2, 2),\n+  (2, 1, 2, 3),\n+  (2, 1, 3, 2),\n+  (2, 2, 1, 3),\n+  (2, 2, 3, 1),\n+  (2, 3, 1, 2),\n+  (2, 3, 2, 1),\n+  (3, 1, 2, 2),\n+  (3, 2, 1, 2),\n+  (3, 2, 2, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ([1], [1], 2)\nFirst has 0, Second has 1:  ([1], 2, [1])\nFirst has 0, Second has 1:  (2, [1], [1])"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2939 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2939 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('3', 1, True)\nFirst has 0, Second has 1:  (1, '3', True)\nFirst has 0, Second has 1:  (1, True, '3')"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "120 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "60 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "180 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "5040 != 0"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "210 != 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-TtbV9p/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-TtbV9p/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25806.04687500093
+    },
+    {
+      "mutantId": "m-2c12777fa0ec5107b0debc61",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-oJCCdn/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-oJCCdn/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26576.18883400038
+    },
+    {
+      "mutantId": "m-68e386647d5ab04a719dc50d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 24575 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 1, 0)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4), (1, 4, 2, 3), (3, 1, 2, 4), (3, 4, 1, 2), (4, 2, 1, 3)] != [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4), (1, 3, 4, 2), (1,[271 chars], 1)]\n\nFirst differing element 1:\n(1, 4, 2, 3)\n(1, 2, 4, 3)\n\nSecond list contains 19 additional elements.\nFirst extra element 5:\n(1, 4, 3, 2)\n\n- [(1, 2, 3, 4), (1, 4, 2, 3), (3, 1, 2, 4), (3, 4, 1, 2), (4, 2, 1, 3)]\n+ [(1, 2, 3, 4),\n+  (1, 2, 4, 3),\n+  (1, 3, 2, 4),\n+  (1, 3, 4, 2),\n+  (1, 4, 2, 3),\n+  (1, 4, 3, 2),\n+  (2, 1, 3, 4),\n+  (2,"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2, 3), (3, 1, 2, 2), (3, 2, 1, 2)] != [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2), (2, 1, 2, 3), [106 chars], 1)]\n\nFirst differing element 1:\n(3, 1, 2, 2)\n(1, 2, 3, 2)\n\nSecond list contains 9 additional elements.\nFirst extra element 3:\n(2, 1, 2, 3)\n\n- [(1, 2, 2, 3), (3, 1, 2, 2), (3, 2, 1, 2)]\n+ [(1, 2, 2, 3),\n+  (1, 2, 3, 2),\n+  (1, 3, 2, 2),\n+  (2, 1, 2, 3),\n+  (2, 1, 3, 2),\n+  (2, 2, 1, 3),\n+  (2, 2, 3, 1),\n+  (2, 3, 1, 2),\n+  (2, 3, 2, 1),\n+  (3, 1, 2, 2),\n+  (3, 2, 1, 2)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ([1], 2, [1])\nFirst has 0, Second has 1:  (2, [1], [1])"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2351 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2351 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('3', 1, True)\nFirst has 0, Second has 1:  (1, '3', True)"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "120 != 13"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "60 != 11"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "180 != 12"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "5040 != 134"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "210 != 32"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-mZoSZP/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-mZoSZP/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26005.6011669999
+    },
+    {
+      "mutantId": "m-87a5caaaf24a94e2dcbcac0e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 25599 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [17 chars]4, 3)] != [(1, [17 chars]4, 3), (1, 3, 2, 4), (1, 3, 4, 2), (1, 4, 2, 3[263 chars], 1)]\n\nSecond list contains 22 additional elements.\nFirst extra element 2:\n(1, 3, 2, 4)\n\n- [(1, 2, 3, 4), (1, 2, 4, 3)]\n+ [(1, 2, 3, 4),\n+  (1, 2, 4, 3),\n+  (1, 3, 2, 4),\n+  (1, 3, 4, 2),\n+  (1, 4, 2, 3),\n+  (1, 4, 3, 2),\n+  (2, 1, 3, 4),\n+  (2, 1, 4, 3),\n+  (2, 3, 1, 4),\n+  (2, 3, 4, 1),\n+  (2, 4, 1, 3),\n+  (2, 4, 3, 1),\n+  (3, 1, 2, 4),\n+  (3, 1, 4, 2),\n+  (3, 2, 1, 4),\n+  (3, 2, 4, 1"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [17 chars]3, 2)] != [(1, [17 chars]3, 2), (1, 3, 2, 2), (2, 1, 2, 3), (2, 1, 3, 2[95 chars], 1)]\n\nSecond list contains 10 additional elements.\nFirst extra element 2:\n(1, 3, 2, 2)\n\n- [(1, 2, 2, 3), (1, 2, 3, 2)]\n+ [(1, 2, 2, 3),\n+  (1, 2, 3, 2),\n+  (1, 3, 2, 2),\n+  (2, 1, 2, 3),\n+  (2, 1, 3, 2),\n+  (2, 2, 1, 3),\n+  (2, 2, 3, 1),\n+  (2, 3, 1, 2),\n+  (2, 3, 2, 1),\n+  (3, 1, 2, 2),\n+  (3, 2, 1, 2),\n+  (3, 2, 2, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ([1], 2, [1])\nFirst has 0, Second has 1:  (2, [1], [1])"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2743 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2743 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('3', 1, True)\nFirst has 0, Second has 1:  (1, '3', True)"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "120 != 6"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "60 != 3"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "180 != 12"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "5040 != 180"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "210 != 5"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-Sf8bdQ/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-Sf8bdQ/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25764.636624999344
+    },
+    {
+      "mutantId": "m-ef0e77e2de1fce26a822b0de",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 19199 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (1, 0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [73 chars]3, 2)] != [(1, [73 chars]3, 2), (2, 1, 3, 4), (2, 1, 4, 3), (2, 3, 1, 4[207 chars], 1)]\n\nSecond list contains 18 additional elements.\nFirst extra element 6:\n(2, 1, 3, 4)\n\n  [(1, 2, 3, 4),\n   (1, 2, 4, 3),\n   (1, 3, 2, 4),\n   (1, 3, 4, 2),\n   (1, 4, 2, 3),\n-  (1, 4, 3, 2)]\n?              ^\n\n+  (1, 4, 3, 2),\n?              ^\n\n+  (2, 1, 3, 4),\n+  (2, 1, 4, 3),\n+  (2, 3, 1, 4),\n+  (2, 3, 4, 1),\n+  (2, 4, 1, 3),\n+  (2, 4, 3, 1),\n+  (3, 1, 2, 4),\n+  (3, 1, 4, 2),\n+  (3, 2,"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [31 chars]2, 2)] != [(1, [31 chars]2, 2), (2, 1, 2, 3), (2, 1, 3, 2), (2, 2, 1, 3[81 chars], 1)]\n\nSecond list contains 9 additional elements.\nFirst extra element 3:\n(2, 1, 2, 3)\n\n- [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2)]\n+ [(1, 2, 2, 3),\n+  (1, 2, 3, 2),\n+  (1, 3, 2, 2),\n+  (2, 1, 2, 3),\n+  (2, 1, 3, 2),\n+  (2, 2, 1, 3),\n+  (2, 2, 3, 1),\n+  (2, 3, 1, 2),\n+  (2, 3, 2, 1),\n+  (3, 1, 2, 2),\n+  (3, 2, 1, 2),\n+  (3, 2, 2, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (2, [1], [1])"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2449 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2449 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('3', 1, True)"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "120 != 24"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "60 != 12"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "180 != 30"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "5040 != 630"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "210 != 30"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-CqCMip/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-CqCMip/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25642.790458001196
+    },
+    {
+      "mutantId": "m-1dba0a777a456f5c6d7599f7",
+      "outcome": "invalid",
+      "reason": "per-test timeout in tests/test_more.py::DistinctPermutationsTests::test_basic",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 11331.592916999944
+    },
+    {
+      "mutantId": "m-b033ac987af1da1962f3378b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 26815 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4)] != [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4), (1, 3, 4, 2[277 chars], 1)]\n\nSecond list contains 23 additional elements.\nFirst extra element 1:\n(1, 2, 4, 3)\n\n- [(1, 2, 3, 4)]\n?              ^\n\n+ [(1, 2, 3, 4),\n?              ^\n\n+  (1, 2, 4, 3),\n+  (1, 3, 2, 4),\n+  (1, 3, 4, 2),\n+  (1, 4, 2, 3),\n+  (1, 4, 3, 2),\n+  (2, 1, 3, 4),\n+  (2, 1, 4, 3),\n+  (2, 3, 1, 4),\n+  (2, 3, 4, 1),\n+  (2, 4, 1, 3),\n+  (2, 4, 3, 1),\n+  (3, 1, 2, 4),\n+  (3, 1, 4, 2),\n+  (3, 2, 1, 4),\n+  (3,"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2, 3)] != [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2), (2, 1, 2, 3[109 chars], 1)]\n\nSecond list contains 11 additional elements.\nFirst extra element 1:\n(1, 2, 3, 2)\n\n- [(1, 2, 2, 3)]\n?              ^\n\n+ [(1, 2, 2, 3),\n?              ^\n\n+  (1, 2, 3, 2),\n+  (1, 3, 2, 2),\n+  (2, 1, 2, 3),\n+  (2, 1, 3, 2),\n+  (2, 2, 1, 3),\n+  (2, 2, 3, 1),\n+  (2, 3, 1, 2),\n+  (2, 3, 2, 1),\n+  (3, 1, 2, 2),\n+  (3, 2, 1, 2),\n+  (3, 2, 2, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ([1], 2, [1])\nFirst has 0, Second has 1:  (2, [1], [1])"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2890 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2890 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('3', 1, True)\nFirst has 0, Second has 1:  (1, '3', True)"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "120 != 1"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "60 != 1"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "180 != 1"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "5040 != 1"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "210 != 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-4c6GPO/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-4c6GPO/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26050.621958000585
+    },
+    {
+      "mutantId": "m-b1930ff20b905b818e852d3b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-Ojoydm/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-Ojoydm/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26798.51216700021
+    },
+    {
+      "mutantId": "m-dd3231c235bb37c5d13ae407",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 26687 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [20 chars]3), (3, 1, 4, 2)] != [(1, [20 chars]3), (1, 3, 2, 4), (1, 3, 4, 2), (1, 4, 2, 3), [260 chars], 1)]\n\nFirst differing element 2:\n(3, 1, 4, 2)\n(1, 3, 2, 4)\n\nSecond list contains 21 additional elements.\nFirst extra element 3:\n(1, 3, 4, 2)\n\n- [(1, 2, 3, 4), (1, 2, 4, 3), (3, 1, 4, 2)]\n+ [(1, 2, 3, 4),\n+  (1, 2, 4, 3),\n+  (1, 3, 2, 4),\n+  (1, 3, 4, 2),\n+  (1, 4, 2, 3),\n+  (1, 4, 3, 2),\n+  (2, 1, 3, 4),\n+  (2, 1, 4, 3),\n+  (2, 3, 1, 4),\n+  (2, 3, 4, 1),\n+  (2, 4, 1, 3),\n+  "
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [20 chars]2), (2, 1, 3, 2)] != [(1, [20 chars]2), (1, 3, 2, 2), (2, 1, 2, 3), (2, 1, 3, 2), [92 chars], 1)]\n\nFirst differing element 2:\n(2, 1, 3, 2)\n(1, 3, 2, 2)\n\nSecond list contains 9 additional elements.\nFirst extra element 3:\n(2, 1, 2, 3)\n\n- [(1, 2, 2, 3), (1, 2, 3, 2), (2, 1, 3, 2)]\n+ [(1, 2, 2, 3),\n+  (1, 2, 3, 2),\n+  (1, 3, 2, 2),\n+  (2, 1, 2, 3),\n+  (2, 1, 3, 2),\n+  (2, 2, 1, 3),\n+  (2, 2, 3, 1),\n+  (2, 3, 1, 2),\n+  (2, 3, 2, 1),\n+  (3, 1, 2, 2),\n+  (3, 2, 1, 2),\n+  (3"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (2, [1], [1])"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2792 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2792 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('3', 1, True)"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "120 != 3"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "60 != 2"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "180 != 4"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "5040 != 3"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "210 != 3"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-JKkZ5J/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-JKkZ5J/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26075.557500001043
+    },
+    {
+      "mutantId": "m-1fcdedea6d63bfabcb9fdc14",
+      "outcome": "invalid",
+      "reason": "per-test timeout in tests/test_more.py::DistinctPermutationsTests::test_basic",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 11568.141374999657
+    },
+    {
+      "mutantId": "m-711414f1ca9e5e0e902ccb67",
+      "outcome": "invalid",
+      "reason": "per-test timeout in tests/test_more.py::DistinctPermutationsTests::test_basic",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 11597.831042000093
+    },
+    {
+      "mutantId": "m-1db99bd869d0bce54eee51c1",
+      "outcome": "invalid",
+      "reason": "per-test timeout in tests/test_more.py::DistinctPermutationsTests::test_basic",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 11575.182583000511
+    },
+    {
+      "mutantId": "m-f1254c9080d1ae4a235d1e54",
+      "outcome": "invalid",
+      "reason": "per-test timeout in tests/test_more.py::DistinctPermutationsTests::test_basic",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 11395.963417000137
+    },
+    {
+      "mutantId": "m-a4e27bef861837d452e19bf8",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 26815 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  (0, 1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 3, 4)] != [(1, 2, 3, 4), (1, 2, 4, 3), (1, 3, 2, 4), (1, 3, 4, 2[277 chars], 1)]\n\nSecond list contains 23 additional elements.\nFirst extra element 1:\n(1, 2, 4, 3)\n\n- [(1, 2, 3, 4)]\n?              ^\n\n+ [(1, 2, 3, 4),\n?              ^\n\n+  (1, 2, 4, 3),\n+  (1, 3, 2, 4),\n+  (1, 3, 4, 2),\n+  (1, 4, 2, 3),\n+  (1, 4, 3, 2),\n+  (2, 1, 3, 4),\n+  (2, 1, 4, 3),\n+  (2, 3, 1, 4),\n+  (2, 3, 4, 1),\n+  (2, 4, 1, 3),\n+  (2, 4, 3, 1),\n+  (3, 1, 2, 4),\n+  (3, 1, 4, 2),\n+  (3, 2, 1, 4),\n+  (3,"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 2, 2, 3)] != [(1, 2, 2, 3), (1, 2, 3, 2), (1, 3, 2, 2), (2, 1, 2, 3[109 chars], 1)]\n\nSecond list contains 11 additional elements.\nFirst extra element 1:\n(1, 2, 3, 2)\n\n- [(1, 2, 2, 3)]\n?              ^\n\n+ [(1, 2, 2, 3),\n?              ^\n\n+  (1, 2, 3, 2),\n+  (1, 3, 2, 2),\n+  (2, 1, 2, 3),\n+  (2, 1, 3, 2),\n+  (2, 2, 1, 3),\n+  (2, 2, 3, 1),\n+  (2, 3, 1, 2),\n+  (2, 3, 2, 1),\n+  (3, 1, 2, 2),\n+  (3, 2, 1, 2),\n+  (3, 2, 2, 1)]"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ([1], 2, [1])\nFirst has 0, Second has 1:  (2, [1], [1])"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2890 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 2890 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 0, Second has 1:  ('3', 1, True)\nFirst has 0, Second has 1:  (1, '3', True)"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "120 != 1"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "60 != 1"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "180 != 1"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "5040 != 1"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "210 != 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-4HiPxh/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-4HiPxh/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26057.157540999353
+    },
+    {
+      "mutantId": "m-ae20124b5e844ed83a24c854",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-9DmkVM/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-9DmkVM/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26532.23783299979
+    },
+    {
+      "mutantId": "m-a7156cb0e40cabc87132f5f5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-wnuiAC/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-wnuiAC/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26393.42620900087
+    },
+    {
+      "mutantId": "m-cf468fbe783774268716dcbb",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-kgH5rT/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-kgH5rT/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26855.939499999397
+    },
+    {
+      "mutantId": "m-9c662e3701d5ef16670b3ca0",
+      "outcome": "invalid",
+      "reason": "per-test timeout in tests/test_more.py::DistinctPermutationsTests::test_r",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 11623.833750000224
+    },
+    {
+      "mutantId": "m-99973fcebb6debc54f405b30",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'j' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'j' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'j' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'j' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'j' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'j' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'j' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'j' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'j' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'j' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'j' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'j' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'j' where it is not associated with a value"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-dX1aZk/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-dX1aZk/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26620.258124999702
+    },
+    {
+      "mutantId": "m-7ae2ddf6526251b6d4b6be09",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "range() arg 3 must not be zero"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-cuy8oq/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-cuy8oq/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27153.106625000015
+    },
+    {
+      "mutantId": "m-af52506463cc095414e6ba00",
+      "outcome": "invalid",
+      "reason": "per-test timeout in tests/test_more.py::DistinctPermutationsTests::test_basic",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 11428.61670800019
+    },
+    {
+      "mutantId": "m-a8de2002e24f3077376f3b91",
+      "outcome": "invalid",
+      "reason": "per-test timeout in tests/test_more.py::DistinctPermutationsTests::test_basic",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 11406.797708000056
+    },
+    {
+      "mutantId": "m-fd67714a1e79cf4cf238932b",
+      "outcome": "invalid",
+      "reason": "per-test timeout in tests/test_more.py::DistinctPermutationsTests::test_basic",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 11422.872874999419
+    },
+    {
+      "mutantId": "m-b37895bb1d49bca884b385ab",
+      "outcome": "invalid",
+      "reason": "per-test timeout in tests/test_more.py::DistinctPermutationsTests::test_basic",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 11361.326542000286
+    },
+    {
+      "mutantId": "m-2ca0742532f91c91e016f169",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-wLJk7K/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-wLJk7K/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26981.59924899973
+    },
+    {
+      "mutantId": "m-5f1af22144de2d65e41c355c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-wwywaE/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-wwywaE/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26539.909458000213
+    },
+    {
+      "mutantId": "m-440d39e12a2953681ff8996e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 29851 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (0, 1, 1, 0, 1)\nFirst has 1, Second has 0:  (1, 1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 0, 1)\nFirst has 0, Second has 1:  (1, 1, 0, 0)\nFirst has 0, Second has 1:  (0, 1, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 1, 0)\nFirst has 0, Second has 1:  (1, 0, 0, 1)"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [16 chars] 4, 3, 3), (1, 3, 4, 3, 2), (1, 4, 3, 2, 3), ([44 chars], 3)] != [(1, [16 chars] 4, 3), (1, 3, 2, 4), (1, 3, 4, 2), (1, 4, 2, [264 chars], 1)]\n\nFirst differing element 1:\n(1, 2, 4, 3, 3)\n(1, 2, 4, 3)\n\nSecond list contains 17 additional elements.\nFirst extra element 7:\n(2, 1, 4, 3)\n\n  [(1, 2, 3, 4),\n-  (1, 2, 4, 3, 3),\n?           ---\n\n+  (1, 2, 4, 3),\n+  (1, 3, 2, 4),\n-  (1, 3, 4, 3, 2),\n?           ---\n\n+  (1, 3, 4, 2),\n-  (1, 4, 3, 2, 3),\n?         ---\n\n+  (1, 4, 2"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, [16 chars] 3, 2, 2), (1, 3, 2, 2, 2), (2, 3, 2, 1, 2), (3, 2, 2, 1, 2)] != [(1, [16 chars] 3, 2), (1, 3, 2, 2), (2, 1, 2, 3), (2, 1, 3, [96 chars], 1)]\n\nFirst differing element 1:\n(1, 2, 3, 2, 2)\n(1, 2, 3, 2)\n\nSecond list contains 7 additional elements.\nFirst extra element 5:\n(2, 2, 1, 3)\n\n  [(1, 2, 2, 3),\n-  (1, 2, 3, 2, 2),\n?           ---\n\n+  (1, 2, 3, 2),\n-  (1, 3, 2, 2, 2),\n?           ---\n\n+  (1, 3, 2, 2),\n+  (2, 1, 2, 3),\n+  (2, 1, 3, 2),\n+  (2, 2, 1, 3),\n+  (2, 2, 3, 1"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  ([1], 2, [1], [1])\nFirst has 1, Second has 0:  (2, [1], [1], [1])\nFirst has 0, Second has 1:  ([1], 2, [1])\nFirst has 0, Second has 1:  (2, [1], [1])"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3514 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 3514 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\nFirst has 1, Second has 0:  (1, '3', True, 1)\nFirst has 1, Second has 0:  ('3', True, 1, True)\nFirst has 0, Second has 1:  ('3', 1, True)\nFirst has 0, Second has 1:  (1, '3', True)"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "120 != 15"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "60 != 17"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "180 != 21"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "5040 != 168"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "210 != 17"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-qWsa9r/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-qWsa9r/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25610.107417000458
+    },
+    {
+      "mutantId": "m-1207a3266465df6dbf1311e7",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-y39xDQ/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-y39xDQ/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26656.393749999814
+    },
+    {
+      "mutantId": "m-879081051b7ca0f6bce84d70",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Element counts were not equal:\n\nDiff is 29471 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_sortable_input_produces_sorted_output",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unhashable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsortable_r",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::DistinctPermutationsTests::test_unsorted_equivalent",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "120 != 10"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "60 != 9"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "180 != 18"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "5040 != 57"
+        },
+        {
+          "testId": "tests/test_recipes.py::MultinomialTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "210 != 32"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distinct_permutations",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distinct_permutations from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-bW9c2n/more_itertools/more.py:764 (5 examples)>"
+        },
+        {
+          "testId": "more_itertools/recipes.py::more_itertools.recipes.multinomial",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.recipes.multinomial from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b003/work/existing-1-bW9c2n/more_itertools/recipes.py:1294 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26357.95612500049
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [],
+  "remeasure": null,
+  "waitingMs": 0
+}

@@ -1,0 +1,11 @@
+--- /dev/null
++++ b/tests/test_nightproof_426cf4d11c78.py
+@@ -0,0 +1,8 @@
++import pytest
++
++from boltons.iterutils import GUIDerator
++
++
++def test_guiderator_rejects_size_just_below_minimum():
++    with pytest.raises(ValueError):
++        GUIDerator(size=19)

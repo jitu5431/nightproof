@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "8610a574fc9eb83742ab90c32029fddf33e5de91cbeaf314290137b675198954",
+  "selection": [
+    "tests/test_nightproof_00559aebf182.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/experiments/m-00559aebf1828ac6cc5b890c/attempt-1/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_00559aebf182.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/generated-mutant-1-asSna4",
+    "startedAt": "2026-12-23T01:15:30.874Z",
+    "finishedAt": "2026-12-23T01:15:31.082Z",
+    "durationMs": 207.81370799988508,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_negative_fractional_r_yields_nothing ___________________\ntests/test_nightproof_00559aebf182.py:10: in test_negative_fractional_r_yields_nothing\n    assert list(distinct_permutations([1, 0, 1], r=-0.5)) == []\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nmore_itertools/more.py:838: in _partial\n    head, tail = A[:r], A[r:]\n                 ^^^^^\nE   TypeError: slice indices must be integers or None or have an __index__ method\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_00559aebf182.py::test_negative_fractional_r_yields_nothing\n1 failed in 0.05s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "e3d05fd60c60bc9f61465eb9574afd3df9c9ef8359c180b71902313c7b9ea9d2"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "6e3834e363a70fbcca3ee3299e57c6abd8df70619a110c7d71459b0eac489334",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_00559aebf182.py::test_negative_fractional_r_yields_nothing",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "slice indices must be integers or None or have an __index__ method",
+        "path": "more_itertools/more.py",
+        "line": 838,
+        "testLine": 10
+      }
+    ]
+  },
+  "elapsedMs": 294.82520899921656
+}

@@ -1,0 +1,19 @@
+{
+  "mutantId": "m-4c0c79c2cd3d954ce64d0b6c",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_19dc077b4745.py::test_compact_datetime_token_uses_both_hour_digits",
+      "exceptionType": "AssertionError",
+      "message": "assert (15, 6) == (15, 36)\n  \n  At index 1 diff: 6 != 36\n  Use -v to get more diff"
+    },
+    {
+      "testId": "tests/test_nightproof_4c0c79c2cd3d.py::test_compact_timestamp_keeps_both_minute_digits",
+      "exceptionType": "AssertionError",
+      "message": "assert (10, 9, 41) == (10, 49, 41)\n  \n  At index 1 diff: 9 != 49\n  Use -v to get more diff"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 3103.9178739972413
+}

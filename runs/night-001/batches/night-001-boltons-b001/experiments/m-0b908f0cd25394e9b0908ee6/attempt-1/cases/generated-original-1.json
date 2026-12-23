@@ -1,0 +1,61 @@
+{
+  "name": "generated-original-1",
+  "fingerprint": "f07267fe6801b8018ca264e296aa93cede7efcd0c9242adf2c81f24041aa537c",
+  "selection": [
+    "tests/test_nightproof_0b908f0cd253.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/experiments/m-0b908f0cd25394e9b0908ee6/attempt-1/cases/generated-original-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_0b908f0cd253.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/generated-original-1-p6Zj2n",
+    "startedAt": "2026-12-22T21:55:59.926Z",
+    "finishedAt": "2026-12-22T21:56:00.097Z",
+    "durationMs": 170.71416599999066,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "c3eee295cd80f7bb3e478d8a4379c831ccba8cad2921d8179dd7ffdb997c79c1"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "ba41e3ec8e562e9505644250dc57cde6d6ab5fd47147d7ae32bcea5a911c397a",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.iterutils": "boltons/iterutils.py",
+      "boltons.typeutils": "boltons/typeutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": []
+  },
+  "elapsedMs": 260.6962090000161
+}

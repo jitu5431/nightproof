@@ -1,0 +1,2047 @@
+{
+  "runId": "night-001-boltons-b001",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-22T21:58:41.391Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 23,
+    "survived": 13,
+    "uncertain": 0,
+    "invalid": 4
+  },
+  "medianMs": 4258.89583400001,
+  "p90Ms": 4437.717415999992,
+  "survivalRate": 0.325,
+  "results": [
+    {
+      "mutantId": "m-b08d2746544d6fb13a0d236f",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2119.3205000000007
+    },
+    {
+      "mutantId": "m-b34bd6a6910af0226f5b33ec",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 5"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 6"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 2"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 5"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not 9"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-AakAZ4/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-AakAZ4/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4425.375042
+    },
+    {
+      "mutantId": "m-b358d728d176c79928c14c41",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2131.3945829999993
+    },
+    {
+      "mutantId": "m-b369bfce1eef26607c5ad038",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "ValueError",
+          "message": "expected jitter -1 <= j <= 1, not: 1.0"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4290.273126
+    },
+    {
+      "mutantId": "m-b45291c38782966e0f4a3559",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "AssertionError",
+          "message": "assert [0.0, 1, 2.0, 4.0] == [0.0, 1.0, 2.....0, 8.0, 16.0]\n  \n  Right contains 2 more items, first extra item: 8.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "AssertionError",
+          "message": "assert [] == [0.0, 0.5]\n  \n  Right contains 2 more items, first extra item: 0.0\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4329.883166
+    },
+    {
+      "mutantId": "m-b67a31ebd0b7eb1eca6b84f0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "ValueError",
+          "message": "expected factor > 1.0 when count is None and start != stop, not 2.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "ValueError",
+          "message": "expected factor > 1.0 when count is None and start != stop, not 2.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "ValueError",
+          "message": "expected factor > 1.0 when count is None and start != stop, not 2.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "ZeroDivisionError",
+          "message": "float division by zero"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "ValueError",
+          "message": "expected factor > 1.0 when count is None and start != stop, not 2.0"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-zxiBwg/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-zxiBwg/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4430.804001
+    },
+    {
+      "mutantId": "m-bd845092f4af53893fad578c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not -3"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not -2"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "ValueError",
+          "message": "count must be positive or \"repeat\", not -7"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-PRbMrh/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-PRbMrh/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4407.215708
+    },
+    {
+      "mutantId": "m-c2019ad7b9aadce98be9d4d0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "ValueError",
+          "message": "expected factor > 1.0 when count is None and start != stop, not 1.0"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4357.153084000005
+    },
+    {
+      "mutantId": "m-c5bc601a4a14080c3151acfe",
+      "outcome": "invalid",
+      "reason": "per-test timeout in tests/test_iterutils.py::test_backoff_basic",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 7172.395875000002
+    },
+    {
+      "mutantId": "m-cc0d405c46da5d0f14476ee8",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "AssertionError",
+          "message": "assert [1.0, 0.5, 0....0.125, 0.0625] == [1.0, 2.0, 4.0, 8.0, 16.0]\n  \n  At index 1 diff: 0.5 != 2.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "AssertionError",
+          "message": "assert [0.0, 1, 0.5,...0.125, 0.0625] == [0.0, 1.0, 2.....0, 8.0, 16.0]\n  \n  At index 2 diff: 0.5 != 2.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-8woyzE/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-8woyzE/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4465.806751000011
+    },
+    {
+      "mutantId": "m-d0f86d1833f94512eb9314a9",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2182.686582999995
+    },
+    {
+      "mutantId": "m-d47265e6c9648090a0c6e3bd",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_repeat",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'str' and 'int'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4680.2901249999995
+    },
+    {
+      "mutantId": "m-d526d037c6034d6f938842e3",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_repeat",
+          "exceptionType": "AssertionError",
+          "message": "assert [5.0] == [5, 5, 5, 5, 5, 5, ...]\n  \n  Right contains 999 more items, first extra item: 5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_validation",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "ValueError",
+          "message": "expected factor > 1.0 when count is None and start != stop, not 1.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-rVpYRB/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-rVpYRB/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4565.263625
+    },
+    {
+      "mutantId": "m-dcb83c474e84373b271d4a3e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 1.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_repeat",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 5.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 0.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 0.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 1.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 1.0"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-xDJQWT/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-xDJQWT/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4437.717415999992
+    },
+    {
+      "mutantId": "m-df6d98e246c3303d7db2a43e",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2097.639374999999
+    },
+    {
+      "mutantId": "m-e7ea78a1d521dea466586f46",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "AssertionError",
+          "message": "assert [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] == [0.0, 1.0, 2.....0, 8.0, 16.0]\n  \n  At index 1 diff: 0.0 != 1.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "AssertionError",
+          "message": "assert [0.0, 0.0] == [0.0, 0.5]\n  \n  At index 1 diff: 0.0 != 0.5\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4253.8925829999935
+    },
+    {
+      "mutantId": "m-ec2f7af2a20bcda9899db829",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'cur_ret' where it is not associated with a value"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4303.896084000007
+    },
+    {
+      "mutantId": "m-eeb2288d59e9b5d562c54aa2",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'cur_ret' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_repeat",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'cur_ret' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'cur_ret' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'cur_ret' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'cur_ret' where it is not associated with a value"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "UnboundLocalError",
+          "message": "cannot access local variable 'cur_ret' where it is not associated with a value"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-1lkNSo/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-1lkNSo/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4432.807791999992
+    },
+    {
+      "mutantId": "m-f49a4588ed56274a5b992e29",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "AssertionError",
+          "message": "assert [1.0, 1, 1, 1, 1] == [1.0, 2.0, 4.0, 8.0, 16.0]\n  \n  At index 1 diff: 1 != 2.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "AssertionError",
+          "message": "assert [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] == [0.0, 1.0, 2.....0, 8.0, 16.0]\n  \n  At index 1 diff: 0.0 != 1.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "AssertionError",
+          "message": "assert [0.0, 0.0] == [0.0, 0.5]\n  \n  At index 1 diff: 0.0 != 0.5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-GjVldC/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-GjVldC/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4286.487790999992
+    },
+    {
+      "mutantId": "m-f943e79bfa7494629580058b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "AssertionError",
+          "message": "assert [1.0, 1, 1, 1, 1] == [1.0, 2.0, 4.0, 8.0, 16.0]\n  \n  At index 1 diff: 1 != 2.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_repeat",
+          "exceptionType": "AssertionError",
+          "message": "assert [5.0, 1, 1, 1, 1, 1, ...] == [5, 5, 5, 5, 5, 5, ...]\n  \n  At index 1 diff: 1 != 5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "AssertionError",
+          "message": "assert [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] == [0.0, 1.0, 2.....0, 8.0, 16.0]\n  \n  At index 1 diff: 0.0 != 1.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "AssertionError",
+          "message": "assert [0.0, 0.0] == [0.0, 0.5]\n  \n  At index 1 diff: 0.0 != 0.5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "AssertionError",
+          "message": "assert [2.0, 1, 1] == [2.0, 2.0, 2.0]\n  \n  At index 1 diff: 1 != 2.0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-8zLgYJ/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-8zLgYJ/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4330.279666000002
+    },
+    {
+      "mutantId": "m-fed9640e24a923a23aa55ccb",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_basic",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 1.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_repeat",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 5.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 0.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_zero_start_fractional_stop",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 0.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_constant_factor",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 1.0"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_backoff_jitter",
+          "exceptionType": "ValueError",
+          "message": "expected start >= 0, not 1.0"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-sv59jy/boltons/iterutils.py:607 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.backoff_iter",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.iterutils.backoff_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-sv59jy/boltons/iterutils.py:624 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4423.9971259999875
+    },
+    {
+      "mutantId": "m-0b908f0cd25394e9b0908ee6",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2089.009957999995
+    },
+    {
+      "mutantId": "m-25faad4c9847d0cf97579c5f",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2091.1773749999993
+    },
+    {
+      "mutantId": "m-2f7b7af247e293f64103d0f0",
+      "outcome": "invalid",
+      "reason": "test collection failed",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1058.6407920000056
+    },
+    {
+      "mutantId": "m-426cf4d11c788312e5c719a9",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2094.356792000006
+    },
+    {
+      "mutantId": "m-6b5b885fddf24fbb13bb18c7",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_rstrip",
+          "exceptionType": "AssertionError",
+          "message": "assert [0, 1, 0, 2, 0, 3, ...] == [0, 1, 0, 2, 0, 3]\n  \n  Left contains one more item: 0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_strip",
+          "exceptionType": "AssertionError",
+          "message": "assert [1, 0, 2, 0, 3, 0, ...] == [1, 0, 2, 0, 3]\n  \n  Left contains 2 more items, first extra item: 0\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4247.877832999991
+    },
+    {
+      "mutantId": "m-6c24cf15f4bd29e50121549b",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2117.229250000004
+    },
+    {
+      "mutantId": "m-a0a638af56d92f2c6c74d488",
+      "outcome": "invalid",
+      "reason": "test collection failed",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1060.1797499999957
+    },
+    {
+      "mutantId": "m-a1bc6bcbf2a02ca654129f3b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_rstrip",
+          "exceptionType": "AssertionError",
+          "message": "assert [0, 1, 0, 2, 0] == [0, 1, 0, 2, 0, 3]\n  \n  Right contains one more item: 3\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_strip",
+          "exceptionType": "AssertionError",
+          "message": "assert [1, 0, 2, 0] == [1, 0, 2, 0, 3]\n  \n  Right contains one more item: 3\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.rstrip",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.rstrip from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-wve3rP/boltons/iterutils.py:225 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.rstrip_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.rstrip_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-wve3rP/boltons/iterutils.py:237 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.strip",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.strip from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-wve3rP/boltons/iterutils.py:264 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.strip_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.strip_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-wve3rP/boltons/iterutils.py:276 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4282.582249999992
+    },
+    {
+      "mutantId": "m-a2951e6273169bd3c16d28ef",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_rstrip",
+          "exceptionType": "AssertionError",
+          "message": "assert [] == [0, 1, 0, 2, 0, 3]\n  \n  Right contains 6 more items, first extra item: 0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_strip",
+          "exceptionType": "AssertionError",
+          "message": "assert [1] == [1, 0, 2, 0, 3]\n  \n  Right contains 4 more items, first extra item: 0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.rstrip",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.rstrip from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-GlUWGb/boltons/iterutils.py:225 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.rstrip_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.rstrip_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-GlUWGb/boltons/iterutils.py:237 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.strip",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.strip from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-GlUWGb/boltons/iterutils.py:264 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.strip_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.strip_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-GlUWGb/boltons/iterutils.py:276 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4258.89583400001
+    },
+    {
+      "mutantId": "m-cadce5a8b411c32e495a9d11",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_rstrip",
+          "exceptionType": "AssertionError",
+          "message": "assert [0, 1, 0, 2, 0] == [0, 1, 0, 2, 0, 3]\n  \n  Right contains one more item: 3\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_strip",
+          "exceptionType": "AssertionError",
+          "message": "assert [1, 0, 2, 0] == [1, 0, 2, 0, 3]\n  \n  Right contains one more item: 3\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.rstrip",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.rstrip from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-Wawv5I/boltons/iterutils.py:225 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.rstrip_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.rstrip_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-Wawv5I/boltons/iterutils.py:237 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.strip",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.strip from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-Wawv5I/boltons/iterutils.py:264 (1 example)>"
+        },
+        {
+          "testId": "boltons/iterutils.py::boltons.iterutils.strip_iter",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.iterutils.strip_iter from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-Wawv5I/boltons/iterutils.py:276 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4306.076623999994
+    },
+    {
+      "mutantId": "m-d5210a4852ef2b9763c07159",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2092.0221669999883
+    },
+    {
+      "mutantId": "m-f0d09172ad685dc9919df68a",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2092.178707999992
+    },
+    {
+      "mutantId": "m-f1d951c10865886496cff2ab",
+      "outcome": "invalid",
+      "reason": "test collection failed",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1027.5203330000077
+    },
+    {
+      "mutantId": "m-f3274cb7e7b58aa23d1d22e5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_iterutils.py::test_rstrip",
+          "exceptionType": "AssertionError",
+          "message": "assert [0, 1, 0, 2, 0, 3, ...] == [0, 1, 0, 2, 0, 3]\n  \n  Left contains one more item: 0\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_iterutils.py::test_strip",
+          "exceptionType": "AssertionError",
+          "message": "assert [1, 0, 2, 0, 3, 0, ...] == [1, 0, 2, 0, 3]\n  \n  Left contains 2 more items, first extra item: 0\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4263.023291999969
+    },
+    {
+      "mutantId": "m-f81e1fc6ccf0c4e013f13989",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2092.032124999998
+    },
+    {
+      "mutantId": "m-036f1af1b2d471c94d2951dd",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2090.8045839999977
+    },
+    {
+      "mutantId": "m-11de7a9badad6215b0fa4495",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_formatutils.py::test_get_fstr_args",
+          "exceptionType": "ValueError",
+          "message": "encountered compound format arg: 'hello'"
+        },
+        {
+          "testId": "boltons/formatutils.py::boltons.formatutils.get_format_args",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.formatutils.get_format_args from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-2mZFa2/boltons/formatutils.py:148 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4271.598958999995
+    },
+    {
+      "mutantId": "m-12598776903dd2318125697a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_formatutils.py::test_get_fstr_args",
+          "exceptionType": "ValueError",
+          "message": "encountered compound format arg: 'hello'"
+        },
+        {
+          "testId": "boltons/formatutils.py::boltons.formatutils.get_format_args",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.formatutils.get_format_args from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/existing-1-0HIFQb/boltons/formatutils.py:148 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4239.991500000004
+    },
+    {
+      "mutantId": "m-164d410ff6074165c80c4250",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2100.9112500000047
+    }
+  ],
+  "verdicts": [
+    {
+      "accepted": false,
+      "reason": "it does not fail at one of its assertions when the rule is broken",
+      "decidedAt": "2026-12-22T21:55:52.596Z",
+      "verificationMs": 1231.9803750000137,
+      "testFile": "tests/test_nightproof_b08d2746544d.py",
+      "testHash": "08a16274df6b207902d708ec9ba85852cac3391947895f079bf7460398e841a2",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-b08d2746544d6fb13a0d236f",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-22T21:57:28.290Z",
+      "verificationMs": 3713.320624999993,
+      "testFile": "tests/test_nightproof_b08d2746544d.py",
+      "testHash": "ed3b6a6988d7248572322d7ead24fab7252cfa1f92725c78210eb46d9526ae5b",
+      "patchHash": "ff680eac44d1fb74564623d61fb200231829eea5bc14121f77b64673907628b8",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-b08d2746544d6fb13a0d236f",
+      "attempt": 2
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-22T21:55:56.207Z",
+      "verificationMs": 3597.9766250000102,
+      "testFile": "tests/test_nightproof_b358d728d176.py",
+      "testHash": "5bd7528cbd195c60491f626d6feb0a8ce36b92bef81f5aac89c6bba83911c665",
+      "patchHash": "e5303a62a8b9137f9f712aec22ae54aba1099ad9c83beeeb26b5071c7c472a39",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-b358d728d176c79928c14c41",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-22T21:55:59.801Z",
+      "verificationMs": 3579.6180829999794,
+      "testFile": "tests/test_nightproof_d0f86d1833f9.py",
+      "testHash": "f663d062fecc8e4eaafa37ade770f439fafda01a06e0be0eaef3c5e91f17770f",
+      "patchHash": "aedf37db0e21fba1263c4c03802cb954551ad201ab966da60aad4c8c89f2b323",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-d0f86d1833f94512eb9314a9",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-22T21:55:59.817Z",
+      "verificationMs": 0.0167080000101123,
+      "testFile": "tests/test_nightproof_df6d98e246c3.py",
+      "testHash": "fab6179ff5c76ac21c66fb7a9cb7c0d7e3f8645c5ef61a6665f8637413ad9b81",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-df6d98e246c3303d7db2a43e",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-22T21:57:31.883Z",
+      "verificationMs": 3578.333540999971,
+      "testFile": "tests/test_nightproof_df6d98e246c3.py",
+      "testHash": "a790cdb92059cb015c62c569e330483d2049105dfa3a47cac25f1f624076bc41",
+      "patchHash": "ca9b6c38bbd9a8605ecec0eec1f18d4432ab03a0397d92f437ec8ca299b2d7c6",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-df6d98e246c3303d7db2a43e",
+      "attempt": 2
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-22T21:56:03.503Z",
+      "verificationMs": 3672.2943749999977,
+      "testFile": "tests/test_nightproof_0b908f0cd253.py",
+      "testHash": "767db7fd2cd28e96e8e807b06b498e3a438bf7bb9dde60cc96663fd8c14c7d47",
+      "patchHash": "083b8a3691a05c49c5d382ba0c7d44f9b56af8235ee66c58814d26ad0314db25",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-0b908f0cd25394e9b0908ee6",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "it does not fail at one of its assertions when the rule is broken",
+      "decidedAt": "2026-12-22T21:56:04.708Z",
+      "verificationMs": 1191.8478750000068,
+      "testFile": "tests/test_nightproof_25faad4c9847.py",
+      "testHash": "1e1bb14547f10ae642dc5ba87b19f2e4638e0a5973b53dde47ca6d86af7ceabe",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-25faad4c9847d0cf97579c5f",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-22T21:57:31.896Z",
+      "verificationMs": 0.011166999989654869,
+      "testFile": "tests/test_nightproof_25faad4c9847.py",
+      "testHash": "c1b08a988979445b5182c50b6fca289bd485d7643e1df98abde83d10ecf815b0",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-25faad4c9847d0cf97579c5f",
+      "attempt": 2
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-22T21:56:08.336Z",
+      "verificationMs": 3613.3365829999966,
+      "testFile": "tests/test_nightproof_426cf4d11c78.py",
+      "testHash": "72c85ca93c77f0c3a2741568a6c4773462787d86c0f7f88db1f851be4d16b0a8",
+      "patchHash": "d1c99e559fc99e903e208e512682b57e9bf4fc5025eda541bf7bbfb77d6be76b",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-426cf4d11c788312e5c719a9",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "it does not fail at one of its assertions when the rule is broken",
+      "decidedAt": "2026-12-22T21:56:09.538Z",
+      "verificationMs": 1188.7212500000023,
+      "testFile": "tests/test_nightproof_6c24cf15f4bd.py",
+      "testHash": "9b7285fb05f05366677c631d72b4c5e6f1f8a32ae74f63195c0573d80a778368",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-6c24cf15f4bd29e50121549b",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-22T21:57:35.517Z",
+      "verificationMs": 3605.2383329999866,
+      "testFile": "tests/test_nightproof_6c24cf15f4bd.py",
+      "testHash": "eb42ec96c8c44073dac522dc0334523275891241d6c131286f74477f421953f9",
+      "patchHash": "da162295720dddbba5ab318b1bb55901761758602dbd7764212aeed12c599c64",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-6c24cf15f4bd29e50121549b",
+      "attempt": 2
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-22T21:56:13.139Z",
+      "verificationMs": 3585.356165999983,
+      "testFile": "tests/test_nightproof_d5210a4852ef.py",
+      "testHash": "b17ba0f47256d4b05aff76f5a063adfb99cbf972e1a883a7b053a82673f3dc25",
+      "patchHash": "21f50686d7909d50cb6a78289e45db87c8c5e077aac747a5d9d50495867d9a10",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-d5210a4852ef2b9763c07159",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-22T21:56:16.755Z",
+      "verificationMs": 3601.8297500000044,
+      "testFile": "tests/test_nightproof_f0d09172ad68.py",
+      "testHash": "8a6120335444da5bd4ee0beee158878a11a34c8546f72c386c5d132b99b92bf2",
+      "patchHash": "9f744238d333afa5588bb2b8e410fce5a2cc7d066859e27cbaa73daaedaa80cd",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-f0d09172ad685dc9919df68a",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-22T21:56:20.367Z",
+      "verificationMs": 3597.051709000021,
+      "testFile": "tests/test_nightproof_f81e1fc6ccf0.py",
+      "testHash": "f9e8417b6f915c5ee8279faaf315108c22fce761b426036592003ec6d01d43f4",
+      "patchHash": "ce5a238178e3f0ad4c1934e2d84c667499759c2ed1b3c275830571715157f5ba",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-f81e1fc6ccf0c4e013f13989",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-22T21:56:23.969Z",
+      "verificationMs": 3586.907917000004,
+      "testFile": "tests/test_nightproof_036f1af1b2d4.py",
+      "testHash": "b99af20b03fdfe1327024099e8e190ef079f3549e4bf4b0a1799e0a7ddf24cdb",
+      "patchHash": "a29a8333f0224727e62238038e4bbd6cd626a8203d9e6282b247ce0b234c5974",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-036f1af1b2d471c94d2951dd",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-22T21:56:27.526Z",
+      "verificationMs": 3541.488874999981,
+      "testFile": "tests/test_nightproof_164d410ff607.py",
+      "testHash": "b99af20b03fdfe1327024099e8e190ef079f3549e4bf4b0a1799e0a7ddf24cdb",
+      "patchHash": "9e38be310dc6de8d735dc24b19bd63ad0987f9e88174e01fa57c8bde17d4384e",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-164d410ff6074165c80c4250",
+      "attempt": 1
+    }
+  ],
+  "modelCalls": [
+    {
+      "mutantId": "m-b08d2746544d6fb13a0d236f",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:54:39.173Z",
+      "durationMs": 6012.728792000009,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11644,
+        "usage.turn.output_tokens": 140,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 8546,
+        "usage.turn.cache_write_1h_input_tokens": 8546,
+        "usage.turn.provider_requests.0.input_tokens": 11644,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 8546,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 8546,
+        "usage.turn.provider_requests.0.output_tokens": 140,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 10185,
+        "usage.turn.provider_requests.0.gate_input_tokens": 6259,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-b08d2746544d6fb13a0d236f",
+      "attempt": 2,
+      "startedAt": "2026-12-22T21:56:27.652Z",
+      "durationMs": 16846.681625000027,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11691,
+        "usage.turn.output_tokens": 1388,
+        "usage.turn.reasoning_output_tokens": 1237,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 8593,
+        "usage.turn.cache_write_1h_input_tokens": 8593,
+        "usage.turn.provider_requests.0.input_tokens": 11691,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 8593,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 8593,
+        "usage.turn.provider_requests.0.output_tokens": 1388,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 1237,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 10218,
+        "usage.turn.provider_requests.0.gate_input_tokens": 6284,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-b358d728d176c79928c14c41",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:54:45.370Z",
+      "durationMs": 4644.369875000004,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11593,
+        "usage.turn.output_tokens": 115,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 8495,
+        "usage.turn.cache_write_1h_input_tokens": 8495,
+        "usage.turn.provider_requests.0.input_tokens": 11593,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 8495,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 8495,
+        "usage.turn.provider_requests.0.output_tokens": 115,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 10167,
+        "usage.turn.provider_requests.0.gate_input_tokens": 6245,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-d0f86d1833f94512eb9314a9",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:54:50.200Z",
+      "durationMs": 4491.009707999998,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11635,
+        "usage.turn.output_tokens": 87,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 8537,
+        "usage.turn.cache_write_1h_input_tokens": 8537,
+        "usage.turn.provider_requests.0.input_tokens": 11635,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 8537,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 8537,
+        "usage.turn.provider_requests.0.output_tokens": 87,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 10194,
+        "usage.turn.provider_requests.0.gate_input_tokens": 6266,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-df6d98e246c3303d7db2a43e",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:54:54.871Z",
+      "durationMs": 10474.282542,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11569,
+        "usage.turn.output_tokens": 738,
+        "usage.turn.reasoning_output_tokens": 516,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 8471,
+        "usage.turn.cache_write_1h_input_tokens": 8471,
+        "usage.turn.provider_requests.0.input_tokens": 11569,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 8471,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 8471,
+        "usage.turn.provider_requests.0.output_tokens": 738,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 516,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 10135,
+        "usage.turn.provider_requests.0.gate_input_tokens": 6220,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-df6d98e246c3303d7db2a43e",
+      "attempt": 2,
+      "startedAt": "2026-12-22T21:56:44.726Z",
+      "durationMs": 10482.403707999969,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11599,
+        "usage.turn.output_tokens": 703,
+        "usage.turn.reasoning_output_tokens": 520,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 8501,
+        "usage.turn.cache_write_1h_input_tokens": 8501,
+        "usage.turn.provider_requests.0.input_tokens": 11599,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 8501,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 8501,
+        "usage.turn.provider_requests.0.output_tokens": 703,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 520,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 10161,
+        "usage.turn.provider_requests.0.gate_input_tokens": 6240,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-0b908f0cd25394e9b0908ee6",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:55:05.563Z",
+      "durationMs": 4542.232958000008,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11053,
+        "usage.turn.output_tokens": 68,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7955,
+        "usage.turn.cache_write_1h_input_tokens": 7955,
+        "usage.turn.provider_requests.0.input_tokens": 11053,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7955,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7955,
+        "usage.turn.provider_requests.0.output_tokens": 68,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9700,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5885,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-25faad4c9847d0cf97579c5f",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:55:10.289Z",
+      "durationMs": 4382.884208000003,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11048,
+        "usage.turn.output_tokens": 76,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7950,
+        "usage.turn.cache_write_1h_input_tokens": 7950,
+        "usage.turn.provider_requests.0.input_tokens": 11048,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7950,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7950,
+        "usage.turn.provider_requests.0.output_tokens": 76,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9700,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5885,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-25faad4c9847d0cf97579c5f",
+      "attempt": 2,
+      "startedAt": "2026-12-22T21:56:55.465Z",
+      "durationMs": 14343.084250000014,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11095,
+        "usage.turn.output_tokens": 1145,
+        "usage.turn.reasoning_output_tokens": 982,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7997,
+        "usage.turn.cache_write_1h_input_tokens": 7997,
+        "usage.turn.provider_requests.0.input_tokens": 11095,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7997,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7997,
+        "usage.turn.provider_requests.0.output_tokens": 1145,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 982,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9732,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5910,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-426cf4d11c788312e5c719a9",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:55:14.849Z",
+      "durationMs": 4677.477542000008,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11043,
+        "usage.turn.output_tokens": 74,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7945,
+        "usage.turn.cache_write_1h_input_tokens": 7945,
+        "usage.turn.provider_requests.0.input_tokens": 11043,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7945,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7945,
+        "usage.turn.provider_requests.0.output_tokens": 74,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9700,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5885,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-6c24cf15f4bd29e50121549b",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:55:19.704Z",
+      "durationMs": 4553.967208000016,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11049,
+        "usage.turn.output_tokens": 74,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7951,
+        "usage.turn.cache_write_1h_input_tokens": 7951,
+        "usage.turn.provider_requests.0.input_tokens": 11049,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7951,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7951,
+        "usage.turn.provider_requests.0.output_tokens": 74,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9700,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5886,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-6c24cf15f4bd29e50121549b",
+      "attempt": 2,
+      "startedAt": "2026-12-22T21:57:10.040Z",
+      "durationMs": 14379.890416999988,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11092,
+        "usage.turn.output_tokens": 1173,
+        "usage.turn.reasoning_output_tokens": 1028,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7994,
+        "usage.turn.cache_write_1h_input_tokens": 7994,
+        "usage.turn.provider_requests.0.input_tokens": 11092,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7994,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7994,
+        "usage.turn.provider_requests.0.output_tokens": 1173,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 1028,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9733,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5911,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-d5210a4852ef2b9763c07159",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:55:24.436Z",
+      "durationMs": 4716.755333999987,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11047,
+        "usage.turn.output_tokens": 72,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7949,
+        "usage.turn.cache_write_1h_input_tokens": 7949,
+        "usage.turn.provider_requests.0.input_tokens": 11047,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7949,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7949,
+        "usage.turn.provider_requests.0.output_tokens": 72,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9696,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5882,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-f0d09172ad685dc9919df68a",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:55:29.334Z",
+      "durationMs": 5036.024374999979,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11047,
+        "usage.turn.output_tokens": 188,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7949,
+        "usage.turn.cache_write_1h_input_tokens": 7949,
+        "usage.turn.provider_requests.0.input_tokens": 11047,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7949,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7949,
+        "usage.turn.provider_requests.0.output_tokens": 188,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9701,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5886,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-f81e1fc6ccf0c4e013f13989",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:55:34.560Z",
+      "durationMs": 4369.77670799999,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 11055,
+        "usage.turn.output_tokens": 72,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7957,
+        "usage.turn.cache_write_1h_input_tokens": 7957,
+        "usage.turn.provider_requests.0.input_tokens": 11055,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7957,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7957,
+        "usage.turn.provider_requests.0.output_tokens": 72,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9696,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5882,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-036f1af1b2d471c94d2951dd",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:55:39.097Z",
+      "durationMs": 5618.435583999992,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14265,
+        "usage.turn.output_tokens": 254,
+        "usage.turn.reasoning_output_tokens": 143,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11167,
+        "usage.turn.cache_write_1h_input_tokens": 11167,
+        "usage.turn.provider_requests.0.input_tokens": 14265,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11167,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11167,
+        "usage.turn.provider_requests.0.output_tokens": 254,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 143,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12457,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8006,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-164d410ff6074165c80c4250",
+      "attempt": 1,
+      "startedAt": "2026-12-22T21:55:44.888Z",
+      "durationMs": 6368.2095839999965,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 14238,
+        "usage.turn.output_tokens": 230,
+        "usage.turn.reasoning_output_tokens": 119,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 11140,
+        "usage.turn.cache_write_1h_input_tokens": 11140,
+        "usage.turn.provider_requests.0.input_tokens": 14238,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 11140,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 11140,
+        "usage.turn.provider_requests.0.output_tokens": 230,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 119,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 12449,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8000,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    }
+  ],
+  "survivorCyclesMs": [
+    27804.711417000042,
+    8242.346500000014,
+    8070.627790999977,
+    24535.03649899995,
+    8214.527333000005,
+    19917.827500000014,
+    8290.814125000004,
+    23727.817207999993,
+    8302.11149999997,
+    8637.854124999983,
+    7966.8284170000115,
+    9205.343500999996,
+    9909.698458999977
+  ],
+  "survivors": [
+    {
+      "mutantId": "m-b08d2746544d6fb13a0d236f",
+      "kind": "comparison",
+      "file": "boltons/iterutils.py",
+      "resolution": "accepted",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 27804.711417000042
+    },
+    {
+      "mutantId": "m-b358d728d176c79928c14c41",
+      "kind": "arithmetic",
+      "file": "boltons/iterutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 8242.346500000014
+    },
+    {
+      "mutantId": "m-d0f86d1833f94512eb9314a9",
+      "kind": "constant-boundary",
+      "file": "boltons/iterutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 8070.627790999977
+    },
+    {
+      "mutantId": "m-df6d98e246c3303d7db2a43e",
+      "kind": "comparison",
+      "file": "boltons/iterutils.py",
+      "resolution": "accepted",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 24535.03649899995
+    },
+    {
+      "mutantId": "m-0b908f0cd25394e9b0908ee6",
+      "kind": "constant-boundary",
+      "file": "boltons/iterutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 8214.527333000005
+    },
+    {
+      "mutantId": "m-25faad4c9847d0cf97579c5f",
+      "kind": "constant-boundary",
+      "file": "boltons/iterutils.py",
+      "resolution": "possibly-equivalent",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 19917.827500000014
+    },
+    {
+      "mutantId": "m-426cf4d11c788312e5c719a9",
+      "kind": "constant-boundary",
+      "file": "boltons/iterutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 8290.814125000004
+    },
+    {
+      "mutantId": "m-6c24cf15f4bd29e50121549b",
+      "kind": "comparison",
+      "file": "boltons/iterutils.py",
+      "resolution": "accepted",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 23727.817207999993
+    },
+    {
+      "mutantId": "m-d5210a4852ef2b9763c07159",
+      "kind": "boolean-operand-removal",
+      "file": "boltons/iterutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 8302.11149999997
+    },
+    {
+      "mutantId": "m-f0d09172ad685dc9919df68a",
+      "kind": "boolean-operator",
+      "file": "boltons/iterutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 8637.854124999983
+    },
+    {
+      "mutantId": "m-f81e1fc6ccf0c4e013f13989",
+      "kind": "boolean-operand-removal",
+      "file": "boltons/iterutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 7966.8284170000115
+    },
+    {
+      "mutantId": "m-036f1af1b2d471c94d2951dd",
+      "kind": "constant-boundary",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 9205.343500999996
+    },
+    {
+      "mutantId": "m-164d410ff6074165c80c4250",
+      "kind": "comparison",
+      "file": "boltons/statsutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 9909.698458999977
+    }
+  ],
+  "remeasure": {
+    "tests": [
+      {
+        "file": "tests/test_nightproof_036f1af1b2d4.py",
+        "hash": "b99af20b03fdfe1327024099e8e190ef079f3549e4bf4b0a1799e0a7ddf24cdb"
+      },
+      {
+        "file": "tests/test_nightproof_0b908f0cd253.py",
+        "hash": "767db7fd2cd28e96e8e807b06b498e3a438bf7bb9dde60cc96663fd8c14c7d47"
+      },
+      {
+        "file": "tests/test_nightproof_164d410ff607.py",
+        "hash": "b99af20b03fdfe1327024099e8e190ef079f3549e4bf4b0a1799e0a7ddf24cdb"
+      },
+      {
+        "file": "tests/test_nightproof_426cf4d11c78.py",
+        "hash": "72c85ca93c77f0c3a2741568a6c4773462787d86c0f7f88db1f851be4d16b0a8"
+      },
+      {
+        "file": "tests/test_nightproof_6c24cf15f4bd.py",
+        "hash": "eb42ec96c8c44073dac522dc0334523275891241d6c131286f74477f421953f9"
+      },
+      {
+        "file": "tests/test_nightproof_b08d2746544d.py",
+        "hash": "ed3b6a6988d7248572322d7ead24fab7252cfa1f92725c78210eb46d9526ae5b"
+      },
+      {
+        "file": "tests/test_nightproof_b358d728d176.py",
+        "hash": "5bd7528cbd195c60491f626d6feb0a8ce36b92bef81f5aac89c6bba83911c665"
+      },
+      {
+        "file": "tests/test_nightproof_d0f86d1833f9.py",
+        "hash": "f663d062fecc8e4eaafa37ade770f439fafda01a06e0be0eaef3c5e91f17770f"
+      },
+      {
+        "file": "tests/test_nightproof_d5210a4852ef.py",
+        "hash": "b17ba0f47256d4b05aff76f5a063adfb99cbf972e1a883a7b053a82673f3dc25"
+      },
+      {
+        "file": "tests/test_nightproof_df6d98e246c3.py",
+        "hash": "a790cdb92059cb015c62c569e330483d2049105dfa3a47cac25f1f624076bc41"
+      },
+      {
+        "file": "tests/test_nightproof_f0d09172ad68.py",
+        "hash": "8a6120335444da5bd4ee0beee158878a11a34c8546f72c386c5d132b99b92bf2"
+      },
+      {
+        "file": "tests/test_nightproof_f81e1fc6ccf0.py",
+        "hash": "f9e8417b6f915c5ee8279faaf315108c22fce761b426036592003ec6d01d43f4"
+      }
+    ],
+    "durationMs": 61224.60187500005,
+    "results": [
+      {
+        "mutantId": "m-b08d2746544d6fb13a0d236f",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_b08d2746544d.py::test_backoff_iter_jitter_lower_bound_is_inclusive",
+            "exceptionType": "AssertionError",
+            "message": "assert 0 == 1\n +  where 0 = len([])"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4691.417833000014,
+        "id": "r-62d77bd02bce5e9030c3cd5b",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-b358d728d176c79928c14c41",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_b358d728d176.py::test_backoff_iter_positive_jitter_stays_within_base_curve",
+            "exceptionType": "AssertionError",
+            "message": "assert False\n +  where False = all(<generator object test_backoff_iter_positive_jitter_stays_within_base_curve.<locals>.<genexpr> at 0x10ab6a5e0>)"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4677.9005829999805,
+        "id": "r-6ee668832a1747cbc34a9787",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-d0f86d1833f94512eb9314a9",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_d0f86d1833f9.py::test_backoff_iter_rejects_count_of_minus_one",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4747.687791000004,
+        "id": "r-4597ac09442450a4fc92d8ae",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-df6d98e246c3303d7db2a43e",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_df6d98e246c3.py::test_backoff_iter_zero_start_reaching_stop_exactly",
+            "exceptionType": "AssertionError",
+            "message": "assert '[0.0, 1.0]' == '[0.0, 1]'\n  \n  - [0.0, 1]\n  + [0.0, 1.0]\n  ?        ++"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4724.280708000064,
+        "id": "r-69ebfb3aa0c1e92d230ed027",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-0b908f0cd25394e9b0908ee6",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_0b908f0cd253.py::test_guiderator_rejects_size_37",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_f0d09172ad68.py::test_guiderator_rejects_size_above_maximum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_f81e1fc6ccf0.py::test_guiderator_rejects_size_above_maximum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4690.021084000007,
+        "id": "r-ce5ada089ee9e97b53fda42c",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-25faad4c9847d0cf97579c5f",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_f0d09172ad68.py::test_guiderator_accepts_boundary_sizes",
+            "exceptionType": "ValueError",
+            "message": "expected 20 <= size <= 36"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4689.547250000003,
+        "id": "r-db1a5750c4ae013b8d2f91af",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-426cf4d11c788312e5c719a9",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_426cf4d11c78.py::test_guiderator_rejects_size_just_below_minimum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_6c24cf15f4bd.py::test_guiderator_accepts_minimum_size_20",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_d5210a4852ef.py::test_guiderator_rejects_size_below_minimum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_f0d09172ad68.py::test_guiderator_rejects_size_below_minimum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4684.8572919999715,
+        "id": "r-3a928a0843fc18070809e896",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-6c24cf15f4bd29e50121549b",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_6c24cf15f4bd.py::test_guiderator_accepts_minimum_size_20",
+            "exceptionType": "AssertionError",
+            "message": "assert [] == [20]\n  \n  Right contains one more item: 20\n  Use -v to get more diff"
+          },
+          {
+            "testId": "tests/test_nightproof_f0d09172ad68.py::test_guiderator_accepts_boundary_sizes",
+            "exceptionType": "ValueError",
+            "message": "expected 20 <= size <= 36"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4708.113125999982,
+        "id": "r-ebd70f2aca6bb0ffde2557dc",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-d5210a4852ef2b9763c07159",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_426cf4d11c78.py::test_guiderator_rejects_size_just_below_minimum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_6c24cf15f4bd.py::test_guiderator_accepts_minimum_size_20",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_d5210a4852ef.py::test_guiderator_rejects_size_below_minimum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_f0d09172ad68.py::test_guiderator_rejects_size_below_minimum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4700.902333000035,
+        "id": "r-b4cbff810729d37523f3376f",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-f0d09172ad685dc9919df68a",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_0b908f0cd253.py::test_guiderator_rejects_size_37",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_426cf4d11c78.py::test_guiderator_rejects_size_just_below_minimum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_6c24cf15f4bd.py::test_guiderator_accepts_minimum_size_20",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_d5210a4852ef.py::test_guiderator_rejects_size_below_minimum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_f0d09172ad68.py::test_guiderator_rejects_size_below_minimum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_f0d09172ad68.py::test_guiderator_rejects_size_above_maximum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_f81e1fc6ccf0.py::test_guiderator_rejects_size_above_maximum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4828.936707999965,
+        "id": "r-44f6e3aa8af3dd192fc50e18",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-f81e1fc6ccf0c4e013f13989",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_0b908f0cd253.py::test_guiderator_rejects_size_37",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_f0d09172ad68.py::test_guiderator_rejects_size_above_maximum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          },
+          {
+            "testId": "tests/test_nightproof_f81e1fc6ccf0.py::test_guiderator_rejects_size_above_maximum",
+            "exceptionType": "Failed",
+            "message": "DID NOT RAISE ValueError"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4692.126749999996,
+        "id": "r-376fa407870753aa6a1af3bc",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-036f1af1b2d471c94d2951dd",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_036f1af1b2d4.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_164d410ff607.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4707.105541999976,
+        "id": "r-999c9c07b0761a0d7a4ada96",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-164d410ff6074165c80c4250",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_036f1af1b2d4.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          },
+          {
+            "testId": "tests/test_nightproof_164d410ff607.py::test_get_zscore_zero_std_dev",
+            "exceptionType": "ZeroDivisionError",
+            "message": "float division by zero"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4681.704875000054,
+        "id": "r-19baf7d835a710466f38b595",
+        "before": "survived"
+      }
+    ],
+    "possiblyEquivalentExcluded": 0,
+    "before": {
+      "killed": 23,
+      "survived": 13,
+      "uncertain": 0,
+      "invalid": 4,
+      "timeouts": 0,
+      "detection": 0.6388888888888888
+    },
+    "after": {
+      "killed": 36,
+      "survived": 0,
+      "uncertain": 0,
+      "invalid": 4,
+      "timeouts": 0,
+      "detection": 1
+    }
+  },
+  "waitingMs": 0
+}

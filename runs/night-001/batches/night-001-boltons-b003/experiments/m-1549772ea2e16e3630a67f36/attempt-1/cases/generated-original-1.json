@@ -1,0 +1,61 @@
+{
+  "name": "generated-original-1",
+  "fingerprint": "f6a4b9ec714aaf09084e2e12c66af435a454d4bc66bdebd03d937e42c5146ef7",
+  "selection": [
+    "tests/test_nightproof_1549772ea2e1.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b003/experiments/m-1549772ea2e16e3630a67f36/attempt-1/cases/generated-original-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_1549772ea2e1.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b003/work/generated-original-1-r3A3xE",
+    "startedAt": "2026-12-23T04:43:31.076Z",
+    "finishedAt": "2026-12-23T04:43:31.230Z",
+    "durationMs": 154.326166998595,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "f2c1820595b3c0c659a3b8d0820ead13f0371c2aacd4330b61ce22a31f1c8466"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "db524c1d76af935926c87b25eea004f7979629c5587b38aa36f60b9abe894c52",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.iterutils": "boltons/iterutils.py",
+      "boltons.typeutils": "boltons/typeutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": []
+  },
+  "elapsedMs": 248.11787500232458
+}

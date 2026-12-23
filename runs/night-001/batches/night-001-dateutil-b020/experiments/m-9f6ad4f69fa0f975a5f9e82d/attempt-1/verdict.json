@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "reason": "it does not fail at one of its assertions when the rule is broken",
+  "decidedAt": "2026-12-23T04:41:27.149Z",
+  "verificationMs": 1363.950665999204,
+  "testFile": "tests/test_nightproof_9f6ad4f69fa0.py",
+  "testHash": "0c464f6c95f5ff7daa71b91b1874d3772aaa1d3f15e7c3fcfe982ed41595d7c8",
+  "patchHash": null,
+  "licence": "Written against dateutil (Apache-2.0 OR BSD-3-Clause); see LICENSE.dateutil"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "d125df4dcb765f09c5da57cbb3e2fdda1f00b327fb3b21bf8c3fc4a3e27eb7ca",
+  "selection": [
+    "tests/test_nightproof_81323cadb3e0.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/experiments/m-81323cadb3e0cda257e20d54/attempt-2/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_81323cadb3e0.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/generated-mutant-2-JYEym7",
+    "startedAt": "2026-12-23T03:35:51.346Z",
+    "finishedAt": "2026-12-23T03:35:51.513Z",
+    "durationMs": 167.25699999928474,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________ test_trim_relative_removes_fraction_from_each_end _______________\ntests/test_nightproof_81323cadb3e0.py:7: in test_trim_relative_removes_fraction_from_each_end\n    assert stats.data == [2, 3, 4, 5, 6, 7]\nE   assert [] == [2, 3, 4, 5, 6, 7]\nE     \nE     Right contains 6 more items, first extra item: 2\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_81323cadb3e0.py::test_trim_relative_removes_fraction_from_each_end\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "2e95c01ae4418bc536f00d983881ac53192f952f14ab1f094fec46345b305cb4"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "91269b9c0de8666f90427a656ff905839ac51091d4852741d1fceca457a4df9a",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.statsutils": "boltons/statsutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_81323cadb3e0.py::test_trim_relative_removes_fraction_from_each_end",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert [] == [2, 3, 4, 5, 6, 7]\n  \n  Right contains 6 more items, first extra item: 2\n  Use -v to get more diff",
+        "path": "tests/test_nightproof_81323cadb3e0.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 257.23166700080037
+}

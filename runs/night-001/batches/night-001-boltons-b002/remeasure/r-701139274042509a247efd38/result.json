@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-43699ca0449e61ed392770c6",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_43699ca0449e.py::test_trim_relative_rejects_negative_amount",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4799.846415998414
+}

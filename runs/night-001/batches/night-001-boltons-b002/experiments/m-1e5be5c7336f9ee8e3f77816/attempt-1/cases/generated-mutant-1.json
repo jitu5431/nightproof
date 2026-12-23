@@ -1,0 +1,71 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "963421f49b18cb0d205dd40a083f457a8a2bea1c6ffcbfe9af505be9ca5a65a8",
+  "selection": [
+    "tests/test_nightproof_1e5be5c7336f.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/experiments/m-1e5be5c7336f9ee8e3f77816/attempt-1/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_1e5be5c7336f.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/generated-mutant-1-fpguaz",
+    "startedAt": "2026-12-23T01:19:59.234Z",
+    "finishedAt": "2026-12-23T01:19:59.401Z",
+    "durationMs": 166.94683299958706,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_get_zscore_subtracts_nonzero_mean ____________________\ntests/test_nightproof_1e5be5c7336f.py:6: in test_get_zscore_subtracts_nonzero_mean\n    assert stats.get_zscore(3) == 1.0\nE   assert 5.0 == 1.0\nE    +  where 5.0 = get_zscore(3)\nE    +    where get_zscore = <boltons.statsutils.Stats object at 0x1093f31d0>.get_zscore\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_1e5be5c7336f.py::test_get_zscore_subtracts_nonzero_mean\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "f8957b9d1b337be7966c36ac7c663178f41398dd650dcb5f6b373524863e6c4f"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "bc3c2c43315f77c84430589991c09995c7e627d71d68e517f1e0d1c1d4ecb234",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.statsutils": "boltons/statsutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_1e5be5c7336f.py::test_get_zscore_subtracts_nonzero_mean",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert 5.0 == 1.0\n +  where 5.0 = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x1093f31d0>.get_zscore",
+        "path": "tests/test_nightproof_1e5be5c7336f.py",
+        "line": 6,
+        "testLine": 6
+      }
+    ]
+  },
+  "elapsedMs": 261.8817079998553
+}

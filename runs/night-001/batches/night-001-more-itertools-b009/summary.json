@@ -1,0 +1,1062 @@
+{
+  "runId": "night-001-more-itertools-b009",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T04:15:22.933Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 36,
+    "survived": 3,
+    "uncertain": 0,
+    "invalid": 1
+  },
+  "medianMs": 25104.394749999046,
+  "p90Ms": 25593.316208999604,
+  "survivalRate": 0.075,
+  "results": [
+    {
+      "mutantId": "m-6958eaa3ded56a725dea4012",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ','], ['b', ','], ['c', ','], ['d']] != [['a', ',', 'b', ',', 'c', ',', 'd']]\n\nFirst differing element 0:\n['a', ',']\n['a', ',', 'b', ',', 'c', ',', 'd']\n\nFirst list contains 3 additional elements.\nFirst extra element 1:\n['b', ',']\n\n- [['a', ','], ['b', ','], ['c', ','], ['d']]\n?           -  -        -  -        -  -\n\n+ [['a', ',', 'b', ',', 'c', ',', 'd']]"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24870.40229099989
+    },
+    {
+      "mutantId": "m-d5b1882ca30b79bfeffa0308",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_empty_collection",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[]] != []\n\nFirst list contains 1 additional elements.\nFirst extra element 0:\n[]\n\n- [[]]\n+ []"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [['a', ',', 'b', ',', 'c', ',', 'd']]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n['a', ',', 'b', ',', 'c', ',', 'd']\n\n- []\n+ [['a', ',', 'b', ',', 'c', ',', 'd']]"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24823.423583999276
+    },
+    {
+      "mutantId": "m-2b9f659b936c48f68d18545e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o'], ['o'], ['x'], ['o'], ['o'], ['x']] != [['o', 'o', 'x'], ['o', 'o', 'x']]\n\nFirst differing element 0:\n['o']\n['o', 'o', 'x']\n\nFirst list contains 4 additional elements.\nFirst extra element 2:\n['x']\n\n- [['o'], ['o'], ['x'], ['o'], ['o'], ['x']]\n?      -  -   -  -          -  -   -  -\n\n+ [['o', 'o', 'x'], ['o', 'o', 'x']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a'], [','], ['b'], [','], ['c'], [','], ['d']] != [['a', ','], ['b', ','], ['c', ','], ['d']]\n\nFirst differing element 0:\n['a']\n['a', ',']\n\nFirst list contains 3 additional elements.\nFirst extra element 4:\n['c']\n\n- [['a'], [','], ['b'], [','], ['c'], [','], ['d']]\n?      -  -          -  -          -  -\n\n+ [['a', ','], ['b', ','], ['c', ','], ['d']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_no_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o'], ['o'], ['o']] != [['o', 'o', 'o']]\n\nFirst differing element 0:\n['o']\n['o', 'o', 'o']\n\nFirst list contains 2 additional elements.\nFirst extra element 1:\n['o']\n\n- [['o'], ['o'], ['o']]\n?      -  -   -  -\n\n+ [['o', 'o', 'o']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x'], ['o'], ['o'], ['x'], ['o'], ['o']] != [['x'], ['o', 'o', 'x'], ['o', 'o']]\n\nFirst differing element 1:\n['o']\n['o', 'o', 'x']\n\nFirst list contains 3 additional elements.\nFirst extra element 3:\n['x']\n\n- [['x'], ['o'], ['o'], ['x'], ['o'], ['o']]\n?             -  -   -  -          -  -\n\n+ [['x'], ['o', 'o', 'x'], ['o', 'o']]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_after",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_after from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-k8PwJa/more_itertools/more.py:1660 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24890.54945800081
+    },
+    {
+      "mutantId": "m-c03eb400aa41e5b018e5fd2a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o'], ['o'], ['x'], ['o'], ['o'], ['x']] != [['o', 'o', 'x'], ['o', 'o', 'x']]\n\nFirst differing element 0:\n['o']\n['o', 'o', 'x']\n\nFirst list contains 4 additional elements.\nFirst extra element 2:\n['x']\n\n- [['o'], ['o'], ['x'], ['o'], ['o'], ['x']]\n?      -  -   -  -          -  -   -  -\n\n+ [['o', 'o', 'x'], ['o', 'o', 'x']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a'], [','], ['b'], [','], ['c'], [','], ['d']] != [['a', ','], ['b', ','], ['c', ','], ['d']]\n\nFirst differing element 0:\n['a']\n['a', ',']\n\nFirst list contains 3 additional elements.\nFirst extra element 4:\n['c']\n\n- [['a'], [','], ['b'], [','], ['c'], [','], ['d']]\n?      -  -          -  -          -  -\n\n+ [['a', ','], ['b', ','], ['c', ','], ['d']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_no_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o'], ['o'], ['o']] != [['o', 'o', 'o']]\n\nFirst differing element 0:\n['o']\n['o', 'o', 'o']\n\nFirst list contains 2 additional elements.\nFirst extra element 1:\n['o']\n\n- [['o'], ['o'], ['o']]\n?      -  -   -  -\n\n+ [['o', 'o', 'o']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x'], ['o'], ['o'], ['x'], ['o'], ['o']] != [['x'], ['o', 'o', 'x'], ['o', 'o']]\n\nFirst differing element 1:\n['o']\n['o', 'o', 'x']\n\nFirst list contains 3 additional elements.\nFirst extra element 3:\n['x']\n\n- [['x'], ['o'], ['o'], ['x'], ['o'], ['o']]\n?             -  -   -  -          -  -\n\n+ [['x'], ['o', 'o', 'x'], ['o', 'o']]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_after",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_after from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-PH5VXQ/more_itertools/more.py:1660 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25296.816668003798
+    },
+    {
+      "mutantId": "m-57290b04e3d2f598aa71ccc1",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o'], ['o'], ['x', 'o'], ['o'], ['x']] != [['o', 'o', 'x'], ['o', 'o', 'x']]\n\nFirst differing element 0:\n['o']\n['o', 'o', 'x']\n\nFirst list contains 3 additional elements.\nFirst extra element 2:\n['x', 'o']\n\n- [['o'], ['o'], ['x', 'o'], ['o'], ['x']]\n+ [['o', 'o', 'x'], ['o', 'o', 'x']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a'], [',', 'b'], [',', 'c'], [',', 'd']] != [['a', ','], ['b', ','], ['c', ','], ['d']]\n\nFirst differing element 0:\n['a']\n['a', ',']\n\n- [['a'], [',', 'b'], [',', 'c'], [',', 'd']]\n?      -  -        -  -        -  -\n\n+ [['a', ','], ['b', ','], ['c', ','], ['d']]\n?           +  +        +  +        +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_no_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o'], ['o'], ['o']] != [['o', 'o', 'o']]\n\nFirst differing element 0:\n['o']\n['o', 'o', 'o']\n\nFirst list contains 2 additional elements.\nFirst extra element 1:\n['o']\n\n- [['o'], ['o'], ['o']]\n?      -  -   -  -\n\n+ [['o', 'o', 'o']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x', 'o'], ['o'], ['x', 'o'], ['o']] != [['x'], ['o', 'o', 'x'], ['o', 'o']]\n\nFirst differing element 0:\n['x', 'o']\n['x']\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n['o']\n\n- [['x', 'o'], ['o'], ['x', 'o'], ['o']]\n?      -----       -  ^        -  -\n\n+ [['x'], ['o', 'o', 'x'], ['o', 'o']]\n?               ^^^^^   +  +\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_after",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_after from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-2aNP2J/more_itertools/more.py:1660 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24997.131458003074
+    },
+    {
+      "mutantId": "m-4631e20cf24709021f47f96e",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12659.304333001375
+    },
+    {
+      "mutantId": "m-b01b25b9423650b05b365385",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ','], ['b', ',', 'c', ',', 'd']] != [['a', ','], ['b', ','], ['c', ','], ['d']]\n\nFirst differing element 1:\n['b', ',', 'c', ',', 'd']\n['b', ',']\n\nSecond list contains 2 additional elements.\nFirst extra element 2:\n['c', ',']\n\n- [['a', ','], ['b', ',', 'c', ',', 'd']]\n+ [['a', ','], ['b', ','], ['c', ','], ['d']]\n?                       +  +        +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x'], ['o', 'o', 'x', 'o', 'o']] != [['x'], ['o', 'o', 'x'], ['o', 'o']]\n\nFirst differing element 1:\n['o', 'o', 'x', 'o', 'o']\n['o', 'o', 'x']\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n['o', 'o']\n\n- [['x'], ['o', 'o', 'x', 'o', 'o']]\n+ [['x'], ['o', 'o', 'x'], ['o', 'o']]\n?                       +  +\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_after",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_after from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-6aQJ48/more_itertools/more.py:1660 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24704.585083000362
+    },
+    {
+      "mutantId": "m-92ed682acb5ed31de147ccc4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ','], ['b', ',', 'c', ',', 'd']] != [['a', ','], ['b', ','], ['c', ','], ['d']]\n\nFirst differing element 1:\n['b', ',', 'c', ',', 'd']\n['b', ',']\n\nSecond list contains 2 additional elements.\nFirst extra element 2:\n['c', ',']\n\n- [['a', ','], ['b', ',', 'c', ',', 'd']]\n+ [['a', ','], ['b', ','], ['c', ','], ['d']]\n?                       +  +        +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x'], ['o', 'o', 'x', 'o', 'o']] != [['x'], ['o', 'o', 'x'], ['o', 'o']]\n\nFirst differing element 1:\n['o', 'o', 'x', 'o', 'o']\n['o', 'o', 'x']\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n['o', 'o']\n\n- [['x'], ['o', 'o', 'x', 'o', 'o']]\n+ [['x'], ['o', 'o', 'x'], ['o', 'o']]\n?                       +  +\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_after",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_after from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-01FFpe/more_itertools/more.py:1660 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25199.339333001524
+    },
+    {
+      "mutantId": "m-7d37fd5ba37e9038c116f899",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ','], ['b', ','], ['c', ',', 'd']] != [['a', ','], ['b', ',', 'c', ',', 'd']]\n\nFirst differing element 1:\n['b', ',']\n['b', ',', 'c', ',', 'd']\n\nFirst list contains 1 additional elements.\nFirst extra element 2:\n['c', ',', 'd']\n\n- [['a', ','], ['b', ','], ['c', ',', 'd']]\n?                       -  -\n\n+ [['a', ','], ['b', ',', 'c', ',', 'd']]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_after",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_after from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-Ac4Wld/more_itertools/more.py:1660 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25161.595083002
+    },
+    {
+      "mutantId": "m-7c846de9bde54d24da3c6879",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ','], ['b', ','], ['c', ','], ['d']] != [['a', ','], ['b', ',', 'c', ',', 'd']]\n\nFirst differing element 1:\n['b', ',']\n['b', ',', 'c', ',', 'd']\n\nFirst list contains 2 additional elements.\nFirst extra element 2:\n['c', ',']\n\n- [['a', ','], ['b', ','], ['c', ','], ['d']]\n?                       -  -        -  -\n\n+ [['a', ','], ['b', ',', 'c', ',', 'd']]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_after",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_after from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-5es9qX/more_itertools/more.py:1660 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25186.406874999404
+    },
+    {
+      "mutantId": "m-12cd73ff353255812d3a3001",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ',']] != [['a', ','], ['b', ',', 'c', ',', 'd']]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n['b', ',', 'c', ',', 'd']\n\n- [['a', ',']]\n+ [['a', ','], ['b', ',', 'c', ',', 'd']]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_after",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_after from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-7IA95f/more_itertools/more.py:1660 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25154.848166998476
+    },
+    {
+      "mutantId": "m-05df9903a180f4b9104a8919",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ','], ['b', ','], ['c', ','], ['d']] != [['a', ','], ['b', ','], ['c', ',', 'd']]\n\nFirst differing element 2:\n['c', ',']\n['c', ',', 'd']\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n['d']\n\n- [['a', ','], ['b', ','], ['c', ','], ['d']]\n?                                   -  -\n\n+ [['a', ','], ['b', ','], ['c', ',', 'd']]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_after",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_after from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-ieI9DK/more_itertools/more.py:1660 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24944.108957998455
+    },
+    {
+      "mutantId": "m-fa3a765c2280c1ad11b96903",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_empty_collection",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[]] != []\n\nFirst list contains 1 additional elements.\nFirst extra element 0:\n[]\n\n- [[]]\n+ []"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_empty_collection",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[]] != []\n\nFirst list contains 1 additional elements.\nFirst extra element 0:\n[]\n\n- [[]]\n+ []"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_empty_collection",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[]] != []\n\nFirst list contains 1 additional elements.\nFirst extra element 0:\n[]\n\n- [[]]\n+ []"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_empty_collection",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[]] != []\n\nFirst list contains 1 additional elements.\nFirst extra element 0:\n[]\n\n- [[]]\n+ []"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o', 'o', 'x'], ['o', 'o', 'x'], []] != [['o', 'o', 'x'], ['o', 'o', 'x']]\n\nFirst list contains 1 additional elements.\nFirst extra element 2:\n[]\n\n- [['o', 'o', 'x'], ['o', 'o', 'x'], []]\n?                                  --- -\n\n+ [['o', 'o', 'x'], ['o', 'o', 'x']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ','], ['b', ','], ['c', ',']] != [['a', ','], ['b', ','], ['c', ','], ['d']]\n\nSecond list contains 1 additional elements.\nFirst extra element 3:\n['d']\n\n- [['a', ','], ['b', ','], ['c', ',']]\n+ [['a', ','], ['b', ','], ['c', ','], ['d']]\n?                                    ++++++ +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_no_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [['o', 'o', 'o']]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n['o', 'o', 'o']\n\n- []\n+ [['o', 'o', 'o']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitAfterTest::test_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x'], ['o', 'o', 'x']] != [['x'], ['o', 'o', 'x'], ['o', 'o']]\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n['o', 'o']\n\n- [['x'], ['o', 'o', 'x']]\n+ [['x'], ['o', 'o', 'x'], ['o', 'o']]\n?                        +++++++++++ +\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_after",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_after from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-5dTHz2/more_itertools/more.py:1660 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25550.19712499529
+    },
+    {
+      "mutantId": "m-79a2f6bd5be0a7dd9734f5ed",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_after_emulation_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x'], ['o', 'o', 'x', 'o', 'o']] != [['x'], ['o', 'o', 'x'], ['o', 'o']]\n\nFirst differing element 1:\n['o', 'o', 'x', 'o', 'o']\n['o', 'o', 'x']\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n['o', 'o']\n\n- [['x'], ['o', 'o', 'x', 'o', 'o']]\n+ [['x'], ['o', 'o', 'x'], ['o', 'o']]\n?                       +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_before_emulation_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o', 'o'], ['x', 'o', 'o', 'x']] != [['o', 'o'], ['x', 'o', 'o'], ['x']]\n\nFirst differing element 1:\n['x', 'o', 'o', 'x']\n['x', 'o', 'o']\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n['x']\n\n- [['o', 'o'], ['x', 'o', 'o', 'x']]\n+ [['o', 'o'], ['x', 'o', 'o'], ['x']]\n?                            +  +\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_when",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_when from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-8HiMib/more_itertools/more.py:1700 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24872.23225099966
+    },
+    {
+      "mutantId": "m-54ff5b4f1f0b7c31bb6a3104",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_after_emulation_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o', 'o', 'x', 'o', 'o', 'x']] != [['o', 'o', 'x'], ['o', 'o', 'x']]\n\nFirst differing element 0:\n['o', 'o', 'x', 'o', 'o', 'x']\n['o', 'o', 'x']\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n['o', 'o', 'x']\n\n- [['o', 'o', 'x', 'o', 'o', 'x']]\n+ [['o', 'o', 'x'], ['o', 'o', 'x']]\n?                +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_after_emulation_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x', 'o', 'o', 'x', 'o', 'o']] != [['x'], ['o', 'o', 'x'], ['o', 'o']]\n\nFirst differing element 0:\n['x', 'o', 'o', 'x', 'o', 'o']\n['x']\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n['o', 'o', 'x']\n\n- [['x', 'o', 'o', 'x', 'o', 'o']]\n+ [['x'], ['o', 'o', 'x'], ['o', 'o']]\n?      +  +             +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_before_emulation_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o', 'o', 'x', 'o', 'o', 'x']] != [['o', 'o'], ['x', 'o', 'o'], ['x']]\n\nFirst differing element 0:\n['o', 'o', 'x', 'o', 'o', 'x']\n['o', 'o']\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n['x', 'o', 'o']\n\n- [['o', 'o', 'x', 'o', 'o', 'x']]\n+ [['o', 'o'], ['x', 'o', 'o'], ['x']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_before_emulation_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x', 'o', 'o', 'x', 'o', 'o']] != [['x', 'o', 'o'], ['x', 'o', 'o']]\n\nFirst differing element 0:\n['x', 'o', 'o', 'x', 'o', 'o']\n['x', 'o', 'o']\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n['x', 'o', 'o']\n\n- [['x', 'o', 'o', 'x', 'o', 'o']]\n+ [['x', 'o', 'o'], ['x', 'o', 'o']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ',', 'b', ',', 'c', ',', 'd']] != [['a', ','], ['b', ','], ['c', ','], ['d']]\n\nFirst differing element 0:\n['a', ',', 'b', ',', 'c', ',', 'd']\n['a', ',']\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n['b', ',']\n\n- [['a', ',', 'b', ',', 'c', ',', 'd']]\n+ [['a', ','], ['b', ','], ['c', ','], ['d']]\n?           +  +        +  +        +  +\n : ('a,b,c,d', <function SplitWhenTests.test_max_split.<locals>.<lambda> at 0x10b34f380>, -1)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_when",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_when from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-bZfE18/more_itertools/more.py:1700 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25593.316208999604
+    },
+    {
+      "mutantId": "m-c68a015275d9e9b4c593e3c3",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_after_emulation_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o', 'o', 'x', 'o', 'o', 'x']] != [['o', 'o', 'x'], ['o', 'o', 'x']]\n\nFirst differing element 0:\n['o', 'o', 'x', 'o', 'o', 'x']\n['o', 'o', 'x']\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n['o', 'o', 'x']\n\n- [['o', 'o', 'x', 'o', 'o', 'x']]\n+ [['o', 'o', 'x'], ['o', 'o', 'x']]\n?                +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_after_emulation_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x', 'o', 'o', 'x', 'o', 'o']] != [['x'], ['o', 'o', 'x'], ['o', 'o']]\n\nFirst differing element 0:\n['x', 'o', 'o', 'x', 'o', 'o']\n['x']\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n['o', 'o', 'x']\n\n- [['x', 'o', 'o', 'x', 'o', 'o']]\n+ [['x'], ['o', 'o', 'x'], ['o', 'o']]\n?      +  +             +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_before_emulation_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o', 'o', 'x', 'o', 'o', 'x']] != [['o', 'o'], ['x', 'o', 'o'], ['x']]\n\nFirst differing element 0:\n['o', 'o', 'x', 'o', 'o', 'x']\n['o', 'o']\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n['x', 'o', 'o']\n\n- [['o', 'o', 'x', 'o', 'o', 'x']]\n+ [['o', 'o'], ['x', 'o', 'o'], ['x']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_before_emulation_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x', 'o', 'o', 'x', 'o', 'o']] != [['x', 'o', 'o'], ['x', 'o', 'o']]\n\nFirst differing element 0:\n['x', 'o', 'o', 'x', 'o', 'o']\n['x', 'o', 'o']\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n['x', 'o', 'o']\n\n- [['x', 'o', 'o', 'x', 'o', 'o']]\n+ [['x', 'o', 'o'], ['x', 'o', 'o']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ',', 'b', ',', 'c', ',', 'd']] != [['a', ','], ['b', ','], ['c', ','], ['d']]\n\nFirst differing element 0:\n['a', ',', 'b', ',', 'c', ',', 'd']\n['a', ',']\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n['b', ',']\n\n- [['a', ',', 'b', ',', 'c', ',', 'd']]\n+ [['a', ','], ['b', ','], ['c', ','], ['d']]\n?           +  +        +  +        +  +\n : ('a,b,c,d', <function SplitWhenTests.test_max_split.<locals>.<lambda> at 0x10b25b380>, -1)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_when",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_when from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-gDbRDU/more_itertools/more.py:1700 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25871.751333002
+    },
+    {
+      "mutantId": "m-885dfbc2ddfeed357419aa30",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_after_emulation_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o', 'o', 'x', 'o', 'o', 'x']] != [['o', 'o', 'x'], ['o', 'o', 'x']]\n\nFirst differing element 0:\n['o', 'o', 'x', 'o', 'o', 'x']\n['o', 'o', 'x']\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n['o', 'o', 'x']\n\n- [['o', 'o', 'x', 'o', 'o', 'x']]\n+ [['o', 'o', 'x'], ['o', 'o', 'x']]\n?                +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_after_emulation_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x', 'o', 'o', 'x', 'o', 'o']] != [['x'], ['o', 'o', 'x'], ['o', 'o']]\n\nFirst differing element 0:\n['x', 'o', 'o', 'x', 'o', 'o']\n['x']\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n['o', 'o', 'x']\n\n- [['x', 'o', 'o', 'x', 'o', 'o']]\n+ [['x'], ['o', 'o', 'x'], ['o', 'o']]\n?      +  +             +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_before_emulation_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o', 'o', 'x', 'o', 'o', 'x']] != [['o', 'o'], ['x', 'o', 'o'], ['x']]\n\nFirst differing element 0:\n['o', 'o', 'x', 'o', 'o', 'x']\n['o', 'o']\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n['x', 'o', 'o']\n\n- [['o', 'o', 'x', 'o', 'o', 'x']]\n+ [['o', 'o'], ['x', 'o', 'o'], ['x']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_before_emulation_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x', 'o', 'o', 'x', 'o', 'o']] != [['x', 'o', 'o'], ['x', 'o', 'o']]\n\nFirst differing element 0:\n['x', 'o', 'o', 'x', 'o', 'o']\n['x', 'o', 'o']\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n['x', 'o', 'o']\n\n- [['x', 'o', 'o', 'x', 'o', 'o']]\n+ [['x', 'o', 'o'], ['x', 'o', 'o']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ',', 'b', ',', 'c', ',', 'd']] != [['a', ','], ['b', ','], ['c', ','], ['d']]\n\nFirst differing element 0:\n['a', ',', 'b', ',', 'c', ',', 'd']\n['a', ',']\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n['b', ',']\n\n- [['a', ',', 'b', ',', 'c', ',', 'd']]\n+ [['a', ','], ['b', ','], ['c', ','], ['d']]\n?           +  +        +  +        +  +\n : ('a,b,c,d', <function SplitWhenTests.test_max_split.<locals>.<lambda> at 0x108d53380>, -1)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_when",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_when from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-YraNUJ/more_itertools/more.py:1700 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25203.503624994308
+    },
+    {
+      "mutantId": "m-95f4986a043ca61c5c1abc76",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ','], ['b', ','], ['c', ','], ['d']] != [['a', ',', 'b', ',', 'c', ',', 'd']]\n\nFirst differing element 0:\n['a', ',']\n['a', ',', 'b', ',', 'c', ',', 'd']\n\nFirst list contains 3 additional elements.\nFirst extra element 1:\n['b', ',']\n\n- [['a', ','], ['b', ','], ['c', ','], ['d']]\n?           -  -        -  -        -  -\n\n+ [['a', ',', 'b', ',', 'c', ',', 'd']] : ('a,b,c,d', <function SplitWhenTests.test_max_split.<locals>.<lambda> at 0x107259bc0>, 0)"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24490.201249998063
+    },
+    {
+      "mutantId": "m-bfdc693fb27aa1537c9613ef",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_empty_iterable",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[]] != []\n\nFirst list contains 1 additional elements.\nFirst extra element 0:\n[]\n\n- [[]]\n+ []"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [['a', ',', 'b', ',', 'c', ',', 'd']]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n['a', ',', 'b', ',', 'c', ',', 'd']\n\n- []\n+ [['a', ',', 'b', ',', 'c', ',', 'd']] : ('a,b,c,d', <function SplitWhenTests.test_max_split.<locals>.<lambda> at 0x106cf3380>, 0)"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25201.537999998778
+    },
+    {
+      "mutantId": "m-63e51393a71f2899ca0b9276",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_after_emulation_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o'], ['o'], ['x', 'o'], ['o'], ['x']] != [['o', 'o', 'x'], ['o', 'o', 'x']]\n\nFirst differing element 0:\n['o']\n['o', 'o', 'x']\n\nFirst list contains 3 additional elements.\nFirst extra element 2:\n['x', 'o']\n\n- [['o'], ['o'], ['x', 'o'], ['o'], ['x']]\n+ [['o', 'o', 'x'], ['o', 'o', 'x']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_after_emulation_no_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o'], ['o'], ['o']] != [['o', 'o', 'o']]\n\nFirst differing element 0:\n['o']\n['o', 'o', 'o']\n\nFirst list contains 2 additional elements.\nFirst extra element 1:\n['o']\n\n- [['o'], ['o'], ['o']]\n?      -  -   -  -\n\n+ [['o', 'o', 'o']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_after_emulation_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x', 'o'], ['o'], ['x', 'o'], ['o']] != [['x'], ['o', 'o', 'x'], ['o', 'o']]\n\nFirst differing element 0:\n['x', 'o']\n['x']\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n['o']\n\n- [['x', 'o'], ['o'], ['x', 'o'], ['o']]\n?      -----       -  ^        -  -\n\n+ [['x'], ['o', 'o', 'x'], ['o', 'o']]\n?               ^^^^^   +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_before_emulation_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o'], ['o', 'x'], ['o'], ['o', 'x']] != [['o', 'o'], ['x', 'o', 'o'], ['x']]\n\nFirst differing element 0:\n['o']\n['o', 'o']\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n['o', 'x']\n\n- [['o'], ['o', 'x'], ['o'], ['o', 'x']]\n+ [['o', 'o'], ['x', 'o', 'o'], ['x']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_before_emulation_no_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o'], ['o'], ['o']] != [['o', 'o', 'o']]\n\nFirst differing element 0:\n['o']\n['o', 'o', 'o']\n\nFirst list contains 2 additional elements.\nFirst extra element 1:\n['o']\n\n- [['o'], ['o'], ['o']]\n?      -  -   -  -\n\n+ [['o', 'o', 'o']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_before_emulation_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x'], ['o'], ['o', 'x'], ['o'], ['o']] != [['x', 'o', 'o'], ['x', 'o', 'o']]\n\nFirst differing element 0:\n['x']\n['x', 'o', 'o']\n\nFirst list contains 3 additional elements.\nFirst extra element 2:\n['o', 'x']\n\n- [['x'], ['o'], ['o', 'x'], ['o'], ['o']]\n+ [['x', 'o', 'o'], ['x', 'o', 'o']]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a'], [',', 'b'], [',', 'c'], [',', 'd']] != [['a', ','], ['b', ','], ['c', ','], ['d']]\n\nFirst differing element 0:\n['a']\n['a', ',']\n\n- [['a'], [',', 'b'], [',', 'c'], [',', 'd']]\n?      -  -        -  -        -  -\n\n+ [['a', ','], ['b', ','], ['c', ','], ['d']]\n?           +  +        +  +        +  +\n : ('a,b,c,d', <function SplitWhenTests.test_max_split.<locals>.<lambda> at 0x10be5fd80>, -1)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_when",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_when from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-Kj2HCx/more_itertools/more.py:1700 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25344.10329199955
+    },
+    {
+      "mutantId": "m-7d541ad281ea1778a1a2e7cd",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_after_emulation_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x'], ['o', 'o', 'x', 'o', 'o']] != [['x'], ['o', 'o', 'x'], ['o', 'o']]\n\nFirst differing element 1:\n['o', 'o', 'x', 'o', 'o']\n['o', 'o', 'x']\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n['o', 'o']\n\n- [['x'], ['o', 'o', 'x', 'o', 'o']]\n+ [['x'], ['o', 'o', 'x'], ['o', 'o']]\n?                       +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_before_emulation_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o', 'o'], ['x', 'o', 'o', 'x']] != [['o', 'o'], ['x', 'o', 'o'], ['x']]\n\nFirst differing element 1:\n['x', 'o', 'o', 'x']\n['x', 'o', 'o']\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n['x']\n\n- [['o', 'o'], ['x', 'o', 'o', 'x']]\n+ [['o', 'o'], ['x', 'o', 'o'], ['x']]\n?                            +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ','], ['b', ',', 'c', ',', 'd']] != [['a', ','], ['b', ','], ['c', ','], ['d']]\n\nFirst differing element 1:\n['b', ',', 'c', ',', 'd']\n['b', ',']\n\nSecond list contains 2 additional elements.\nFirst extra element 2:\n['c', ',']\n\n- [['a', ','], ['b', ',', 'c', ',', 'd']]\n+ [['a', ','], ['b', ','], ['c', ','], ['d']]\n?                       +  +        +  +\n : ('a,b,c,d', <function SplitWhenTests.test_max_split.<locals>.<lambda> at 0x106a16a20>, -1)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_when",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_when from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-PN8o6S/more_itertools/more.py:1700 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25216.078166998923
+    },
+    {
+      "mutantId": "m-2dfb7b8fc2fa84a276484969",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_after_emulation_starts_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['x'], ['o', 'o', 'x', 'o', 'o']] != [['x'], ['o', 'o', 'x'], ['o', 'o']]\n\nFirst differing element 1:\n['o', 'o', 'x', 'o', 'o']\n['o', 'o', 'x']\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n['o', 'o']\n\n- [['x'], ['o', 'o', 'x', 'o', 'o']]\n+ [['x'], ['o', 'o', 'x'], ['o', 'o']]\n?                       +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_before_emulation_ends_with_sep",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['o', 'o'], ['x', 'o', 'o', 'x']] != [['o', 'o'], ['x', 'o', 'o'], ['x']]\n\nFirst differing element 1:\n['x', 'o', 'o', 'x']\n['x', 'o', 'o']\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n['x']\n\n- [['o', 'o'], ['x', 'o', 'o', 'x']]\n+ [['o', 'o'], ['x', 'o', 'o'], ['x']]\n?                            +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ','], ['b', ',', 'c', ',', 'd']] != [['a', ','], ['b', ','], ['c', ','], ['d']]\n\nFirst differing element 1:\n['b', ',', 'c', ',', 'd']\n['b', ',']\n\nSecond list contains 2 additional elements.\nFirst extra element 2:\n['c', ',']\n\n- [['a', ','], ['b', ',', 'c', ',', 'd']]\n+ [['a', ','], ['b', ','], ['c', ','], ['d']]\n?                       +  +        +  +\n : ('a,b,c,d', <function SplitWhenTests.test_max_split.<locals>.<lambda> at 0x106eaea20>, -1)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_when",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_when from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-YcWQ6V/more_itertools/more.py:1700 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25382.73554199934
+    },
+    {
+      "mutantId": "m-47d8f2b2f17a8588e3fb0c4a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a'], [',', 'b'], [',', 'c', ',', 'd']] != [['a'], [',', 'b', ',', 'c', ',', 'd']]\n\nFirst differing element 1:\n[',', 'b']\n[',', 'b', ',', 'c', ',', 'd']\n\nFirst list contains 1 additional elements.\nFirst extra element 2:\n[',', 'c', ',', 'd']\n\n- [['a'], [',', 'b'], [',', 'c', ',', 'd']]\n?                  -  -\n\n+ [['a'], [',', 'b', ',', 'c', ',', 'd']] : ('a,b,c,d', <function SplitWhenTests.test_max_split.<locals>.<lambda> at 0x10b1edd00>, 1)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_when",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_when from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-5cnMTI/more_itertools/more.py:1700 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25080.740791000426
+    },
+    {
+      "mutantId": "m-2d8e4d0511147299176bbea8",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a'], [',', 'b'], [',', 'c'], [',', 'd']] != [['a'], [',', 'b', ',', 'c', ',', 'd']]\n\nFirst differing element 1:\n[',', 'b']\n[',', 'b', ',', 'c', ',', 'd']\n\nFirst list contains 2 additional elements.\nFirst extra element 2:\n[',', 'c']\n\n- [['a'], [',', 'b'], [',', 'c'], [',', 'd']]\n?                  -  -        -  -\n\n+ [['a'], [',', 'b', ',', 'c', ',', 'd']] : ('a,b,c,d', <function SplitWhenTests.test_max_split.<locals>.<lambda> at 0x108ea1d00>, 1)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_when",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_when from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-NAoqf0/more_itertools/more.py:1700 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25104.394749999046
+    },
+    {
+      "mutantId": "m-7eb3c8c03b9d52a093cfd6d8",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitWhenTests::test_max_split",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [['a', ','], ['b', ','], ['c', ','], ['d']] != [['a', ','], ['b', ','], ['c', ',', 'd']]\n\nFirst differing element 2:\n['c', ',']\n['c', ',', 'd']\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n['d']\n\n- [['a', ','], ['b', ','], ['c', ','], ['d']]\n?                                   -  -\n\n+ [['a', ','], ['b', ','], ['c', ',', 'd']] : ('a,b,c,d', <function SplitWhenTests.test_max_split.<locals>.<lambda> at 0x109709da0>, 2)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_when",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_when from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-4CcKb0/more_itertools/more.py:1700 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24613.477750003338
+    },
+    {
+      "mutantId": "m-ae488403a3265e74afb34a8f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_bool_in_sizes",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6, 7, 8, 9]] != [[1, 2, 3], [4], [5, 6], []]\n\nFirst differing element 0:\n[1, 2, 3, 4, 5, 6, 7, 8, 9]\n[1, 2, 3]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n[4]\n\n- [[1, 2, 3, 4, 5, 6, 7, 8, 9]]\n?                     ^^^^^^^\n\n+ [[1, 2, 3], [4], [5, 6], []]\n?          +  + +  +    +  ^\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_generator_iterable_integrity",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]] != [[0, 1], [2, 3, 4]]\n\nFirst differing element 0:\n[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n[0, 1]\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n[2, 3, 4]\n\n- [[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]]\n+ [[0, 1], [2, 3, 4]]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_generator_sizes_integrity",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6, 7, 8, 9]] != [[1], [2, 3], [4, 5, 6, 7, 8, 9]]\n\nFirst differing element 0:\n[1, 2, 3, 4, 5, 6, 7, 8, 9]\n[1]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n[2, 3]\n\n- [[1, 2, 3, 4, 5, 6, 7, 8, 9]]\n+ [[1], [2, 3], [4, 5, 6, 7, 8, 9]]\n?    +  +    +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_invalid_in_sizes",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_invalid_in_sizes_after_none",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6, 7, 8, 9]] != [[1, 2, 3], [4, 5, 6, 7], [8, 9]]\n\nFirst differing element 0:\n[1, 2, 3, 4, 5, 6, 7, 8, 9]\n[1, 2, 3]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n[4, 5, 6, 7]\n\n- [[1, 2, 3, 4, 5, 6, 7, 8, 9]]\n+ [[1, 2, 3], [4, 5, 6, 7], [8, 9]]\n?          +  +          +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_iterable_empty",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[]] != [[], [], []]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n[]\n\n- [[]]\n+ [[], [], []]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_iterable_empty_using_none",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[]] != [[], [], []]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n[]\n\n- [[]]\n+ [[], [], []]"
+        },
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_iterable_just_right",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6, 7, 8, 9]] != [[1, 2], [3, 4, 5], [6, 7, 8, 9]]\n\nFirst differing element 0:\n[1, 2, 3, 4, 5, 6, 7, 8, 9]\n[1, 2]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n[3, 4, 5]\n\n- [[1, 2, 3, 4, 5, 6, 7, 8, 9]]\n+ [[1, 2], [3, 4, 5], [6, 7, 8, 9]]\n?       +  +       +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_iterable_too_large",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6, 7, 8, 9]] != [[1, 2], [3, 4, 5], [6, 7]]\n\nFirst differing element 0:\n[1, 2, 3, 4, 5, 6, 7, 8, 9]\n[1, 2]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n[3, 4, 5]\n\n- [[1, 2, 3, 4, 5, 6, 7, 8, 9]]\n?                      ------\n\n+ [[1, 2], [3, 4, 5], [6, 7]]\n?       +  +       +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_iterable_too_small",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6, 7]] != [[1, 2], [3, 4, 5], [6, 7]]\n\nFirst differing element 0:\n[1, 2, 3, 4, 5, 6, 7]\n[1, 2]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n[3, 4, 5]\n\n- [[1, 2, 3, 4, 5, 6, 7]]\n+ [[1, 2], [3, 4, 5], [6, 7]]\n?       +  +       +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_iterable_too_small_extra",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6, 7]] != [[1, 2], [3, 4, 5], [6, 7], []]\n\nFirst differing element 0:\n[1, 2, 3, 4, 5, 6, 7]\n[1, 2]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n[3, 4, 5]\n\n- [[1, 2, 3, 4, 5, 6, 7]]\n+ [[1, 2], [3, 4, 5], [6, 7], []]\n?       +  +       +  +     +++ +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_using_none_mid_sizes",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6, 7, 8, 9]] != [[1, 2], [3, 4, 5], [6, 7, 8, 9]]\n\nFirst differing element 0:\n[1, 2, 3, 4, 5, 6, 7, 8, 9]\n[1, 2]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n[3, 4, 5]\n\n- [[1, 2, 3, 4, 5, 6, 7, 8, 9]]\n+ [[1, 2], [3, 4, 5], [6, 7, 8, 9]]\n?       +  +       +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_using_none_with_leftover",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6, 7, 8, 9]] != [[1, 2], [3, 4, 5], [6, 7, 8, 9]]\n\nFirst differing element 0:\n[1, 2, 3, 4, 5, 6, 7, 8, 9]\n[1, 2]\n\nSecond list contains 2 additional elements.\nFirst extra element 1:\n[3, 4, 5]\n\n- [[1, 2, 3, 4, 5, 6, 7, 8, 9]]\n+ [[1, 2], [3, 4, 5], [6, 7, 8, 9]]\n?       +  +       +  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::SplitIntoTests::test_using_none_without_leftover",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6, 7, 8, 9]] != [[1, 2], [3, 4, 5], [6, 7, 8, 9], []]\n\nFirst differing element 0:\n[1, 2, 3, 4, 5, 6, 7, 8, 9]\n[1, 2]\n\nSecond list contains 3 additional elements.\nFirst extra element 1:\n[3, 4, 5]\n\n- [[1, 2, 3, 4, 5, 6, 7, 8, 9]]\n+ [[1, 2], [3, 4, 5], [6, 7, 8, 9], []]\n?       +  +       +  +           +++ +\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.split_into",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.split_into from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-2uuT3c/more_itertools/more.py:1747 (4 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26900.74820799753
+    },
+    {
+      "mutantId": "m-b276a8199885387c89367bb9",
+      "outcome": "invalid",
+      "reason": "the test process crashed",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 94139.08745899796
+    },
+    {
+      "mutantId": "m-d2ee7e103fc6145561f82ea3",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PaddedTest::test_invalid_n",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::PaddedTest::test_next_multiple",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        },
+        {
+          "testId": "tests/test_more.py::PaddedTest::test_valid_n",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.padded",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.padded from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-XZzbdd/more_itertools/more.py:1792 (4 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 28205.53925099969
+    },
+    {
+      "mutantId": "m-80943ec1a0acd7ce0f67799a",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12902.086957998574
+    },
+    {
+      "mutantId": "m-41f5726279b137358844abd5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PaddedTest::test_invalid_n",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::PaddedTest::test_next_multiple",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        },
+        {
+          "testId": "tests/test_more.py::PaddedTest::test_valid_n",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.padded",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.padded from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-8kZnWn/more_itertools/more.py:1792 (4 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25267.587625000626
+    },
+    {
+      "mutantId": "m-c06423c2a758bacc80b129c1",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PaddedTest::test_invalid_n",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24879.908583000302
+    },
+    {
+      "mutantId": "m-8525da55009b0242514e869b",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12648.984124999493
+    },
+    {
+      "mutantId": "m-8833abedc3ecd8daf43f622b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PaddedTest::test_next_multiple",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 2, 3, 4, 5, 6] != [1, 2, 3, 4, 5, 6, None, None]\n\nSecond list contains 2 additional elements.\nFirst extra element 6:\nNone\n\n- [1, 2, 3, 4, 5, 6]\n+ [1, 2, 3, 4, 5, 6, None, None]\n?                  ++++++++++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::PaddedTest::test_valid_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 2, 3, 4, 5, None, None, None] != [1, 2, 3, 4, 5]\n\nFirst list contains 3 additional elements.\nFirst extra element 5:\nNone\n\n- [1, 2, 3, 4, 5, None, None, None]\n+ [1, 2, 3, 4, 5]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.padded",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.padded from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-6VEzPe/more_itertools/more.py:1792 (4 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25393.12529199943
+    },
+    {
+      "mutantId": "m-57dfec606a2f1f949454bc9c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PaddedTest::test_next_multiple",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 2, 3, 4, 5, 6, None, None, None, None] != [1, 2, 3, 4, 5, 6]\n\nFirst list contains 4 additional elements.\nFirst extra element 6:\nNone\n\n- [1, 2, 3, 4, 5, 6, None, None, None, None]\n+ [1, 2, 3, 4, 5, 6]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.padded",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.padded from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-zWBK4W/more_itertools/more.py:1792 (4 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24629.45824899897
+    },
+    {
+      "mutantId": "m-e8a046712fe38ece5c093d9a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::RepeatLastTests::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['0', '1', '2', '3', '4', None, None, None, None, None] != ['0', '1', '2', '3', '4', '4', '4', '4', '4', '4']\n\nFirst differing element 5:\nNone\n'4'\n\n- ['0', '1', '2', '3', '4', None, None, None, None, None]\n+ ['0', '1', '2', '3', '4', '4', '4', '4', '4', '4']"
+        },
+        {
+          "testId": "tests/test_more.py::RepeatLastTests::test_default_value",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [<object object at 0x1021e1fd0>, <object o[49 chars]fd0>] != ['3', '3', '3']\n\nFirst differing element 0:\n<object object at 0x1021e1fd0>\n'3'\n\n+ ['3', '3', '3']\n- [<object object at 0x1021e1fd0>,\n-  <object object at 0x1021e1fd0>,\n-  <object object at 0x1021e1fd0>]"
+        },
+        {
+          "testId": "tests/test_more.py::RepeatLastTests::test_empty_iterable",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [<object object at 0x1021e1fd0>, <object o[49 chars]fd0>] != [None, None, None]\n\nFirst differing element 0:\n<object object at 0x1021e1fd0>\nNone\n\n+ [None, None, None]\n- [<object object at 0x1021e1fd0>,\n-  <object object at 0x1021e1fd0>,\n-  <object object at 0x1021e1fd0>]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.repeat_last",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.repeat_last from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-vigj4m/more_itertools/more.py:1846 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24901.070374000818
+    },
+    {
+      "mutantId": "m-86e4b3b64c678ba0c6baae84",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistributeTest::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        },
+        {
+          "testId": "tests/test_more.py::DistributeTest::test_invalid_n",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::DistributeTest::test_large_n",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distribute",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distribute from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-prDHv7/more_itertools/more.py:1865 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25151.65070900321
+    },
+    {
+      "mutantId": "m-7080011ab733d1a70484d546",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistributeTest::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24591.681415997446
+    },
+    {
+      "mutantId": "m-cfdbc0bb2a4ab3fad166528b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistributeTest::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        },
+        {
+          "testId": "tests/test_more.py::DistributeTest::test_invalid_n",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::DistributeTest::test_large_n",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.distribute",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.distribute from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b009/work/existing-1-h8s4rZ/more_itertools/more.py:1865 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25383.299125999212
+    },
+    {
+      "mutantId": "m-c3b8a40573a22ee59976ce25",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistributeTest::test_invalid_n",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24506.70254099369
+    },
+    {
+      "mutantId": "m-be13900d632e7c78247fec61",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DistributeTest::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24682.516583003104
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-4631e20cf24709021f47f96e",
+      "kind": "boolean-operand-removal",
+      "file": "more_itertools/more.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-80943ec1a0acd7ce0f67799a",
+      "kind": "comparison",
+      "file": "more_itertools/more.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-8525da55009b0242514e869b",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

@@ -1,0 +1,10 @@
+{
+  "expected": {
+    "campaign": "rehearsal-001",
+    "experiments": { "mutants": 120, "killed": 94, "survived": 25, "uncertain": 0, "invalid": 1 },
+    "modelCalls": { "total": 3 },
+    "acceptedTests": { "total": 1 },
+    "exclusions": { "ran": 0 }
+  },
+  "notRecomputable": []
+}

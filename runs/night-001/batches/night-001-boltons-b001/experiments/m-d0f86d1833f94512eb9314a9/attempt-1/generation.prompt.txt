@@ -1,0 +1,140 @@
+Write only Python pytest code for one NEW test file. No markdown and no explanation.
+
+The existing tests of boltons.iterutils.backoff_iter miss one documented rule. Write the smallest regression test that fails if the rule is broken.
+
+RULE: The current, documented behaviour is correct, but the existing tests also pass after this change, which breaks it. The new test must fail after it.
+--- a/boltons/iterutils.py
++++ b/boltons/iterutils.py
+@@ -697,7 +697,7 @@
+         else:
+             count = 1 + math.ceil(math.log(stop/denom, factor))
+             count = count if start else count + 1
+-    if count != 'repeat' and count < 0:
++    if count != 'repeat' and count < -1:
+         raise ValueError('count must be positive or "repeat", not %r' % count)
+     if jitter:
+         jitter = float(jitter)
+
+
+Import only public names defined in boltons.iterutils, using "from boltons.iterutils import ...", and pytest if needed.
+
+Define one or more undecorated test_ functions without arguments. Use plain assert statements, or "with pytest.raises(SomeError):" around exactly one statement.
+
+No other imports, fixtures, marks, skips, xfail, classes, helper functions, private names, files, network or printing.
+
+The current source is correct: every test must pass on it. Do not propose source changes.
+
+Do not use tools, delegate, run commands, modify files or call another agent.
+
+SOURCE:
+
+def backoff_iter(start, stop, count=None, factor=2.0, jitter=False):
+    """Generates a sequence of geometrically-increasing floats, suitable
+    for usage with `exponential backoff`_. Starts with *start*,
+    increasing by *factor* until *stop* is reached, optionally
+    stopping iteration once *count* numbers are yielded. *factor*
+    defaults to 2. In general retrying with properly-configured
+    backoff creates a better-behaved component for a larger service
+    ecosystem.
+
+    .. _exponential backoff: https://en.wikipedia.org/wiki/Exponential_backoff
+
+    >>> list(backoff_iter(1.0, 10.0, count=5))
+    [1.0, 2.0, 4.0, 8.0, 10.0]
+    >>> list(backoff_iter(1.0, 10.0, count=8))
+    [1.0, 2.0, 4.0, 8.0, 10.0, 10.0, 10.0, 10.0]
+    >>> list(backoff_iter(0.25, 100.0, factor=10))
+    [0.25, 2.5, 25.0, 100.0]
+
+    A simplified usage example:
+
+    .. code-block:: python
+
+      for timeout in backoff_iter(0.25, 5.0):
+          try:
+              res = network_call()
+              break
+          except Exception as e:
+              log(e)
+              time.sleep(timeout)
+
+    An enhancement for large-scale systems would be to add variation,
+    or *jitter*, to timeout values. This is done to avoid a thundering
+    herd on the receiving end of the network call.
+
+    Finally, for *count*, the special value ``'repeat'`` can be passed to
+    continue yielding indefinitely.
+
+    Args:
+
+        start (float): Positive number for baseline.
+        stop (float): Positive number for maximum.
+        count (int): Number of steps before stopping
+            iteration. Defaults to the number of steps between *start* and
+            *stop*. Pass the string, `'repeat'`, to continue iteration
+            indefinitely.
+        factor (float): Rate of exponential increase. Defaults to `2.0`,
+            e.g., `[1, 2, 4, 8, 16]`.
+        jitter (float): A factor between `-1.0` and `1.0`, used to
+            uniformly randomize and thus spread out timeouts in a distributed
+            system, avoiding rhythm effects. Positive values use the base
+            backoff curve as a maximum, negative values use the curve as a
+            minimum. Set to 1.0 or `True` for a jitter approximating
+            Ethernet's time-tested backoff solution. Defaults to `False`.
+
+    """
+    start = float(start)
+    stop = float(stop)
+    factor = float(factor)
+    if start < 0.0:
+        raise ValueError('expected start >= 0, not %r' % start)
+    if factor < 1.0:
+        raise ValueError('expected factor >= 1.0, not %r' % factor)
+    if stop == 0.0:
+        raise ValueError('expected stop >= 0')
+    if stop < start:
+        raise ValueError('expected stop >= start, not %r' % stop)
+    if count is None:
+        denom = start if start else min(stop, 1.0)
+        if factor == 1.0:
+            if start != stop:
+                raise ValueError('expected factor > 1.0 when count is None'
+                                 ' and start != stop, not %r' % factor)
+            count = 1
+        else:
+            count = 1 + math.ceil(math.log(stop/denom, factor))
+            count = count if start else count + 1
+    if count != 'repeat' and count < 0:
+        raise ValueError('count must be positive or "repeat", not %r' % count)
+    if jitter:
+        jitter = float(jitter)
+        if not (-1.0 <= jitter <= 1.0):
+            raise ValueError('expected jitter -1 <= j <= 1, not: %r' % jitter)
+
+    cur, i = start, 0
+    while count == 'repeat' or i < count:
+        if not jitter:
+            cur_ret = cur
+        elif jitter:
+            cur_ret = cur - (cur * jitter * random.random())
+        yield cur_ret
+        i += 1
+        if cur == 0:
+            cur = 1
+        elif cur < stop:
+            cur *= factor
+        if cur > stop:
+            cur = stop
+    return
+
+EXISTING TESTS:
+
+def test_backoff_repeat():
+    from boltons.iterutils import backoff_iter
+
+    fives = []
+    for val in backoff_iter(5, 5, count='repeat'):
+        fives.append(val)
+        if len(fives) >= 1000:
+            break
+    assert fives == [5] * 1000

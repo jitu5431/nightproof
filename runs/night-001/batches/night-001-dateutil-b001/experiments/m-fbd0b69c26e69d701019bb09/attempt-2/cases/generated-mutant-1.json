@@ -1,0 +1,79 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "3cf8695fe06a6dc2985c580fcee1febb25e3ecac706906379b2be8e6fe3ca11a",
+  "selection": [
+    "tests/test_nightproof_fbd0b69c26e6.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b001/experiments/m-fbd0b69c26e69d701019bb09/attempt-2/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_nightproof_fbd0b69c26e6.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b001/work/generated-mutant-1-6H7FXg",
+    "startedAt": "2026-12-23T01:18:38.004Z",
+    "finishedAt": "2026-12-23T01:18:38.192Z",
+    "durationMs": 188.16954200156033,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________ test_easter_western_epact_28_with_low_golden_number ______________\ntests/test_nightproof_fbd0b69c26e6.py:5: in test_easter_western_epact_28_with_low_golden_number\n    assert easter(1810).isoformat() == \"1810-04-22\"\n           ^^^^^^^^^^^^\nsrc/dateutil/easter.py:80: in easter\n    i = h - (h//28)/(1 - (h//28)*(29//(h + 1))*((21 - g)//11))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   ZeroDivisionError: division by zero\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_fbd0b69c26e6.py::test_easter_western_epact_28_with_low_golden_number\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "8f6d8897df6506298c4a03628a4b48c6461ae5b2782eb94d9c40552f00ee0773"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "4d28d2ca1742c12eec605604e8857c39306306fbc9e45beff425e1d2a7fdc00c",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "dateutil": "src/dateutil/__init__.py",
+      "dateutil._tzdata_impl": "src/dateutil/_tzdata_impl.py",
+      "dateutil.easter": "src/dateutil/easter.py",
+      "dateutil.tz": "src/dateutil/tz/__init__.py",
+      "dateutil.tz._common": "src/dateutil/tz/_common.py",
+      "dateutil.tz._factories": "src/dateutil/tz/_factories.py",
+      "dateutil.tz._tzfile": "src/dateutil/tz/_tzfile.py",
+      "dateutil.tz._tzpath": "src/dateutil/tz/_tzpath.py",
+      "dateutil.tz.tz": "src/dateutil/tz/tz.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_fbd0b69c26e6.py::test_easter_western_epact_28_with_low_golden_number",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "ZeroDivisionError",
+        "exceptionMessage": "division by zero",
+        "path": "src/dateutil/easter.py",
+        "line": 80,
+        "testLine": 5
+      }
+    ]
+  },
+  "elapsedMs": 279.9320410005748
+}

@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-20aee3cc940a952c4f185f73",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_20aee3cc940a.py::test_getitem_caches_only_up_to_given_index",
+      "exceptionType": "AssertionError",
+      "message": "assert 5 == 3\n +  where 5 = next(<range_iterator object at 0x10daac450>)"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 25076.613749000244
+}

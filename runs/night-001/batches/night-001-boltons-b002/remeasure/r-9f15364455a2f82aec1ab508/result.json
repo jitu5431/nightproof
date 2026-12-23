@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-68c036fa328989173cb580cc",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_68c036fa3289.py::test_get_zscore_returns_fractional_value",
+      "exceptionType": "AssertionError",
+      "message": "assert 0.0 == 0.5\n +  where 0.0 = get_zscore(3)\n +    where get_zscore = <boltons.statsutils.Stats object at 0x10c0d1550>.get_zscore"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4539.567540999502
+}

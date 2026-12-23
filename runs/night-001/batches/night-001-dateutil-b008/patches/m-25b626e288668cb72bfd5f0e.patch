@@ -1,0 +1,8 @@
+--- /dev/null
++++ b/tests/test_nightproof_25b626e28866.py
+@@ -0,0 +1,5 @@
++from dateutil.parser._parser import parse
++
++
++def test_single_zero_padded_year_is_resolved_as_year():
++    assert parse("0015-").year == 15

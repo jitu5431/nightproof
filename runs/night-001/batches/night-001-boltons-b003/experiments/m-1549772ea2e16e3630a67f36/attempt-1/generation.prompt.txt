@@ -1,0 +1,39 @@
+Write only Python pytest code for one NEW test file. No markdown and no explanation.
+
+The existing tests of boltons.iterutils._validate_positive_int miss one documented rule. Write the smallest regression test that fails if the rule is broken.
+
+RULE: The current, documented behaviour is correct, but the existing tests also pass after this change, which breaks it. The new test must fail after it.
+--- a/boltons/iterutils.py
++++ b/boltons/iterutils.py
+@@ -310,7 +310,7 @@
+ 
+ def _validate_positive_int(value, name, strictly_positive=True):
+     value = int(value)
+-    if value < 0 or (strictly_positive and value == 0):
++    if (value < 0 and ((strictly_positive and value == 0))):
+         raise ValueError('expected a positive integer ' + name)
+     return value
+ 
+
+
+Import only public names defined in boltons.iterutils, using "from boltons.iterutils import ...", and pytest if needed.
+
+Define one or more undecorated test_ functions without arguments. Use plain assert statements, or "with pytest.raises(SomeError):" around exactly one statement.
+
+No other imports, fixtures, marks, skips, xfail, classes, helper functions, private names, files, network or printing.
+
+The current source is correct: every test must pass on it. Do not propose source changes.
+
+Do not use tools, delegate, run commands, modify files or call another agent.
+
+SOURCE:
+
+def _validate_positive_int(value, name, strictly_positive=True):
+    value = int(value)
+    if value < 0 or (strictly_positive and value == 0):
+        raise ValueError('expected a positive integer ' + name)
+    return value
+
+EXISTING TESTS:
+
+(none mention this code)

@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "121f1d209b2a41c4646dbc5fb3f25aa1aa19e2dfc56779c02327005a1da7f589",
+  "selection": [
+    "tests/test_nightproof_b358d728d176.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/experiments/m-b358d728d176c79928c14c41/attempt-1/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_b358d728d176.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b001/work/generated-mutant-1-ic3pLe",
+    "startedAt": "2026-12-22T21:55:53.593Z",
+    "finishedAt": "2026-12-22T21:55:53.762Z",
+    "durationMs": 169.10770900000352,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________ test_backoff_iter_positive_jitter_stays_within_base_curve ___________\ntests/test_nightproof_b358d728d176.py:8: in test_backoff_iter_positive_jitter_stays_within_base_curve\n    assert all(0.0 <= value <= base for value in values)\nE   assert False\nE    +  where False = all(<generator object test_backoff_iter_positive_jitter_stays_within_base_curve.<locals>.<genexpr> at 0x108aae5e0>)\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_b358d728d176.py::test_backoff_iter_positive_jitter_stays_within_base_curve\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "388f84cf1f882254d152125704c00b709d054ec96f8782b707270e6a421a8262"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "3dbd60db7dad27278f1e01d0b35e7cc5890e50c992693b8bbdf3582e280ba6f5",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.iterutils": "boltons/iterutils.py",
+      "boltons.typeutils": "boltons/typeutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_b358d728d176.py::test_backoff_iter_positive_jitter_stays_within_base_curve",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert False\n +  where False = all(<generator object test_backoff_iter_positive_jitter_stays_within_base_curve.<locals>.<genexpr> at 0x108aae5e0>)",
+        "path": "tests/test_nightproof_b358d728d176.py",
+        "line": 8,
+        "testLine": 8
+      }
+    ]
+  },
+  "elapsedMs": 263.9598339999793
+}

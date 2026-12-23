@@ -1,0 +1,79 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "b8fe0c2d12a99d97d0634ac3826e825ce375a9a8f2b2faf20fc4ddaff3e2fce9",
+  "selection": [
+    "tests/test_nightproof_b7c418a457a8.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-dateutil-b001/experiments/m-b7c418a457a8c267f40ecaac/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_nightproof_b7c418a457a8.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/rehearsal-001-dateutil-b001/work/generated-mutant-2-810pSl",
+    "startedAt": "2026-12-22T21:18:43.699Z",
+    "finishedAt": "2026-12-22T21:18:43.887Z",
+    "durationMs": 188.34579099999974,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________ test_weekdays_with_same_n_but_different_day_are_not_equal ___________\ntests/test_nightproof_b7c418a457a8.py:5: in test_weekdays_with_same_n_but_different_day_are_not_equal\n    assert (weekday(0, 1) == weekday(1, 1)) is False\nE   assert (MO(+1) == TU(+1)) is False\nE    +  where MO(+1) = weekday(0, 1)\nE    +  and   TU(+1) = weekday(1, 1)\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_b7c418a457a8.py::test_weekdays_with_same_n_but_different_day_are_not_equal\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "ebd4f8665a072c4692a79c78b057cdfd74167e659668b54251057e4a346b54c6"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "fcba98e6087fcd852b8257c99b0ff8ab2ddea1873a59eeaeedfd692bc9a9aea1",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "dateutil": "src/dateutil/__init__.py",
+      "dateutil._common": "src/dateutil/_common.py",
+      "dateutil._tzdata_impl": "src/dateutil/_tzdata_impl.py",
+      "dateutil.tz": "src/dateutil/tz/__init__.py",
+      "dateutil.tz._common": "src/dateutil/tz/_common.py",
+      "dateutil.tz._factories": "src/dateutil/tz/_factories.py",
+      "dateutil.tz._tzfile": "src/dateutil/tz/_tzfile.py",
+      "dateutil.tz._tzpath": "src/dateutil/tz/_tzpath.py",
+      "dateutil.tz.tz": "src/dateutil/tz/tz.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_b7c418a457a8.py::test_weekdays_with_same_n_but_different_day_are_not_equal",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert (MO(+1) == TU(+1)) is False\n +  where MO(+1) = weekday(0, 1)\n +  and   TU(+1) = weekday(1, 1)",
+        "path": "tests/test_nightproof_b7c418a457a8.py",
+        "line": 5,
+        "testLine": 5
+      }
+    ]
+  },
+  "elapsedMs": 268.38845800000126
+}

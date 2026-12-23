@@ -1,0 +1,19 @@
+{
+  "mutantId": "m-1549772ea2e16e3630a67f36",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_050f102a2d1d.py::test_chunked_zero_size_raises_value_error",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    },
+    {
+      "testId": "tests/test_nightproof_1549772ea2e1.py::test_chunked_rejects_zero_size",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4347.08708300069
+}

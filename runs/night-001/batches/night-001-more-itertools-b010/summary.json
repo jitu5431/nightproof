@@ -1,0 +1,1113 @@
+{
+  "runId": "night-001-more-itertools-b010",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T05:00:13.924Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 32,
+    "survived": 8,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 24904.190082997084,
+  "p90Ms": 25642.302707999945,
+  "survivalRate": 0.2,
+  "results": [
+    {
+      "mutantId": "m-7715a479b2522693552da0dc",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_default",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(1, 0, 1), (2, 1, 2), (3, 2, 3)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3)]\n\nFirst differing element 0:\n(1, 0, 1)\n(None, 0, 1)\n\n- [(1, 0, 1), (2, 1, 2), (3, 2, 3)]\n+ [(None, 0, 1), (0, 1, 2), (1, 2, 3)]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.stagger",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.stagger from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-TR70sx/more_itertools/more.py:1902 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24553.773833002895
+    },
+    {
+      "mutantId": "m-38bdbb25ae3d56ce32c219e4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_default",
+          "exceptionType": "ValueError",
+          "message": "Number of iterables and offsets didn't match"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_longest",
+          "exceptionType": "ValueError",
+          "message": "Number of iterables and offsets didn't match"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_offsets",
+          "exceptionType": "ValueError",
+          "message": "Number of iterables and offsets didn't match"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_longest",
+          "exceptionType": "ValueError",
+          "message": "Number of iterables and offsets didn't match"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_mismatch",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_shortest",
+          "exceptionType": "ValueError",
+          "message": "Number of iterables and offsets didn't match"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.stagger",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.stagger from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-lcGKs7/more_itertools/more.py:1902 (3 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.zip_offset",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.zip_offset from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-lcGKs7/more_itertools/more.py:1930 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25614.84479200095
+    },
+    {
+      "mutantId": "m-39467aeb19a1ac4c96de3066",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_default",
+          "exceptionType": "ValueError",
+          "message": "Number of iterables and offsets didn't match"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_longest",
+          "exceptionType": "ValueError",
+          "message": "Number of iterables and offsets didn't match"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_offsets",
+          "exceptionType": "ValueError",
+          "message": "Number of iterables and offsets didn't match"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_longest",
+          "exceptionType": "ValueError",
+          "message": "Number of iterables and offsets didn't match"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_mismatch",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_shortest",
+          "exceptionType": "ValueError",
+          "message": "Number of iterables and offsets didn't match"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.stagger",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.stagger from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-LMR8wf/more_itertools/more.py:1902 (3 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.zip_offset",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.zip_offset from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-LMR8wf/more_itertools/more.py:1930 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25422.070292003453
+    },
+    {
+      "mutantId": "m-dd1d802afeb1a81385e1d489",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_default",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3)]\n\nFirst differing element 0:\n(0, 0, 0)\n(None, 0, 1)\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n(3, 3, 3)\n\n- [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)]\n+ [(None, 0, 1), (0, 1, 2), (1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]\n\nFirst differing element 0:\n(0, 0, 0)\n('', 0, 1)\n\nSecond list contains 1 additional elements.\nFirst extra element 4:\n(3, '', '')\n\n- [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)]\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_offsets",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)] != [('', 0, 2), ('', 1, 3)]\n\nFirst differing element 0:\n(0, 0, 0)\n('', 0, 2)\n\nFirst list contains 2 additional elements.\nFirst extra element 2:\n(2, 2, 2)\n\n- [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)]\n+ [('', 0, 2), ('', 1, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)[58 chars], 7)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3), (2, 3,[41 chars], 7)]\n\nFirst differing element 0:\n(0, 0, 0)\n(None, 0, 1)\n\nFirst list contains 1 additional elements.\nFirst extra element 7:\n(None, None, 7)\n\n+ [(None, 0, 1),\n- [(0, 0, 0),\n-  (1, 1, 1),\n-  (2, 2, 2),\n?   ^  ^\n\n+  (0, 1, 2),\n?   ^  ^\n\n-  (3, 3, 3),\n?   ^  ^\n\n+  (1, 2, 3),\n?   ^  ^\n\n-  (None, 4, 4),\n+  (2, 3, 4),\n+  (3, 4, 5),\n-  (None, 5, 5),\n?            ^\n\n+  (None, 5"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_shortest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nFirst differing element 0:\n(0, 0, 0)\n('', 0, 1)\n\nSecond list contains 1 additional elements.\nFirst extra element 4:\n(3, 4, 5)\n\n- [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)]\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.stagger",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.stagger from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-3NAQs7/more_itertools/more.py:1902 (3 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.zip_offset",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.zip_offset from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-3NAQs7/more_itertools/more.py:1930 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26076.93187500164
+    },
+    {
+      "mutantId": "m-17ba07132a4c5bbf8a6e86bd",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12336.435750000179
+    },
+    {
+      "mutantId": "m-7cf4cf6df2ad355d1968bffb",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_default",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3)]\n\nFirst differing element 0:\n(0, 0, 0)\n(None, 0, 1)\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n(3, 3, 3)\n\n- [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)]\n+ [(None, 0, 1), (0, 1, 2), (1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]\n\nFirst differing element 0:\n(0, 0, 0)\n('', 0, 1)\n\nSecond list contains 1 additional elements.\nFirst extra element 4:\n(3, '', '')\n\n- [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)]\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_offsets",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)] != [('', 0, 2), ('', 1, 3)]\n\nFirst differing element 0:\n(0, 0, 0)\n('', 0, 2)\n\nFirst list contains 2 additional elements.\nFirst extra element 2:\n(2, 2, 2)\n\n- [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)]\n+ [('', 0, 2), ('', 1, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)[58 chars], 7)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3), (2, 3,[41 chars], 7)]\n\nFirst differing element 0:\n(0, 0, 0)\n(None, 0, 1)\n\nFirst list contains 1 additional elements.\nFirst extra element 7:\n(None, None, 7)\n\n+ [(None, 0, 1),\n- [(0, 0, 0),\n-  (1, 1, 1),\n-  (2, 2, 2),\n?   ^  ^\n\n+  (0, 1, 2),\n?   ^  ^\n\n-  (3, 3, 3),\n?   ^  ^\n\n+  (1, 2, 3),\n?   ^  ^\n\n-  (None, 4, 4),\n+  (2, 3, 4),\n+  (3, 4, 5),\n-  (None, 5, 5),\n?            ^\n\n+  (None, 5"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_shortest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nFirst differing element 0:\n(0, 0, 0)\n('', 0, 1)\n\nSecond list contains 1 additional elements.\nFirst extra element 4:\n(3, 4, 5)\n\n- [(0, 0, 0), (1, 1, 1), (2, 2, 2), (3, 3, 3)]\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.stagger",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.stagger from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-9hJ50P/more_itertools/more.py:1902 (3 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.zip_offset",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.zip_offset from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-9hJ50P/more_itertools/more.py:1930 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25535.52304200083
+    },
+    {
+      "mutantId": "m-ff8477a28a869d849a009b2c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_default",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 1), (1, 1, 2), (2, 2, 3)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3)]\n\nFirst differing element 0:\n(0, 0, 1)\n(None, 0, 1)\n\n- [(0, 0, 1), (1, 1, 2), (2, 2, 3)]\n+ [(None, 0, 1), (0, 1, 2), (1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 1), (1, 1, 2), (2, 2, 3), (3, 3, '')] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]\n\nFirst differing element 0:\n(0, 0, 1)\n('', 0, 1)\n\nSecond list contains 1 additional elements.\nFirst extra element 4:\n(3, '', '')\n\n- [(0, 0, 1), (1, 1, 2), (2, 2, 3), (3, 3, '')]\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_offsets",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('', 0), ('', 1), (0, 2), (1, 3)] != [('', ''), ('', 0), (0, 1), (1, 2), (2, 3)]\n\nFirst differing element 0:\n('', 0)\n('', '')\n\nSecond list contains 1 additional elements.\nFirst extra element 4:\n(2, 3)\n\n- [('', 0), ('', 1), (0, 2), (1, 3)]\n?       ^             ^       ^\n\n+ [('', ''), ('', 0), (0, 1), (1, 2), (2, 3)]\n?       ^^        ++++++++     ^       ^\n"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 1), (1, 1, 2), (2, 2, 3), (3, 3, 4)[41 chars], 7)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3), (2, 3,[41 chars], 7)]\n\nFirst differing element 0:\n(0, 0, 1)\n(None, 0, 1)\n\n- [(0, 0, 1),\n+ [(None, 0, 1),\n+  (0, 1, 2),\n-  (1, 1, 2),\n?      ^  ^\n\n+  (1, 2, 3),\n?      ^  ^\n\n-  (2, 2, 3),\n?      ^  ^\n\n+  (2, 3, 4),\n?      ^  ^\n\n-  (3, 3, 4),\n?      ^  ^\n\n+  (3, 4, 5),\n?      ^  ^\n\n-  (None, 4, 5),\n   (None, 5, 6),\n   (None, None, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_shortest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 1), (1, 1, 2), (2, 2, 3), (3, 3, 4)] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nFirst differing element 0:\n(0, 0, 1)\n('', 0, 1)\n\nSecond list contains 1 additional elements.\nFirst extra element 4:\n(3, 4, 5)\n\n- [(0, 0, 1), (1, 1, 2), (2, 2, 3), (3, 3, 4)]\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.stagger",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.stagger from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-JOZeoS/more_itertools/more.py:1902 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25722.94137499854
+    },
+    {
+      "mutantId": "m-c69a1d5967ef82b6199d4ea1",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12736.556625001132
+    },
+    {
+      "mutantId": "m-9676f19ebc87fee808b360bc",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_default",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 1), (1, 1, 2), (2, 2, 3)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3)]\n\nFirst differing element 0:\n(0, 0, 1)\n(None, 0, 1)\n\n- [(0, 0, 1), (1, 1, 2), (2, 2, 3)]\n+ [(None, 0, 1), (0, 1, 2), (1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 1), (1, 1, 2), (2, 2, 3), (3, 3, '')] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]\n\nFirst differing element 0:\n(0, 0, 1)\n('', 0, 1)\n\nSecond list contains 1 additional elements.\nFirst extra element 4:\n(3, '', '')\n\n- [(0, 0, 1), (1, 1, 2), (2, 2, 3), (3, 3, '')]\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_offsets",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 2), (1, 1, 3)] != [('', 0, 2), ('', 1, 3)]\n\nFirst differing element 0:\n(0, 0, 2)\n('', 0, 2)\n\n- [(0, 0, 2), (1, 1, 3)]\n+ [('', 0, 2), ('', 1, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 1), (1, 1, 2), (2, 2, 3), (3, 3, 4)[41 chars], 7)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3), (2, 3,[41 chars], 7)]\n\nFirst differing element 0:\n(0, 0, 1)\n(None, 0, 1)\n\n- [(0, 0, 1),\n+ [(None, 0, 1),\n+  (0, 1, 2),\n-  (1, 1, 2),\n?      ^  ^\n\n+  (1, 2, 3),\n?      ^  ^\n\n-  (2, 2, 3),\n?      ^  ^\n\n+  (2, 3, 4),\n?      ^  ^\n\n-  (3, 3, 4),\n?      ^  ^\n\n+  (3, 4, 5),\n?      ^  ^\n\n-  (None, 4, 5),\n   (None, 5, 6),\n   (None, None, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_shortest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 0, 1), (1, 1, 2), (2, 2, 3), (3, 3, 4)] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nFirst differing element 0:\n(0, 0, 1)\n('', 0, 1)\n\nSecond list contains 1 additional elements.\nFirst extra element 4:\n(3, 4, 5)\n\n- [(0, 0, 1), (1, 1, 2), (2, 2, 3), (3, 3, 4)]\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.stagger",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.stagger from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-riM9us/more_itertools/more.py:1902 (3 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25053.259959001094
+    },
+    {
+      "mutantId": "m-c0a7a2fae8bbeda91703ea6a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_default",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(None, 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3)]\n\nFirst differing element 0:\n(None, 0, 0)\n(None, 0, 1)\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n(2, 3, 3)\n\n- [(None, 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3)]\n?            ^          ^         -----------\n\n+ [(None, 0, 1), (0, 1, 2), (1, 2, 3)]\n?            ^          ^\n"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('', 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, '', '')] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]\n\nFirst differing element 0:\n('', 0, 0)\n('', 0, 1)\n\n- [('', 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, '', '')]\n?          ^          ^          ^          ^\n\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]\n?          ^          ^          ^          ^^\n"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_offsets",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('', 0, 0), ('', 1, 1), (0, 2, 2), (1, 3, 3)] != [('', 0, 2), ('', 1, 3)]\n\nFirst differing element 0:\n('', 0, 0)\n('', 0, 2)\n\nFirst list contains 2 additional elements.\nFirst extra element 2:\n(0, 2, 2)\n\n- [('', 0, 0), ('', 1, 1), (0, 2, 2), (1, 3, 3)]\n+ [('', 0, 2), ('', 1, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(None, 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, [49 chars], 7)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, [32 chars], 7)]\n\nFirst differing element 0:\n(None, 0, 0)\n(None, 0, 1)\n\nFirst list contains 1 additional elements.\nFirst extra element 7:\n(None, None, 7)\n\n- [(None, 0, 0),\n?            ^\n\n+ [(None, 0, 1),\n?            ^\n\n-  (0, 1, 1),\n?         ^\n\n+  (0, 1, 2),\n?         ^\n\n-  (1, 2, 2),\n?         ^\n\n+  (1, 2, 3),\n?         ^\n\n-  (2, 3, 3),\n?         ^\n\n+  (2, 3"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_shortest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('', 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, 4, 4)] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nFirst differing element 0:\n('', 0, 0)\n('', 0, 1)\n\n- [('', 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, 4, 4)]\n?          ^          ^          ^          ^          ^\n\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]\n?          ^          ^          ^          ^          ^\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.stagger",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.stagger from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-clmdbN/more_itertools/more.py:1902 (3 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.zip_offset",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.zip_offset from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-clmdbN/more_itertools/more.py:1930 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25611.470624998212
+    },
+    {
+      "mutantId": "m-ede8b917cbf402f787e6523b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_default",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(None, 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3)]\n\nFirst differing element 0:\n(None, 0, 0)\n(None, 0, 1)\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n(2, 3, 3)\n\n- [(None, 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3)]\n?            ^          ^         -----------\n\n+ [(None, 0, 1), (0, 1, 2), (1, 2, 3)]\n?            ^          ^\n"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('', 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, '', '')] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]\n\nFirst differing element 0:\n('', 0, 0)\n('', 0, 1)\n\n- [('', 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, '', '')]\n?          ^          ^          ^          ^\n\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]\n?          ^          ^          ^          ^^\n"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_offsets",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('', 0, 0), ('', 1, 1), (0, 2, 2), (1, 3, 3)] != [('', 0, 2), ('', 1, 3)]\n\nFirst differing element 0:\n('', 0, 0)\n('', 0, 2)\n\nFirst list contains 2 additional elements.\nFirst extra element 2:\n(0, 2, 2)\n\n- [('', 0, 0), ('', 1, 1), (0, 2, 2), (1, 3, 3)]\n+ [('', 0, 2), ('', 1, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(None, 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, [49 chars], 7)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, [32 chars], 7)]\n\nFirst differing element 0:\n(None, 0, 0)\n(None, 0, 1)\n\nFirst list contains 1 additional elements.\nFirst extra element 7:\n(None, None, 7)\n\n- [(None, 0, 0),\n?            ^\n\n+ [(None, 0, 1),\n?            ^\n\n-  (0, 1, 1),\n?         ^\n\n+  (0, 1, 2),\n?         ^\n\n-  (1, 2, 2),\n?         ^\n\n+  (1, 2, 3),\n?         ^\n\n-  (2, 3, 3),\n?         ^\n\n+  (2, 3"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_shortest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('', 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, 4, 4)] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nFirst differing element 0:\n('', 0, 0)\n('', 0, 1)\n\n- [('', 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, 4, 4)]\n?          ^          ^          ^          ^          ^\n\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]\n?          ^          ^          ^          ^          ^\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.stagger",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.stagger from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-UwodoK/more_itertools/more.py:1902 (3 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.zip_offset",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.zip_offset from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-UwodoK/more_itertools/more.py:1930 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25057.264041997492
+    },
+    {
+      "mutantId": "m-3db183cf3ab56f7ef57abf9f",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12178.38049999997
+    },
+    {
+      "mutantId": "m-0d9b9d367ecdd0c9a99caf7a",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12560.532624997199
+    },
+    {
+      "mutantId": "m-a11aa41f54a4bd8261143f32",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_default",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(None, 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3)]\n\nFirst differing element 0:\n(None, 0, 0)\n(None, 0, 1)\n\nFirst list contains 1 additional elements.\nFirst extra element 3:\n(2, 3, 3)\n\n- [(None, 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3)]\n?            ^          ^         -----------\n\n+ [(None, 0, 1), (0, 1, 2), (1, 2, 3)]\n?            ^          ^\n"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('', 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, '', '')] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]\n\nFirst differing element 0:\n('', 0, 0)\n('', 0, 1)\n\n- [('', 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, '', '')]\n?          ^          ^          ^          ^\n\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]\n?          ^          ^          ^          ^^\n"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_offsets",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 2), (1, 3)] != [(1, 2), (2, 3)]\n\nFirst differing element 0:\n(0, 2)\n(1, 2)\n\n- [(0, 2), (1, 3)]\n?   ^       ^\n\n+ [(1, 2), (2, 3)]\n?   ^       ^\n"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(None, 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, [49 chars], 7)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, [32 chars], 7)]\n\nFirst differing element 0:\n(None, 0, 0)\n(None, 0, 1)\n\nFirst list contains 1 additional elements.\nFirst extra element 7:\n(None, None, 7)\n\n- [(None, 0, 0),\n?            ^\n\n+ [(None, 0, 1),\n?            ^\n\n-  (0, 1, 1),\n?         ^\n\n+  (0, 1, 2),\n?         ^\n\n-  (1, 2, 2),\n?         ^\n\n+  (1, 2, 3),\n?         ^\n\n-  (2, 3, 3),\n?         ^\n\n+  (2, 3"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_shortest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('', 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, 4, 4)] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nFirst differing element 0:\n('', 0, 0)\n('', 0, 1)\n\n- [('', 0, 0), (0, 1, 1), (1, 2, 2), (2, 3, 3), (3, 4, 4)]\n?          ^          ^          ^          ^          ^\n\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]\n?          ^          ^          ^          ^          ^\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.stagger",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.stagger from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-dcv44e/more_itertools/more.py:1902 (3 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.zip_offset",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.zip_offset from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-dcv44e/more_itertools/more.py:1930 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26091.089582998306
+    },
+    {
+      "mutantId": "m-025e4b367179f7d75d7cecd6",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_default",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(None, 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, None), (3, None, None)] != [(None, 0, 1), (0, 1, 2), (1, 2, 3)]\n\nFirst list contains 2 additional elements.\nFirst extra element 3:\n(2, 3, None)\n\n- [(None, 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, None), (3, None, None)]\n+ [(None, 0, 1), (0, 1, 2), (1, 2, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('', 0, 1), (0, 1, 2), (1, 2, 3)] != [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]\n\nSecond list contains 2 additional elements.\nFirst extra element 3:\n(2, 3, '')\n\n- [('', 0, 1), (0, 1, 2), (1, 2, 3)]\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, ''), (3, '', '')]"
+        },
+        {
+          "testId": "tests/test_more.py::StaggerTest::test_offsets",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('', 0, 2), ('', 1, 3), (0, 2, ''), (1, 3, ''), (2, '', ''), (3, '', '')] != [('', 0, 2), ('', 1, 3)]\n\nFirst list contains 4 additional elements.\nFirst extra element 2:\n(0, 2, '')\n\n- [('', 0, 2), ('', 1, 3), (0, 2, ''), (1, 3, ''), (2, '', ''), (3, '', '')]\n+ [('', 0, 2), ('', 1, 3)]"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_longest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(Non[21 chars](1, 2, 3), (2, 3, 4), (3, 4, 5)] != [(Non[21 chars](1, 2, 3), (2, 3, 4), (3, 4, 5), (None, 5, 6), (None, None, 7)]\n\nSecond list contains 2 additional elements.\nFirst extra element 5:\n(None, 5, 6)\n\n- [(None, 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]\n+ [(None, 0, 1),\n+  (0, 1, 2),\n+  (1, 2, 3),\n+  (2, 3, 4),\n+  (3, 4, 5),\n+  (None, 5, 6),\n+  (None, None, 7)]"
+        },
+        {
+          "testId": "tests/test_more.py::ZipOffsetTest::test_shortest",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('',[13 chars], 2), (1, 2, 3), (2, 3, 4), (3, 4, 5), ('', 5, 6), ('', '', 7)] != [('',[13 chars], 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]\n\nFirst list contains 2 additional elements.\nFirst extra element 5:\n('', 5, 6)\n\n+ [('', 0, 1), (0, 1, 2), (1, 2, 3), (2, 3, 4), (3, 4, 5)]\n- [('', 0, 1),\n-  (0, 1, 2),\n-  (1, 2, 3),\n-  (2, 3, 4),\n-  (3, 4, 5),\n-  ('', 5, 6),\n-  ('', '', 7)]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.stagger",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.stagger from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-zcvtCP/more_itertools/more.py:1902 (3 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.zip_offset",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.zip_offset from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-zcvtCP/more_itertools/more.py:1930 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25642.302707999945
+    },
+    {
+      "mutantId": "m-863379836ea59a612bf40cfc",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SortTogetherTest::test_key_function",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [('CT', 'CT', 'CT', 'GA', 'GA', 'GA'), ('Jun[65 chars]100)] != [('GA', 'GA', 'GA', 'CT', 'CT', 'CT'), ('May[65 chars] 20)]\n\nFirst differing element 0:\n('CT', 'CT', 'CT', 'GA', 'GA', 'GA')\n('GA', 'GA', 'GA', 'CT', 'CT', 'CT')\n\n- [('CT', 'CT', 'CT', 'GA', 'GA', 'GA'),\n-  ('June', 'July', 'July', 'May', 'Aug.', 'May'),\n-  (70, 100, 20, 97, 20, 100)]\n+ [('GA', 'GA', 'GA', 'CT', 'CT', 'CT'),\n+  ('May', 'Aug.', 'May', 'June', 'July', 'July'),\n+  (97, 20, 100, 70, 100, 20)]"
+        },
+        {
+          "testId": "tests/test_more.py::SortTogetherTest::test_key_list",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "tests/test_more.py::SortTogetherTest::test_reverse",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "tests/test_more.py::SortTogetherTest::test_uneven_iterables",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.sort_together",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.sort_together from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-xdtH9V/more_itertools/more.py:1971 (10 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25300.07112499699
+    },
+    {
+      "mutantId": "m-4c4be9f9378b25f019c12aa3",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SortTogetherTest::test_key_function",
+          "exceptionType": "TypeError",
+          "message": "SortTogetherTest.test_key_function.<locals>.<lambda>() takes 1 positional argument but 2 were given"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.sort_together",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.sort_together from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-z7B2LM/more_itertools/more.py:1971 (10 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24616.686291001737
+    },
+    {
+      "mutantId": "m-d6c9a083047503662b53737f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SortTogetherTest::test_key_function",
+          "exceptionType": "TypeError",
+          "message": "SortTogetherTest.test_key_function.<locals>.<lambda>() takes 1 positional argument but 2 were given"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.sort_together",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.sort_together from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-6BG0cl/more_itertools/more.py:1971 (10 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24733.347708001733
+    },
+    {
+      "mutantId": "m-c612de500a9f67a705f68c51",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SortTogetherTest::test_key_function",
+          "exceptionType": "TypeError",
+          "message": "SortTogetherTest.test_key_function.<locals>.<lambda>() takes 1 positional argument but 2 were given"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24722.994500998408
+    },
+    {
+      "mutantId": "m-4936de536f47dfb658b422aa",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SortTogetherTest::test_key_function",
+          "exceptionType": "TypeError",
+          "message": "SortTogetherTest.test_key_function.<locals>.<lambda>() takes 1 positional argument but 2 were given"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.sort_together",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.sort_together from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-25CaPG/more_itertools/more.py:1971 (10 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25477.425041999668
+    },
+    {
+      "mutantId": "m-1e4d78c3ca6924669ba9a0a8",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12624.881083000451
+    },
+    {
+      "mutantId": "m-3aa1ef7941c6f812b3c5d42d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SortTogetherTest::test_key_function",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25080.029249999672
+    },
+    {
+      "mutantId": "m-244149b62c7faaea4fcdee15",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::SortTogetherTest::test_key_function",
+          "exceptionType": "AssertionError",
+          "message": "None != [('CT', 'CT', 'CT', 'GA', 'GA', 'GA'), ('[68 chars]100)]"
+        },
+        {
+          "testId": "tests/test_more.py::SortTogetherTest::test_key_list",
+          "exceptionType": "AssertionError",
+          "message": "None != [('CT', 'CT', 'CT', 'GA', 'GA', 'GA'), ('[68 chars]100)]"
+        },
+        {
+          "testId": "tests/test_more.py::SortTogetherTest::test_reverse",
+          "exceptionType": "AssertionError",
+          "message": "None != [('GA', 'GA', 'GA', 'CT', 'CT', 'CT'), ('[68 chars] 20)]"
+        },
+        {
+          "testId": "tests/test_more.py::SortTogetherTest::test_uneven_iterables",
+          "exceptionType": "AssertionError",
+          "message": "None != [('CT', 'CT', 'CT', 'GA', 'GA', 'GA'), ('[68 chars]100)]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.sort_together",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.sort_together from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-rYCtyz/more_itertools/more.py:1971 (10 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24904.190082997084
+    },
+    {
+      "mutantId": "m-8128ad0092edd7db15db0777",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::UnzipTests::test_empty_iterable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::UnzipTests::test_improperly_zipped",
+          "exceptionType": "ValueError",
+          "message": "not enough values to unpack (expected 3, got 0)"
+        },
+        {
+          "testId": "tests/test_more.py::UnzipTests::test_increasingly_zipped",
+          "exceptionType": "AssertionError",
+          "message": "0 != 2"
+        },
+        {
+          "testId": "tests/test_more.py::UnzipTests::test_length_one_iterable",
+          "exceptionType": "ValueError",
+          "message": "not enough values to unpack (expected 3, got 0)"
+        },
+        {
+          "testId": "tests/test_more.py::UnzipTests::test_normal_case",
+          "exceptionType": "ValueError",
+          "message": "not enough values to unpack (expected 3, got 0)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.unzip",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.unzip from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-Y5dwLl/more_itertools/more.py:2042 (4 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25515.943708002567
+    },
+    {
+      "mutantId": "m-309bf61338c4e9da6ae9a5f9",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12130.951832998544
+    },
+    {
+      "mutantId": "m-b4a341a9bf93c0608e3fef36",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::UnzipTests::test_improperly_zipped",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::UnzipTests::test_increasingly_zipped",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::UnzipTests::test_length_one_iterable",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::UnzipTests::test_normal_case",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.unzip",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.unzip from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-eKN0Kj/more_itertools/more.py:2042 (4 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25313.034124996513
+    },
+    {
+      "mutantId": "m-7889f9822584c23a6a8815eb",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_invalid_n",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_large_n",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.divide",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.divide from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-D4BccQ/more_itertools/more.py:2083 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24844.79399999976
+    },
+    {
+      "mutantId": "m-e26b19ec7c50c4fb60f968cb",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25023.85704100132
+    },
+    {
+      "mutantId": "m-d6e5543769e5f41c7fe1c7d0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_invalid_n",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_large_n",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.divide",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.divide from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-LBW3PP/more_itertools/more.py:2083 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25356.852791998535
+    },
+    {
+      "mutantId": "m-287cf4edf2d20d2776f0f776",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_invalid_n",
+          "exceptionType": "ZeroDivisionError",
+          "message": "integer division or modulo by zero"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24595.178625002503
+    },
+    {
+      "mutantId": "m-f9b7eb7b5b3fb428f3475bdc",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "ValueError",
+          "message": "n must be at least 1"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25216.577624998987
+    },
+    {
+      "mutantId": "m-74de220cc056fe4751443d56",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12552.559666000307
+    },
+    {
+      "mutantId": "m-d305fa57dd1b5f0e9f50eefa",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12510.658750001341
+    },
+    {
+      "mutantId": "m-0f0611ff2439a6453426ac40",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], []] != [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n[]\n\n- [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], []]\n?                                 --- -\n\n+ [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_large_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1], [2], [3], [4], [], [], []] != [[1], [2], [3], [4], [], []]\n\nFirst list contains 1 additional elements.\nFirst extra element 6:\n[]\n\n- [[1], [2], [3], [4], [], [], []]\n?                          ----\n\n+ [[1], [2], [3], [4], [], []]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.divide",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.divide from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-0BuTY6/more_itertools/more.py:2083 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24611.42525099963
+    },
+    {
+      "mutantId": "m-daba15874df59cc1eae2f113",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n\n- []\n+ [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_large_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1], [2], [3], [], []] != [[1], [2], [3], [4], [], []]\n\nFirst differing element 3:\n[]\n[4]\n\nSecond list contains 1 additional elements.\nFirst extra element 5:\n[]\n\n- [[1], [2], [3], [], []]\n+ [[1], [2], [3], [4], [], []]\n?                 +++++\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.divide",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.divide from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-8wXXRe/more_itertools/more.py:2083 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25214.732625998557
+    },
+    {
+      "mutantId": "m-abe2bb69497a2bc5eb688e8c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n\n- []\n+ [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_large_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1], [2], [3], [4]] != [[1], [2], [3], [4], [], []]\n\nSecond list contains 2 additional elements.\nFirst extra element 4:\n[]\n\n- [[1], [2], [3], [4]]\n+ [[1], [2], [3], [4], [], []]\n?                    +++ +++++\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.divide",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.divide from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-fpmBdy/more_itertools/more.py:2083 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24630.12870899588
+    },
+    {
+      "mutantId": "m-3172af585cc1201db56ff282",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n\n- []\n+ [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_large_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1], [2], [3], [4], []] != [[1], [2], [3], [4], [], []]\n\nSecond list contains 1 additional elements.\nFirst extra element 5:\n[]\n\n- [[1], [2], [3], [4], []]\n+ [[1], [2], [3], [4], [], []]\n?                      ++++\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.divide",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.divide from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-0BDNYi/more_itertools/more.py:2083 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24644.647291000932
+    },
+    {
+      "mutantId": "m-bc3bd539ea3ef7bc7ebbcdba",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], []] != [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n[]\n\n- [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], []]\n?                                 --- -\n\n+ [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_large_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1], [2], [3], [4], [], [], []] != [[1], [2], [3], [4], [], []]\n\nFirst list contains 1 additional elements.\nFirst extra element 6:\n[]\n\n- [[1], [2], [3], [4], [], [], []]\n?                          ----\n\n+ [[1], [2], [3], [4], [], []]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.divide",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.divide from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-eOLSkc/more_itertools/more.py:2083 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24637.99108300358
+    },
+    {
+      "mutantId": "m-071bb84dc0ad5e618e94875b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[]] != [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]\n\nFirst differing element 0:\n[]\n[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n\n- [[]]\n+ [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_large_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3], [], [], [], [], []] != [[1], [2], [3], [4], [], []]\n\nFirst differing element 0:\n[1, 2, 3]\n[1]\n\n- [[1, 2, 3], [], [], [], [], []]\n+ [[1], [2], [3], [4], [], []]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.divide",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.divide from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-s9s2W7/more_itertools/more.py:2083 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25803.574750997126
+    },
+    {
+      "mutantId": "m-7cc269636b3ec62c0e430545",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2], [3, 4, 5], [6, 7, 8]] != [[1, 2, 3, 4], [5, 6, 7], [8, 9, 10]]\n\nFirst differing element 0:\n[1, 2]\n[1, 2, 3, 4]\n\n- [[1, 2], [3, 4, 5], [6, 7, 8]]\n+ [[1, 2, 3, 4], [5, 6, 7], [8, 9, 10]]"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_large_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3], [], [], [], [], []] != [[1], [2], [3], [4], [], []]\n\nFirst differing element 0:\n[1, 2, 3]\n[1]\n\n- [[1, 2, 3], [], [], [], [], []]\n+ [[1], [2], [3], [4], [], []]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.divide",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.divide from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b010/work/existing-1-7RtEQ5/more_itertools/more.py:2083 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24622.10404200107
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-17ba07132a4c5bbf8a6e86bd",
+      "kind": "comparison",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-c69a1d5967ef82b6199d4ea1",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-3db183cf3ab56f7ef57abf9f",
+      "kind": "comparison",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-0d9b9d367ecdd0c9a99caf7a",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-1e4d78c3ca6924669ba9a0a8",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-309bf61338c4e9da6ae9a5f9",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-74de220cc056fe4751443d56",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-d305fa57dd1b5f0e9f50eefa",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "e7abbbe079e1827ef8901b1a4b6ea8b570ca1ab6fc41e8d5f8f02190cb5d70e4",
+  "selection": [
+    "tests/test_nightproof_61ea42c9687f.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/experiments/m-61ea42c9687f2c74dfed5930/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_61ea42c9687f.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/work/generated-mutant-2-ZNM3ud",
+    "startedAt": "2026-12-22T23:07:44.071Z",
+    "finishedAt": "2026-12-22T23:07:44.256Z",
+    "durationMs": 185.02816599979997,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________ test_slice_with_omitted_start_does_not_exhaust_source _____________\ntests/test_nightproof_61ea42c9687f.py:8: in test_slice_with_omitted_start_does_not_exhaust_source\n    assert 99 in list(source)\nE   assert 99 in []\nE    +  where [] = list(<range_iterator object at 0x10a9f5ef0>)\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_61ea42c9687f.py::test_slice_with_omitted_start_does_not_exhaust_source\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "b069d9bdfcc6905484a6e323473714eec3234ef32c80c7805c6c0d1b19bb5798"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "53d4b3ea7fadc9d1da7eaf1bcea39cc24a877c6ed83a4bad609f5af00a3c5bd4",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_61ea42c9687f.py::test_slice_with_omitted_start_does_not_exhaust_source",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert 99 in []\n +  where [] = list(<range_iterator object at 0x10a9f5ef0>)",
+        "path": "tests/test_nightproof_61ea42c9687f.py",
+        "line": 8,
+        "testLine": 8
+      }
+    ]
+  },
+  "elapsedMs": 275.1557919997722
+}

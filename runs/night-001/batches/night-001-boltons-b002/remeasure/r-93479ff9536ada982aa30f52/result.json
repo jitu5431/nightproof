@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-81323cadb3e0cda257e20d54",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_81323cadb3e0.py::test_trim_relative_removes_fraction_from_each_end",
+      "exceptionType": "AssertionError",
+      "message": "assert [] == [2, 3, 4, 5, 6, 7]\n  \n  Right contains 6 more items, first extra item: 2\n  Use -v to get more diff"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4926.555957995355
+}

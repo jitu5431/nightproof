@@ -1,0 +1,8 @@
+--- /dev/null
++++ b/tests/test_nightproof_2e740b7f26d1.py
+@@ -0,0 +1,5 @@
++from more_itertools.more import sliced
++
++
++def test_sliced_zero_length_is_allowed():
++    assert list(sliced('ABC', 0)) == []

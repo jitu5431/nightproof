@@ -1,0 +1,850 @@
+{
+  "runId": "night-001-boltons-b016",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T03:14:16.449Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 28,
+    "survived": 12,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 4228.47141700238,
+  "p90Ms": 4291.784375000745,
+  "survivalRate": 0.3,
+  "results": [
+    {
+      "mutantId": "m-41e56ebf79458a979e9aca2f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_complement_set",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'pop'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4237.107376001775
+    },
+    {
+      "mutantId": "m-421eb13462de6e81eca88b0d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_indexed_set_update_multiple_iterables_with_tuple_items",
+          "exceptionType": "AssertionError",
+          "message": "assert [(1, 2)] == [(1, 2), (3, 4)]\n  \n  Right contains one more item: (3, 4)\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4235.560790996999
+    },
+    {
+      "mutantId": "m-43532e6ceab83be8402f37b0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_indexed_set_rsub",
+          "exceptionType": "AssertionError",
+          "message": "assert {'b', 'c'} == {'a'}\n  \n  Extra items in the left set:\n  'c'\n  'b'\n  Extra items in the right set:\n  'a'\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4228.47141700238
+    },
+    {
+      "mutantId": "m-435b78cd461c6fd5b96d27b3",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_indexed_set_mutate",
+          "exceptionType": "AssertionError",
+          "message": "assert 0 == 67\n +  where 0 = IndexedSet([396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 4...74, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997])._dead_index_count"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_scalar_index_multiple_dead_intervals",
+          "exceptionType": "AssertionError",
+          "message": "assert 0 == 5\n +  where 0 = len([])\n +    where [] = IndexedSet([0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30,...9, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99]).dead_indices"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4277.751250002533
+    },
+    {
+      "mutantId": "m-4401436f91bb6d5617e15463",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_iset_index_method",
+          "exceptionType": "AssertionError",
+          "message": "assert 20 == 0"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4223.1276249960065
+    },
+    {
+      "mutantId": "m-44817284e9c4bed3f865c549",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2101.594333998859
+    },
+    {
+      "mutantId": "m-44e0fa74b7cb7da867237dca",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_complement_set",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'set' and 'NoneType'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4239.369833998382
+    },
+    {
+      "mutantId": "m-4535de9efae9d22f8b18ebeb",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_complement_set",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for |: 'set' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[sub-sub]",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'NoneType' and 'set'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4269.776041999459
+    },
+    {
+      "mutantId": "m-48a594a75313d7f913a6e4a2",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_indexed_set_basic",
+          "exceptionType": "TypeError",
+          "message": "bad operand type for unary -: 'NoneType'"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_slice_after_removal",
+          "exceptionType": "TypeError",
+          "message": "bad operand type for unary -: 'NoneType'"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_slice_agreement",
+          "exceptionType": "TypeError",
+          "message": "bad operand type for unary -: 'NoneType'"
+        },
+        {
+          "testId": "boltons/setutils.py::boltons.setutils.IndexedSet",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.setutils.IndexedSet from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b016/work/existing-1-6EUTI7/boltons/setutils.py:69 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4260.519834000617
+    },
+    {
+      "mutantId": "m-48b6b8fc65252c9ce29d00b4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_complement_set",
+          "exceptionType": "AssertionError",
+          "message": "assert complement(complement(set())) == set()\n  \n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/setutils.py::boltons.setutils.complement",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.setutils.complement from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b016/work/existing-1-kpKLmY/boltons/setutils.py:510 (5 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4225.364041998982
+    },
+    {
+      "mutantId": "m-49947d11b59634320373d5c4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_complement_set",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for |: '_ComplementSet' and '_ComplementSet'"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[or_-or_]",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for |: '_ComplementSet' and '_ComplementSet'"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[ior-or_]",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for |=: 'set' and '_ComplementSet'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4349.29062499851
+    },
+    {
+      "mutantId": "m-4a2e2c2b33395d4d1fcfedbb",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2105.716917000711
+    },
+    {
+      "mutantId": "m-4acd9d95f0d6a2e51af6ba0f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_complement_set",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for &=: 'set' and 'NoneType'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4286.321541000158
+    },
+    {
+      "mutantId": "m-4baab50440f2b20812e54417",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_complement_set",
+          "exceptionType": "AssertionError",
+          "message": "assert 'a' not in complement({'a', 'b'})"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[and_-and_]",
+          "exceptionType": "AssertionError",
+          "message": "(<built-in function and_>, set(), '-', set(), '-')\nassert {0, 1, 2, 3, 4, 5} == set()\n  \n  Extra items in the left set:\n  0\n  1\n  2\n  3\n  4\n  5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[iand-and_]",
+          "exceptionType": "AssertionError",
+          "message": "(<built-in function iand>, set(), '-', set(), '-')\nassert {0, 1, 2, 3, 4, 5} == set()\n  \n  Extra items in the left set:\n  0\n  1\n  2\n  3\n  4\n  5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[xor-xor]",
+          "exceptionType": "AssertionError",
+          "message": "(<built-in function xor>, set(), '+', set(), '-')\nassert {0, 1, 2, 3, 4, 5} == set()\n  \n  Extra items in the left set:\n  0\n  1\n  2\n  3\n  4\n  5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[ixor-xor]",
+          "exceptionType": "AssertionError",
+          "message": "(<built-in function ixor>, set(), '+', set(), '-')\nassert {0, 1, 2, 3, 4, 5} == set()\n  \n  Extra items in the left set:\n  0\n  1\n  2\n  3\n  4\n  5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[or_-or_]",
+          "exceptionType": "AssertionError",
+          "message": "(<built-in function or_>, set(), '+', set(), '-')\nassert {0, 1, 2, 3, 4, 5} == set()\n  \n  Extra items in the left set:\n  0\n  1\n  2\n  3\n  4\n  5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[ior-or_]",
+          "exceptionType": "AssertionError",
+          "message": "(<built-in function ior>, set(), '+', set(), '-')\nassert {0, 1, 2, 3, 4, 5} == set()\n  \n  Extra items in the left set:\n  0\n  1\n  2\n  3\n  4\n  5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[sub-sub]",
+          "exceptionType": "AssertionError",
+          "message": "(<built-in function sub>, set(), '-', set(), '+')\nassert {0, 1, 2, 3, 4, 5} == set()\n  \n  Extra items in the left set:\n  0\n  1\n  2\n  3\n  4\n  5\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[isub-sub]",
+          "exceptionType": "AssertionError",
+          "message": "(<built-in function isub>, set(), '-', set(), '+')\nassert {0, 1, 2, 3, 4, 5} == set()\n  \n  Extra items in the left set:\n  0\n  1\n  2\n  3\n  4\n  5\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4416.566207997501
+    },
+    {
+      "mutantId": "m-4ebd32a131121b90c739d01b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_indexed_set_basic",
+          "exceptionType": "IndexError",
+          "message": "tuple index out of range"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_indexed_set_rsub",
+          "exceptionType": "IndexError",
+          "message": "tuple index out of range"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_iterator_operands",
+          "exceptionType": "IndexError",
+          "message": "tuple index out of range"
+        },
+        {
+          "testId": "boltons/setutils.py::boltons.setutils.IndexedSet",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.setutils.IndexedSet from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b016/work/existing-1-ElMInQ/boltons/setutils.py:69 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4288.558334004134
+    },
+    {
+      "mutantId": "m-4fa0c636386b8150f0859bb5",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2090.827417001128
+    },
+    {
+      "mutantId": "m-4ff401bca8beaf5bc4df241c",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2113.1954580023885
+    },
+    {
+      "mutantId": "m-506da38719e7a5a0e49c2ac7",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2090.8898329995573
+    },
+    {
+      "mutantId": "m-5100e341b072a47df4392ee0",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2092.358125001192
+    },
+    {
+      "mutantId": "m-51fa9d6fe7e7cecd297d234a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_indexed_set_basic",
+          "exceptionType": "IndexError",
+          "message": "IndexedSet index out of range"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_indexed_set_mutate",
+          "exceptionType": "IndexError",
+          "message": "IndexedSet index out of range"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_index_method",
+          "exceptionType": "IndexError",
+          "message": "IndexedSet index out of range"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_slice_after_removal",
+          "exceptionType": "IndexError",
+          "message": "IndexedSet index out of range"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_scalar_index_bounds",
+          "exceptionType": "IndexError",
+          "message": "IndexedSet index out of range"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_scalar_index_multiple_dead_intervals",
+          "exceptionType": "IndexError",
+          "message": "IndexedSet index out of range"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_bulk_difference_update",
+          "exceptionType": "IndexError",
+          "message": "IndexedSet index out of range"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_bulk_intersection_update",
+          "exceptionType": "IndexError",
+          "message": "IndexedSet index out of range"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_cull_trims_multiple_tail_intervals",
+          "exceptionType": "IndexError",
+          "message": "IndexedSet index out of range"
+        },
+        {
+          "testId": "boltons/setutils.py::boltons.setutils.IndexedSet",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.setutils.IndexedSet from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b016/work/existing-1-9Y7yG3/boltons/setutils.py:69 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4449.420042000711
+    },
+    {
+      "mutantId": "m-526f77af7810be24130d6367",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_complement_set",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for |=: 'set' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[iand-and_]",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for |=: 'set' and 'NoneType'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4261.392416998744
+    },
+    {
+      "mutantId": "m-54a9fc75b389cf9a86ce79cd",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2096.583582997322
+    },
+    {
+      "mutantId": "m-54dd28ed17b0fee72aab3ee4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_iset_slice_agreement",
+          "exceptionType": "IndexError",
+          "message": "list assignment index out of range"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4225.38049999997
+    },
+    {
+      "mutantId": "m-560b64cfdf2cb1f014e0f126",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_indexed_set_mutate",
+          "exceptionType": "KeyError",
+          "message": "_MISSING"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_index_method",
+          "exceptionType": "KeyError",
+          "message": "_MISSING"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_scalar_index_bounds",
+          "exceptionType": "AssertionError",
+          "message": "assert 8 == 9"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_scalar_index_multiple_dead_intervals",
+          "exceptionType": "AssertionError",
+          "message": "assert 7 == 8"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_cull_trims_multiple_tail_intervals",
+          "exceptionType": "AssertionError",
+          "message": "assert 35 == 39"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4303.831790998578
+    },
+    {
+      "mutantId": "m-56cf6c20cfcf029611022c62",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_indexed_set_mutate",
+          "exceptionType": "AssertionError",
+          "message": "assert (499, 498) == (499, 500)\n  \n  At index 1 diff: 498 != 500\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_index_method",
+          "exceptionType": "AssertionError",
+          "message": "assert 3 == 0"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_scalar_index_bounds",
+          "exceptionType": "AssertionError",
+          "message": "assert 7 == 9"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_scalar_index_multiple_dead_intervals",
+          "exceptionType": "AssertionError",
+          "message": "assert 6 == 8"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_cull_trims_multiple_tail_intervals",
+          "exceptionType": "AssertionError",
+          "message": "assert 34 == 39"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4270.326124999672
+    },
+    {
+      "mutantId": "m-570b43adfa2cd45bdfe8813a",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2088.8460840024054
+    },
+    {
+      "mutantId": "m-573dfcf9149fc59336d100e6",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_complement_set",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'NoneType' and 'set'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4225.817873999476
+    },
+    {
+      "mutantId": "m-57876ba238cd4f14fd410de9",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[sub-sub]",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for &: 'set' and 'NoneType'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4227.126458000392
+    },
+    {
+      "mutantId": "m-57b0fe6d711bfd640ff0034a",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2086.4381250031292
+    },
+    {
+      "mutantId": "m-580fc15f6308ab115dcb4436",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_indexed_set_basic",
+          "exceptionType": "ValueError",
+          "message": "Step for islice() must be a positive integer or None."
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_slice_agreement",
+          "exceptionType": "ValueError",
+          "message": "Step for islice() must be a positive integer or None."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4251.677833002061
+    },
+    {
+      "mutantId": "m-584e4525e8531ebe4fded4b7",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_indexed_set_basic",
+          "exceptionType": "IndexError",
+          "message": "tuple index out of range"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_iterator_operands",
+          "exceptionType": "IndexError",
+          "message": "tuple index out of range"
+        },
+        {
+          "testId": "boltons/setutils.py::boltons.setutils.IndexedSet",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.setutils.IndexedSet from ~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b016/work/existing-1-hflRtg/boltons/setutils.py:69 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4291.784375000745
+    },
+    {
+      "mutantId": "m-59a7c4b25b291f6af68d44d2",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_iset_index_method",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_cull_trims_multiple_tail_intervals",
+          "exceptionType": "IndexError",
+          "message": "list assignment index out of range"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4269.814374998212
+    },
+    {
+      "mutantId": "m-59afa86706e9aceab671e878",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_complement_set",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4220.746209003031
+    },
+    {
+      "mutantId": "m-5b839aa79c11c49c004d4d6f",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2096.814874999225
+    },
+    {
+      "mutantId": "m-5b99e44f1278ca1dc38a3f67",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2092.1928750015795
+    },
+    {
+      "mutantId": "m-5c64b822666cc441d89a6dce",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2096.4999160021544
+    },
+    {
+      "mutantId": "m-5d3f6afd50aab2e26b85372b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_indexed_set_mutate",
+          "exceptionType": "AssertionError",
+          "message": "assert IndexedSet([3...95, 996, 997]) == IndexedSet([501, 502])\n  \n  Extra items in the left set:\n  396\n  397\n  398\n  399\n  400...\n  \n  ...Full output truncated, use '-vv' to show"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_bulk_difference_update",
+          "exceptionType": "AssertionError",
+          "message": "assert [0, 1, 2, 3, 4, 5, ...] == [1, 3, 5, 7, 9, 11, ...]\n  \n  At index 0 diff: 0 != 1\n  Left contains 500 more items, first extra item: 500\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_bulk_intersection_update",
+          "exceptionType": "AssertionError",
+          "message": "assert [0, 1, 2, 3, 4, 5, ...] == [500, 501, 50...504, 505, ...]\n  \n  At index 0 diff: 0 != 500\n  Left contains 500 more items, first extra item: 500\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4228.6165420003235
+    },
+    {
+      "mutantId": "m-5d5055a6ebbe078e3041f739",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_iset_slice_after_removal",
+          "exceptionType": "ValueError",
+          "message": "Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize."
+        },
+        {
+          "testId": "tests/test_setutils.py::test_iset_slice_agreement",
+          "exceptionType": "ValueError",
+          "message": "Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4242.686458002776
+    },
+    {
+      "mutantId": "m-5d5eb7a8d11e7fac829439ec",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_iset_index_method",
+          "exceptionType": "AssertionError",
+          "message": "assert 20 == 0"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4213.4344169944525
+    },
+    {
+      "mutantId": "m-5e14a183613f418491c52f2c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_setutils.py::test_complement_set",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'set' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[sub-sub]",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'set' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_setutils.py::test_complement_set_identities[isub-sub]",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for -: 'set' and 'NoneType'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4270.691666997969
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-44817284e9c4bed3f865c549",
+      "kind": "boolean-literal",
+      "file": "boltons/setutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-4a2e2c2b33395d4d1fcfedbb",
+      "kind": "comparison",
+      "file": "boltons/setutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-4fa0c636386b8150f0859bb5",
+      "kind": "boolean-operand-removal",
+      "file": "boltons/setutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-4ff401bca8beaf5bc4df241c",
+      "kind": "comparison",
+      "file": "boltons/setutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-506da38719e7a5a0e49c2ac7",
+      "kind": "comparison",
+      "file": "boltons/setutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-5100e341b072a47df4392ee0",
+      "kind": "constant-boundary",
+      "file": "boltons/setutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-54a9fc75b389cf9a86ce79cd",
+      "kind": "condition-negation",
+      "file": "boltons/setutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-570b43adfa2cd45bdfe8813a",
+      "kind": "condition-negation",
+      "file": "boltons/setutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-57b0fe6d711bfd640ff0034a",
+      "kind": "condition-negation",
+      "file": "boltons/setutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-5b839aa79c11c49c004d4d6f",
+      "kind": "comparison",
+      "file": "boltons/setutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-5b99e44f1278ca1dc38a3f67",
+      "kind": "comparison",
+      "file": "boltons/setutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-5c64b822666cc441d89a6dce",
+      "kind": "comparison",
+      "file": "boltons/setutils.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

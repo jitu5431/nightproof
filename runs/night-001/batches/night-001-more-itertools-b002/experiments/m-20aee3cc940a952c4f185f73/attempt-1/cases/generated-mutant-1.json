@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "c24e1aec98c02d0a1aaa5b5d57002b1be471e23b6b969c82083ad1785c10aef7",
+  "selection": [
+    "tests/test_nightproof_20aee3cc940a.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/experiments/m-20aee3cc940a952c4f185f73/attempt-1/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_20aee3cc940a.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/work/generated-mutant-1-6qUouT",
+    "startedAt": "2026-12-22T23:08:45.758Z",
+    "finishedAt": "2026-12-22T23:08:45.946Z",
+    "durationMs": 188.17295799963176,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_getitem_caches_only_up_to_given_index __________________\ntests/test_nightproof_20aee3cc940a.py:9: in test_getitem_caches_only_up_to_given_index\n    assert next(source) == 3\nE   assert 5 == 3\nE    +  where 5 = next(<range_iterator object at 0x107098cf0>)\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_20aee3cc940a.py::test_getitem_caches_only_up_to_given_index\n1 failed in 0.04s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "23b179143a11fdad2e5341a7fb81d1306e39bd0dc9683e6bb77d87a172d54a82"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "505e098e5dfdf7d88cc41e5c46f70a165a45a5974f8eb494433367e6513a3cbb",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_20aee3cc940a.py::test_getitem_caches_only_up_to_given_index",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert 5 == 3\n +  where 5 = next(<range_iterator object at 0x107098cf0>)",
+        "path": "tests/test_nightproof_20aee3cc940a.py",
+        "line": 9,
+        "testLine": 9
+      }
+    ]
+  },
+  "elapsedMs": 280.24458299949765
+}

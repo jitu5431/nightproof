@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "reason": "the code is outside the allowed test grammar",
+  "decidedAt": "2026-12-23T02:26:55.470Z",
+  "verificationMs": 0.0100840013474226,
+  "testFile": "tests/test_nightproof_6dd4c83178d4.py",
+  "testHash": "96f792be651011848e7b6ef9757f79a00dc5fec0b0190c4918ad0b813f6c243f",
+  "patchHash": null,
+  "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons"
+}

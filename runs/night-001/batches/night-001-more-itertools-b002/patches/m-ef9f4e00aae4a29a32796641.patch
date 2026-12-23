@@ -1,0 +1,11 @@
+--- /dev/null
++++ b/tests/test_nightproof_ef9f4e00aae4.py
+@@ -0,0 +1,8 @@
++from more_itertools.more import peekable
++
++
++def test_negative_step_slice_caches_up_to_explicit_stop():
++    source = iter(range(10))
++    p = peekable(source)
++    assert p[2:5:-1] == []
++    assert next(source) == 6

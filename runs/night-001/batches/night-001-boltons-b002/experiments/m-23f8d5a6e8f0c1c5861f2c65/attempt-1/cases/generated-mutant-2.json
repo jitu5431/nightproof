@@ -1,0 +1,71 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "816eec8cc2b60325ddecc288ffdec10d64c47ae1cf49292a7d6ee70ea06774a0",
+  "selection": [
+    "tests/test_nightproof_23f8d5a6e8f0.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/experiments/m-23f8d5a6e8f0c1c5861f2c65/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_23f8d5a6e8f0.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/generated-mutant-2-oeTl2Y",
+    "startedAt": "2026-12-23T01:20:06.621Z",
+    "finishedAt": "2026-12-23T01:20:06.785Z",
+    "durationMs": 164.6084160003811,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________ test_get_format_args_type_from_last_char_of_multichar_spec __________\ntests/test_nightproof_23f8d5a6e8f0.py:5: in test_get_format_args_type_from_last_char_of_multichar_spec\n    assert get_format_args(\"{0:03d} {price:.2f}\") == ([(0, int)], [(\"price\", float)])\nE   AssertionError: assert ([(0, <class ...lass 'str'>)]) == ([(0, <class ...ss 'float'>)])\nE     \nE     At index 0 diff: [(0, <class 'str'>)] != [(0, <class 'int'>)]\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_23f8d5a6e8f0.py::test_get_format_args_type_from_last_char_of_multichar_spec\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "4b9e970638cd04c2a602d0d08808920976572973ca3050ba92dfc4d6b2781832"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "b95ddd749ffa8934c417eb3468bd379744eea7e5bc382373c7b247ba160384f3",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.formatutils": "boltons/formatutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_23f8d5a6e8f0.py::test_get_format_args_type_from_last_char_of_multichar_spec",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert ([(0, <class ...lass 'str'>)]) == ([(0, <class ...ss 'float'>)])\n  \n  At index 0 diff: [(0, <class 'str'>)] != [(0, <class 'int'>)]\n  Use -v to get more diff",
+        "path": "tests/test_nightproof_23f8d5a6e8f0.py",
+        "line": 5,
+        "testLine": 5
+      }
+    ]
+  },
+  "elapsedMs": 254.6481670010835
+}

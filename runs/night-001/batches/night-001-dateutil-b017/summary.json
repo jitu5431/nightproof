@@ -1,0 +1,988 @@
+{
+  "runId": "night-001-dateutil-b017",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T03:47:54.283Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 7,
+    "survived": 33,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 1499.2558749988675,
+  "p90Ms": 3378.153250001371,
+  "survivalRate": 0.825,
+  "results": [
+    {
+      "mutantId": "m-98d8be5f5525e4460a6a56ba",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1510.7756669968367
+    },
+    {
+      "mutantId": "m-b0527228d51a6627fcc3cc45",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1487.0875000022352
+    },
+    {
+      "mutantId": "m-8c6827a8e78ec0a012351cb1",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1494.118041999638
+    },
+    {
+      "mutantId": "m-eabf9ca54eb5d6ca295d581a",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1496.6941250003874
+    },
+    {
+      "mutantId": "m-74de083a4aad977f7e411671",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1495.6691250018775
+    },
+    {
+      "mutantId": "m-cf401f2f34bb4e04060fee11",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1494.8294169977307
+    },
+    {
+      "mutantId": "m-d3b5b26b3a9b9c894483bf12",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1499.003875002265
+    },
+    {
+      "mutantId": "m-f542361771218504b1181fc7",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1495.1925829984248
+    },
+    {
+      "mutantId": "m-fd9ea29bea73a617bf135f4c",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1497.5865840017796
+    },
+    {
+      "mutantId": "m-bde72ba2f22ed850ea67c911",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset(None, 0)) == datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset(None, 0)) == datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "AssertionError",
+          "message": "Tuples differ: (date[50 chars]fset(None, 0)), ('Today is ', 'of ', ', exactl[27 chars]'.')) != (date[50 chars]fset('BRST', -10800)), ('Today is ', 'of ', ',[34 chars]'.'))\n\nFirst differing element 0:\ndatetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0))\ndatetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))\n\n- (datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)),\n?                                                             ^^^^\n\n+ (datetime.d"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800))"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3171.747540999204
+    },
+    {
+      "mutantId": "m-d63b93ab0a878b4f0bca4dd6",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset(None, 0)) == datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)) == datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "AssertionError",
+          "message": "assert datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset(None, 0)) == datetime.datetime(2003, 9, 25, 10, 49, 41, 500000, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "AssertionError",
+          "message": "Tuples differ: (date[50 chars]fset(None, 0)), ('Today is ', 'of ', ', exactl[27 chars]'.')) != (date[50 chars]fset('BRST', -10800)), ('Today is ', 'of ', ',[34 chars]'.'))\n\nFirst differing element 0:\ndatetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0))\ndatetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset('BRST', -10800))\n\n- (datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)),\n?                                                             ^^^^\n\n+ (datetime.d"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800))"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "AssertionError",
+          "message": "datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 0)) != datetime.datetime(2003, 9, 25, 10, 49, 41, tzinfo=tzoffset(None, 10800))"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3177.280623998493
+    },
+    {
+      "mutantId": "m-aed98f4d35748ec9c522f3a3",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1494.45429199934
+    },
+    {
+      "mutantId": "m-e3bb81483872cea5482b124b",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1495.9922499991953
+    },
+    {
+      "mutantId": "m-56c9746b4247762d2e4af2af",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3428.8140840008855
+    },
+    {
+      "mutantId": "m-3cc4df618b8a597228b047a5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3378.153250001371
+    },
+    {
+      "mutantId": "m-1eebf4636ac10ab7cedce5fb",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3391.9514990001917
+    },
+    {
+      "mutantId": "m-0450042567981d449f97f048",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3385.330583997071
+    },
+    {
+      "mutantId": "m-9b4ba56a9371379478072d63",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1498.6849170029163
+    },
+    {
+      "mutantId": "m-4214b27ddd5a92a93e58d20b",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1502.6897090002894
+    },
+    {
+      "mutantId": "m-97504237ae34e204bf2969d3",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1502.1492080017924
+    },
+    {
+      "mutantId": "m-053275347a7d4e3f802a1b90",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941-0300-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[Thu, 25 Sep 2003 10:49:41 -0300-expected1]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu, 25 Sep 2003 10:49:41 -0300"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[20030925T104941.5-0300-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941.5-0300"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzy",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyWithTokens",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Today is 25 of September of 2003, exactly at 10:49:41 with timezone -03:00."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOStrippedFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 20030925T104941+0300"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3397.7875839993358
+    },
+    {
+      "mutantId": "m-b763f88b7c1a7275b697e1fc",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1499.3005420006812
+    },
+    {
+      "mutantId": "m-291cff5e786fc73bd7e56e29",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1499.5703340023756
+    },
+    {
+      "mutantId": "m-16f1f8f9163389f5cdaadfd0",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1499.1972089968622
+    },
+    {
+      "mutantId": "m-d672c8f45e67f248cf8fc07d",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1510.2058750018477
+    },
+    {
+      "mutantId": "m-49b90c82d27103e5598f4894",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1503.493707999587
+    },
+    {
+      "mutantId": "m-a8d4248c952ec2294d38aced",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1498.3092080019414
+    },
+    {
+      "mutantId": "m-4dcbf1983edae29d9f354c34",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1506.2614579983056
+    },
+    {
+      "mutantId": "m-757b891ad8c6938043114f6c",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1500.3053750023246
+    },
+    {
+      "mutantId": "m-359450aa904550f44c514d82",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1499.1103339977562
+    },
+    {
+      "mutantId": "m-3ebe3646c8fb04a93dc2ea0a",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1502.9347499981523
+    },
+    {
+      "mutantId": "m-cee3df05849596f29d087b7e",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1496.0338749997318
+    },
+    {
+      "mutantId": "m-bdbfbaf6a42e1949c67813bb",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1500.5079590007663
+    },
+    {
+      "mutantId": "m-66b46591501cbff9a3666728",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1500.9488329999149
+    },
+    {
+      "mutantId": "m-a8e2a861ebfdd33489cf01f9",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1497.2271250002086
+    },
+    {
+      "mutantId": "m-d7dea2653ce16d761637f995",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1499.2558749988675
+    },
+    {
+      "mutantId": "m-b8110beebd18e39b15c44ee1",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1496.0020410008729
+    },
+    {
+      "mutantId": "m-d3f920a9c71abaaf45a26ffb",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1498.9915000014007
+    },
+    {
+      "mutantId": "m-dbbf917c73208b5d63d5db9d",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1506.2835839986801
+    },
+    {
+      "mutantId": "m-d28e05da67d11fda89e9ba3a",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1496.7424580007792
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-98d8be5f5525e4460a6a56ba",
+      "kind": "comparison",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-b0527228d51a6627fcc3cc45",
+      "kind": "comparison",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-8c6827a8e78ec0a012351cb1",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-eabf9ca54eb5d6ca295d581a",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-74de083a4aad977f7e411671",
+      "kind": "arithmetic",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-cf401f2f34bb4e04060fee11",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-d3b5b26b3a9b9c894483bf12",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-f542361771218504b1181fc7",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-fd9ea29bea73a617bf135f4c",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-aed98f4d35748ec9c522f3a3",
+      "kind": "arithmetic",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-e3bb81483872cea5482b124b",
+      "kind": "arithmetic",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-9b4ba56a9371379478072d63",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-4214b27ddd5a92a93e58d20b",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-97504237ae34e204bf2969d3",
+      "kind": "comparison",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-b763f88b7c1a7275b697e1fc",
+      "kind": "boolean-operand-removal",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-291cff5e786fc73bd7e56e29",
+      "kind": "arithmetic",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-16f1f8f9163389f5cdaadfd0",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-d672c8f45e67f248cf8fc07d",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-49b90c82d27103e5598f4894",
+      "kind": "arithmetic",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-a8d4248c952ec2294d38aced",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-4dcbf1983edae29d9f354c34",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-757b891ad8c6938043114f6c",
+      "kind": "comparison",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-359450aa904550f44c514d82",
+      "kind": "boolean-operand-removal",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-3ebe3646c8fb04a93dc2ea0a",
+      "kind": "arithmetic",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-cee3df05849596f29d087b7e",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-bdbfbaf6a42e1949c67813bb",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-66b46591501cbff9a3666728",
+      "kind": "comparison",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-a8e2a861ebfdd33489cf01f9",
+      "kind": "boolean-operand-removal",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-d7dea2653ce16d761637f995",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-b8110beebd18e39b15c44ee1",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-d3f920a9c71abaaf45a26ffb",
+      "kind": "comparison",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-dbbf917c73208b5d63d5db9d",
+      "kind": "comparison",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-d28e05da67d11fda89e9ba3a",
+      "kind": "arithmetic",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "deferred-quota",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

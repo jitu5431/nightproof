@@ -1,0 +1,29 @@
+{
+  "mutantId": "m-426cf4d11c788312e5c719a9",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_426cf4d11c78.py::test_guiderator_rejects_size_just_below_minimum",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    },
+    {
+      "testId": "tests/test_nightproof_6c24cf15f4bd.py::test_guiderator_accepts_minimum_size_20",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    },
+    {
+      "testId": "tests/test_nightproof_d5210a4852ef.py::test_guiderator_rejects_size_below_minimum",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    },
+    {
+      "testId": "tests/test_nightproof_f0d09172ad68.py::test_guiderator_rejects_size_below_minimum",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4684.8572919999715
+}

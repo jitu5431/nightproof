@@ -1,0 +1,19 @@
+{
+  "mutantId": "m-ff41e1605b6c6b08e40addeb",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_a7f7d99af8a3.py::test_slice_with_zero_stop_does_not_exhaust_source",
+      "exceptionType": "AssertionError",
+      "message": "assert None == 3\n +  where None = next(<range_iterator object at 0x10dac80c0>, None)"
+    },
+    {
+      "testId": "tests/test_nightproof_ff41e1605b6c.py::test_peekable_slice_with_zero_stop_does_not_cache_remaining_items",
+      "exceptionType": "AssertionError",
+      "message": "assert [] == [4, 5, 6, 7, 8, 9]\n  \n  Right contains 6 more items, first extra item: 4\n  Use -v to get more diff"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 24951.423457999714
+}

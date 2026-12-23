@@ -1,0 +1,10 @@
+{
+  "accepted": true,
+  "reason": "passed on the original and failed relevantly on the mutant",
+  "decidedAt": "2026-12-22T21:56:27.526Z",
+  "verificationMs": 3541.488874999981,
+  "testFile": "tests/test_nightproof_164d410ff607.py",
+  "testHash": "b99af20b03fdfe1327024099e8e190ef079f3549e4bf4b0a1799e0a7ddf24cdb",
+  "patchHash": "9e38be310dc6de8d735dc24b19bd63ad0987f9e88174e01fa57c8bde17d4384e",
+  "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons"
+}

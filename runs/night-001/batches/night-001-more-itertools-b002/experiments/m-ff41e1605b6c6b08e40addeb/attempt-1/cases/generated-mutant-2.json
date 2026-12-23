@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "92e6a2abd322f60ca74684f5084c829fe694fc2d24eb282dae344c7a7ec8cca7",
+  "selection": [
+    "tests/test_nightproof_ff41e1605b6c.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/experiments/m-ff41e1605b6c6b08e40addeb/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_ff41e1605b6c.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/work/generated-mutant-2-iW0bTw",
+    "startedAt": "2026-12-22T23:07:30.143Z",
+    "finishedAt": "2026-12-22T23:07:30.330Z",
+    "durationMs": 186.69329200033098,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______ test_peekable_slice_with_zero_stop_does_not_cache_remaining_items _______\ntests/test_nightproof_ff41e1605b6c.py:8: in test_peekable_slice_with_zero_stop_does_not_cache_remaining_items\n    assert list(source) == [4, 5, 6, 7, 8, 9]\nE   assert [] == [4, 5, 6, 7, 8, 9]\nE     \nE     Right contains 6 more items, first extra item: 4\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_ff41e1605b6c.py::test_peekable_slice_with_zero_stop_does_not_cache_remaining_items\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "153ebd95ed6e6754324c14c59c8a9b0e24fe4b6872b0810bd4cd10ddfa88783c"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "a47b0c1dffbeebb51cd180abea4552d8d143ff96635daa52301c484259b86300",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_ff41e1605b6c.py::test_peekable_slice_with_zero_stop_does_not_cache_remaining_items",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert [] == [4, 5, 6, 7, 8, 9]\n  \n  Right contains 6 more items, first extra item: 4\n  Use -v to get more diff",
+        "path": "tests/test_nightproof_ff41e1605b6c.py",
+        "line": 8,
+        "testLine": 8
+      }
+    ]
+  },
+  "elapsedMs": 274.7021250007674
+}

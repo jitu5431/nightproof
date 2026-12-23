@@ -1,0 +1,81 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "fe68e61c8f90ef38378c87d88b7dec08af5f822e9dc8fce78b253180fe4f0c13",
+  "selection": [
+    "tests/test_nightproof_fd7905d4afe0.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/experiments/m-fd7905d4afe09e4ccc5ed46d/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_fd7905d4afe0.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/generated-mutant-2-hMlOrl",
+    "startedAt": "2026-12-23T02:26:46.027Z",
+    "finishedAt": "2026-12-23T02:26:46.196Z",
+    "durationMs": 168.93137500062585,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_____________ test_get_format_args_rejects_single_attribute_access _____________\ntests/test_nightproof_fd7905d4afe0.py:7: in test_get_format_args_rejects_single_attribute_access\n    with pytest.raises(ValueError):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   Failed: DID NOT RAISE ValueError\n_______________ test_get_format_args_rejects_single_index_access _______________\ntests/test_nightproof_fd7905d4afe0.py:12: in test_get_format_args_rejects_single_index_access\n    with pytest.raises(ValueError):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^\nE   Failed: DID NOT RAISE ValueError\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_fd7905d4afe0.py::test_get_format_args_rejects_single_attribute_access\nFAILED tests/test_nightproof_fd7905d4afe0.py::test_get_format_args_rejects_single_index_access\n2 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "7de15a48a6b22d6c422aca2721e80794f7326582da3bf90d39e8b6ba4e0fcb18"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 2,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 2,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "1c88aea07b657c44554125fb58959cd8b144f441600bd3dd63221bb6ec8be25f",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.formatutils": "boltons/formatutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_fd7905d4afe0.py::test_get_format_args_rejects_single_attribute_access",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "Failed",
+        "exceptionMessage": "DID NOT RAISE ValueError",
+        "path": "tests/test_nightproof_fd7905d4afe0.py",
+        "line": 7,
+        "testLine": 7
+      },
+      {
+        "nodeId": "tests/test_nightproof_fd7905d4afe0.py::test_get_format_args_rejects_single_index_access",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "Failed",
+        "exceptionMessage": "DID NOT RAISE ValueError",
+        "path": "tests/test_nightproof_fd7905d4afe0.py",
+        "line": 12,
+        "testLine": 12
+      }
+    ]
+  },
+  "elapsedMs": 255.80445800162852
+}

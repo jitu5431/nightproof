@@ -1,0 +1,8 @@
+--- /dev/null
++++ b/tests/test_nightproof_23f8d5a6e8f0.py
+@@ -0,0 +1,5 @@
++from boltons.formatutils import get_format_args
++
++
++def test_get_format_args_type_from_last_char_of_multichar_spec():
++    assert get_format_args("{0:03d} {price:.2f}") == ([(0, int)], [("price", float)])

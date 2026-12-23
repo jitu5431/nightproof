@@ -1,0 +1,16 @@
+--- /dev/null
++++ b/tests/test_nightproof_fd7905d4afe0.py
+@@ -0,0 +1,13 @@
++import pytest
++
++from boltons.formatutils import get_format_args
++
++
++def test_get_format_args_rejects_single_attribute_access():
++    with pytest.raises(ValueError):
++        get_format_args("{noun.name}")
++
++
++def test_get_format_args_rejects_single_index_access():
++    with pytest.raises(ValueError):
++        get_format_args("{noun[0]}")

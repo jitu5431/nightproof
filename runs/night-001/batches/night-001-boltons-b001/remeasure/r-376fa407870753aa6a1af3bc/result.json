@@ -1,0 +1,24 @@
+{
+  "mutantId": "m-f81e1fc6ccf0c4e013f13989",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_0b908f0cd253.py::test_guiderator_rejects_size_37",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    },
+    {
+      "testId": "tests/test_nightproof_f0d09172ad68.py::test_guiderator_rejects_size_above_maximum",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    },
+    {
+      "testId": "tests/test_nightproof_f81e1fc6ccf0.py::test_guiderator_rejects_size_above_maximum",
+      "exceptionType": "Failed",
+      "message": "DID NOT RAISE ValueError"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4692.126749999996
+}

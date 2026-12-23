@@ -1,0 +1,10 @@
+{
+  "accepted": true,
+  "reason": "passed on the original and failed relevantly on the mutant",
+  "decidedAt": "2026-12-23T04:41:33.537Z",
+  "verificationMs": 3175.0847919993103,
+  "testFile": "tests/test_nightproof_2d65c66ca45e.py",
+  "testHash": "8f57dec1fdb6d184df5e4184e6b09fee7edb29a6dd658d9d4c31489645df62b5",
+  "patchHash": "65a204eff8237880b595c62be3e9ba62fa4613593b4a284fbdb2335d022efb12",
+  "licence": "Written against dateutil (Apache-2.0 OR BSD-3-Clause); see LICENSE.dateutil"
+}

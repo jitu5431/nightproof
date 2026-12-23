@@ -1,0 +1,19 @@
+{
+  "mutantId": "m-164d410ff6074165c80c4250",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_036f1af1b2d4.py::test_get_zscore_zero_std_dev",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    },
+    {
+      "testId": "tests/test_nightproof_164d410ff607.py::test_get_zscore_zero_std_dev",
+      "exceptionType": "ZeroDivisionError",
+      "message": "float division by zero"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4681.704875000054
+}

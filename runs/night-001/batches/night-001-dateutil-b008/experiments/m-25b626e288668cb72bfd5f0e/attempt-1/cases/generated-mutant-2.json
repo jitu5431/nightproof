@@ -1,0 +1,83 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "642ee4feb9a76421b2011079818bccfc7e6314f460c8afc8eac8c8563ca0f95b",
+  "selection": [
+    "tests/test_nightproof_25b626e28866.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b008/experiments/m-25b626e288668cb72bfd5f0e/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_nightproof_25b626e28866.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-dateutil-b008/work/generated-mutant-2-BRQTPa",
+    "startedAt": "2026-12-23T00:12:42.255Z",
+    "finishedAt": "2026-12-23T00:12:42.453Z",
+    "durationMs": 197.74279199913144,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________ test_single_zero_padded_year_is_resolved_as_year _______________\ntests/test_nightproof_25b626e28866.py:5: in test_single_zero_padded_year_is_resolved_as_year\n    assert parse(\"0015-\").year == 15\nE   AssertionError: assert 2026 == 15\nE    +  where 2026 = datetime.datetime(2026, 12, 15, 0, 0).year\nE    +    where datetime.datetime(2026, 12, 15, 0, 0) = parse('0015-')\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_25b626e28866.py::test_single_zero_padded_year_is_resolved_as_year\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "0334c76e7b906baa01b7e972aab558edab1ada5d90981d36acd3cbfb85d62ad2"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "87d146441d5f9ce32a4058a0140906270774ed218c514bbcd958a12bbe196f88",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "dateutil": "src/dateutil/__init__.py",
+      "dateutil._common": "src/dateutil/_common.py",
+      "dateutil._tzdata_impl": "src/dateutil/_tzdata_impl.py",
+      "dateutil.parser": "src/dateutil/parser/__init__.py",
+      "dateutil.parser._parser": "src/dateutil/parser/_parser.py",
+      "dateutil.parser.isoparser": "src/dateutil/parser/isoparser.py",
+      "dateutil.relativedelta": "src/dateutil/relativedelta.py",
+      "dateutil.tz": "src/dateutil/tz/__init__.py",
+      "dateutil.tz._common": "src/dateutil/tz/_common.py",
+      "dateutil.tz._factories": "src/dateutil/tz/_factories.py",
+      "dateutil.tz._tzfile": "src/dateutil/tz/_tzfile.py",
+      "dateutil.tz._tzpath": "src/dateutil/tz/_tzpath.py",
+      "dateutil.tz.tz": "src/dateutil/tz/tz.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_25b626e28866.py::test_single_zero_padded_year_is_resolved_as_year",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert 2026 == 15\n +  where 2026 = datetime.datetime(2026, 12, 15, 0, 0).year\n +    where datetime.datetime(2026, 12, 15, 0, 0) = parse('0015-')",
+        "path": "tests/test_nightproof_25b626e28866.py",
+        "line": 5,
+        "testLine": 5
+      }
+    ]
+  },
+  "elapsedMs": 286.6027910001576
+}

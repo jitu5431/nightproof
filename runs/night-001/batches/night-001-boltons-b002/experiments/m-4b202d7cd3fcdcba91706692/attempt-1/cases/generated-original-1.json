@@ -1,0 +1,61 @@
+{
+  "name": "generated-original-1",
+  "fingerprint": "6bcf38cd2be07c9e8947dbc3c854ada2586313265ee6ecaa703d4f050d894cb2",
+  "selection": [
+    "tests/test_nightproof_4b202d7cd3fc.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/experiments/m-4b202d7cd3fcdcba91706692/attempt-1/cases/generated-original-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_4b202d7cd3fc.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/generated-original-1-JioXyI",
+    "startedAt": "2026-12-23T02:26:48.465Z",
+    "finishedAt": "2026-12-23T02:26:48.619Z",
+    "durationMs": 154.25962500087917,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "b0783a1ba640eec9aad144ea01497556eab89d82b3112acf69cc601ae4340ff6"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "5b281312abb5d634597d07dd4b82923f22ad6c49eebe5485cd97dfc4ff7c44d0",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.cacheutils": "boltons/cacheutils.py",
+      "boltons.typeutils": "boltons/typeutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": []
+  },
+  "elapsedMs": 242.14020800031722
+}

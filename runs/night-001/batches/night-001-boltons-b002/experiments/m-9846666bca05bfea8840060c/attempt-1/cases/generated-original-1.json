@@ -1,0 +1,60 @@
+{
+  "name": "generated-original-1",
+  "fingerprint": "46aaf0f6867a275af5a77192df526b72a446389e85563cb8cfb76d3d29916f85",
+  "selection": [
+    "tests/test_nightproof_9846666bca05.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/experiments/m-9846666bca05bfea8840060c/attempt-1/cases/generated-original-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_9846666bca05.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b002/work/generated-original-1-569ph1",
+    "startedAt": "2026-12-23T01:20:25.527Z",
+    "finishedAt": "2026-12-23T01:20:25.686Z",
+    "durationMs": 158.69687499850988,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "5bc7d85b0d7ffdfc5939d9a4f7f88e72aa18facc604aa158ee12336ff16340c6"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "ceab7e03cb8be053cb622ff63ac18efcc4d2913f17c9d9cbd4db80f923c6fdb4",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.statsutils": "boltons/statsutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": []
+  },
+  "elapsedMs": 240.7637499999255
+}

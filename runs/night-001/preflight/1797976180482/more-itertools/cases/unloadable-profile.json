@@ -1,0 +1,50 @@
+{
+  "name": "unloadable-profile",
+  "fingerprint": "3873943e1a9c9d1a6ef9aaf28e6eab9b26a7a0c1a3535eec1fa497e6a0b69e79",
+  "selection": [
+    "tests/test_more.py",
+    "tests/test_recipes.py",
+    "more_itertools/more.py",
+    "more_itertools/recipes.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/campaigns/night-001/preflight/1797976180482/more-itertools/cases/unloadable-profile.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--doctest-modules",
+      "--doctest-path=more_itertools/more.py",
+      "--doctest-path=more_itertools/recipes.py",
+      "--",
+      "tests/test_more.py",
+      "tests/test_recipes.py",
+      "more_itertools/more.py",
+      "more_itertools/recipes.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/campaigns/night-001/preflight/1797976180482/more-itertools/work/unloadable-profile-kZF0gx",
+    "startedAt": "2026-12-22T21:50:14.226Z",
+    "finishedAt": "2026-12-22T21:50:14.245Z",
+    "durationMs": 18.892290999996476,
+    "exitCode": 65,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "",
+    "stderr": "sandbox-exec: unbound variable: no-such-operation at ~/Developer/nightproof-night/.nightproof/campaigns/night-001/preflight/1797976180482/more-itertools/cases/unloadable-profile.sb, line 62, column 8\n\nBacktrace: \n~/Developer/nightproof-night/.nightproof/campaigns/night-001/preflight/1797976180482/more-itertools/cases/unloadable-profile.sb:62:8:\n\tno-such-operation\n\n"
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "b1509404e78dfadb26c94886d1b0e2074358df40b275007ee89389f39b359df7"
+  },
+  "sourceIntact": true,
+  "report": null,
+  "elapsedMs": 88.0871249999982
+}

@@ -1,0 +1,61 @@
+{
+  "name": "generated-original-2",
+  "fingerprint": "ff162670a1c8ca34aae0c517346366488527013e193ee6b71c7ede4616d42365",
+  "selection": [
+    "tests/test_nightproof_0d0828ebd1c2.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/experiments/m-0d0828ebd1c2b04d8565a82b/attempt-1/cases/generated-original-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_0d0828ebd1c2.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b004/work/generated-original-2-R8bnOd",
+    "startedAt": "2026-12-23T01:15:43.998Z",
+    "finishedAt": "2026-12-23T01:15:44.167Z",
+    "durationMs": 169.744041999802,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": ".                                                                        [100%]\n1 passed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "e0d54c3d17f25527c1dfdc4bc6eebd7aa641c3aa65f27586c7d4df0d0b35da05"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "01d59990c429cd8022fa311557a1a3072ecb0e4e16e3ec29e2ad4349b8f51968",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": []
+  },
+  "elapsedMs": 257.9564169999212
+}

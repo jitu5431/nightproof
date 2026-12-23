@@ -1,0 +1,72 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "7d6b827f15ac7b84664a7661d10cccbd1cd226cba741382c2fe9dc45f3a038ac",
+  "selection": [
+    "tests/test_nightproof_050f102a2d1d.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b003/experiments/m-050f102a2d1d26548b0a9296/attempt-1/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_050f102a2d1d.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-boltons-b003/work/generated-mutant-1-4eiPSj",
+    "startedAt": "2026-12-23T04:43:28.328Z",
+    "finishedAt": "2026-12-23T04:43:28.504Z",
+    "durationMs": 176.0168749988079,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________ test_chunked_zero_size_raises_value_error ___________________\ntests/test_nightproof_050f102a2d1d.py:7: in test_chunked_zero_size_raises_value_error\n    chunked([1, 2, 3], 0)\nboltons/iterutils.py:306: in chunked\n    return list(chunk_iter)\n           ^^^^^^^^^^^^^^^^\nboltons/iterutils.py:334: in chunked_iter\n    size = _validate_positive_int(size, 'chunk size')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nboltons/iterutils.py:314: in _validate_positive_int\n    raise ValueError('expected a positive integer ' - name)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   TypeError: unsupported operand type(s) for -: 'str' and 'str'\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_050f102a2d1d.py::test_chunked_zero_size_raises_value_error\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "5c3b7a53123efec2a5be37cb0963b0b6cba0a4fef29d5319591bb9c0cb9b159e"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "43b6340e499d707cbfcfd8bb39a38f73aec23bbf996ea3075fb29f12e25a488e",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.iterutils": "boltons/iterutils.py",
+      "boltons.typeutils": "boltons/typeutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_050f102a2d1d.py::test_chunked_zero_size_raises_value_error",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "unsupported operand type(s) for -: 'str' and 'str'",
+        "path": "boltons/iterutils.py",
+        "line": 314,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 268.9102080017328
+}

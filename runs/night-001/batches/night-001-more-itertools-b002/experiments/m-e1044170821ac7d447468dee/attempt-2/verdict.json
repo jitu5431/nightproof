@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "reason": "it does not fail at one of its assertions when the rule is broken",
+  "decidedAt": "2026-12-22T23:09:54.159Z",
+  "verificationMs": 1366.2977080000564,
+  "testFile": "tests/test_nightproof_e1044170821a.py",
+  "testHash": "01809aa4a1702e0cb491a991b34fc29238c90039bfedfc4ad99584eb21d3a0c6",
+  "patchHash": null,
+  "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools"
+}

@@ -1,0 +1,19 @@
+{
+  "mutantId": "m-01a016cada02b86fc0420065",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_01a016cada02.py::test_sliced_zero_n_yields_nothing",
+      "exceptionType": "ValueError",
+      "message": "n must be at least 0"
+    },
+    {
+      "testId": "tests/test_nightproof_2e740b7f26d1.py::test_sliced_zero_length_is_allowed",
+      "exceptionType": "ValueError",
+      "message": "n must be at least 0"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 25260.59420900047
+}

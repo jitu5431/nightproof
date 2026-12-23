@@ -1,0 +1,8 @@
+--- /dev/null
++++ b/tests/test_nightproof_5dcc1feb7ef1.py
+@@ -0,0 +1,5 @@
++from boltons.statsutils import Stats
++
++
++def test_get_zscore_zero_std_dev_below_mean():
++    assert Stats([5, 5, 5]).get_zscore(4) == float('-inf')

@@ -1,0 +1,269 @@
+Write only Python pytest code for one NEW test file. No markdown and no explanation.
+
+The existing tests of boltons.cacheutils.ThresholdCounter.__init__ miss one documented rule. Write the smallest regression test that fails if the rule is broken.
+
+RULE: The current, documented behaviour is correct, but the existing tests also pass after this change, which breaks it. The new test must fail after it.
+--- a/boltons/cacheutils.py
++++ b/boltons/cacheutils.py
+@@ -683,7 +683,7 @@
+     """
+     # TODO: hit_count/miss_count?
+     def __init__(self, threshold=0.001):
+-        if not 0 < threshold < 1:
++        if not 0 < threshold <= 1:
+             raise ValueError('expected threshold between 0 and 1, not: %r'
+                              % threshold)
+ 
+
+
+Import only public names defined in boltons.cacheutils, using "from boltons.cacheutils import ...", and pytest if needed.
+
+Define one or more undecorated test_ functions without arguments. Use plain assert statements, or "with pytest.raises(SomeError):" around exactly one statement.
+
+No other imports, fixtures, marks, skips, xfail, classes, helper functions, private names, files, network or printing.
+
+The current source is correct: every test must pass on it. Do not propose source changes.
+
+Do not use tools, delegate, run commands, modify files or call another agent.
+
+SOURCE:
+
+class ThresholdCounter:
+    """A **bounded** dict-like Mapping from keys to counts. The
+    ThresholdCounter automatically compacts after every (1 /
+    *threshold*) additions, maintaining exact counts for any keys
+    whose count represents at least a *threshold* ratio of the total
+    data. In other words, if a particular key is not present in the
+    ThresholdCounter, its count represents less than *threshold* of
+    the total data.
+
+    >>> tc = ThresholdCounter(threshold=0.1)
+    >>> tc.add(1)
+    >>> tc.items()
+    [(1, 1)]
+    >>> tc.update([2] * 10)
+    >>> tc.get(1)
+    0
+    >>> tc.add(5)
+    >>> 5 in tc
+    True
+    >>> len(list(tc.elements()))
+    11
+
+    As you can see above, the API is kept similar to
+    :class:`collections.Counter`. The most notable feature omissions
+    being that counted items cannot be set directly, uncounted, or
+    removed, as this would disrupt the math.
+
+    Use the ThresholdCounter when you need best-effort long-lived
+    counts for dynamically-keyed data. Without a bounded datastructure
+    such as this one, the dynamic keys often represent a memory leak
+    and can impact application reliability. The ThresholdCounter's
+    item replacement strategy is fully deterministic and can be
+    thought of as *Amortized Least Relevant*. The absolute upper bound
+    of keys it will store is *(2/threshold)*, but realistically
+    *(1/threshold)* is expected for uniformly random datastreams, and
+    one or two orders of magnitude better for real-world data.
+
+    This algorithm is an implementation of the Lossy Counting
+    algorithm described in "Approximate Frequency Counts over Data
+    Streams" by Manku & Motwani. Hat tip to Kurt Rose for discovery
+    and initial implementation.
+
+    """
+    # TODO: hit_count/miss_count?
+    def __init__(self, threshold=0.001):
+        if not 0 < threshold < 1:
+            raise ValueError('expected threshold between 0 and 1, not: %r'
+                             % threshold)
+
+        self.total = 0
+        self._count_map = {}
+        self._threshold = threshold
+        self._thresh_count = math.ceil(1 / threshold)
+        self._cur_bucket = 1
+
+    @property
+    def threshold(self):
+        return self._threshold
+
+    def add(self, key):
+        """Increment the count of *key* by 1, automatically adding it if it
+        does not exist.
+
+        Cache compaction is triggered every *ceil(1/threshold)* additions.
+        """
+        self.total += 1
+        try:
+            self._count_map[key][0] += 1
+        except KeyError:
+            self._count_map[key] = [1, self._cur_bucket - 1]
+
+        if self.total % self._thresh_count == 0:
+            self._count_map = {k: v for k, v in self._count_map.items()
+                                    if sum(v) > self._cur_bucket}
+            self._cur_bucket += 1
+        return
+
+    def elements(self):
+        """Return an iterator of all the common elements tracked by the
+        counter. Yields each key as many times as it has been seen.
+        """
+        repeaters = itertools.starmap(itertools.repeat, self.iteritems())
+        return itertools.chain.from_iterable(repeaters)
+
+    def most_common(self, n=None):
+        """Get the top *n* keys and counts as tuples. If *n* is omitted,
+        returns all the pairs.
+        """
+        if n is not None and n <= 0:
+            return []
+        ret = sorted(self.iteritems(), key=lambda x: x[1], reverse=True)
+        if n is None or n >= len(ret):
+            return ret
+        return ret[:n]
+
+    def get_common_count(self):
+        """Get the sum of counts for keys exceeding the configured data
+        threshold.
+        """
+        return sum([count for count, _ in self._count_map.values()])
+
+    def get_uncommon_count(self):
+        """Get the sum of counts for keys that were culled because the
+        associated counts represented less than the configured
+        threshold. The long-tail counts.
+        """
+        return self.total - self.get_common_count()
+
+    def get_commonality(self):
+        """Get a float representation of the effective count accuracy. The
+        higher the number, the less uniform the keys being added, and
+        the higher accuracy and efficiency of the ThresholdCounter.
+
+        If a stronger measure of data cardinality is required,
+        consider using hyperloglog.
+        """
+        return float(self.get_common_count()) / self.total
+
+    def __getitem__(self, key):
+        return self._count_map[key][0]
+
+    def __len__(self):
+        return len(self._count_map)
+
+    def __contains__(self, key):
+        return key in self._count_map
+
+    def iterkeys(self):
+        return iter(self._count_map)
+
+    def keys(self):
+        return list(self.iterkeys())
+
+    def itervalues(self):
+        count_map = self._count_map
+        for k in count_map:
+            yield count_map[k][0]
+
+    def values(self):
+        return list(self.itervalues())
+
+    def iteritems(self):
+        count_map = self._count_map
+        for k in count_map:
+            yield (k, count_map[k][0])
+
+    def items(self):
+        return list(self.iteritems())
+
+    def get(self, key, default=0):
+        "Get count for *key*, defaulting to 0."
+        try:
+            return self[key]
+        except KeyError:
+            return default
+
+    def update(self, iterable, **kwargs):
+        """Like dict.update() but add counts instead of replacing them, used
+        to add multiple items in one call.
+
+        Source can be an iterable of keys to add, or a mapping of keys
+        to integer counts.
+        """
+        if iterable is not None:
+            if callable(getattr(iterable, 'items', None)):
+                for key, count in iterable.items():
+                    for i in range(count):
+                        self.add(key)
+            else:
+                for key in iterable:
+                    self.add(key)
+        if kwargs:
+            self.update(kwargs)
+
+EXISTING TESTS:
+
+def test_threshold_counter():
+    tc = ThresholdCounter(threshold=0.1)
+    tc.add(1)
+
+    assert tc.items() == [(1, 1)]
+
+    tc.update([2] * 10)
+
+    assert tc.get(1) == 0
+
+    tc.add(5)
+    assert 5 in tc
+
+    assert len(list(tc.elements())) == 11
+
+    assert tc.threshold == 0.1
+    assert tc.get_common_count() == 11
+    assert tc.get_uncommon_count() == 1  # bc the initial 1 was dropped
+    assert round(tc.get_commonality(), 2) == 0.92
+    assert tc.most_common(2) == [(2, 10), (5, 1)]
+    assert tc.most_common() == [(2, 10), (5, 1)]
+    assert tc.most_common(0) == []
+    assert list(tc.elements()) == ([2] * 10) + [5]
+
+    assert tc[2] == 10
+    assert len(tc) == 2
+    assert sorted(tc.keys()) == [2, 5]
+    assert sorted(tc.values()) == [1, 10]
+    assert sorted(tc.items()) == [(2, 10), (5, 1)]
+
+
+def test_threshold_counter_update_mapping_counts():
+    tc = ThresholdCounter()
+    tc.add('a')
+    tc.update({'a': 3, 'b': 2, 'zero': 0})
+    assert dict(tc.items()) == {'a': 4, 'b': 2}
+    assert tc.total == 6
+
+
+def test_threshold_counter_update_keyword_counts():
+    tc = ThresholdCounter()
+    tc.update(['a'], a=3, b=2, zero=0)
+    assert dict(tc.items()) == {'a': 4, 'b': 2}
+    assert tc.total == 6
+
+
+def test_threshold_counter_update_mapping_compaction():
+    tc = ThresholdCounter(threshold=0.1)
+    expected = ThresholdCounter(threshold=0.1)
+    tc.add('rare')
+    expected.add('rare')
+    tc.update({'a': 10, 'b': 5})
+    expected.update(['a'] * 10 + ['b'] * 5)
+    assert dict(tc.items()) == dict(expected.items())
+    assert tc.total == expected.total == 16
+    assert tc.get_uncommon_count() == expected.get_uncommon_count()
+
+
+def test_threshold_counter_non_reciprocal_threshold():
+    tc = ThresholdCounter(0.6)
+    for _ in range(20):
+        tc.add('a')
+    assert tc.get('a') == 20

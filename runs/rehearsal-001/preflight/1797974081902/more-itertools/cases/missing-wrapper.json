@@ -1,0 +1,50 @@
+{
+  "name": "missing-wrapper",
+  "fingerprint": "3873943e1a9c9d1a6ef9aaf28e6eab9b26a7a0c1a3535eec1fa497e6a0b69e79",
+  "selection": [
+    "tests/test_more.py",
+    "tests/test_recipes.py",
+    "more_itertools/more.py",
+    "more_itertools/recipes.py"
+  ],
+  "command": {
+    "command": [
+      "~/Developer/nightproof-night/.nightproof/campaigns/rehearsal-001/preflight/1797974081902/more-itertools/no-such-sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/campaigns/rehearsal-001/preflight/1797974081902/more-itertools/cases/missing-wrapper.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--doctest-modules",
+      "--doctest-path=more_itertools/more.py",
+      "--doctest-path=more_itertools/recipes.py",
+      "--",
+      "tests/test_more.py",
+      "tests/test_recipes.py",
+      "more_itertools/more.py",
+      "more_itertools/recipes.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/campaigns/rehearsal-001/preflight/1797974081902/more-itertools/work/missing-wrapper-iYRBel",
+    "startedAt": "2026-12-22T21:15:16.394Z",
+    "finishedAt": "2026-12-22T21:15:16.394Z",
+    "durationMs": 0.8378749999974389,
+    "exitCode": -2,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": "ENOENT",
+    "stdout": "",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "78741b210e1f034ccad6814e5383cde993235df28aed17d74dbbc89a5488ac16"
+  },
+  "sourceIntact": true,
+  "report": null,
+  "elapsedMs": 91.80383399999846
+}

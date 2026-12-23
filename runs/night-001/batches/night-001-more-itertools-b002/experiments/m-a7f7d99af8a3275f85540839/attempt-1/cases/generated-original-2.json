@@ -1,0 +1,61 @@
+{
+  "name": "generated-original-2",
+  "fingerprint": "50bfc02fdbc511f99943cdd829ea7ec5817f4c4413cb26d1025c821236a27ffb",
+  "selection": [
+    "tests/test_nightproof_a7f7d99af8a3.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/experiments/m-a7f7d99af8a3275f85540839/attempt-1/cases/generated-original-2.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_a7f7d99af8a3.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b002/work/generated-original-2-BbGeUZ",
+    "startedAt": "2026-12-22T23:07:14.998Z",
+    "finishedAt": "2026-12-22T23:07:15.169Z",
+    "durationMs": 171.29404200054705,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": ".                                                                        [100%]\n1 passed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "c75a2bcb9a63d9ccf5e64a9131dff67f1b9d62c8610b66220505c8047112b069"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "3333198b6faf7719bc89ea286fac4bc3f61d858b74518eee07c5bab5640867d1",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": []
+  },
+  "elapsedMs": 254.52116699982435
+}

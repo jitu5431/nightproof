@@ -1,0 +1,1733 @@
+{
+  "runId": "night-001-more-itertools-b001",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T03:44:02.110Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 33,
+    "survived": 7,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 25311.205167000182,
+  "p90Ms": 26154.915583000053,
+  "survivalRate": 0.175,
+  "results": [
+    {
+      "mutantId": "m-da3f61d5220f1224bcf1917d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_truthiness",
+          "exceptionType": "AssertionError",
+          "message": "<more_itertools.more.peekable object at 0x1074c1370> is not true"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_truthiness",
+          "exceptionType": "AssertionError",
+          "message": "<more_itertools.more.peekable object at 0x1074bc320> is not true"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.peekable",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.peekable from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/existing-1-icSQgz/more_itertools/more.py:322 (17 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24755.706624999875
+    },
+    {
+      "mutantId": "m-9cfb01120ac55d596ddf6491",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_multi_prepend_peek",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_peek_default",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_truthiness",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_simple_peeking",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_error",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_truthiness",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::SeekableTest::test_maxlen_zero_bool_does_not_drop_items",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::SeekableTest::test_maxlen_zero_peek_does_not_drop_items",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::SeekableTest::test_repeated_zero_cache_peek_has_bounded_memory",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::ExtractTests::test_lazy_consumption",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.make_decorator",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.make_decorator from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/existing-1-ZWCW7l/more_itertools/more.py:3283 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.peekable",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.peekable from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/existing-1-ZWCW7l/more_itertools/more.py:322 (17 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26648.85895799985
+    },
+    {
+      "mutantId": "m-e86e914c5c554e261a59272d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_multi_prepend_peek",
+          "exceptionType": "AssertionError",
+          "message": "<more_itertools.more.peekable object at 0x108611a00> is not false"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_peek_default",
+          "exceptionType": "StopIteration",
+          "message": ""
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_truthiness",
+          "exceptionType": "AssertionError",
+          "message": "<more_itertools.more.peekable object at 0x108611a00> is not false"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_truthiness",
+          "exceptionType": "AssertionError",
+          "message": "<more_itertools.more.peekable object at 0x10913fa70> is not false"
+        },
+        {
+          "testId": "tests/test_more.py::SeekableTest::test_maxlen_zero_bool_does_not_drop_items",
+          "exceptionType": "AssertionError",
+          "message": "<more_itertools.more.seekable object at 0x109161310> is not false"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.peekable",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.peekable from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/existing-1-EMvwY5/more_itertools/more.py:322 (17 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25759.210500000045
+    },
+    {
+      "mutantId": "m-16e00997b904c3566646b63c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_peek_default",
+          "exceptionType": "AssertionError",
+          "message": "None != 7"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.peekable",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.peekable from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/existing-1-HsGC1U/more_itertools/more.py:322 (17 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25327.03104100004
+    },
+    {
+      "mutantId": "m-6a3ac601d49a4dcd35ee380f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_multi_prepend_peek",
+          "exceptionType": "AssertionError",
+          "message": "None != 2"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_simple_peeking",
+          "exceptionType": "AssertionError",
+          "message": "None != 1"
+        },
+        {
+          "testId": "tests/test_more.py::SeekableTest::test_maxlen_zero_peek_does_not_drop_items",
+          "exceptionType": "AssertionError",
+          "message": "None != 10"
+        },
+        {
+          "testId": "tests/test_more.py::ExtractTests::test_lazy_consumption",
+          "exceptionType": "AssertionError",
+          "message": "None != 'F'"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.make_decorator",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.make_decorator from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/existing-1-v5pUit/more_itertools/more.py:3283 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.peekable",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.peekable from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/existing-1-v5pUit/more_itertools/more.py:322 (17 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26205.358208000194
+    },
+    {
+      "mutantId": "m-3f6cd036f507883d175bef37",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_multi_prepend_peek",
+          "exceptionType": "AssertionError",
+          "message": "2 != 10"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.peekable",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.peekable from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/existing-1-axJUYj/more_itertools/more.py:322 (17 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25407.495292000007
+    },
+    {
+      "mutantId": "m-5c78567b0eaf3aa86de5cec0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_multi_prepend_peek",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_truthiness",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_simple_peeking",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_error",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_truthiness",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::SeekableTest::test_maxlen_zero_bool_does_not_drop_items",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::SeekableTest::test_maxlen_zero_peek_does_not_drop_items",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::SeekableTest::test_repeated_zero_cache_peek_has_bounded_memory",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "tests/test_more.py::ExtractTests::test_lazy_consumption",
+          "exceptionType": "IndexError",
+          "message": "deque index out of range"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.make_decorator",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.make_decorator from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/existing-1-HUardS/more_itertools/more.py:3283 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.peekable",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.peekable from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/existing-1-HUardS/more_itertools/more.py:322 (17 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26527.42058299994
+    },
+    {
+      "mutantId": "m-1e9521bd1803fe8c866c806c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_empty",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [10]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n10\n\n- []\n+ [10]"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_indexing",
+          "exceptionType": "AssertionError",
+          "message": "'b' != 'a'\n- b\n+ a\n"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_multi_prepend",
+          "exceptionType": "IndexError",
+          "message": "pop from an empty deque"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_multi_prepend_peek",
+          "exceptionType": "IndexError",
+          "message": "pop from an empty deque"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_passthrough",
+          "exceptionType": "IndexError",
+          "message": "pop from an empty deque"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend",
+          "exceptionType": "StopIteration",
+          "message": ""
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_after_stop",
+          "exceptionType": "IndexError",
+          "message": "pop from an empty deque"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_indexing",
+          "exceptionType": "AssertionError",
+          "message": "0 != 30"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_iterable",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0, 1, 2, 3, 4] != [0, 1, 2, 3, 4, 0, 1, 2, 3, 4]\n\nSecond list contains 5 additional elements.\nFirst extra element 5:\n0\n\n- [0, 1, 2, 3, 4]\n+ [0, 1, 2, 3, 4, 0, 1, 2, 3, 4]"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_many",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0, 1, 2, 3, 4] != [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, [128845 chars]3, 4]\n\nSecond list contains 20000 additional elements.\nFirst extra element 5:\n5\n\nDiff is 188938 characters long. Set self.maxDiff to None to see it."
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_reversed",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0, 1, 2] != [12, 11, 10, 0, 1, 2]\n\nFirst differing element 0:\n0\n12\n\nSecond list contains 3 additional elements.\nFirst extra element 3:\n0\n\n- [0, 1, 2]\n+ [12, 11, 10, 0, 1, 2]"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_truthiness",
+          "exceptionType": "AssertionError",
+          "message": "<more_itertools.more.peekable object at 0x10b5c2c60> is not false"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_simple_peeking",
+          "exceptionType": "IndexError",
+          "message": "pop from an empty deque"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "AssertionError",
+          "message": "'f' != 'a'\n- f\n+ a\n"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_error",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['1', '2', '3', '4', '5', '6', '7'] != ['0', '1', '2', '3', '4', '5', '6', '7']\n\nFirst differing element 0:\n'1'\n'0'\n\nSecond list contains 1 additional elements.\nFirst extra element 7:\n'7'\n\n- ['1', '2', '3', '4', '5', '6', '7']\n+ ['0', '1', '2', '3', '4', '5', '6', '7']\n?  +++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop",
+          "exceptionType": "AssertionError",
+          "message": "6 != 0"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop_read_bound",
+          "exceptionType": "AssertionError",
+          "message": "source read past reverse-slice boundary"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "IndexError",
+          "message": "pop from an empty deque"
+        },
+        {
+          "testId": "tests/test_more.py::SeekableTest::test_maxlen_zero",
+          "exceptionType": "IndexError",
+          "message": "pop from an empty deque"
+        },
+        {
+          "testId": "tests/test_more.py::SeekableTest::test_maxlen_zero_bool_does_not_drop_items",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [20, 30] != [10, 20, 30]\n\nFirst differing element 0:\n20\n10\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n30\n\n- [20, 30]\n+ [10, 20, 30]\n?  ++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::SeekableTest::test_maxlen_zero_peek_does_not_drop_items",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [20, 30] != [10, 20, 30]\n\nFirst differing element 0:\n20\n10\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n30\n\n- [20, 30]\n+ [10, 20, 30]\n?  ++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::SeekableTest::test_repeated_zero_cache_peek_has_bounded_memory",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [1, 2] != [0, 1, 2]\n\nFirst differing element 0:\n1\n0\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n2\n\n- [1, 2]\n+ [0, 1, 2]\n?  +++\n"
+        },
+        {
+          "testId": "tests/test_more.py::ExtractTests::test_lazy_consumption",
+          "exceptionType": "IndexError",
+          "message": "pop from an empty deque"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.make_decorator",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.make_decorator from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/existing-1-8u6F8y/more_itertools/more.py:3283 (14 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.peekable",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.peekable from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/existing-1-8u6F8y/more_itertools/more.py:322 (17 examples)>"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.peekable.prepend",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.peekable.prepend from ~/Developer/nightproof-night/.nightproof/runs/night-001-more-itertools-b001/work/existing-1-8u6F8y/more_itertools/more.py:411 (9 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 28661.378708000295
+    },
+    {
+      "mutantId": "m-532585f10160c43ba3e689cf",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_error",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['0'] != ['0', '1', '2', '3', '4', '5', '6', '7']\n\nSecond list contains 7 additional elements.\nFirst extra element 1:\n'1'\n\n- ['0']\n+ ['0', '1', '2', '3', '4', '5', '6', '7']"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop",
+          "exceptionType": "AssertionError",
+          "message": "100 != 6"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop_read_bound",
+          "exceptionType": "AssertionError",
+          "message": "source read past reverse-slice boundary"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['5', '4', '3', '2']\n\nSecond list contains 4 additional elements.\nFirst extra element 0:\n'5'\n\n- []\n+ ['5', '4', '3', '2'] : (None, 0, -1)"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25905.946916999994
+    },
+    {
+      "mutantId": "m-0dc3f85d2169c9dfe0f2d290",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_error",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['0'] != ['0', '1', '2', '3', '4', '5', '6', '7']\n\nSecond list contains 7 additional elements.\nFirst extra element 1:\n'1'\n\n- ['0']\n+ ['0', '1', '2', '3', '4', '5', '6', '7']"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26119.675667000003
+    },
+    {
+      "mutantId": "m-16a763343ad14a106ce0bb05",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_error",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['0'] != ['0', '1', '2', '3', '4', '5', '6', '7']\n\nSecond list contains 7 additional elements.\nFirst extra element 1:\n'1'\n\n- ['0']\n+ ['0', '1', '2', '3', '4', '5', '6', '7']"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25419.724167000037
+    },
+    {
+      "mutantId": "m-724955cf92d563442ee99c18",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_error",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['0'] != ['0', '1', '2', '3', '4', '5', '6', '7']\n\nSecond list contains 7 additional elements.\nFirst extra element 1:\n'1'\n\n- ['0']\n+ ['0', '1', '2', '3', '4', '5', '6', '7']"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24905.388457000023
+    },
+    {
+      "mutantId": "m-3b4bc41e80cdcebc7e424d74",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_error",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['0'] != ['0', '1', '2', '3', '4', '5', '6', '7']\n\nSecond list contains 7 additional elements.\nFirst extra element 1:\n'1'\n\n- ['0']\n+ ['0', '1', '2', '3', '4', '5', '6', '7']"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25507.12587499991
+    },
+    {
+      "mutantId": "m-9c2e173226a32d1508e8cc58",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'int' and 'NoneType'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25523.496916999808
+    },
+    {
+      "mutantId": "m-421266191c1c361cc98ea58c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "TypeError",
+          "message": "'>' not supported between instances of 'NoneType' and 'int'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25190.061374999816
+    },
+    {
+      "mutantId": "m-9c72ed95de3b9fcbe2a04f35",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_error",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['0'] != ['0', '1', '2', '3', '4', '5', '6', '7']\n\nSecond list contains 7 additional elements.\nFirst extra element 1:\n'1'\n\n- ['0']\n+ ['0', '1', '2', '3', '4', '5', '6', '7']"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop_read_bound",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25476.07629199978
+    },
+    {
+      "mutantId": "m-c4c863d682b7de64cae71529",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_error",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['0'] != ['0', '1', '2', '3', '4', '5', '6', '7']\n\nSecond list contains 7 additional elements.\nFirst extra element 1:\n'1'\n\n- ['0']\n+ ['0', '1', '2', '3', '4', '5', '6', '7']"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25074.618749999907
+    },
+    {
+      "mutantId": "m-77071f49fd8047023211a109",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_error",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['0'] != ['0', '1', '2', '3', '4', '5', '6', '7']\n\nSecond list contains 7 additional elements.\nFirst extra element 1:\n'1'\n\n- ['0']\n+ ['0', '1', '2', '3', '4', '5', '6', '7']"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop_read_bound",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25600.196167000337
+    },
+    {
+      "mutantId": "m-ba2e7f445a9355a0cac1f792",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop_read_bound",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "ValueError",
+          "message": "slice step cannot be zero"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26112.602292000316
+    },
+    {
+      "mutantId": "m-10700796dd05e9d7317acd4c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_error",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['0'] != ['0', '1', '2', '3', '4', '5', '6', '7']\n\nSecond list contains 7 additional elements.\nFirst extra element 1:\n'1'\n\n- ['0']\n+ ['0', '1', '2', '3', '4', '5', '6', '7']"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25510.354959000368
+    },
+    {
+      "mutantId": "m-4878c9d57ddedc47a748c9e1",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12678.979082999751
+    },
+    {
+      "mutantId": "m-7b0e9279ac735ea7f9be5b20",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [5, 4, 3, 2, 1, 0]\n\nSecond list contains 6 additional elements.\nFirst extra element 0:\n5\n\n- []\n+ [5, 4, 3, 2, 1, 0]"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop_read_bound",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [2, 0] != [5, 3, 1]\n\nFirst differing element 0:\n2\n5\n\nSecond list contains 1 additional elements.\nFirst extra element 2:\n1\n\n- [2, 0]\n+ [5, 3, 1]"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['1']\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n'1'\n\n- []\n+ ['1'] : (0, None, -1)"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25052.159332999494
+    },
+    {
+      "mutantId": "m-1353a157541330b8e07a2b6f",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12405.947083999868
+    },
+    {
+      "mutantId": "m-05358d15ef57fc52490c4c18",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12225.037874999922
+    },
+    {
+      "mutantId": "m-164f0f8240c5ee102dd8c8d0",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12301.356792000122
+    },
+    {
+      "mutantId": "m-ed6592a9e07969255a302817",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['2']\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n'2'\n\n- []\n+ ['2'] : (-4, 0, -1)"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24889.051834000275
+    },
+    {
+      "mutantId": "m-ca6b3bf9093ad57dca88894c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['2']\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n'2'\n\n- []\n+ ['2'] : (-4, -3, 1)"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25150.49179099966
+    },
+    {
+      "mutantId": "m-fa27f143ed1d2f338dcdeac5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25011.644166000187
+    },
+    {
+      "mutantId": "m-62f6c41bd8669d0a420d0e61",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop",
+          "exceptionType": "AssertionError",
+          "message": "100 != 6"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop_read_bound",
+          "exceptionType": "AssertionError",
+          "message": "source read past reverse-slice boundary"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25311.205167000182
+    },
+    {
+      "mutantId": "m-e562f63a41e5f056fcccff44",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['2']\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n'2'\n\n- []\n+ ['2'] : (-4, 0, -1)"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25289.93395900028
+    },
+    {
+      "mutantId": "m-bcdfddd9e98204cb06e5371f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop",
+          "exceptionType": "AssertionError",
+          "message": "100 != 6"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop_read_bound",
+          "exceptionType": "AssertionError",
+          "message": "source read past reverse-slice boundary"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24901.977583000436
+    },
+    {
+      "mutantId": "m-058169b76c78978b8fe0181e",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12405.074084000196
+    },
+    {
+      "mutantId": "m-96d055914aeb0a5bfa6a03dc",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop",
+          "exceptionType": "AssertionError",
+          "message": "100 != 6"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop_read_bound",
+          "exceptionType": "AssertionError",
+          "message": "source read past reverse-slice boundary"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['2']\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n'2'\n\n- []\n+ ['2'] : (-4, 0, -1)"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25408.06920800032
+    },
+    {
+      "mutantId": "m-c98eaee2c53146dee2714346",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['5', '4', '3', '2']\n\nSecond list contains 4 additional elements.\nFirst extra element 0:\n'5'\n\n- []\n+ ['5', '4', '3', '2'] : (-1, 0, -1)"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24888.32204200048
+    },
+    {
+      "mutantId": "m-79a0c4b914667aa34de52ccb",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12233.720790999942
+    },
+    {
+      "mutantId": "m-204c2a3fe55e5e77d62339f9",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['1']\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n'1'\n\n- []\n+ ['1'] : (0, -4, 1)"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24989.73108400032
+    },
+    {
+      "mutantId": "m-fdfb2b0933a6d199b89a2d43",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop_read_bound",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25944.01070899982
+    },
+    {
+      "mutantId": "m-e334c80e4ee36e0f498039f6",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop_read_bound",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25334.530040999874
+    },
+    {
+      "mutantId": "m-032f4c61705c0e16baeea284",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_prepend_slicing",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_negative_step_omitted_stop_read_bound",
+          "exceptionType": "TypeError",
+          "message": "'<' not supported between instances of 'NoneType' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::PeekableTests::test_slicing_reset",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['1']\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n'1'\n\n- []\n+ ['1'] : (0, -4, 1)"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26154.915583000053
+    },
+    {
+      "mutantId": "m-c3312922e5ccffd5d004a27d",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12324.417750000022
+    }
+  ],
+  "verdicts": [
+    {
+      "accepted": false,
+      "reason": "it does not fail at one of its assertions when the rule is broken",
+      "decidedAt": "2026-12-23T03:40:02.341Z",
+      "verificationMs": 1399.442458000034,
+      "testFile": "tests/test_nightproof_4878c9d57dde.py",
+      "testHash": "a64ca96645b5ff8451d7c54dff9a0d8cd28fbe72da8655d3a4e6c8c8b247960e",
+      "patchHash": null,
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-4878c9d57ddedc47a748c9e1",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "it does not fail at one of its assertions when the rule is broken",
+      "decidedAt": "2026-12-23T03:41:32.035Z",
+      "verificationMs": 1396.9332499988377,
+      "testFile": "tests/test_nightproof_4878c9d57dde.py",
+      "testHash": "a914ba893eecf736120c255dddaad5148f59eea8c9845528da738a49392ece96",
+      "patchHash": null,
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-4878c9d57ddedc47a748c9e1",
+      "attempt": 2
+    },
+    {
+      "accepted": false,
+      "reason": "it does not fail at one of its assertions when the rule is broken",
+      "decidedAt": "2026-12-23T03:40:03.697Z",
+      "verificationMs": 1341.3090419992805,
+      "testFile": "tests/test_nightproof_1353a1575413.py",
+      "testHash": "0f8f6aaad0efcab94188e68b1086498ce570cc9df14de8ab9543e285bf4f95da",
+      "patchHash": null,
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-1353a157541330b8e07a2b6f",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-23T03:41:32.050Z",
+      "verificationMs": 0.010042000561952591,
+      "testFile": "tests/test_nightproof_1353a1575413.py",
+      "testHash": "389bd09ab641cf4f7985ea14a097ec1e8262d4e6ed43f1e6c3b47954594e670d",
+      "patchHash": null,
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-1353a157541330b8e07a2b6f",
+      "attempt": 2
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-23T03:40:03.712Z",
+      "verificationMs": 0.011333003640174866,
+      "testFile": "tests/test_nightproof_05358d15ef57.py",
+      "testHash": "f82bca5cfcd9c69e3feec85e71cdeb30960bd44e80b63c3fb8e220dd8fd49a91",
+      "patchHash": null,
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-05358d15ef57fc52490c4c18",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-23T03:41:32.063Z",
+      "verificationMs": 0.008499998599290848,
+      "testFile": "tests/test_nightproof_05358d15ef57.py",
+      "testHash": "32096af5bb2fa141ef50ae671204c77e4a84c7030418ebe66ae6fe38ba7970e4",
+      "patchHash": null,
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-05358d15ef57fc52490c4c18",
+      "attempt": 2
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T03:40:17.728Z",
+      "verificationMs": 14001.037499997765,
+      "testFile": "tests/test_nightproof_164f0f8240c5.py",
+      "testHash": "a25154ee0f60427b237467bec966f038a1537b7a1d36b94377fc4973ad9e2f18",
+      "patchHash": "0e691f1ea8b022630e82bf46ef49e55d7909dca2583f43f01916d7fa806cb2ac",
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-164f0f8240c5ee102dd8c8d0",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T03:40:31.946Z",
+      "verificationMs": 14202.702624998987,
+      "testFile": "tests/test_nightproof_058169b76c78.py",
+      "testHash": "dc5ba349b798b78725bdaac0497c3962f02f8e418c9b34cdfe2723c95d593d96",
+      "patchHash": "6fec32fb2a2e7115079bfece54c89122286d4578a74b8c1de22d6ac328243fdb",
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-058169b76c78978b8fe0181e",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T03:40:46.145Z",
+      "verificationMs": 14185.634416997433,
+      "testFile": "tests/test_nightproof_79a0c4b91466.py",
+      "testHash": "e1fe1b2be65ebd23fc0d079185682c380f24fa1203cfb1dbbbb6f4306c4e026e",
+      "patchHash": "331e2e022fa1f9e2982b8b4265e8084a13ccc5a8eae19801044ede8edab160b3",
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-79a0c4b914667aa34de52ccb",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T03:41:00.326Z",
+      "verificationMs": 14169.984042000026,
+      "testFile": "tests/test_nightproof_c3312922e5cc.py",
+      "testHash": "8d6f3d026795a3400407ab50197e62eecb47677ebda4cf202e6d33117f537632",
+      "patchHash": "fcd0947b3a704b60dbbbc9bd8402957255307e9d081f15818bf3ffca2ccf9bdc",
+      "licence": "Written against more-itertools (MIT); see LICENSE.more-itertools",
+      "mutantId": "m-c3312922e5ccffd5d004a27d",
+      "attempt": 1
+    }
+  ],
+  "modelCalls": [
+    {
+      "mutantId": "m-4878c9d57ddedc47a748c9e1",
+      "attempt": 1,
+      "startedAt": "2026-12-23T03:38:59.965Z",
+      "durationMs": 7824.431874997914,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 15205,
+        "usage.turn.output_tokens": 503,
+        "usage.turn.reasoning_output_tokens": 270,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 12107,
+        "usage.turn.cache_write_1h_input_tokens": 12107,
+        "usage.turn.provider_requests.0.input_tokens": 15205,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 12107,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 12107,
+        "usage.turn.provider_requests.0.output_tokens": 503,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 270,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 13272,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8633,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-4878c9d57ddedc47a748c9e1",
+      "attempt": 2,
+      "startedAt": "2026-12-23T03:41:00.809Z",
+      "durationMs": 8987.77229199931,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 15248,
+        "usage.turn.output_tokens": 553,
+        "usage.turn.reasoning_output_tokens": 326,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 12150,
+        "usage.turn.cache_write_1h_input_tokens": 12150,
+        "usage.turn.provider_requests.0.input_tokens": 15248,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 12150,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 12150,
+        "usage.turn.provider_requests.0.output_tokens": 553,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 326,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 13304,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8658,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-1353a157541330b8e07a2b6f",
+      "attempt": 1,
+      "startedAt": "2026-12-23T03:39:08.417Z",
+      "durationMs": 11266.077750001103,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 15185,
+        "usage.turn.output_tokens": 834,
+        "usage.turn.reasoning_output_tokens": 539,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 12087,
+        "usage.turn.cache_write_1h_input_tokens": 12087,
+        "usage.turn.provider_requests.0.input_tokens": 15185,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 12087,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 12087,
+        "usage.turn.provider_requests.0.output_tokens": 834,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 539,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 13254,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8619,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-1353a157541330b8e07a2b6f",
+      "attempt": 2,
+      "startedAt": "2026-12-23T03:41:10.341Z",
+      "durationMs": 9763.716958001256,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 15240,
+        "usage.turn.output_tokens": 662,
+        "usage.turn.reasoning_output_tokens": 360,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 12142,
+        "usage.turn.cache_write_1h_input_tokens": 12142,
+        "usage.turn.provider_requests.0.input_tokens": 15240,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 12142,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 12142,
+        "usage.turn.provider_requests.0.output_tokens": 662,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 360,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 13287,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8644,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-05358d15ef57fc52490c4c18",
+      "attempt": 1,
+      "startedAt": "2026-12-23T03:39:20.250Z",
+      "durationMs": 9142.333291999996,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 15191,
+        "usage.turn.output_tokens": 667,
+        "usage.turn.reasoning_output_tokens": 391,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 12093,
+        "usage.turn.cache_write_1h_input_tokens": 12093,
+        "usage.turn.provider_requests.0.input_tokens": 15191,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 12093,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 12093,
+        "usage.turn.provider_requests.0.output_tokens": 667,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 391,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 13255,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8620,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-05358d15ef57fc52490c4c18",
+      "attempt": 2,
+      "startedAt": "2026-12-23T03:41:20.658Z",
+      "durationMs": 9873.369708999991,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 15226,
+        "usage.turn.output_tokens": 662,
+        "usage.turn.reasoning_output_tokens": 381,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 12128,
+        "usage.turn.cache_write_1h_input_tokens": 12128,
+        "usage.turn.provider_requests.0.input_tokens": 15226,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 12128,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 12128,
+        "usage.turn.provider_requests.0.output_tokens": 662,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 381,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 13280,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8639,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-164f0f8240c5ee102dd8c8d0",
+      "attempt": 1,
+      "startedAt": "2026-12-23T03:39:29.937Z",
+      "durationMs": 7981.041834000498,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 15204,
+        "usage.turn.output_tokens": 476,
+        "usage.turn.reasoning_output_tokens": 353,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 12106,
+        "usage.turn.cache_write_1h_input_tokens": 12106,
+        "usage.turn.provider_requests.0.input_tokens": 15204,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 12106,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 12106,
+        "usage.turn.provider_requests.0.output_tokens": 476,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 353,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 13257,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8621,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-058169b76c78978b8fe0181e",
+      "attempt": 1,
+      "startedAt": "2026-12-23T03:39:38.465Z",
+      "durationMs": 6908.794500000775,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 15184,
+        "usage.turn.output_tokens": 339,
+        "usage.turn.reasoning_output_tokens": 238,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 12086,
+        "usage.turn.cache_write_1h_input_tokens": 12086,
+        "usage.turn.provider_requests.0.input_tokens": 15184,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 12086,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 12086,
+        "usage.turn.provider_requests.0.output_tokens": 339,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 238,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 13271,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8632,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-79a0c4b914667aa34de52ccb",
+      "attempt": 1,
+      "startedAt": "2026-12-23T03:39:45.923Z",
+      "durationMs": 7185.655667003244,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 15197,
+        "usage.turn.output_tokens": 289,
+        "usage.turn.reasoning_output_tokens": 198,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 12099,
+        "usage.turn.cache_write_1h_input_tokens": 12099,
+        "usage.turn.provider_requests.0.input_tokens": 15197,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 12099,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 12099,
+        "usage.turn.provider_requests.0.output_tokens": 289,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 198,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 13270,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8632,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-c3312922e5ccffd5d004a27d",
+      "attempt": 1,
+      "startedAt": "2026-12-23T03:39:53.648Z",
+      "durationMs": 7184.673042003065,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 15171,
+        "usage.turn.output_tokens": 270,
+        "usage.turn.reasoning_output_tokens": 182,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 12073,
+        "usage.turn.cache_write_1h_input_tokens": 12073,
+        "usage.turn.provider_requests.0.input_tokens": 15171,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 12073,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 12073,
+        "usage.turn.provider_requests.0.output_tokens": 270,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 182,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 13248,
+        "usage.turn.provider_requests.0.gate_input_tokens": 8615,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    }
+  ],
+  "survivorCyclesMs": [
+    19608.579874996096,
+    22371.1137920022,
+    19015.722834002227,
+    21982.079333998263,
+    21111.49712499976,
+    21371.290084000677,
+    21354.65708400309
+  ],
+  "survivors": [
+    {
+      "mutantId": "m-4878c9d57ddedc47a748c9e1",
+      "kind": "unary-minus-removal",
+      "file": "more_itertools/more.py",
+      "resolution": "possibly-equivalent",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 19608.579874996096
+    },
+    {
+      "mutantId": "m-1353a157541330b8e07a2b6f",
+      "kind": "unary-minus-removal",
+      "file": "more_itertools/more.py",
+      "resolution": "possibly-equivalent",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 22371.1137920022
+    },
+    {
+      "mutantId": "m-05358d15ef57fc52490c4c18",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "possibly-equivalent",
+      "calls": 2,
+      "verifiedAttempts": 2,
+      "cycleMs": 19015.722834002227
+    },
+    {
+      "mutantId": "m-164f0f8240c5ee102dd8c8d0",
+      "kind": "condition-negation",
+      "file": "more_itertools/more.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 21982.079333998263
+    },
+    {
+      "mutantId": "m-058169b76c78978b8fe0181e",
+      "kind": "comparison",
+      "file": "more_itertools/more.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 21111.49712499976
+    },
+    {
+      "mutantId": "m-79a0c4b914667aa34de52ccb",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 21371.290084000677
+    },
+    {
+      "mutantId": "m-c3312922e5ccffd5d004a27d",
+      "kind": "boolean-operand-removal",
+      "file": "more_itertools/more.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 21354.65708400309
+    }
+  ],
+  "remeasure": {
+    "tests": [
+      {
+        "file": "tests/test_nightproof_058169b76c78.py",
+        "hash": "dc5ba349b798b78725bdaac0497c3962f02f8e418c9b34cdfe2723c95d593d96"
+      },
+      {
+        "file": "tests/test_nightproof_164f0f8240c5.py",
+        "hash": "a25154ee0f60427b237467bec966f038a1537b7a1d36b94377fc4973ad9e2f18"
+      },
+      {
+        "file": "tests/test_nightproof_79a0c4b91466.py",
+        "hash": "e1fe1b2be65ebd23fc0d079185682c380f24fa1203cfb1dbbbb6f4306c4e026e"
+      },
+      {
+        "file": "tests/test_nightproof_c3312922e5cc.py",
+        "hash": "8d6f3d026795a3400407ab50197e62eecb47677ebda4cf202e6d33117f537632"
+      }
+    ],
+    "durationMs": 135607.7265000008,
+    "results": [
+      {
+        "mutantId": "m-4878c9d57ddedc47a748c9e1",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 12162.298291999847,
+        "id": "r-aac782a7e55a507b7bc8319d",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-1353a157541330b8e07a2b6f",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 12210.563875000924,
+        "id": "r-5f8130e891f27f0ea82ff83a",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-05358d15ef57fc52490c4c18",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 12201.234333999455,
+        "id": "r-7de6afb3aee1180d9a00c5dd",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-164f0f8240c5ee102dd8c8d0",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_164f0f8240c5.py::test_negative_step_slice_caches_up_to_explicit_stop",
+            "exceptionType": "AssertionError",
+            "message": "assert 2 == 5\n +  where 2 = next(<range_iterator object at 0x10ba5f960>)"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 24480.92600000277,
+        "id": "r-c1a4691625a3dd0a472a5908",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-058169b76c78978b8fe0181e",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_058169b76c78.py::test_slice_with_explicit_zero_start_does_not_exhaust_source",
+            "exceptionType": "AssertionError",
+            "message": "assert [] == [99]\n  \n  Right contains one more item: 99\n  Use -v to get more diff"
+          },
+          {
+            "testId": "tests/test_nightproof_79a0c4b91466.py::test_slice_from_explicit_zero_does_not_exhaust_source",
+            "exceptionType": "AssertionError",
+            "message": "assert 9 in []\n +  where [] = list(<range_iterator object at 0x10c0f2a00>)"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 24544.97466699779,
+        "id": "r-5a990873db7818e3142f76db",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-79a0c4b914667aa34de52ccb",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_058169b76c78.py::test_slice_with_explicit_zero_start_does_not_exhaust_source",
+            "exceptionType": "AssertionError",
+            "message": "assert [] == [99]\n  \n  Right contains one more item: 99\n  Use -v to get more diff"
+          },
+          {
+            "testId": "tests/test_nightproof_79a0c4b91466.py::test_slice_from_explicit_zero_does_not_exhaust_source",
+            "exceptionType": "AssertionError",
+            "message": "assert 9 in []\n +  where [] = list(<range_iterator object at 0x10bb1bde0>)"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 25023.134623996913,
+        "id": "r-f08fd20ff6c5862f8fc58bb4",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-c3312922e5ccffd5d004a27d",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_058169b76c78.py::test_slice_with_explicit_zero_start_does_not_exhaust_source",
+            "exceptionType": "AssertionError",
+            "message": "assert [] == [99]\n  \n  Right contains one more item: 99\n  Use -v to get more diff"
+          },
+          {
+            "testId": "tests/test_nightproof_164f0f8240c5.py::test_negative_step_slice_caches_up_to_explicit_stop",
+            "exceptionType": "StopIteration",
+            "message": ""
+          },
+          {
+            "testId": "tests/test_nightproof_79a0c4b91466.py::test_slice_from_explicit_zero_does_not_exhaust_source",
+            "exceptionType": "AssertionError",
+            "message": "assert 9 in []\n +  where [] = list(<range_iterator object at 0x10ddf8c00>)"
+          },
+          {
+            "testId": "tests/test_nightproof_c3312922e5cc.py::test_nonnegative_slice_does_not_exhaust_source",
+            "exceptionType": "AssertionError",
+            "message": "assert 99 in <range_iterator object at 0x10ddf8780>"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 24984.594708003104,
+        "id": "r-b38de072c71550e31def493b",
+        "before": "survived"
+      }
+    ],
+    "possiblyEquivalentExcluded": 3,
+    "before": {
+      "killed": 33,
+      "survived": 4,
+      "uncertain": 0,
+      "invalid": 0,
+      "timeouts": 0,
+      "detection": 0.8918918918918919
+    },
+    "after": {
+      "killed": 37,
+      "survived": 0,
+      "uncertain": 0,
+      "invalid": 0,
+      "timeouts": 0,
+      "detection": 1
+    }
+  },
+  "waitingMs": 0
+}

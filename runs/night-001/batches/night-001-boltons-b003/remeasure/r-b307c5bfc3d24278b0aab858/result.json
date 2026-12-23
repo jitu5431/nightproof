@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-15ec487c41c6a2ad2ae897ff",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_15ec487c41c6.py::test_chunk_ranges_align_offset_beyond_first_step",
+      "exceptionType": "AssertionError",
+      "message": "assert [(10, 15), (14, 19), (18, 20)] == [(10, 13), (12, 17), (16, 20)]\n  \n  At index 0 diff: (10, 15) != (10, 13)\n  Use -v to get more diff"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4340.997083000839
+}

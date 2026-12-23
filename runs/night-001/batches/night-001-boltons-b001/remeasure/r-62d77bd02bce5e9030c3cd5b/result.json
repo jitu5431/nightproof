@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-b08d2746544d6fb13a0d236f",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_b08d2746544d.py::test_backoff_iter_jitter_lower_bound_is_inclusive",
+      "exceptionType": "AssertionError",
+      "message": "assert 0 == 1\n +  where 0 = len([])"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4691.417833000014
+}

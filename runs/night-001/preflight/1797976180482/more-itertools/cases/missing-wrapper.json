@@ -1,0 +1,50 @@
+{
+  "name": "missing-wrapper",
+  "fingerprint": "3873943e1a9c9d1a6ef9aaf28e6eab9b26a7a0c1a3535eec1fa497e6a0b69e79",
+  "selection": [
+    "tests/test_more.py",
+    "tests/test_recipes.py",
+    "more_itertools/more.py",
+    "more_itertools/recipes.py"
+  ],
+  "command": {
+    "command": [
+      "~/Developer/nightproof-night/.nightproof/campaigns/night-001/preflight/1797976180482/more-itertools/no-such-sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-night/.nightproof/campaigns/night-001/preflight/1797976180482/more-itertools/cases/missing-wrapper.sb",
+      "~/Developer/nightproof-night/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-night/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--doctest-modules",
+      "--doctest-path=more_itertools/more.py",
+      "--doctest-path=more_itertools/recipes.py",
+      "--",
+      "tests/test_more.py",
+      "tests/test_recipes.py",
+      "more_itertools/more.py",
+      "more_itertools/recipes.py"
+    ],
+    "cwd": "~/Developer/nightproof-night/.nightproof/campaigns/night-001/preflight/1797976180482/more-itertools/work/missing-wrapper-WxohRF",
+    "startedAt": "2026-12-22T21:50:14.145Z",
+    "finishedAt": "2026-12-22T21:50:14.146Z",
+    "durationMs": 0.5232499999983702,
+    "exitCode": -2,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": "ENOENT",
+    "stdout": "",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "91f6ea7fe0dddae34f6d4424778527eaf46a7a15a749404303d85de09aabf48e"
+  },
+  "sourceIntact": true,
+  "report": null,
+  "elapsedMs": 82.34199999999691
+}
