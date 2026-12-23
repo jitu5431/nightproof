@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "demo-plug-002",
+  "windowMinutes": 15,
+  "batchSize": 10,
+  "maxCallsPerHour": 20,
+  "maxCallsTotal": 3,
+  "maxAttempts": 2,
+  "backoffMs": 900000,
+  "maxBackoffMs": 3600000,
+  "thresholdSet": "rehearsal",
+  "targets": ["boltons", "dateutil", "more-itertools"],
+  "ordering": {
+    "alternate": ["boltons", "dateutil"],
+    "insert": "more-itertools",
+    "insertEvery": 2
+  },
+  "sonar": {
+    "mode": "snapshot",
+    "target": "boltons",
+    "projectKey": "jitu5431_boltons",
+    "snapshotId": "boltons-20261222165834-e64ec4f34a91",
+    "sha256": "6237801776eba783b51d7ffdc1398ee59213ef6111531939e59bb237a8e41a2a"
+  },
+  "benchmarks": {
+    "boltons": {
+      "run": "boltons-expanded-001",
+      "summarySha256": "7b4ca782197cfab7a4001b5aef6f1e469b7b2cc3cfd7ad49595eca943b454be8"
+    },
+    "dateutil": {
+      "run": "dateutil-expanded-001",
+      "summarySha256": "ac97c3c4db16fe95394adcec2e350097b48b29575022091a9c82d59fd01050a3"
+    },
+    "more-itertools": {
+      "run": "more-itertools-expanded-001",
+      "summarySha256": "680e651e7dfce152625c3c7b7fd910a5eb87316d66241724c1d6b5b50c9c7e5d"
+    }
+  },
+  "disclosures": [
+    "Two boltons mutants from the unstored Step 4 trial run cannot be excluded by ID and may repeat. Their combined measured cost was under 10 s.",
+    "This is a demonstration of recovery after a deliberate interruption. It is not a qualifying run."
+  ]
+}
