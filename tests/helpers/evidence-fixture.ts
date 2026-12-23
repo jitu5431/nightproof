@@ -9,7 +9,7 @@ export const HOME = '/Users/fixture-home';
 export const SESSION = `sess_${'ab12'.repeat(4)}`;
 export const ASKED = 'm-aaaaaaaaaaaaaaaaaaaaaaaa';
 const SIDE = 'm-bbbbbbbbbbbbbbbbbbbbbbbb';
-const KILLED = 'm-cccccccccccccccccccccccc';
+export const KILLED = 'm-cccccccccccccccccccccccc';
 const INVALID = 'm-dddddddddddddddddddddddd';
 const BATCH = 'demo-1-mini-b001';
 const at = (second: number): string => new Date(Date.UTC(2026, 0, 1) + second * 1000).toISOString();
@@ -86,15 +86,56 @@ function events(): Record<string, unknown>[] {
   ].map((event, index) => ({ sequence: index + 1, timestamp: at(index), ...event }));
 }
 
+/** The same log with a refused first start, and a supervisor that died during one experiment. */
+function interruptedEvents(): Record<string, unknown>[] {
+  const supervisor = (command: string) => ({ kind: 'process-start', role: 'supervisor', command });
+  const about = {
+    batchId: BATCH,
+    target: 'mini',
+    mutantId: KILLED,
+    experimentId: `${BATCH}:${KILLED}`,
+    stage: 'existing-suite',
+  };
+  const check = (passed: boolean) => ({ kind: 'preflight-check', check: 'ac-power', passed });
+  const log = events().flatMap((event) => {
+    if (event['kind'] === 'process-start') return [];
+    if (event['mutantId'] !== KILLED) return [event];
+    return [
+      { kind: 'experiment-start', ...about, attempt: 1 },
+      { kind: 'supervisor-lost', supervisorPid: 10 },
+      supervisor('node cli supervise demo-1'),
+      { kind: 'lock-takeover', pid: 20, previousPid: 10 },
+      {
+        kind: 'interruption-preserved',
+        batchId: BATCH,
+        mutantId: KILLED,
+        evidence: `experiments/${KILLED}/interrupted-1`,
+      },
+      { kind: 'experiment-interrupted', ...about, attempt: 1 },
+      { kind: 'experiment-start', ...about, attempt: 2 },
+      { ...event, ...about },
+    ];
+  });
+  return [
+    supervisor('node cli supervise demo-1 --start'),
+    check(false),
+    { kind: 'lock-released' },
+    supervisor('node cli supervise demo-1 --start'),
+    check(true),
+    { kind: 'campaign-created' },
+    ...log,
+  ].map((event, index) => ({ ...event, sequence: index + 1, timestamp: at(index) }));
+}
+
 /** A tiny stored campaign: four mutants, one model call and one accepted test. */
-export function evidenceFixture(dataDir: string): void {
+export function evidenceFixture(dataDir: string, interrupted = false): void {
   const write = (path: string, content: unknown): void => {
     mkdirSync(dirname(join(dataDir, path)), { recursive: true });
     const text = typeof content === 'string' ? content : `${JSON.stringify(content, null, 2)}\n`;
     writeFileSync(join(dataDir, path), text);
   };
   const campaign = 'campaigns/demo-1';
-  const log = events();
+  const log = interrupted ? interruptedEvents() : events();
   write(
     `${campaign}/campaign-events.jsonl`,
     log.map((event) => `${JSON.stringify(event)}\n`).join(''),
@@ -174,6 +215,11 @@ export function evidenceFixture(dataDir: string): void {
   write(`${run}/remeasure/r-2/result.json`, result(SIDE, 'killed'));
   write(`${run}/work/left/file.txt`, 'transient');
   write(`${run}/experiments/${KILLED}/existing-1.json`, { home: HOME });
+  if (interrupted) {
+    write(`${run}/experiments/${KILLED}/result.json`, result(KILLED, 'killed'));
+    write(`${run}/experiments/${KILLED}/interrupted-1/interrupted.json`, { path: `${HOME}/w` });
+    write(`${run}/experiments/${KILLED}/interrupted-1/mutant.diff`, 'diff\n');
+  }
   const attempt = `${run}/experiments/${ASKED}/attempt-1`;
   write(`${attempt}/candidate.py`, SOURCE);
   write(`${attempt}/candidate.json`, {

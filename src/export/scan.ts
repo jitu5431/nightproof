@@ -40,6 +40,12 @@ export const ALLOWED: readonly { rule: string; path: RegExp; text: RegExp; reaso
     text: /@(?:example\.com|hatnote\.com)$/,
     reason: "addresses in the URL test data of boltons' public test suite",
   },
+  {
+    rule: 'email',
+    path: /-boltons-b\d+\//,
+    text: /@(?:tmp\.com|wikipedia\.org)$/,
+    reason: "URLs with a user name in boltons' public tests/test_urlutils.py",
+  },
 ];
 
 export interface ScanReport {

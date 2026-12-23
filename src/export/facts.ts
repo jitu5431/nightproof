@@ -5,6 +5,7 @@ import { readJson, readText } from '../evidence/files.js';
 import { byCodeUnit } from '../target/checkout.js';
 import { resultSchema, targetSummarySchema, verdictSchema } from '../target/contracts.js';
 import { MANIFEST, manifestSchema } from './export.js';
+import { completionFacts, recoveryTimeline, repeated, supervisorStarts } from './recovery.js';
 
 const eventSchema = z.looseObject({
   sequence: z.int(),
@@ -12,7 +13,8 @@ const eventSchema = z.looseObject({
   kind: z.string(),
   batchId: z.string().optional(),
   target: z.string().optional(),
-  mutantId: z.string().optional(),
+  mutantId: z.string().nullable().optional(),
+  experimentId: z.string().optional(),
   stage: z.string().optional(),
   outcome: z.string().optional(),
   outcomeClass: z.string().optional(),
@@ -43,6 +45,11 @@ const replySchema = z.object({
 });
 const exclusionsSchema = z.array(z.object({ mutants: z.array(z.string()) }));
 const prioritiesSchema = z.array(z.object({ mutantId: z.string(), tier: z.int() }));
+
+const queueSchema = z.object({
+  targets: z.record(z.string(), z.object({ excluded: z.int() })).optional(),
+});
+const summarySchema = z.object({ events: z.int() });
 
 export type Facts = Record<string, unknown>;
 
@@ -141,6 +148,12 @@ function agentFacts(folder: string): Facts {
   return { ...facts, models: [...models].sort(byCodeUnit) };
 }
 
+function countBy(events: readonly LoggedEvent[], key: 'outcome' | 'outcomeClass') {
+  const counts: Record<string, number> = {};
+  for (const event of events) counts[event[key] ?? ''] = (counts[event[key] ?? ''] ?? 0) + 1;
+  return counts;
+}
+
 /** Everything the documentation states about a campaign, computed from its exported files alone. */
 export function computeFacts(folder: string): Facts {
   const events = readEventLog(folder);
@@ -194,9 +207,8 @@ export function computeFacts(folder: string): Facts {
   const ran = distinct(results);
   const original = (path: string): string | null =>
     manifest.files.find((file) => file.path === path)?.originalSha256 ?? null;
-  const classes: Record<string, number> = {};
-  for (const { outcomeClass = '' } of results)
-    classes[outcomeClass] = (classes[outcomeClass] ?? 0) + 1;
+  const starts = supervisorStarts(events);
+  const [closed] = of('campaign-closed');
   return {
     campaign: campaign.id,
     commit: campaign.commit,
@@ -205,6 +217,10 @@ export function computeFacts(folder: string): Facts {
       startedAt: campaign.windowStartedAt,
       endedAt: ended?.timestamp ?? null,
       deadline: campaign.windowEndsAt,
+      configuredMinutes: minutes(deadline - Date.parse(campaign.windowStartedAt)),
+      // As the campaign's own summary measures it: from the logged start to the logged end.
+      loggedMilliseconds: time(ended) - time(started),
+      starts: of('window-start').length,
       loggedStart: started?.timestamp ?? null,
       duration: clock(windowMs),
       overrunSeconds: Math.round((time(ended) - deadline) / 1000),
@@ -213,7 +229,22 @@ export function computeFacts(folder: string): Facts {
       ),
       workStartedAfterDeadline: begins.filter((event) => time(event) > deadline).length,
       supervisorStartedAt: events[0]?.timestamp ?? null,
-      supervisorAlive: clock(time(events.at(-1)) - time(events[0])),
+      // Several starts leave gaps between them, so no single span would be true.
+      supervisorAlive:
+        Object.keys(starts).length > 1 ? null : clock(time(events.at(-1)) - time(events[0])),
+    },
+    events: {
+      logged: events.length,
+      countedBySummary: readJson(join(folder, 'campaign-summary.json'), summarySchema).events,
+    },
+    supervisorStarts: starts,
+    completedExperiments: completionFacts(events),
+    recovery: recoveryTimeline(events),
+    closure: {
+      batchesCompleted: closed?.['batchesCompleted'] ?? null,
+      batchesFailed: closed?.['batchesFailed'] ?? null,
+      lastWorkerExitCode: of('child-exited').at(-1)?.['exitCode'] ?? null,
+      lastEvent: events.at(-1)?.kind ?? null,
     },
     experiments: {
       mutants: ran.size,
@@ -222,7 +253,16 @@ export function computeFacts(folder: string): Facts {
       uncertain: outcome(results, 'uncertain').length,
       invalid: outcome(results, 'invalid').length,
       byTarget: byTarget(results),
-      byClass: classes,
+      byClass: countBy(results, 'outcomeClass'),
+      classByTarget: Object.fromEntries(
+        campaign.config.targets.map((id) => [
+          id,
+          countBy(
+            results.filter((event) => event.target === id),
+            'outcomeClass',
+          ),
+        ]),
+      ),
     },
     batches: {
       started: of('batch-start').length,
@@ -231,6 +271,11 @@ export function computeFacts(folder: string): Facts {
     },
     modelCalls: {
       total: calls.length,
+      finished: finished.length,
+      failedExits: finished.filter((event) => event['exitCode'] !== 0).length,
+      repeated: repeated(
+        calls.map((event) => `${event.mutantId ?? ''} ${String(event['attempt'])}`),
+      ),
       survivorsAsked: called.size,
       survivorsNeverAsked: [...survivors].filter((id) => !called.has(id)).length,
       generated: outcome(finished, 'generated').length,
@@ -239,7 +284,12 @@ export function computeFacts(folder: string): Facts {
     },
     acceptedTests: { total: accepted.length, ...byTarget(accepted) },
     rejectedTests: rejections(verdicts.filter((event) => event.accepted === false)),
-    remeasurements: { total: again.length, survivors: distinct(again).size, flippedBack },
+    remeasurements: {
+      total: again.length,
+      survivors: distinct(again).size,
+      flippedBack,
+      ...countBy(again, 'outcome'),
+    },
     extraKilled: {
       total: extra.size,
       targeted: [...extra].filter((id) => acceptedIds.has(id)).length,
@@ -267,10 +317,19 @@ export function computeFacts(folder: string): Facts {
       waiting: of('waiting-start').length,
       interruptedExperiments: of('experiment-interrupted').length,
       processStarts: of('process-start').length,
+      supervisorLost: of('supervisor-lost').length,
+      lockTakeovers: of('lock-takeover').length,
+      preserved: of('interruption-preserved').length,
+      orphansSignalled: of('orphan-signalled').length,
     },
     agents: agentFacts(folder),
     exclusions: {
       ids: excluded.size,
+      byTarget: Object.fromEntries(
+        Object.entries(readJson(join(folder, 'queue.json'), queueSchema).targets ?? {}).map(
+          ([id, item]) => [id, item.excluded],
+        ),
+      ),
       ran: [...ran].filter((id) => excluded.has(id)).length,
     },
     sonarqube: sonarFacts(folder, results, called, acceptedIds),

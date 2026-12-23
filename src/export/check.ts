@@ -30,6 +30,7 @@ import {
   storedVerdict,
   type Facts,
 } from './facts.js';
+import { interruptionProblems } from './recovery.js';
 import { listFiles } from './select.js';
 
 /** Facts stated in the documentation, written down independently of this code. */
@@ -114,7 +115,7 @@ function checkEvents(folder: string, manifest: Manifest, problem: Problem): void
         problem(`${batch}: ${result.mutantId} differs from the event log`);
     }
   if (stored !== first.length) problem('the batches and the event log have different results');
-  const key = (id: string | undefined, outcome: string | undefined): string =>
+  const key = (id: string | null | undefined, outcome: string | undefined): string =>
     `${id ?? ''}:${outcome ?? ''}`;
   const logged = ends
     .filter((event) => event.stage === 'remeasure')
@@ -233,6 +234,13 @@ export function checkExport(folder: string, expected: Expected | null): CheckRep
   checkFiles(folder, manifest, problem);
   const facts = computeFacts(folder);
   checkEvents(folder, manifest, problem);
+  problems.push(
+    ...interruptionProblems(
+      readEventLog(folder),
+      new Set(manifest.files.map((file) => file.path)),
+      (path) => storedRemeasurement(folder, path).outcome,
+    ),
+  );
   const accepted = checkAccepted(folder, manifest, problem);
   problems.push(
     ...differences({ acceptedTests: { total: accepted } }, facts),

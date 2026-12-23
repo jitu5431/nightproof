@@ -18,13 +18,13 @@ import { computeFacts } from '../src/export/facts.js';
 import { scanFolder } from '../src/export/scan.js';
 import { targetCommand } from '../src/target-cli.js';
 import { digestTree } from '../src/target/checkout.js';
-import { ASKED, evidenceFixture, HOME, SESSION } from './helpers/evidence-fixture.js';
+import { ASKED, evidenceFixture, HOME, KILLED, SESSION } from './helpers/evidence-fixture.js';
 import { temporaryDirectory } from './helpers/fixtures.js';
 
-function prepare(t: TestContext) {
+function prepare(t: TestContext, interrupted = false) {
   const root = temporaryDirectory(t);
   const from = join(root, 'data');
-  evidenceFixture(from);
+  evidenceFixture(from, interrupted);
   const options = {
     campaign: 'demo-1',
     from,
@@ -135,6 +135,77 @@ await test('the checker recomputes the facts and proves each accepted test', (t)
   assert.deepEqual(differences({ a: { b: 1 } }, null), ['a.b: expected 1, computed undefined']);
 });
 
+await test('a refused start, a takeover and one rerun are kept and told apart from repeats', (t) => {
+  const { options } = prepare(t, true);
+  const manifest = exportEvidence(options);
+  const folder = `batches/demo-1-mini-b001/experiments/${KILLED}`;
+  assert.deepEqual(
+    manifest.files.filter((file) => file.category === 'interruption').map((file) => file.path),
+    [
+      'existing-1.json',
+      'interrupted-1/interrupted.json',
+      'interrupted-1/mutant.diff',
+      'result.json',
+    ].map((name) => `${folder}/${name}`),
+  );
+  const recovered: Expected = {
+    expected: {
+      supervisorStarts: {
+        1: {
+          firstSequence: 1,
+          lastSequence: 3,
+          preflightFailed: ['ac-power'],
+          createdCampaign: false,
+        },
+        2: { firstSequence: 4, preflightFailed: [], createdCampaign: true, withStartOption: true },
+        3: { withStartOption: false, preflightChecks: 0 },
+      },
+      window: { starts: 1, supervisorAlive: null },
+      completedExperiments: {
+        total: 6,
+        existingSuite: 4,
+        remeasurements: 2,
+        duplicates: 0,
+        startedAgainAfterEnd: 0,
+      },
+      interruptions: { supervisorLost: 1, lockTakeovers: 1, preserved: 1, restarts: 0 },
+      recovery: {
+        11: { kind: 'experiment-start', attempt: 1 },
+        12: { kind: 'supervisor-lost', supervisorPid: 10 },
+        14: { kind: 'lock-takeover', pid: 20, previousPid: 10 },
+        17: { kind: 'experiment-start', attempt: 2 },
+        18: { kind: 'experiment-end', outcome: 'killed' },
+      },
+    },
+    notRecomputable: [],
+  };
+  assert.deepEqual(checkExport(options.to, recovered).problems, []);
+  assert.deepEqual(checkReversible(options.to, HOME, options.privateDir).failed, []);
+
+  const log = join(options.to, 'campaign-events.jsonl');
+  const original = readText(log);
+  const problemsWith = (change: (text: string) => string): string => {
+    const changed = change(original);
+    assert.notEqual(changed, original);
+    writeFileSync(log, changed);
+    return checkExport(options.to, recovered).problems.join('\n');
+  };
+  const line = (sequence: number): string => original.split('\n')[sequence - 1] ?? '';
+  // The same experiment ends twice.
+  const twice = problemsWith((text) => text.replace(line(17), line(18)));
+  assert.match(twice, /an experiment completed twice/);
+  assert.match(twice, /duplicates: expected 0, computed 1/);
+  assert.match(twice, /was not run again/);
+  assert.match(
+    problemsWith((text) => text.replaceAll('interrupted-1', 'interrupted-2')),
+    /interrupted evidence is missing/,
+  );
+  writeFileSync(log, original);
+  const result = join(options.to, folder, 'result.json');
+  writeFileSync(result, readText(result).replace('killed', 'survived'));
+  assert.match(checkExport(options.to, null).problems.join(), /result of the rerun differs/);
+});
+
 await test('every kind of tampering is found', (t) => {
   const { options } = prepare(t);
   const attempt = `batches/demo-1-mini-b001/experiments/${ASKED}/attempt-1`;
@@ -215,6 +286,17 @@ await test('the scan finds secrets and private values without repeating them', (
   assert.deepEqual([...new Set(report.findings.map((item) => item.line))].length, secrets.length);
   assert.ok(report.findings.every((item) => item.path === 'a.txt'));
   assert.equal(Object.values(report.allowed).length, 2);
+  // Reviewed upstream test data is allowed only where that target's tests are quoted.
+  mkdirSync(join(root, 'x-boltons-b001'));
+  mkdirSync(join(root, 'x-dateutil-b001'));
+  writeFileSync(join(root, 'x-boltons-b001/a.txt'), 'http://user@tmp.com');
+  writeFileSync(join(root, 'x-dateutil-b001/a.txt'), 'http://user@tmp.com');
+  assert.deepEqual(
+    scanFolder(root, local)
+      .findings.filter((item) => item.path !== 'a.txt')
+      .map((item) => item.path),
+    ['x-dateutil-b001/a.txt'],
+  );
   const printed = JSON.stringify(report);
   for (const secret of secrets) assert.ok(!printed.includes(secret));
 });

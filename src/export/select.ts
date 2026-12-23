@@ -31,6 +31,10 @@ const CAMPAIGN_FILES = [
 ];
 const BATCH_FILES = ['manifest.json', 'summary.json', 'baseline.json'];
 const ATTEMPT = /^experiments\/m-[0-9a-f]+\/attempt-\d+\//;
+/** What a killed process left behind, kept before the rerun. */
+const INTERRUPTED = /^(experiments\/m-[0-9a-f]+\/)?interrupted-\d+\//;
+/** The rerun's own result and test runs, which are published for interrupted experiments. */
+const RERUN_FILE = /^(result\.json|mutant\.diff|existing-\d+\.json)$/;
 const CALL_FILE =
   /^(candidate\.(py|json)|verdict\.json|generation\.prompt\.txt|generation\.(refused-\d+\.)?command\.json)$/;
 
@@ -114,14 +118,25 @@ export function selectFiles(dataDir: string, campaign: string): Selection {
       const verdict = join(dataDir, 'runs', batch, attempt, 'verdict.json');
       return existsSync(verdict) && readJson(verdict, acceptedSchema).accepted;
     };
-    for (const source of listFiles(dataDir, `runs/${batch}`, transient)) {
-      const name = source.slice(`runs/${batch}/`.length);
+    const stored = listFiles(dataDir, `runs/${batch}`, transient);
+    const nameOf = (source: string): string => source.slice(`runs/${batch}/`.length);
+    const interrupted = new Set(
+      stored.flatMap((source) => INTERRUPTED.exec(nameOf(source))?.[1] ?? []),
+    );
+    const isInterruption = (name: string): boolean =>
+      INTERRUPTED.test(name) ||
+      [...interrupted].some(
+        (folder) => name.startsWith(folder) && RERUN_FILE.test(name.slice(folder.length)),
+      );
+    for (const source of stored) {
+      const name = nameOf(source);
       const path = `batches/${batch}/${name}`;
       const attempt = ATTEMPT.exec(name)?.[0] ?? null;
       const rest = attempt === null ? '' : name.slice(attempt.length);
       if (BATCH_FILES.includes(name)) add(source, path, 'batch');
       else if (/^patches\/[^/]+\.patch$/.test(name)) add(source, path, 'patch');
       else if (/^remeasure\/[^/]+\/result\.json$/.test(name)) add(source, path, 'remeasurement');
+      else if (isInterruption(name)) add(source, path, 'interruption');
       else if (CALL_FILE.test(rest)) add(source, path, 'model-call');
       else if (attempt !== null && /^cases\/[^/]+\.json$/.test(rest) && accepted(attempt))
         add(source, path, 'accepted-test-case');
