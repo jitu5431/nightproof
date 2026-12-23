@@ -202,6 +202,63 @@ boltons were for them ([figures](runs/night-001.facts.json)).
 **This is an observation, not a causal result.** The flagged mutants also ran first, so they reached
 the writer before the call limit did. There was no controlled comparison.
 
+## Pull-the-plug demonstrations
+
+Two short campaigns on 23 December 2026, after `night-001`. **Neither is a qualifying run.** Each used its
+own worktree at a pushed commit and excluded every mutant of the recorded earlier runs. All results
+above are from `night-001` at commit `6961768`, not from these.
+
+|                                                              | demo-plug-001: normal execution                                                           | demo-plug-002: recovery after a manual relaunch                                           |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Evidence                                                     | [log](runs/demo-plug-001/campaign-events.jsonl), [figures](runs/demo-plug-001.facts.json) | [log](runs/demo-plug-002/campaign-events.jsonl), [figures](runs/demo-plug-002.facts.json) |
+| Commit                                                       | `04e1128`                                                                                 | `75de21e`                                                                                 |
+| Configured window                                            | 15 minutes                                                                                | 15 minutes                                                                                |
+| Actual duration                                              | 18 m 37 s                                                                                 | 15 m 18 s                                                                                 |
+| Excluded earlier mutants (boltons, dateutil, more-itertools) | 990, 940, 470                                                                             | 1,020, 970, 500                                                                           |
+| Mutants tested                                               | 90 in 9 batches                                                                           | 70 in 7 batches                                                                           |
+| Killed, survived, invalid                                    | 67, 20, 3                                                                                 | 55, 15, 0                                                                                 |
+| Planned remeasurements                                       | 4                                                                                         | 6                                                                                         |
+| Experiments that completed twice                             | 0                                                                                         | 0                                                                                         |
+| Model calls, accepted tests                                  | 3, 2                                                                                      | 3, 1                                                                                      |
+| Lost supervisors, lock takeovers, automatic restarts         | 0, 0, 0                                                                                   | 1, 1, 0                                                                                   |
+
+### demo-plug-001: normal execution
+
+- **It was meant to be the recovery demonstration, but it finished before the participant interrupted
+  it.** It shows an ordinary, uninterrupted run and no recovery.
+- [Preflight refused the first launch](runs/demo-plug-001/campaign-events.jsonl#L1-L39), because the Mac
+  was on battery power. The participant launched it again on mains power, and all 18 checks passed.
+- The window was configured as 15 minutes, and the run took 18 minutes 37 seconds. The difference is the
+  final batch, which had started before the deadline and was allowed to finish. No batch started after
+  the deadline.
+
+### demo-plug-002: successful checkpoint recovery after manual relaunch
+
+The participant closed the launch Terminal window in the middle of an experiment, which killed the
+supervisor. The interruption was deliberate and real, not simulated or staged.
+[Events 115 to 125](runs/demo-plug-002/campaign-events.jsonl#L115-L125) show what followed (IST):
+
+| Event   | Time        | What happened                                                                                                                                                                                          |
+| ------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 115     | 16:17:31    | An experiment on more-itertools started, attempt 1                                                                                                                                                     |
+| 116     | 16:17:55    | The worker, which checks for its supervisor every second, found it gone. It logged `supervisor-lost` and stopped its test processes                                                                    |
+| 117     | 16:18:26    | **The participant relaunched the campaign by hand**, 31 s later, with the resume command                                                                                                               |
+| 118     | 16:18:27    | The new supervisor verified that the old owners were dead and took over the lock                                                                                                                       |
+| 119–121 | 16:18:27–28 | A new worker started and inherited the lock                                                                                                                                                            |
+| 122–123 | 16:18:28    | [The partial evidence](runs/demo-plug-002/batches/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/interrupted-1/) was preserved, and the experiment was logged as interrupted |
+| 124–125 | 16:18:28–43 | Only that experiment ran again, as attempt 2, and ended: killed                                                                                                                                        |
+
+- **This was not an automatic restart.** A supervisor restarts a worker that dies, but nothing restarts
+  a dead supervisor. The log has no `restart` event.
+- **Nothing that had finished ran again**, and the deadline did not move. A kill needs two test runs. The
+  first had finished before the interruption and was reused; attempt 2 repeated only the interrupted
+  second one.
+- **Remeasurements are not repeats.** The 6 remeasurements are planned runs of survivors against a newly
+  accepted test, each with its own experiment ID. No experiment completed twice.
+- No model call was in progress at the interruption, so this does not show recovery of one.
+
+Whether the two boltons mutants of the unstored early trial were among those tested is UNKNOWN here too.
+
 ## Limitations and disclosures
 
 - **Productive time.** The window lasted 7 h 16 m 29 s, or 436.48 minutes. Of these, 314.37 were spent

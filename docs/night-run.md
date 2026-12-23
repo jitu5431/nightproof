@@ -106,24 +106,33 @@ repeated. NightProof does not claim that external calls run exactly once.
 
 ## Pull-the-plug demonstration
 
-`demo-plug-001` shows recovery after a deliberate interruption. It is **not a qualifying run**. It has a
-15-minute window, at most 3 model calls, and its own worktree and data directory. Never run it at the
-same time as a qualifying run. Launching it needs separate approval.
+Both demonstrations have been run, and **neither is a qualifying run**. Each had a 15-minute window, at
+most 3 model calls, and its own worktree and data directory.
+
+- [`demo-plug-001`](../runs/demo-plug-001/campaign-events.jsonl): **normal execution**. It was meant to
+  show recovery, but it finished before the participant interrupted it.
+- [`demo-plug-002`](../runs/demo-plug-002/campaign-events.jsonl#L115-L125): **successful checkpoint
+  recovery after manual relaunch**. The [README](../README.md#pull-the-plug-demonstrations) explains its
+  events.
+
+The steps below are for `demo-plug-002`. A finished campaign cannot be launched again, so another
+demonstration needs a new `demo-*` configuration, a new worktree and separate approval. Never run one at
+the same time as a qualifying run.
 
 1. Launch it:
 
    ```bash
-   ~/Developer/nightproof/scripts/night-launch.sh --campaign demo-plug-001 --commit "$(git -C ~/Developer/nightproof ls-remote origin refs/heads/main | cut -f1)" --worktree ~/Developer/nightproof-plug --exclude-from ~/Developer/nightproof/.nightproof --exclude-from ~/Developer/nightproof-night/.nightproof
+   ~/Developer/nightproof/scripts/night-launch.sh --campaign demo-plug-002 --commit "$(git -C ~/Developer/nightproof ls-remote origin refs/heads/main | cut -f1)" --worktree ~/Developer/nightproof-plug2 --exclude-from ~/Developer/nightproof/.nightproof --exclude-from ~/Developer/nightproof-night/.nightproof --exclude-from ~/Developer/nightproof-plug/.nightproof
    ```
 
 2. In a second window, watch
-   `tail -n 20 -F ~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/campaign-events.jsonl`.
+   `tail -n 20 -F ~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/campaign-events.jsonl`.
    Close the launch Terminal during an experiment: after an `experiment-start` without its
    `experiment-end`. Better still, close it within a few seconds of a `model-call-started`.
 3. Resume the same campaign, without `--start`:
 
    ```bash
-   cd ~/Developer/nightproof-plug && NIGHTPROOF_DATA_DIR="$PWD/.nightproof" npm run target -- campaign supervise demo-plug-001
+   cd ~/Developer/nightproof-plug2 && NIGHTPROOF_DATA_DIR="$PWD/.nightproof" npm run target -- campaign supervise demo-plug-002
    ```
 
 4. In the event log, check that:
@@ -138,13 +147,13 @@ same time as a qualifying run. Launching it needs separate approval.
 5. Export and check it afterwards:
 
    ```bash
-   cd ~/Developer/nightproof && npm run target -- evidence export demo-plug-001 --from ~/Developer/nightproof-plug/.nightproof --to runs/demo-plug-001 && npm run target -- evidence check runs/demo-plug-001
+   cd ~/Developer/nightproof && npm run target -- evidence export demo-plug-002 --from ~/Developer/nightproof-plug2/.nightproof --to runs/demo-plug-002 && npm run target -- evidence check runs/demo-plug-002
    ```
 
 ## Results
 
 `night-001` ran on 23 December 2026 for 7 h 16 m 29 s without a restart. Its evidence, and that of the
-rehearsal, is in [`runs/`](../runs/README.md); the [README](../README.md#results) has the figures and
+rehearsal and both demonstrations, is in [`runs/`](../runs/README.md); the [README](../README.md#results) has the figures and
 the limitations.
 
 ## Evidence
