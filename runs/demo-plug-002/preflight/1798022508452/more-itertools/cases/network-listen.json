@@ -1,0 +1,72 @@
+{
+  "name": "network-listen",
+  "fingerprint": "bf092fb340e39bfdb6edb36fceb4a84ec3864f69beccbbcfd60b2717c5949678",
+  "selection": [
+    "tests/test_nightproof_probe.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/network-listen.sb",
+      "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-plug2/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_probe.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/preflight/1798022508452/more-itertools/work/network-listen-wWvVNa",
+    "startedAt": "2026-12-23T10:42:04.754Z",
+    "finishedAt": "2026-12-23T10:42:04.948Z",
+    "durationMs": 194.3501249999972,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________________ test_probe __________________________________\ntests/test_nightproof_probe.py:7: in test_probe\n    socket.socket().bind(('127.0.0.1', 0))\nE   PermissionError: [Errno 1] Operation not permitted\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_probe.py::test_probe - PermissionError: [Errno 1...\n1 failed in 0.04s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "d846f1b566635f5aa730a22aed5d1f2f72b2d6bc9362c3fcceb02771cc9201a1"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "f544a2cf72ac6a841e5ea859139ce77cb4f8eecbe1dc6210a0adcf76dbb17daf",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_probe.py::test_probe",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "PermissionError",
+        "exceptionMessage": "[Errno 1] Operation not permitted",
+        "path": "tests/test_nightproof_probe.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 283.88604100000157
+}

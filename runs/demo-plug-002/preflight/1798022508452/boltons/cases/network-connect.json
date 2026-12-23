@@ -1,0 +1,70 @@
+{
+  "name": "network-connect",
+  "fingerprint": "3fbf668b41ebc495ebc1e298caf6ae01a8c64d23bd6a7e90d558dc4e9c9959e1",
+  "selection": [
+    "tests/test_nightproof_probe.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/network-connect.sb",
+      "~/Developer/nightproof-plug2/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-plug2/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_probe.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/preflight/1798022508452/boltons/work/network-connect-MaVQbI",
+    "startedAt": "2026-12-23T10:41:51.680Z",
+    "finishedAt": "2026-12-23T10:41:51.900Z",
+    "durationMs": 219.6657920000007,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________________ test_probe __________________________________\ntests/test_nightproof_probe.py:7: in test_probe\n    socket.create_connection(('127.0.0.1', 9), timeout=2)\n~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/socket.py:865: in create_connection\n    raise exceptions[0]\n~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/socket.py:850: in create_connection\n    sock.connect(sa)\nE   PermissionError: [Errno 1] Operation not permitted\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_probe.py::test_probe - PermissionError: [Errno 1...\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "2834d04fe31c9411b888d18a43ce31b4abf926b4f68f4317b317a5efbf3cb5c4"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "f544a2cf72ac6a841e5ea859139ce77cb4f8eecbe1dc6210a0adcf76dbb17daf",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_probe.py::test_probe",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "PermissionError",
+        "exceptionMessage": "[Errno 1] Operation not permitted",
+        "path": "tests/test_nightproof_probe.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 313.83337500000016
+}

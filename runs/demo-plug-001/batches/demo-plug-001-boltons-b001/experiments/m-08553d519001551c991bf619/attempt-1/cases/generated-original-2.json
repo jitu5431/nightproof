@@ -1,0 +1,62 @@
+{
+  "name": "generated-original-2",
+  "fingerprint": "f91a2679331c529f185e4073a7151a7e895d2042e98cb045973513f7a32cad3d",
+  "selection": [
+    "tests/test_nightproof_08553d519001.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-boltons-b001/experiments/m-08553d519001551c991bf619/attempt-1/cases/generated-original-2.sb",
+      "~/Developer/nightproof-plug/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-plug/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_08553d519001.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-boltons-b001/work/generated-original-2-5sOX0a",
+    "startedAt": "2026-12-23T09:53:04.649Z",
+    "finishedAt": "2026-12-23T09:53:04.816Z",
+    "durationMs": 167.29916700000467,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": ".                                                                        [100%]\n1 passed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "7616104817153b8459a7b7bff8ba8bd94329c5eb2c7b6f77c09dec3308645fa9"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "7ef8e1d5e17ef3cfe15542c105beb6fbce8715f8b50a059d3925b386d4bde50c",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.dictutils": "boltons/dictutils.py",
+      "boltons.typeutils": "boltons/typeutils.py",
+      "boltons.urlutils": "boltons/urlutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": []
+  },
+  "elapsedMs": 253.70445800000743
+}

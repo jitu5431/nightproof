@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-197409af60f05d46aca7fd94",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_197409af60f0.py::test_unquote_preserves_non_ascii_text_after_escape",
+      "exceptionType": "AssertionError",
+      "message": "assert 'é é' == 'é ü'\n  \n  - é ü\n  + é é"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4290.642333999989
+}

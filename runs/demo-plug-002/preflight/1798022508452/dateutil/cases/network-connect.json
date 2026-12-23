@@ -1,0 +1,78 @@
+{
+  "name": "network-connect",
+  "fingerprint": "b12d55cbd06bd92144b61d6d0be893fd389257124cc8f510f7722652bfe24d7f",
+  "selection": [
+    "tests/test_nightproof_probe.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/network-connect.sb",
+      "~/Developer/nightproof-plug2/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-plug2/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_nightproof_probe.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/preflight/1798022508452/dateutil/work/network-connect-0j337U",
+    "startedAt": "2026-12-23T10:41:58.218Z",
+    "finishedAt": "2026-12-23T10:41:58.444Z",
+    "durationMs": 226.43675000000076,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________________ test_probe __________________________________\ntests/test_nightproof_probe.py:7: in test_probe\n    socket.create_connection(('127.0.0.1', 9), timeout=2)\n~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/socket.py:865: in create_connection\n    raise exceptions[0]\n~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/socket.py:850: in create_connection\n    sock.connect(sa)\nE   PermissionError: [Errno 1] Operation not permitted\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_probe.py::test_probe - PermissionError: [Errno 1...\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "e47849b252b2a5c8193a4e8a02378cc9a2526d65a5068cc6cc0d5783d6cde3bc"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "f544a2cf72ac6a841e5ea859139ce77cb4f8eecbe1dc6210a0adcf76dbb17daf",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "dateutil": "src/dateutil/__init__.py",
+      "dateutil._tzdata_impl": "src/dateutil/_tzdata_impl.py",
+      "dateutil.tz": "src/dateutil/tz/__init__.py",
+      "dateutil.tz._common": "src/dateutil/tz/_common.py",
+      "dateutil.tz._factories": "src/dateutil/tz/_factories.py",
+      "dateutil.tz._tzfile": "src/dateutil/tz/_tzfile.py",
+      "dateutil.tz._tzpath": "src/dateutil/tz/_tzpath.py",
+      "dateutil.tz.tz": "src/dateutil/tz/tz.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_probe.py::test_probe",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "PermissionError",
+        "exceptionMessage": "[Errno 1] Operation not permitted",
+        "path": "tests/test_nightproof_probe.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 307.39666600000055
+}

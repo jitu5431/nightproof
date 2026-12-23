@@ -1,0 +1,54 @@
+{
+  "name": "unloadable-profile",
+  "fingerprint": "d33db7ebf864c92db7a19b21eecdb7cf606596d3de1daa780a26d752da5a9138",
+  "selection": [
+    "tests/test_easter.py",
+    "tests/test_internals.py",
+    "tests/test_isoparser.py",
+    "tests/test_parser.py",
+    "tests/test_relativedelta.py",
+    "tests/test_rrule.py",
+    "tests/test_utils.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/dateutil/cases/unloadable-profile.sb",
+      "~/Developer/nightproof-plug/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-plug/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_easter.py",
+      "tests/test_internals.py",
+      "tests/test_isoparser.py",
+      "tests/test_parser.py",
+      "tests/test_relativedelta.py",
+      "tests/test_rrule.py",
+      "tests/test_utils.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/dateutil/work/unloadable-profile-FJm6HJ",
+    "startedAt": "2026-12-23T09:51:27.477Z",
+    "finishedAt": "2026-12-23T09:51:27.492Z",
+    "durationMs": 15.392124999998487,
+    "exitCode": 65,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "",
+    "stderr": "sandbox-exec: unbound variable: no-such-operation at ~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/dateutil/cases/unloadable-profile.sb, line 62, column 8\n\nBacktrace: \n~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/dateutil/cases/unloadable-profile.sb:62:8:\n\tno-such-operation\n\n"
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "dfe1df4a0d9c55aa170b59f75fdc898a6f14b03901d1ef72c85b6d0543015a4b"
+  },
+  "sourceIntact": true,
+  "report": null,
+  "elapsedMs": 80.45779200000106
+}

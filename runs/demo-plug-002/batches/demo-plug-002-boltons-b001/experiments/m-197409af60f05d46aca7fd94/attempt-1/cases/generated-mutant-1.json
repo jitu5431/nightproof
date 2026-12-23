@@ -1,0 +1,73 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "8f4a74cd92e348e0c3ae6241d51d64227a6fd20285a6bab663645feeab09bb12",
+  "selection": [
+    "tests/test_nightproof_197409af60f0.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-plug2/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-plug2/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_197409af60f0.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b001/work/generated-mutant-1-CtsA0R",
+    "startedAt": "2026-12-23T10:45:20.145Z",
+    "finishedAt": "2026-12-23T10:45:20.327Z",
+    "durationMs": 181.73154100000102,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________ test_unquote_preserves_non_ascii_text_after_escape ______________\ntests/test_nightproof_197409af60f0.py:5: in test_unquote_preserves_non_ascii_text_after_escape\n    assert unquote('\\u00e9%20\\u00fc') == '\\u00e9 \\u00fc'\nE   AssertionError: assert 'é é' == 'é ü'\nE     \nE     - é ü\nE     + é é\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_197409af60f0.py::test_unquote_preserves_non_ascii_text_after_escape\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "e876a2fd7dc4eb0bd1c9e42b577c8b66910790af292e728b5b4354a660756ef4"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "33263015590fe4889d064f09c8cf7ff575aa6907a7d36921dee1c9d437d792b4",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.dictutils": "boltons/dictutils.py",
+      "boltons.typeutils": "boltons/typeutils.py",
+      "boltons.urlutils": "boltons/urlutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_197409af60f0.py::test_unquote_preserves_non_ascii_text_after_escape",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert 'é é' == 'é ü'\n  \n  - é ü\n  + é é",
+        "path": "tests/test_nightproof_197409af60f0.py",
+        "line": 5,
+        "testLine": 5
+      }
+    ]
+  },
+  "elapsedMs": 277.8944999999949
+}

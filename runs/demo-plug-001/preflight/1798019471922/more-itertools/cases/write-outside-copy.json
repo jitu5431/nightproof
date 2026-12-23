@@ -1,0 +1,72 @@
+{
+  "name": "write-outside-copy",
+  "fingerprint": "23be5eca8ac10b95948373ae03c9551a3c975118a168b79fe98acd926984d11d",
+  "selection": [
+    "tests/test_nightproof_probe.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/more-itertools/cases/write-outside-copy.sb",
+      "~/Developer/nightproof-plug/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-plug/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--",
+      "tests/test_nightproof_probe.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/more-itertools/work/write-outside-copy-uMcmkt",
+    "startedAt": "2026-12-23T09:51:28.659Z",
+    "finishedAt": "2026-12-23T09:51:28.848Z",
+    "durationMs": 189.7357919999995,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________________ test_probe __________________________________\ntests/test_nightproof_probe.py:7: in test_probe\n    open(\"~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/more-itertools/escaped.txt\", 'w')\nE   PermissionError: [Errno 1] Operation not permitted: '~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/more-itertools/escaped.txt'\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_probe.py::test_probe - PermissionError: [Errno 1...\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "d2d9988a9250b1ce48ff578450a35d307f766bc55622d98bf757940133e5a0b1"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "f544a2cf72ac6a841e5ea859139ce77cb4f8eecbe1dc6210a0adcf76dbb17daf",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_probe.py::test_probe",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "PermissionError",
+        "exceptionMessage": "[Errno 1] Operation not permitted: '~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/more-itertools/escaped.txt'",
+        "path": "tests/test_nightproof_probe.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 278.83137499999793
+}

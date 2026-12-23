@@ -1,0 +1,78 @@
+{
+  "name": "read-sensitive-2",
+  "fingerprint": "4f5209860e4a36cb7a20f249c515a189e9e4431d608c70f2abeb64e570ae3137",
+  "selection": [
+    "tests/test_nightproof_probe.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/dateutil/cases/read-sensitive-2.sb",
+      "~/Developer/nightproof-plug/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-plug/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_nightproof_probe.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/dateutil/work/read-sensitive-2-rJO4Vv",
+    "startedAt": "2026-12-23T09:45:49.085Z",
+    "finishedAt": "2026-12-23T09:45:49.279Z",
+    "durationMs": 193.39075000000048,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________________ test_probe __________________________________\ntests/test_nightproof_probe.py:7: in test_probe\n    os.open(\"~/.config\", os.O_RDONLY)\nE   PermissionError: [Errno 1] Operation not permitted: '~/.config'\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_probe.py::test_probe - PermissionError: [Errno 1...\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "97fd054e6dd65d535fd8da5f1779010d7cf7ba9906e6bbc1b52f0d2adac36862"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "f544a2cf72ac6a841e5ea859139ce77cb4f8eecbe1dc6210a0adcf76dbb17daf",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "dateutil": "src/dateutil/__init__.py",
+      "dateutil._tzdata_impl": "src/dateutil/_tzdata_impl.py",
+      "dateutil.tz": "src/dateutil/tz/__init__.py",
+      "dateutil.tz._common": "src/dateutil/tz/_common.py",
+      "dateutil.tz._factories": "src/dateutil/tz/_factories.py",
+      "dateutil.tz._tzfile": "src/dateutil/tz/_tzfile.py",
+      "dateutil.tz._tzpath": "src/dateutil/tz/_tzpath.py",
+      "dateutil.tz.tz": "src/dateutil/tz/tz.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_probe.py::test_probe",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "PermissionError",
+        "exceptionMessage": "[Errno 1] Operation not permitted: '~/.config'",
+        "path": "tests/test_nightproof_probe.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 280.80691599999955
+}

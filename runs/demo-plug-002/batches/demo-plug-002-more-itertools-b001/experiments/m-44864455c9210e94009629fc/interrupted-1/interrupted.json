@@ -1,0 +1,27 @@
+{
+  "name": "existing-2",
+  "mutantId": "m-44864455c9210e94009629fc",
+  "evidencePath": "~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/existing-2.json",
+  "startedAt": "2026-12-23T10:47:46.333Z",
+  "preservedAt": "2026-12-23T10:48:28.522Z",
+  "copy": "existing-2-0kD91V",
+  "files": [
+    "mutant.diff",
+    "existing-2.sb"
+  ],
+  "tree": {
+    "LICENSE": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+    "more_itertools/__init__.py": "e7988a22d707340f59eb4cc01a4a534994fdcfb8420c01f768b42fd5e9caeccc",
+    "more_itertools/__init__.pyi": "e41dde4f338dd4106e38ba1bd6f09f97211bda549deaeb17410f82bfe85791e0",
+    "more_itertools/more.py": "c8037cb06405a597b30fc331593b9882178ed1ea158e6df7bcc1b9c2cec6bde7",
+    "more_itertools/more.pyi": "f66ca9b8a3e5cd6102db3b97bf7072bcbc53f95bdb4852f6e736f4131e6a8fa5",
+    "more_itertools/py.typed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "more_itertools/recipes.py": "1be60fb3d676b25aa7a4f404abe7389ce8aab30d510e06aebb2d57e1a535092f",
+    "more_itertools/recipes.pyi": "2dd48ac5ef0b502f989bd2e13923c402994244ee50a4187e2f0d59c348bf2583",
+    "pyproject.toml": "a2b3a175ee00820cd2d387a6521d80af5eccfe4d96dc057f9ba4d3cd76ddba87",
+    "pytest.ini": "8250d20f42b419af40706490ead78aabab9feba93eab09a3f626e3de5256e1f4",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_more.py": "d4b6036290054513945862271d9a107b85d7a006c7fb6f392a04ab1a6bdd6cd0",
+    "tests/test_recipes.py": "3b528ebbd78d424f465ac248fb5b96b304e9c67067efe3e09aed4aa7cbd4321e"
+  }
+}

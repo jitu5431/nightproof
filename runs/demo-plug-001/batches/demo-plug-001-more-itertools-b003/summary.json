@@ -1,0 +1,526 @@
+{
+  "runId": "demo-plug-001-more-itertools-b003",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T10:10:23.594Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 6,
+    "survived": 4,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 25288.969165999908,
+  "p90Ms": 26155.443082999904,
+  "survivalRate": 0.4,
+  "results": [
+    {
+      "mutantId": "m-11f0300eb15ba9a592d9e958",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(False, 0), (True, 1), (True, 2), (True, 3[63 chars], 9)] != [(True, 0), (True, 1), (True, 2), (True, 3)[62 chars], 9)]\n\nFirst differing element 0:\n(False, 0)\n(True, 0)\n\n- [(False, 0),\n+ [(True, 0),\n   (True, 1),\n   (True, 2),\n   (True, 3),\n   (True, 4),\n   (True, 5),\n   (True, 6),\n   (True, 7),\n   (True, 8),\n   (True, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(False, 0), (True, 1), (True, 2), (False, [68 chars], 9)] != [(True, 0), (True, 1), (True, 2), (False, 3[65 chars], 9)]\n\nFirst differing element 0:\n(False, 0)\n(True, 0)\n\n- [(False, 0),\n+ [(True, 0),\n   (True, 1),\n   (True, 2),\n   (False, 3),\n-  (False, 4),\n-  (False, 5),\n+  (True, 4),\n+  (True, 5),\n   (True, 6),\n   (True, 7),\n   (False, 8),\n   (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(Tru[25 chars]2), (False, 3), (False, 4), (True, 5), (True, [33 chars], 9)] != [(Tru[25 chars]2), (True, 3), (True, 4), (True, 5), (True, 6)[31 chars], 9)]\n\nFirst differing element 3:\n(False, 3)\n(True, 3)\n\n  [(True, 0),\n   (True, 1),\n   (True, 2),\n-  (False, 3),\n-  (False, 4),\n+  (True, 3),\n+  (True, 4),\n   (True, 5),\n   (True, 6),\n   (True, 7),\n   (False, 8),\n   (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(False, [0]), (True, [1]), (False, [2, 3, [35 chars] 9])] != [(True, [0, 1]), (False, [2, 3]), (True, [4[24 chars] 9])]\n\nFirst differing element 0:\n(False, [0])\n(True, [0, 1])\n\nFirst list contains 1 additional elements.\nFirst extra element 4:\n(False, [7, 8, 9])\n\n+ [(True, [0, 1]), (False, [2, 3]), (True, [4, 5, 6]), (False, [7, 8, 9])]\n- [(False, [0]),\n-  (True, [1]),\n-  (False, [2, 3, 4, 5]),\n-  (True, [6]),\n-  (False, [7, 8, 9])]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(False, 0)] != [(True, 0)]\n\nFirst differing element 0:\n(False, 0)\n(True, 0)\n\n- [(False, 0)]\n+ [(True, 0)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(False, 0), (True, 1), (False, 2), (False,[70 chars], 9)] != [(True, 0), (True, 1), (False, 2), (False, [67 chars], 9)]\n\nFirst differing element 0:\n(False, 0)\n(True, 0)\n\n- [(False, 0),\n+ [(True, 0),\n   (True, 1),\n   (False, 2),\n   (False, 3),\n-  (False, 4),\n-  (False, 5),\n+  (True, 4),\n+  (True, 5),\n   (True, 6),\n   (False, 7),\n   (False, 8),\n   (False, 9)]"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "ValueError",
+          "message": "n must be > 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b003/work/existing-1-JIKskD/more_itertools/more.py:2187 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25464.152873999905
+    },
+    {
+      "mutantId": "m-81a616d702792e3667918fe2",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_empty_iterable",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b003/work/existing-1-qKe91A/more_itertools/more.py:2187 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26155.443082999904
+    },
+    {
+      "mutantId": "m-dce1d41f4409cd73b356a61b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(True, [(True, 0), (True, 1)]), (False, [(False, [102 chars]9)])] != [(True, [0, 1]), (False, [2, 3]), (True, [4, 5, 6][17 chars] 9])]\n\nFirst differing element 0:\n(True, [(True, 0), (True, 1)])\n(True, [0, 1])\n\n+ [(True, [0, 1]), (False, [2, 3]), (True, [4, 5, 6]), (False, [7, 8, 9])]\n- [(True, [(True, 0), (True, 1)]),\n-  (False, [(False, 2), (False, 3)]),\n-  (True, [(True, 4), (True, 5), (True, 6)]),\n-  (False, [(False, 7), (False, 8), (False, 9)])]"
+        },
+        {
+          "testId": "tests/test_more.py::GroupByTransformTests::test_default_funcs",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "tests/test_more.py::GroupByTransformTests::test_no_valuefunc",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "tests/test_more.py::GroupByTransformTests::test_reducefunc",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, 45), (10, 145), (20, 245), (30, 345), (40, 445)] != [(0, 55), (10, 155), (20, 255), (30, 355), (40, 455)]\n\nFirst differing element 0:\n(0, 45)\n(0, 55)\n\n- [(0, 45), (10, 145), (20, 245), (30, 345), (40, 445)]\n?      ^          ^          ^          ^          ^\n\n+ [(0, 55), (10, 155), (20, 255), (30, 355), (40, 455)]\n?      ^          ^          ^          ^          ^\n"
+        },
+        {
+          "testId": "tests/test_more.py::GroupByTransformTests::test_valuefunc",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, [(0, 0, 0), (0, 0, 1), (0, 0, 2), (0, 1, 3[72 chars]9)])] != [(0, [0, 1, 2, 3, 4]), (1, [5, 6, 7, 8, 9])]\n\nFirst differing element 0:\n(0, [(0, 0, 0), (0, 0, 1), (0, 0, 2), (0, 1, 3), (0, 1, 4)])\n(0, [0, 1, 2, 3, 4])\n\n+ [(0, [0, 1, 2, 3, 4]), (1, [5, 6, 7, 8, 9])]\n- [(0, [(0, 0, 0), (0, 0, 1), (0, 0, 2), (0, 1, 3), (0, 1, 4)]),\n-  (1, [(1, 1, 5), (1, 2, 6), (1, 2, 7), (1, 2, 8), (1, 3, 9)])]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.groupby_transform",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.groupby_transform from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b003/work/existing-1-LA7GS5/more_itertools/more.py:2226 (11 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25288.969165999908
+    },
+    {
+      "mutantId": "m-fc42ee33cf73482035105db1",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "tests/test_more.py::GroupByTransformTests::test_default_funcs",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "tests/test_more.py::GroupByTransformTests::test_no_valuefunc",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "tests/test_more.py::GroupByTransformTests::test_reducefunc",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [(0, <map object at 0x1077a2800>), (10, <map o[123 chars]70>)] != [(0, 55), (10, 155), (20, 255), (30, 355), (40, 455)]\n\nFirst differing element 0:\n(0, <map object at 0x1077a2800>)\n(0, 55)\n\n+ [(0, 55), (10, 155), (20, 255), (30, 355), (40, 455)]\n- [(0, <map object at 0x1077a2800>),\n-  (10, <map object at 0x1077a08b0>),\n-  (20, <map object at 0x1077a1b40>),\n-  (30, <map object at 0x1077a1ed0>),\n-  (40, <map object at 0x1077a3970>)]"
+        },
+        {
+          "testId": "tests/test_more.py::GroupByTransformTests::test_valuefunc",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not callable"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.groupby_transform",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.groupby_transform from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b003/work/existing-1-vQbB9n/more_itertools/more.py:2226 (11 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25604.867084000027
+    },
+    {
+      "mutantId": "m-53f6d519687d6394f60fe00c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::GroupByTransformTests::test_default_funcs",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::GroupByTransformTests::test_no_valuefunc",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::GroupByTransformTests::test_reducefunc",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::GroupByTransformTests::test_valuefunc",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.groupby_transform",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.groupby_transform from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b003/work/existing-1-gZLLS7/more_itertools/more.py:2226 (11 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25319.468207999947
+    },
+    {
+      "mutantId": "m-23a734d32468df8c5db8c044",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12373.438749999972
+    },
+    {
+      "mutantId": "m-c55f4bdf4cccdd42ca472d8f",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12203.872082999907
+    },
+    {
+      "mutantId": "m-ebddce8ab6f78109bbe22369",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12166.123040999984
+    },
+    {
+      "mutantId": "m-6a4c066bac6f1b5d616bc9cc",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12193.466290999902
+    },
+    {
+      "mutantId": "m-b5d12a2ff87535c7cedfb87a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+          "exceptionType": "ValueError",
+          "message": "not enough values to unpack (expected 1, got 0)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bad_key",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bool",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_non_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_count",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_empty_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_index",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_slice",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_iter_twice",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len_matches_iteration",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_parent_classes",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b003/work/existing-1-Lldv2x/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 31865.7392500001
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-23a734d32468df8c5db8c044",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-c55f4bdf4cccdd42ca472d8f",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-ebddce8ab6f78109bbe22369",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-6a4c066bac6f1b5d616bc9cc",
+      "kind": "constant-boundary",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

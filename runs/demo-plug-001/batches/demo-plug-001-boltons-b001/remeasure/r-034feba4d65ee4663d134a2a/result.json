@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-079a4dbb407fd28474a268ad",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_079a4dbb407f.py::test_to_text_without_scheme_does_not_insert_slash_before_relative_path",
+      "exceptionType": "AssertionError",
+      "message": "assert '//example.com/a/b' == '//example.coma/b'\n  \n  - //example.coma/b\n  + //example.com/a/b\n  ?              +"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4331.867583999978
+}

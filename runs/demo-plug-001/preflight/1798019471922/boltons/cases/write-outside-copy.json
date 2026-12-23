@@ -1,0 +1,70 @@
+{
+  "name": "write-outside-copy",
+  "fingerprint": "9c895486e9857862d2368323f5a2732c57cffa2131f2f970efb1b7a5a1dc36f7",
+  "selection": [
+    "tests/test_nightproof_probe.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/boltons/cases/write-outside-copy.sb",
+      "~/Developer/nightproof-plug/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-plug/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_probe.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/boltons/work/write-outside-copy-tpsnXq",
+    "startedAt": "2026-12-23T09:51:16.129Z",
+    "finishedAt": "2026-12-23T09:51:16.300Z",
+    "durationMs": 171.19558299999971,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________________ test_probe __________________________________\ntests/test_nightproof_probe.py:7: in test_probe\n    open(\"~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/boltons/escaped.txt\", 'w')\nE   PermissionError: [Errno 1] Operation not permitted: '~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/boltons/escaped.txt'\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_probe.py::test_probe - PermissionError: [Errno 1...\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "ed6dc64836a085d18bfc09e936f689343c509820d516afd0af7780fcf44679b8"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "f544a2cf72ac6a841e5ea859139ce77cb4f8eecbe1dc6210a0adcf76dbb17daf",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_probe.py::test_probe",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "PermissionError",
+        "exceptionMessage": "[Errno 1] Operation not permitted: '~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019471922/boltons/escaped.txt'",
+        "path": "tests/test_nightproof_probe.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 261.46891700000015
+}

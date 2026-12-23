@@ -1,0 +1,1212 @@
+{
+  "runId": "demo-plug-002-more-itertools-b001",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T10:52:20.224Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 9,
+    "survived": 1,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 28168.058458,
+  "p90Ms": 31115.86487500003,
+  "survivalRate": 0.1,
+  "results": [
+    {
+      "mutantId": "m-31f61f83372c390d4dcae292",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+          "exceptionType": "ValueError",
+          "message": "not enough values to unpack (expected 1, got 0)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bad_key",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bool",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_non_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_count",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_empty_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_index",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_slice",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_iter_twice",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len_matches_iteration",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_parent_classes",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/work/existing-1-XGRU5m/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 32004.575415999978
+    },
+    {
+      "mutantId": "m-44864455c9210e94009629fc",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+          "exceptionType": "ValueError",
+          "message": "not enough values to unpack (expected 1, got 0)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bad_key",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_count",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_empty_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_parent_classes",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/work/existing-1-x8wQZz/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 28168.058458
+    },
+    {
+      "mutantId": "m-98e5c3dce7f22e02b3520a23",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bad_key",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_count",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_empty_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_index",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_parent_classes",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 1)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 1"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/work/existing-1-J7cyv2/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27204.64875
+    },
+    {
+      "mutantId": "m-bcdc51ad41b4c36268485a07",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12290.394874999998
+    },
+    {
+      "mutantId": "m-f5fb1ad7f40280ee11da03bc",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+          "exceptionType": "ValueError",
+          "message": "not enough values to unpack (expected 2, got 0)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bool",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_non_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_count",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_slice",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_iter_twice",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len_matches_iteration",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/work/existing-1-hNkrsh/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 30678.036290999997
+    },
+    {
+      "mutantId": "m-2135a54d4ab2e962c184e9d3",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+          "exceptionType": "ValueError",
+          "message": "not enough values to unpack (expected 2, got 0)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bool",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_non_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_count",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_slice",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_iter_twice",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len_matches_iteration",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/work/existing-1-8jbVQm/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 30752.354250000004
+    },
+    {
+      "mutantId": "m-18378999b6da941112b02c9d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/work/existing-1-1jGe7O/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25960.597209
+    },
+    {
+      "mutantId": "m-4b220df0aa5e5cffcbf60845",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bool",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_non_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_count",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_slice",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_iter_twice",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len_matches_iteration",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 2"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 2)"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/work/existing-1-kgEdZw/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 30865.003750000003
+    },
+    {
+      "mutantId": "m-c5f8bf4a2268960f7d9cafa4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for +: 'datetime.datetime' and 'datetime.datetime'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24972.045501000015
+    },
+    {
+      "mutantId": "m-5c293bc82932b6154b51fcc1",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+          "exceptionType": "ValueError",
+          "message": "not enough values to unpack (expected 3, got 0)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bool",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_items_with_inexact_step",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_non_items_with_inexact_step",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_count",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_slice",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_iter_twice",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len_matches_iteration",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_zero_step",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/work/existing-1-hfOwhK/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 31115.86487500003
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-bcdc51ad41b4c36268485a07",
+      "kind": "arithmetic",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

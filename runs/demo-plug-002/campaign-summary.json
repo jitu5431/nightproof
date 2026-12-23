@@ -1,0 +1,136 @@
+{
+  "events": 231,
+  "batches": {
+    "started": 7,
+    "completed": 7,
+    "failed": 0
+  },
+  "targets": {
+    "boltons": {
+      "experiments": 30,
+      "classes": {
+        "killed": {
+          "count": 17,
+          "rate": 0.5666666666666667,
+          "durationMs": 79456.10787899987
+        },
+        "survived": {
+          "count": 13,
+          "rate": 0.43333333333333335,
+          "durationMs": 27501.785374999963
+        },
+        "uncertain": {
+          "count": 0,
+          "rate": 0,
+          "durationMs": 0
+        },
+        "test-timeout": {
+          "count": 0,
+          "rate": 0,
+          "durationMs": 0
+        },
+        "case-timeout": {
+          "count": 0,
+          "rate": 0,
+          "durationMs": 0
+        },
+        "other-invalid": {
+          "count": 0,
+          "rate": 0,
+          "durationMs": 0
+        }
+      }
+    },
+    "dateutil": {
+      "experiments": 20,
+      "classes": {
+        "killed": {
+          "count": 20,
+          "rate": 1,
+          "durationMs": 83467.70499899995
+        },
+        "survived": {
+          "count": 0,
+          "rate": 0,
+          "durationMs": 0
+        },
+        "uncertain": {
+          "count": 0,
+          "rate": 0,
+          "durationMs": 0
+        },
+        "test-timeout": {
+          "count": 0,
+          "rate": 0,
+          "durationMs": 0
+        },
+        "case-timeout": {
+          "count": 0,
+          "rate": 0,
+          "durationMs": 0
+        },
+        "other-invalid": {
+          "count": 0,
+          "rate": 0,
+          "durationMs": 0
+        }
+      }
+    },
+    "more-itertools": {
+      "experiments": 20,
+      "classes": {
+        "killed": {
+          "count": 18,
+          "rate": 0.9,
+          "durationMs": 516306.67470600014
+        },
+        "survived": {
+          "count": 2,
+          "rate": 0.1,
+          "durationMs": 24482.340958999936
+        },
+        "uncertain": {
+          "count": 0,
+          "rate": 0,
+          "durationMs": 0
+        },
+        "test-timeout": {
+          "count": 0,
+          "rate": 0,
+          "durationMs": 0
+        },
+        "case-timeout": {
+          "count": 0,
+          "rate": 0,
+          "durationMs": 0
+        },
+        "other-invalid": {
+          "count": 0,
+          "rate": 0,
+          "durationMs": 0
+        }
+      }
+    }
+  },
+  "remeasurements": 6,
+  "remeasurementMs": 14921.983917999984,
+  "acceptedTests": 1,
+  "rejectedTests": 2,
+  "modelCalls": {
+    "started": 3,
+    "finished": 3,
+    "interrupted": 0,
+    "durationMs": 29710.988124999996
+  },
+  "waitingMs": 0,
+  "restarts": 0,
+  "interruptedExperiments": 1,
+  "windowMs": 917775,
+  "validResultsPerHour": 274.577102230939,
+  "productiveMinutes": 12.186910231966664,
+  "notProductiveMinutes": {
+    "test-timeout": 0,
+    "case-timeout": 0,
+    "other-invalid": 0
+  }
+}

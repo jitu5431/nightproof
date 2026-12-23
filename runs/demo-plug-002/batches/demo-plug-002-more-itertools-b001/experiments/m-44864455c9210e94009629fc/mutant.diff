@@ -1,0 +1,11 @@
+--- a/more_itertools/more.py
++++ b/more_itertools/more.py
+@@ -2330,7 +2330,7 @@
+ 
+     def __init__(self, *args):
+         argc = len(args)
+-        if argc == 1:
++        if argc == 0:
+             (self._stop,) = args
+             self._start = type(self._stop)(0)
+             self._step = type(self._stop - self._start)(1)

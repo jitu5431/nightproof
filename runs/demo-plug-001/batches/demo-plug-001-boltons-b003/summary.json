@@ -1,0 +1,320 @@
+{
+  "runId": "demo-plug-001-boltons-b003",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T10:05:50.609Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 3,
+    "survived": 7,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 2117.787083000061,
+  "p90Ms": 4431.413042000146,
+  "survivalRate": 0.7,
+  "results": [
+    {
+      "mutantId": "m-1194c3ae3e7c6451ae490e6f",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2117.12591599999
+    },
+    {
+      "mutantId": "m-11a238ee4a07c0f449d93630",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2127.340749999974
+    },
+    {
+      "mutantId": "m-125ce62acf39d9ab2aad5151",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://examp...ing%20Special' == 'http://examp...hing%20pecial'\n  \n  Skipping 46 identical leading characters in diff, use -v to show\n  - Nothing%20pecial\n  + Nothing%20Special\n  ?           +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x109e76100>('q=123&business=Nothing%20pecial')\n +    where <built-in method endswith of str object at 0x109e76100> = 'http://example.com:8080/search?q=123&business=Nothing%20Special'.endswith"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'mailto:me@ex...wikipedia.org' == 'mailto:me@ex...wikipedia.org'\n  \n  Skipping 40 identical leading characters in diff, use -v to show\n  - body=hi%20ttp://wikipedia.org\n  + body=hi%20http://wikipedia.org\n  ?           +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x109e75840>('to=me@example.com&body=hi%20ttp://wikipedia.org')\n +    where <built-in method endswith of str object at 0x109e75840> = 'mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org'.endswith"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[test_url16]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'magnet:?xt=u...onii.com:1337' == 'magnet:?xt=u...onii.com:1337'\n  \n  Skipping 62 identical leading characters in diff, use -v to show\n  - n=Puppy%20inux%20recise-5.7.1.iso&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.publicbt.com:80&tr=udp://tracker.istole.it:6969&tr=udp://tracker.ccc.de:80&tr=udp://open.demonii.com:1337\n  + n=Puppy%20Linux%20precise-5.7.1.iso&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.publicbt.com:80&tr=udp://tracker.istole.it:6969&tr=udp://track"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[test_url16]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x109aee040>('xt=urn:btih:1a42b9e04e122b97a5254e3df77ab3c4b7da725f&dn=Puppy%20inux%20recise-5.7.1.iso&tr=udp://tracker.openbittorre...dp://tracker.publicbt.com:80&tr=udp://tracker.istole.it:6969&tr=udp://tracker.ccc.de:80&tr=udp://open.demonii.com:1337')\n +    where <built-in method endswith of str object at 0x109aee040> = 'magnet:?xt=urn:btih:1a42b9e04e122b97a5254e3df77ab3c4b7da725f&dn=Puppy%20Linux%20precise-5.7.1.iso&tr"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%20bar/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo%20bar/' == 'http://localhost/foo%20ar/'\n  \n  - http://localhost/foo%20ar/\n  + http://localhost/foo%20bar/\n  ?                        +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%2Fbar/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo%2Fbar/' == 'http://localhost/foo%2Far/'\n  \n  - http://localhost/foo%2Far/\n  + http://localhost/foo%2Fbar/\n  ?                        +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://local...asd%20sdf/345' == 'http://local...=asd%20df/345'\n  \n  - http://localhost/asd?a=asd%20df/345\n  + http://localhost/asd?a=asd%20sdf/345\n  ?                              +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x109e20e40>('a=asd%20df/345')\n +    where <built-in method endswith of str object at 0x109e20e40> = 'http://localhost/asd?a=asd%20sdf/345'.endswith"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%252...2525)#(%2525)' == 'http://(%252...(%255)#(%255)'\n  \n  - http://(%2525)/(%255)?(%255)&(%255)=(%255)#(%255)\n  + http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)\n  ?                    +       +       +       +       +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%C3%...%A9)#(%C3%A9)' == 'http://(%C3%...C3%A9#(%C3%A9'\n  \n  - http://(%C3%A9)/(%C3%A9?(%C3%A9&(%C3%A9=(%C3%A9#(%C3%A9\n  + http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)\n  ?                        +        +        +        +        +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links",
+          "exceptionType": "AssertionError",
+          "message": "assert 'message://%3....gmail.com%3e' == 'message://%3....gmail.com%3e'\n  \n  - message://[REDACTED]@mail.gmail.com%3e\n  ?              -\n  + message://[REDACTED]@mail.gmail.com%3e"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.unquote",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.unquote from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-boltons-b003/work/existing-1-DQudFP/boltons/urlutils.py:279 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4431.413042000146
+    },
+    {
+      "mutantId": "m-1357c3485ad356ab814d2ac0",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links_rejected_without_text",
+          "exceptionType": "AssertionError",
+          "message": "assert [URL('http://example.com')] == [URL('https://example.org')]\n  \n  At index 0 diff: URL('http://example.com') != URL('https://example.org')\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4287.896667000023
+    },
+    {
+      "mutantId": "m-1472e6de22cdc73fc9ab28c7",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2107.4649169999175
+    },
+    {
+      "mutantId": "m-1546aeb17858ba8cadb360dc",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2120.487916999962
+    },
+    {
+      "mutantId": "m-15956d274f75c8b7fee58f76",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2116.3255830000853
+    },
+    {
+      "mutantId": "m-16982cd79a77952623b8b7e3",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://examp...ing%20Special' == 'http://examp...g%2520Special'\n  \n  Skipping 45 identical leading characters in diff, use -v to show\n  - =Nothing%2520Special\n  ?           --\n  + =Nothing%20Special"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x107c92100>('q=123&business=Nothing%2520Special')\n +    where <built-in method endswith of str object at 0x107c92100> = 'http://example.com:8080/search?q=123&business=Nothing%20Special'.endswith"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'mailto:me@ex...wikipedia.org' == 'mailto:me@ex...wikipedia.org'\n  \n  Skipping 39 identical leading characters in diff, use -v to show\n  - &body=hi%2520http://wikipedia.org\n  ?          --\n  + &body=hi%20http://wikipedia.org"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x107c91840>('to=me@example.com&body=hi%2520http://wikipedia.org')\n +    where <built-in method endswith of str object at 0x107c91840> = 'mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org'.endswith"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[test_url16]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'magnet:?xt=u...onii.com:1337' == 'magnet:?xt=u...onii.com:1337'\n  \n  Skipping 61 identical leading characters in diff, use -v to show\n  - dn=Puppy%2520Linux%2520precise-5.7.1.iso&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.publicbt.com:80&tr=udp://tracker.istole.it:6969&tr=udp://tracker.ccc.de:80&tr=udp://open.demonii.com:1337\n  ?           --       --\n  + dn=Puppy%20Linux%20precise-5.7.1.iso&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.publicbt.com:80&tr=udp://tra"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[test_url16]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x107b06040>('xt=urn:btih:1a42b9e04e122b97a5254e3df77ab3c4b7da725f&dn=Puppy%2520Linux%2520precise-5.7.1.iso&tr=udp://tracker.openbi...dp://tracker.publicbt.com:80&tr=udp://tracker.istole.it:6969&tr=udp://tracker.ccc.de:80&tr=udp://open.demonii.com:1337')\n +    where <built-in method endswith of str object at 0x107b06040> = 'magnet:?xt=urn:btih:1a42b9e04e122b97a5254e3df77ab3c4b7da725f&dn=Puppy%20Linux%20precise-5.7.1.iso&tr"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%20bar/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo%20bar/' == 'http://local.../foo%2520bar/'\n  \n  - http://localhost/foo%2520bar/\n  ?                       --\n  + http://localhost/foo%20bar/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%2Fbar/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo%2Fbar/' == 'http://local.../foo%252Fbar/'\n  \n  - http://localhost/foo%252Fbar/\n  ?                       --\n  + http://localhost/foo%2Fbar/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://local...asd%20sdf/345' == 'http://local...d%2520sdf/345'\n  \n  - http://localhost/asd?a=asd%2520sdf/345\n  ?                             --\n  + http://localhost/asd?a=asd%20sdf/345"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x107c24e40>('a=asd%2520sdf/345')\n +    where <built-in method endswith of str object at 0x107c24e40> = 'http://localhost/asd?a=asd%20sdf/345'.endswith"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%252...2525)#(%2525)' == 'http://(%252...25)#(%252525)'\n  \n  - http://(%2525)/(%252525)?(%252525)&(%252525)=(%252525)#(%252525)\n  ?                      --    --            --    --            --\n  + http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%C3%...%A9)#(%C3%A9)' == 'http://(%C3%...F%BF%BD%25A9)'\n  \n  - http://(%C3%A9)/(%EF%BF%BD%25A9)?(%EF%BF%BD%25A9)&(%EF%BF%BD%25A9)=(%EF%BF%BD%25A9)#(%EF%BF%BD%25A9)\n  + http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_normalize_with_case",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('example://a/b/c/%7Bfoo}') == URL('example://a/b/c/%7bfoo}')"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links",
+          "exceptionType": "AssertionError",
+          "message": "assert 'message://%2....gmail.com%3e' == 'message://%3....gmail.com%3e'\n  \n  - message://[REDACTED]@mail.gmail.com%3e\n  ?             ^\n  + message://[REDACTED]@mail.gmail.com%3e\n  ?            ++ ^"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.unquote",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.unquote from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-boltons-b003/work/existing-1-eO62Ln/boltons/urlutils.py:279 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4457.484832999995
+    },
+    {
+      "mutantId": "m-16b516fc0d6bfe7e1665c7c8",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2112.569208000088
+    },
+    {
+      "mutantId": "m-16ef974ef57af03e1dd19c21",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2117.787083000061
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-1194c3ae3e7c6451ae490e6f",
+      "kind": "boolean-operand-removal",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-11a238ee4a07c0f449d93630",
+      "kind": "constant-boundary",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-1472e6de22cdc73fc9ab28c7",
+      "kind": "boolean-operand-removal",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-1546aeb17858ba8cadb360dc",
+      "kind": "constant-boundary",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-15956d274f75c8b7fee58f76",
+      "kind": "condition-negation",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-16b516fc0d6bfe7e1665c7c8",
+      "kind": "condition-negation",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-16ef974ef57af03e1dd19c21",
+      "kind": "condition-negation",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

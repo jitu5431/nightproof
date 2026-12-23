@@ -1,0 +1,1232 @@
+{
+  "runId": "demo-plug-001-dateutil-b002",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T10:00:28.746Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 9,
+    "survived": 1,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 3160.6200830000453,
+  "p90Ms": 5098.678124999977,
+  "survivalRate": 0.1,
+  "results": [
+    {
+      "mutantId": "m-7b2b1423ee4a2a4c4c9f05ce",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1519.9659579999861
+    },
+    {
+      "mutantId": "m-0a51c11362401b97945bcda1",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parser[Thu Sep 25 10:36:28 2003-expected_datetime0-date command format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[Thu Sep 25 2003-expected_datetime1-date command format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[2003 09 25-expected_datetime27-date with space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003 09 25"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[09 25 2003-expected_datetime28-date with space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 09 25 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[25 09 2003-expected_datetime29-date with space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25 09 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[10 09 2003-expected_datetime30-date with space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10 09 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[10 09 03-expected_datetime31-date with space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10 09 03"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[25 09 03-expected_datetime32-date with space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25 09 03"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[Wed, July 10, '96-expected_datetime36-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Wed, July 10, '96"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[July 4, 1976-expected_datetime38-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: July 4, 1976"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[7 4 1976-expected_datetime39-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 7 4 1976"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[4 jul 1976-expected_datetime40-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 4 jul 1976"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[4 Jul 1976-expected_datetime41-'%-d %b %Y' format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 4 Jul 1976"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0:01:02 on July 4, 1976-expected_datetime44-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 0:01:02 on July 4, 1976"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[Mon Jan  2 04:24:27 1995-expected_datetime46-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Mon Jan  2 04:24:27 1995"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[3rd of May 2001-expected_datetime50-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 3rd of May 2001"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[5th of March 2001-expected_datetime51-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 5th of March 2001"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[1st of May 2003-expected_datetime52-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1st of May 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[13NOV2017-expected_datetime56-dBY (See GH360)]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 13NOV2017"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[Sep 2003-expected_datetime6-date command format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Sep 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[2003-expected_datetime8-date command format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_dayfirst[ ]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10 09 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_yearfirst[ ]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2010 09 03"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Thu Sep 25 10:36:28 BRST 2003-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 BRST 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Tue Apr 4 00:22:12 PDT 1995-expected8]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Tue Apr 4 00:22:12 PDT 1995"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_ybd",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003 Sep 25"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%a %b %d %Y-Thu Sep 25 2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%b %d %Y-Sep 25 2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Sep 25 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%Y %m %d-2003 09 25]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003 09 25"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%Y %b %d-2003 Sep 25]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003 Sep 25"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%d %b %Y-25 Sep 2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25 Sep 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%m %d %Y-09 25 2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 09 25 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%d %m %Y-25 09 2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25 09 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestInputTypes::test_duck_typing",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: <tests.test_parser.TestInputTypes.test_duck_typing.<locals>.StringPassThrough object at 0x10965ab70>"
+        },
+        {
+          "testId": "tests/test_parser.py::TestInputTypes::test_parse_stream",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: <_io.StringIO object at 0x108c2f040>"
+        },
+        {
+          "testId": "tests/test_parser.py::TestInputTypes::test_parse_bytes",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: b'2014 January 19'"
+        },
+        {
+          "testId": "tests/test_parser.py::TestInputTypes::test_parse_bytearray",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: bytearray(b'2014 January 19')"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testCustomParserShortDaynames",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Sa 21. Jan 2017"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testDateCommandFormat",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 BRST 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyAMPMProblem",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Meet me at the AM/PM on Sunset at 3:00 AM on December 3rd, 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testIncreasingCTime",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Mon Jan  1 00:00:00 1900"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testParseWithNulls",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: \u0000\u0000August 29, 1924"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testPertain",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Sep 03"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testRandomFormat26",
+          "exceptionType": "Failed",
+          "message": "DID NOT WARN. No warnings of type (<class 'dateutil.parser._parser.UnknownTimezoneWarning'>,) were emitted.\n Emitted warnings: []."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testUnambiguousDayFirst",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2015 09 25"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testUnambiguousDayFirstYearFirst",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2015 09 25"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testUnambiguousYearFirst",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2015 09 25"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testUnspecifiedDayFallback",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: April 2009"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testUnspecifiedDayFallbackFebLeapYear",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Feb 2008"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testUnspecifiedDayFallbackFebNoLeapYear",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Feb 2007"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::test_era_trailing_year",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: AD2001"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::test_hmBY",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 02:17NOV2017"
+        },
+        {
+          "testId": "tests/test_parser.py::TestParseUnimplementedCases::test_non_date_number",
+          "exceptionType": null,
+          "message": null
+        }
+      ],
+      "executions": 2,
+      "durationMs": 5098.678124999977
+    },
+    {
+      "mutantId": "m-5e2f686dc9901b74a26717df",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parser[Thu Sep 25 10:36:28 2003-expected_datetime0-date command format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[Thu Sep 25 2003-expected_datetime1-date command format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[2003-09-25-expected_datetime5-iso format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[09-25-2003-expected_datetime13-date with dash]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 09-25-2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[25-09-2003-expected_datetime14-date with dash]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25-09-2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[10-09-2003-expected_datetime15-date with dash]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10-09-2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[10-09-03-expected_datetime16-date with dash]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10-09-03"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[2003.09.25-expected_datetime17-date with dot]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003.09.25"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[09.25.2003-expected_datetime18-date with dot]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 09.25.2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[25.09.2003-expected_datetime19-date with dot]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25.09.2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[10.09.2003-expected_datetime20-date with dot]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10.09.2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[10.09.03-expected_datetime21-date with dot]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10.09.03"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[2003/09/25-expected_datetime22-date with slash]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003/09/25"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[09/25/2003-expected_datetime23-date with slash]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 09/25/2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[25/09/2003-expected_datetime24-date with slash]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25/09/2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[10/09/2003-expected_datetime25-date with slash]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10/09/2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[10/09/03-expected_datetime26-date with slash]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10/09/03"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[2003 09 25-expected_datetime27-date with space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003 09 25"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[09 25 2003-expected_datetime28-date with space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 09 25 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[25 09 2003-expected_datetime29-date with space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25 09 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[10 09 2003-expected_datetime30-date with space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10 09 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[10 09 03-expected_datetime31-date with space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10 09 03"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[25 09 03-expected_datetime32-date with space]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25 09 03"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[Wed, July 10, '96-expected_datetime36-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Wed, July 10, '96"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[July 4, 1976-expected_datetime38-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: July 4, 1976"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[7 4 1976-expected_datetime39-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 7 4 1976"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[4 jul 1976-expected_datetime40-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 4 jul 1976"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[4 Jul 1976-expected_datetime41-'%-d %b %Y' format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 4 Jul 1976"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[7-4-76-expected_datetime42-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 7-4-76"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0:01:02 on July 4, 1976-expected_datetime44-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 0:01:02 on July 4, 1976"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[Mon Jan  2 04:24:27 1995-expected_datetime46-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Mon Jan  2 04:24:27 1995"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[3rd of May 2001-expected_datetime50-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 3rd of May 2001"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[5th of March 2001-expected_datetime51-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 5th of March 2001"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[1st of May 2003-expected_datetime52-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1st of May 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0099-01-01T00:00:00-expected_datetime53-99 ad]",
+          "exceptionType": "AssertionError",
+          "message": "99 ad\nassert datetime.datetime(1999, 1, 1, 0, 0) == datetime.datetime(99, 1, 1, 0, 0)\n +  where datetime.datetime(1999, 1, 1, 0, 0) = parse('0099-01-01T00:00:00')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0031-01-01T00:00:00-expected_datetime54-31 ad]",
+          "exceptionType": "AssertionError",
+          "message": "31 ad\nassert datetime.datetime(2001, 1, 31, 0, 0) == datetime.datetime(31, 1, 1, 0, 0)\n +  where datetime.datetime(2001, 1, 31, 0, 0) = parse('0031-01-01T00:00:00')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[13NOV2017-expected_datetime56-dBY (See GH360)]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 13NOV2017"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0003-03-04-expected_datetime57-pre 12 year same month (See GH PR #293)]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 0003-03-04"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[December.0031.30-expected_datetime58-BYd corner case (GH#687)]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: December.0031.30"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[Sep 2003-expected_datetime6-date command format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Sep 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[2003-expected_datetime8-date command format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_dayfirst[-]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10-09-2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_dayfirst[.]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10.09.2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_dayfirst[/]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10/09/2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_dayfirst[ ]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10 09 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_yearfirst[-]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2010-09-03"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_yearfirst[.]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2010.09.03"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_yearfirst[/]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2010/09/03"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_yearfirst[ ]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2010 09 03"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Thu Sep 25 10:36:28 BRST 2003-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 BRST 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Tue Apr 4 00:22:12 PDT 1995-expected8]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Tue Apr 4 00:22:12 PDT 1995"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_ybd",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003 Sep 25"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%a %b %d %Y-Thu Sep 25 2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%b %d %Y-Sep 25 2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Sep 25 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%Y-%m-%d-2003-09-25]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%m-%d-%Y-09-25-2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 09-25-2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%d-%m-%Y-25-09-2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25-09-2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%Y.%m.%d-2003.09.25]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003.09.25"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%Y.%b.%d-2003.Sep.25]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003.Sep.25"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%d.%b.%Y-25.Sep.2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25.Sep.2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%b.%d.%Y-Sep.25.2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Sep.25.2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%m.%d.%Y-09.25.2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 09.25.2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%d.%m.%Y-25.09.2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25.09.2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%Y/%m/%d-2003/09/25]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003/09/25"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%m/%d/%Y-09/25/2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 09/25/2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%d/%m/%Y-25/09/2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25/09/2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%Y %m %d-2003 09 25]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003 09 25"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%Y %b %d-2003 Sep 25]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003 Sep 25"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%d %b %Y-25 Sep 2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25 Sep 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%m %d %Y-09 25 2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 09 25 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestFormat::test_strftime_formats_2003Sep25[%d %m %Y-25 09 2003]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 25 09 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::TestInputTypes::test_duck_typing",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: <tests.test_parser.TestInputTypes.test_duck_typing.<locals>.StringPassThrough object at 0x107f373e0>"
+        },
+        {
+          "testId": "tests/test_parser.py::TestInputTypes::test_parse_stream",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: <_io.StringIO object at 0x107557dc0>"
+        },
+        {
+          "testId": "tests/test_parser.py::TestInputTypes::test_parse_bytes",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: b'2014 January 19'"
+        },
+        {
+          "testId": "tests/test_parser.py::TestInputTypes::test_parse_bytearray",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: bytearray(b'2014 January 19')"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testCustomParserShortDaynames",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Sa 21. Jan 2017"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testDateCommandFormat",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 BRST 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyAMPMProblem",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Meet me at the AM/PM on Sunset at 3:00 AM on December 3rd, 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testIncreasingCTime",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Mon Jan  1 00:00:00 1900"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testParseWithNulls",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: \u0000\u0000August 29, 1924"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testPertain",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Sep 03"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testRandomFormat26",
+          "exceptionType": "Failed",
+          "message": "DID NOT WARN. No warnings of type (<class 'dateutil.parser._parser.UnknownTimezoneWarning'>,) were emitted.\n Emitted warnings: []."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testUnambiguousDayFirst",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2015 09 25"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testUnambiguousDayFirstYearFirst",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2015 09 25"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testUnambiguousYearFirst",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2015 09 25"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testUnspecifiedDayFallback",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: April 2009"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testUnspecifiedDayFallbackFebLeapYear",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Feb 2008"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testUnspecifiedDayFallbackFebNoLeapYear",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Feb 2007"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::test_era_trailing_year",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: AD2001"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::test_hmBY",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 02:17NOV2017"
+        },
+        {
+          "testId": "tests/test_parser.py::TestParseUnimplementedCases::test_non_date_number",
+          "exceptionType": null,
+          "message": null
+        }
+      ],
+      "executions": 2,
+      "durationMs": 6668.679958000022
+    },
+    {
+      "mutantId": "m-3ef081023a76a97169322986",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parser[Thu Sep 25 10:36:28 2003-expected_datetime0-date command format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[July 4, 1976 12:01:02 am-expected_datetime45-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: July 4, 1976 12:01:02 am"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[Mon Jan  2 04:24:27 1995-expected_datetime46-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Mon Jan  2 04:24:27 1995"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[Jan 1 1999 11:23:34.578-expected_datetime48-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Jan 1 1999 11:23:34.578"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[13NOV2017-expected_datetime56-dBY (See GH360)]",
+          "exceptionType": "ParserError",
+          "message": "bad month number 13; must be 1-12: 13NOV2017"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[Thu Sep 25 10:36:28-expected_datetime0-date command format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10am-expected_datetime21-hour am pm]",
+          "exceptionType": "AssertionError",
+          "message": "hour am pm\nassert datetime.datetime(2003, 9, 10, 0, 0) == datetime.datetime(2003, 9, 25, 10, 0)\n +  where datetime.datetime(2003, 9, 10, 0, 0) = parse('10am', default=datetime.datetime(2003, 9, 25, 0, 0))\n +    where datetime.datetime(2003, 9, 25, 0, 0) = datetime(2003, 9, 25)"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10pm-expected_datetime22-hour am pm]",
+          "exceptionType": "AssertionError",
+          "message": "hour am pm\nassert datetime.datetime(2003, 9, 10, 0, 0) == datetime.datetime(2003, 9, 25, 22, 0)\n +  where datetime.datetime(2003, 9, 10, 0, 0) = parse('10pm', default=datetime.datetime(2003, 9, 25, 0, 0))\n +    where datetime.datetime(2003, 9, 25, 0, 0) = datetime(2003, 9, 25)"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Thu Sep 25 10:36:28 BRST 2003-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 BRST 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Tue Apr 4 00:22:12 PDT 1995-expected8]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Tue Apr 4 00:22:12 PDT 1995"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testDateCommandFormat",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 BRST 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testDateCommandFormatReversed",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003 10:36:28 BRST 25 Sep Thu"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyIgnoreAMPM",
+          "exceptionType": "Failed",
+          "message": "DID NOT WARN. No warnings of type (<class 'dateutil.parser._parser.UnknownTimezoneWarning'>,) were emitted.\n Emitted warnings: []."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testIncreasingCTime",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Mon Jan  1 00:00:00 1900"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::test_validate_hour",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE ParserError"
+        },
+        {
+          "testId": "tests/test_parser.py::TestParseUnimplementedCases::test_first_century",
+          "exceptionType": null,
+          "message": null
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3631.7616670000134
+    },
+    {
+      "mutantId": "m-64209434b0775da45c803d36",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parser[0099-01-01T00:00:00-expected_datetime53-99 ad]",
+          "exceptionType": "AssertionError",
+          "message": "99 ad\nassert datetime.datetime(1999, 1, 1, 0, 0) == datetime.datetime(99, 1, 1, 0, 0)\n +  where datetime.datetime(1999, 1, 1, 0, 0) = parse('0099-01-01T00:00:00')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0031-01-01T00:00:00-expected_datetime54-31 ad]",
+          "exceptionType": "AssertionError",
+          "message": "31 ad\nassert datetime.datetime(2001, 1, 31, 0, 0) == datetime.datetime(31, 1, 1, 0, 0)\n +  where datetime.datetime(2001, 1, 31, 0, 0) = parse('0031-01-01T00:00:00')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0003-03-04-expected_datetime57-pre 12 year same month (See GH PR #293)]",
+          "exceptionType": "AssertionError",
+          "message": "pre 12 year same month (See GH PR #293)\nassert datetime.datetime(2004, 3, 3, 0, 0) == datetime.datetime(3, 3, 4, 0, 0)\n +  where datetime.datetime(2004, 3, 3, 0, 0) = parse('0003-03-04')"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3144.137792000023
+    },
+    {
+      "mutantId": "m-b86f9f66581eb19642d3bb41",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parser[0099-01-01T00:00:00-expected_datetime53-99 ad]",
+          "exceptionType": "AssertionError",
+          "message": "99 ad\nassert datetime.datetime(1999, 1, 1, 0, 0) == datetime.datetime(99, 1, 1, 0, 0)\n +  where datetime.datetime(1999, 1, 1, 0, 0) = parse('0099-01-01T00:00:00')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0031-01-01T00:00:00-expected_datetime54-31 ad]",
+          "exceptionType": "AssertionError",
+          "message": "31 ad\nassert datetime.datetime(2001, 1, 31, 0, 0) == datetime.datetime(31, 1, 1, 0, 0)\n +  where datetime.datetime(2001, 1, 31, 0, 0) = parse('0031-01-01T00:00:00')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0003-03-04-expected_datetime57-pre 12 year same month (See GH PR #293)]",
+          "exceptionType": "AssertionError",
+          "message": "pre 12 year same month (See GH PR #293)\nassert datetime.datetime(2004, 3, 3, 0, 0) == datetime.datetime(3, 3, 4, 0, 0)\n +  where datetime.datetime(2004, 3, 3, 0, 0) = parse('0003-03-04')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[December.0031.30-expected_datetime58-BYd corner case (GH#687)]",
+          "exceptionType": "AssertionError",
+          "message": "BYd corner case (GH#687)\nassert datetime.datetime(2030, 12, 31, 0, 0) == datetime.datetime(31, 12, 30, 0, 0)\n +  where datetime.datetime(2030, 12, 31, 0, 0) = parse('December.0031.30')"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testCorrectErrorOnFuzzyWithTokens",
+          "exceptionType": "AssertionError",
+          "message": "ParserError not raised by parse"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3160.6200830000453
+    },
+    {
+      "mutantId": "m-fa2b146bbfabfb7468901fe5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parser[0099-01-01T00:00:00-expected_datetime53-99 ad]",
+          "exceptionType": "AssertionError",
+          "message": "99 ad\nassert datetime.datetime(1999, 1, 1, 0, 0) == datetime.datetime(99, 1, 1, 0, 0)\n +  where datetime.datetime(1999, 1, 1, 0, 0) = parse('0099-01-01T00:00:00')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0031-01-01T00:00:00-expected_datetime54-31 ad]",
+          "exceptionType": "AssertionError",
+          "message": "31 ad\nassert datetime.datetime(2001, 1, 31, 0, 0) == datetime.datetime(31, 1, 1, 0, 0)\n +  where datetime.datetime(2001, 1, 31, 0, 0) = parse('0031-01-01T00:00:00')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0003-03-04-expected_datetime57-pre 12 year same month (See GH PR #293)]",
+          "exceptionType": "AssertionError",
+          "message": "pre 12 year same month (See GH PR #293)\nassert datetime.datetime(2004, 3, 3, 0, 0) == datetime.datetime(3, 3, 4, 0, 0)\n +  where datetime.datetime(2004, 3, 3, 0, 0) = parse('0003-03-04')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[December.0031.30-expected_datetime58-BYd corner case (GH#687)]",
+          "exceptionType": "AssertionError",
+          "message": "BYd corner case (GH#687)\nassert datetime.datetime(2030, 12, 31, 0, 0) == datetime.datetime(31, 12, 30, 0, 0)\n +  where datetime.datetime(2030, 12, 31, 0, 0) = parse('December.0031.30')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10am-expected_datetime21-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10am"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10pm-expected_datetime22-hour am pm]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 10pm"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testCorrectErrorOnFuzzyWithTokens",
+          "exceptionType": "AssertionError",
+          "message": "ParserError not raised by parse"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyAMPMProblem",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: I have a meeting on March 1, 1974."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::test_validate_hour",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE ParserError"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3290.3377919999766
+    },
+    {
+      "mutantId": "m-98c87b03f377e819a2bab06f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::test_parser[Thu Sep 25 10:36:28 2003-expected_datetime0-date command format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[2003-09-25T10:49:41-expected_datetime2-iso format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[2003-09-25T10:49-expected_datetime3-iso format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[2003-09-25T10-expected_datetime4-iso format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[2003-09-25 10:49:41,502-expected_datetime10-python logger format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25 10:49:41,502"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[July 4, 1976 12:01:02 am-expected_datetime45-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: July 4, 1976 12:01:02 am"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[Mon Jan  2 04:24:27 1995-expected_datetime46-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Mon Jan  2 04:24:27 1995"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[04.04.95 00:22-expected_datetime47-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 04.04.95 00:22"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[Jan 1 1999 11:23:34.578-expected_datetime48-random format]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Jan 1 1999 11:23:34.578"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0099-01-01T00:00:00-expected_datetime53-99 ad]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 0099-01-01T00:00:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0031-01-01T00:00:00-expected_datetime54-31 ad]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 0031-01-01T00:00:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[13NOV2017-expected_datetime56-dBY (See GH360)]",
+          "exceptionType": "ParserError",
+          "message": "bad month number 13; must be 1-12: 13NOV2017"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[0003-03-04-expected_datetime57-pre 12 year same month (See GH PR #293)]",
+          "exceptionType": "AssertionError",
+          "message": "pre 12 year same month (See GH PR #293)\nassert datetime.datetime(2004, 3, 3, 0, 0) == datetime.datetime(3, 3, 4, 0, 0)\n +  where datetime.datetime(2004, 3, 3, 0, 0) = parse('0003-03-04')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[December.0031.30-expected_datetime58-BYd corner case (GH#687)]",
+          "exceptionType": "AssertionError",
+          "message": "BYd corner case (GH#687)\nassert datetime.datetime(2030, 12, 31, 0, 0) == datetime.datetime(31, 12, 30, 0, 0)\n +  where datetime.datetime(2030, 12, 31, 0, 0) = parse('December.0031.30')"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser[2016-12-21 04.2h-expected_datetime59-Fractional Hours]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2016-12-21 04.2h"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[Thu Sep 25 10:36:28-expected_datetime0-date command format strip]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10am-expected_datetime21-hour am pm]",
+          "exceptionType": "AssertionError",
+          "message": "hour am pm\nassert datetime.datetime(2003, 9, 10, 0, 0) == datetime.datetime(2003, 9, 25, 10, 0)\n +  where datetime.datetime(2003, 9, 10, 0, 0) = parse('10am', default=datetime.datetime(2003, 9, 25, 0, 0))\n +    where datetime.datetime(2003, 9, 25, 0, 0) = datetime(2003, 9, 25)"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parser_default[10pm-expected_datetime22-hour am pm]",
+          "exceptionType": "AssertionError",
+          "message": "hour am pm\nassert datetime.datetime(2003, 9, 10, 0, 0) == datetime.datetime(2003, 9, 25, 22, 0)\n +  where datetime.datetime(2003, 9, 10, 0, 0) = parse('10pm', default=datetime.datetime(2003, 9, 25, 0, 0))\n +    where datetime.datetime(2003, 9, 25, 0, 0) = datetime(2003, 9, 25)"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Thu Sep 25 10:36:28 BRST 2003-expected0]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 BRST 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30-05:00-expected4]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30-05:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1994-11-05T08:15:30Z-expected5]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1994-11-05T08:15:30Z"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1976-07-04T00:01:02Z-expected6]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1976-07-04T00:01:02Z"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[1986-07-05T08:15:30z-expected7]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1986-07-05T08:15:30z"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_ignoretz[Tue Apr 4 00:22:12 PDT 1995-expected8]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Tue Apr 4 00:22:12 PDT 1995"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41.5-03:00-expected2]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41.5-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_with_tzoffset[2003-09-25T10:49:41-03:00-expected3]",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41-03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::TestInputTypes::test_parse_str",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: b'2014-05-01 08:00:00'"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_tzinfo_dict_could_return_none",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2017-02-03 12:40 BRST"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTzinfoInputTypes::test_tzinfos_callable_could_return_none",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2017-02-03 12:40 BRST"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testDateCommandFormat",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Thu Sep 25 10:36:28 BRST 2003"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testDateCommandFormatReversed",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003 10:36:28 BRST 25 Sep Thu"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyIgnoreAMPM",
+          "exceptionType": "Failed",
+          "message": "DID NOT WARN. No warnings of type (<class 'dateutil.parser._parser.UnknownTimezoneWarning'>,) were emitted.\n Emitted warnings: []."
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testISOFormatStrip2",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2003-09-25T10:49:41+03:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testIncreasingCTime",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Mon Jan  1 00:00:00 1900"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testIncreasingISOFormat",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 1900-01-01T00:00:00"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testMicrosecondPrecisionErrorReturns",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2008-02-27T21:26:01.100001"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testParserParseStr",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: b'2014-05-01 08:00:00'"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::test_idx_check",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2017-07-17 06:15:"
+        },
+        {
+          "testId": "tests/test_parser.py::TestParseUnimplementedCases::test_first_century",
+          "exceptionType": null,
+          "message": null
+        },
+        {
+          "testId": "tests/test_parser.py::TestTZVar::test_parse_unambiguous_nonexistent_local",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2011-08-01T12:30 EST"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTZVar::test_tzlocal_in_gmt",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2004-05-01T12:00 GMT"
+        },
+        {
+          "testId": "tests/test_parser.py::TestTZVar::test_tzlocal_parse_fold",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2011-11-06T01:30 EST"
+        },
+        {
+          "testId": "tests/test_parser.py::test_parse_tzinfos_fold",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: 2011-11-06T01:30 EST"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4695.561333999969
+    },
+    {
+      "mutantId": "m-fa147e205b1aa724bfc1ed5c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::ParserTest::testCorrectErrorOnFuzzyWithTokens",
+          "exceptionType": "AssertionError",
+          "message": "ParserError not raised by parse"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3075.093332999968
+    },
+    {
+      "mutantId": "m-a35e7739478aa2b7f87dde79",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::ParserTest::testCorrectErrorOnFuzzyWithTokens",
+          "exceptionType": "AssertionError",
+          "message": "ParserError not raised by parse"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3079.950833000068
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-7b2b1423ee4a2a4c4c9f05ce",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

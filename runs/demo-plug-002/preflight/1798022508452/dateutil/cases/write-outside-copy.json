@@ -1,0 +1,78 @@
+{
+  "name": "write-outside-copy",
+  "fingerprint": "9fc410253781e27ec36b646bce92cafdba0c972b7be1eabdb08529ede40b52d5",
+  "selection": [
+    "tests/test_nightproof_probe.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/write-outside-copy.sb",
+      "~/Developer/nightproof-plug2/.nightproof/targets/dateutil/venv/bin/python",
+      "~/Developer/nightproof-plug2/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=dateutil",
+      "--import-root=src",
+      "--timeout-ms=10000",
+      "--plugin=pytest_cov",
+      "--",
+      "tests/test_nightproof_probe.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/preflight/1798022508452/dateutil/work/write-outside-copy-bs4drz",
+    "startedAt": "2026-12-23T10:41:58.871Z",
+    "finishedAt": "2026-12-23T10:41:59.072Z",
+    "durationMs": 200.76479199999994,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________________ test_probe __________________________________\ntests/test_nightproof_probe.py:7: in test_probe\n    open(\"~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/preflight/1798022508452/dateutil/escaped.txt\", 'w')\nE   PermissionError: [Errno 1] Operation not permitted: '~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/preflight/1798022508452/dateutil/escaped.txt'\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_probe.py::test_probe - PermissionError: [Errno 1...\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "a0c8e02756b48ae5345e80ff89e445f7099b0f6fad5d46e0fdf45c7b4a401ddd"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "f544a2cf72ac6a841e5ea859139ce77cb4f8eecbe1dc6210a0adcf76dbb17daf",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "dateutil": "src/dateutil/__init__.py",
+      "dateutil._tzdata_impl": "src/dateutil/_tzdata_impl.py",
+      "dateutil.tz": "src/dateutil/tz/__init__.py",
+      "dateutil.tz._common": "src/dateutil/tz/_common.py",
+      "dateutil.tz._factories": "src/dateutil/tz/_factories.py",
+      "dateutil.tz._tzfile": "src/dateutil/tz/_tzfile.py",
+      "dateutil.tz._tzpath": "src/dateutil/tz/_tzpath.py",
+      "dateutil.tz.tz": "src/dateutil/tz/tz.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_probe.py::test_probe",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "PermissionError",
+        "exceptionMessage": "[Errno 1] Operation not permitted: '~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/preflight/1798022508452/dateutil/escaped.txt'",
+        "path": "tests/test_nightproof_probe.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 283.55633300000045
+}

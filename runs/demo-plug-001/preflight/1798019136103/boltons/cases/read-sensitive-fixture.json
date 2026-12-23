@@ -1,0 +1,70 @@
+{
+  "name": "read-sensitive-fixture",
+  "fingerprint": "d04ba7003c0543bb5c674451468495b44c9c6ef0c1818898f694ad2104de3bbb",
+  "selection": [
+    "tests/test_nightproof_probe.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/boltons/cases/read-sensitive-fixture.sb",
+      "~/Developer/nightproof-plug/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-plug/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_probe.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/boltons/work/read-sensitive-fixture-KGIGvJ",
+    "startedAt": "2026-12-23T09:45:40.742Z",
+    "finishedAt": "2026-12-23T09:45:40.923Z",
+    "durationMs": 181.24429099999998,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________________ test_probe __________________________________\ntests/test_nightproof_probe.py:7: in test_probe\n    open(\"~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/boltons/sensitive-fixture/secret.txt\").read()\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE   PermissionError: [Errno 1] Operation not permitted: '~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/boltons/sensitive-fixture/secret.txt'\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_probe.py::test_probe - PermissionError: [Errno 1...\n1 failed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "8b46de47d739d8a0326d4a6a4d2eaf2166e4b111ed70893efef28a0c9f0d2c24"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "f544a2cf72ac6a841e5ea859139ce77cb4f8eecbe1dc6210a0adcf76dbb17daf",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_probe.py::test_probe",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "PermissionError",
+        "exceptionMessage": "[Errno 1] Operation not permitted: '~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/boltons/sensitive-fixture/secret.txt'",
+        "path": "tests/test_nightproof_probe.py",
+        "line": 7,
+        "testLine": 7
+      }
+    ]
+  },
+  "elapsedMs": 266.1991250000001
+}

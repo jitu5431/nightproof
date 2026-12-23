@@ -1,0 +1,14 @@
+{
+  "mutantId": "m-08553d519001551c991bf619",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_nightproof_08553d519001.py::test_navigate_network_path_reference_uses_dest_port",
+      "exceptionType": "AssertionError",
+      "message": "assert 9000 == 8080\n +  where 9000 = URL('http://newhost:9000/x').port"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 4329.924499000015
+}

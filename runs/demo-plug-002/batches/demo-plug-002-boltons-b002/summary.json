@@ -1,0 +1,726 @@
+{
+  "runId": "demo-plug-002-boltons-b002",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T10:53:03.358Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 6,
+    "survived": 4,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 4267.4911659999925,
+  "p90Ms": 4447.0571680000285,
+  "survivalRate": 0.4,
+  "results": [
+    {
+      "mutantId": "m-1ce092843ea4927abe85a536",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_navigate",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://a.b/c/d?e' == 'http://newhost/c/d?e'\n  \n  - http://newhost/c/d?e\n  + http://a.b/c/d?e"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate_ipv6_keeps_brackets",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://::1/x' == 'https://example.com/x'\n  \n  - https://example.com/x\n  + https://::1/x"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4267.4911659999925
+    },
+    {
+      "mutantId": "m-1ced07b978307f14c2207381",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://examp...ing%20Special' == 'http://examp...ng%200Special'\n  \n  Skipping 46 identical leading characters in diff, use -v to show\n  - Nothing%200Special\n  ?           -\n  + Nothing%20Special"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x10ad12100>('q=123&business=Nothing%200Special')\n +    where <built-in method endswith of str object at 0x10ad12100> = 'http://example.com:8080/search?q=123&business=Nothing%20Special'.endswith"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'mailto:me@ex...wikipedia.org' == 'mailto:me@ex...wikipedia.org'\n  \n  Skipping 40 identical leading characters in diff, use -v to show\n  - body=hi%200http://wikipedia.org\n  ?          -\n  + body=hi%20http://wikipedia.org"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x10ad11840>('to=me@example.com&body=hi%200http://wikipedia.org')\n +    where <built-in method endswith of str object at 0x10ad11840> = 'mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org'.endswith"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[test_url16]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'magnet:?xt=u...onii.com:1337' == 'magnet:?xt=u...onii.com:1337'\n  \n  Skipping 62 identical leading characters in diff, use -v to show\n  - n=Puppy%200Linux%200precise-5.7.1.iso&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.publicbt.com:80&tr=udp://tracker.istole.it:6969&tr=udp://tracker.ccc.de:80&tr=udp://open.demonii.com:1337\n  ?           -       -\n  + n=Puppy%20Linux%20precise-5.7.1.iso&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.publicbt.com:80&tr=udp://tracker.i"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[test_url16]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x10ae2a040>('xt=urn:btih:1a42b9e04e122b97a5254e3df77ab3c4b7da725f&dn=Puppy%200Linux%200precise-5.7.1.iso&tr=udp://tracker.openbitt...dp://tracker.publicbt.com:80&tr=udp://tracker.istole.it:6969&tr=udp://tracker.ccc.de:80&tr=udp://open.demonii.com:1337')\n +    where <built-in method endswith of str object at 0x10ae2a040> = 'magnet:?xt=urn:btih:1a42b9e04e122b97a5254e3df77ab3c4b7da725f&dn=Puppy%20Linux%20precise-5.7.1.iso&tr"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%20bar/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo%20bar/' == 'http://localhost/foo%200bar/'\n  \n  - http://localhost/foo%200bar/\n  ?                        -\n  + http://localhost/foo%20bar/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%2Fbar/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo%2Fbar/' == 'http://localhost/foo%2FFbar/'\n  \n  - http://localhost/foo%2FFbar/\n  ?                        -\n  + http://localhost/foo%2Fbar/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://local...asd%20sdf/345' == 'http://local...sd%200sdf/345'\n  \n  - http://localhost/asd?a=asd%200sdf/345\n  ?                              -\n  + http://localhost/asd?a=asd%20sdf/345"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x10ac38e40>('a=asd%200sdf/345')\n +    where <built-in method endswith of str object at 0x10ac38e40> = 'http://localhost/asd?a=asd%20sdf/345'.endswith"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%252...2525)#(%2525)' == 'http://(%252...525)#(%25525)'\n  \n  - http://(%2525)/(%25525)?(%25525)&(%25525)=(%25525)#(%25525)\n  ?                    -       -         -       -         -\n  + http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%C3%...%A9)#(%C3%A9)' == 'http://(%C3%...D3%EF%BF%BD9)'\n  \n  - http://(%C3%A9)/(%EF%BF%BD3%EF%BF%BD9)?(%EF%BF%BD3%EF%BF%BD9)&(%EF%BF%BD3%EF%BF%BD9)=(%EF%BF%BD3%EF%BF%BD9)#(%EF%BF%BD3%EF%BF%BD9)\n  + http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_parse_qsl_encoding",
+          "exceptionType": "AssertionError",
+          "message": "assert [('k', 'é9')] == [('k', 'é')]\n  \n  At index 0 diff: ('k', 'é9') != ('k', 'é')\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_normalize_with_case",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('example://a/b/c/{Bfoo}D') == URL('example://a/b/c3/{bfoo}d')"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links",
+          "exceptionType": "AssertionError",
+          "message": "assert 'message://%3....gmail.com%3e' == 'message://%3....gmail.com%3e'\n  \n  - message://[REDACTED]@mail.gmail.com%3e\n  + message://[REDACTED]@mail.gmail.com%3e\n  ?              +"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.unquote",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.unquote from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b002/work/existing-1-d2i7bq/boltons/urlutils.py:279 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4447.0571680000285
+    },
+    {
+      "mutantId": "m-1cfbfa833a39fa748e9ec02b",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2110.378624999983
+    },
+    {
+      "mutantId": "m-1d4590789340760d55d1c6c5",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_netloc_slashes",
+          "exceptionType": "AssertionError",
+          "message": "assert 'git+ftp:/x/y/z/' == 'git+ftp:///x/y/z/'\n  \n  - git+ftp:///x/y/z/\n  ?          --\n  + git+ftp:/x/y/z/"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4275.744208999997
+    },
+    {
+      "mutantId": "m-1dc951f2f9e148febdfbcabb",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2116.7763749999867
+    },
+    {
+      "mutantId": "m-1e1c85772b33a782abb9faa1",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2143.0821250000154
+    },
+    {
+      "mutantId": "m-1e3d3fbc3afc466964537336",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_rel_navigate",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://a/b/c/' == 'http://a/b/'\n  \n  - http://a/b/\n  + http://a/b/c/\n  ?            ++"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate_absolute_normalizes",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://example.org/a/b/c' == 'https://example.org/a/c'\n  \n  - https://example.org/a/c\n  + https://example.org/a/b/c\n  ?                       ++"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_self_normalize",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://hatno...?k=v#hashtags' == 'http://hatno...?k=v#hashtags'\n  \n  - http://hatnote.com/b?k=v#hashtags\n  + http://hatnote.com/a/b?k=v#hashtags\n  ?                    ++"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_normalize_with_case",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('example://a/b/c/{foo}') == URL('example://a/b/b/c/{foo}')"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4358.428376000025
+    },
+    {
+      "mutantId": "m-1e4d08ce11359651d3b464e8",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links_rejected_without_text",
+          "exceptionType": "AssertionError",
+          "message": "assert ['http://exam...example.org')] == [URL('https://example.org')]\n  \n  At index 0 diff: 'http://example.com' != URL('https://example.org')\n  Left contains one more item: URL('https://example.org')\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4275.864792000037
+    },
+    {
+      "mutantId": "m-1efc2a1237c50e6a5610fc4f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://googlewebsite.com/e-shops.aspx]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://googlewebsite.com/e-shops.aspx]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://hatnote.com:9000?arg=1&arg=2&arg=3]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://hatnote.com:9000?arg=1&arg=2&arg=3]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[https://xn--bcher-kva.ch]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[https://xn--bcher-kva.ch]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://xn--ggbla1c4e.xn--ngbc5azd/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://xn--ggbla1c4e.xn--ngbc5azd/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://wiki:pedia@hatnote.com]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://wiki:pedia@hatnote.com]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ftp://ftp.rfc-editor.org/in-notes/tar/RFCs0001-0500.tar.gz]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[ftp://ftp.rfc-editor.org/in-notes/tar/RFCs0001-0500.tar.gz]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://[1080:0:0:0:8:800:200C:417A]/index.html]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://[1080:0:0:0:8:800:200C:417A]/index.html]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ssh://192.0.2.16:2222/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[ssh://192.0.2.16:2222/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[https://[::101.45.75.219]:80/?hi=bye]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[https://[::101.45.75.219]:80/?hi=bye]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ldap://[::192.9.5.5]/dc=example,dc=com??sub?(sn=Jensen)]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[ldap://[::192.9.5.5]/dc=example,dc=com??sub?(sn=Jensen)]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[news:alt.rec.motorcycle]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[news:alt.rec.motorcycle]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[tel:+1-800-867-5309]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[tel:+1-800-867-5309]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[urn:oasis:member:A00024:x]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[urn:oasis:member:A00024:x]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[test_url16]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[test_url16]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo!!bar/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo!!bar/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%20bar/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo%20bar/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%2Fbar/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo%2Fbar/]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo?n]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo?n]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo?n=v]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo?n=v]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo?n=/a/b]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo?n=/a/b]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://example.com/foo!@$bar?b!@z=123]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://example.com/foo!@$bar?b!@z=123]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%252...2525)#(%2525)' == 'http://(%252...25)#(%252525)'\n  \n  Skipping 43 identical leading characters in diff, use -v to show\n  - 25)#(%252525)\n  ?           --\n  + 25)#(%2525)"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%C3%...%A9)#(%C3%A9)' == 'http://(%C3%...#(%25C3%25A9)'\n  \n  Skipping 44 identical leading characters in diff, use -v to show\n  - %C3%A9)#(%25C3%25A9)\n  ?           --   --\n  + %C3%A9)#(%C3%A9)"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_basic",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_utf8_url",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_idna",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_iri_query",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_iri_path",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_url_copy",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_parse_equals_in_qp_value",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_userinfo",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_password_without_username",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_quoted_userinfo",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_mailto",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_rel_navigate",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate_absolute_normalizes",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate_ipv6_keeps_brackets",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_port_zero_roundtrips",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host-paths0]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host-paths1]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/a/b-https://host-paths2]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host-paths3]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/a/b-https://host/a/-paths4]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host/a-paths5]",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_normalize_with_case",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_netloc_slashes",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links_basic",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links_rejected_without_text",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_str_repr",
+          "exceptionType": "TypeError",
+          "message": "argument of type 'NoneType' is not iterable"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.get_authority",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.urlutils.URL.get_authority from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b002/work/existing-1-OQyArm/boltons/urlutils.py:705 (3 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.navigate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.urlutils.URL.navigate from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b002/work/existing-1-OQyArm/boltons/urlutils.py:653 (2 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.query_params",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.urlutils.URL.query_params from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b002/work/existing-1-OQyArm/boltons/urlutils.py:None (2 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.to_text",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.urlutils.URL.to_text from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b002/work/existing-1-OQyArm/boltons/urlutils.py:751 (3 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.uses_netloc",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.urlutils.URL.uses_netloc from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b002/work/existing-1-OQyArm/boltons/urlutils.py:588 (2 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.find_all_links",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.urlutils.find_all_links from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b002/work/existing-1-OQyArm/boltons/urlutils.py:136 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 6704.0430430000415
+    },
+    {
+      "mutantId": "m-20063b2c87e024edca02318a",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2116.5125000000116
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-1cfbfa833a39fa748e9ec02b",
+      "kind": "condition-negation",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-1dc951f2f9e148febdfbcabb",
+      "kind": "return-none",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-1e1c85772b33a782abb9faa1",
+      "kind": "boolean-literal",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-20063b2c87e024edca02318a",
+      "kind": "condition-negation",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

@@ -1,0 +1,908 @@
+{
+  "runId": "demo-plug-002-boltons-b003",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T10:59:24.543Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 7,
+    "survived": 3,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 4282.735666999826,
+  "p90Ms": 4887.237500000047,
+  "survivalRate": 0.3,
+  "results": [
+    {
+      "mutantId": "m-20b065b015ed0e42d2ccb39a",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2111.7194590000436
+    },
+    {
+      "mutantId": "m-20fce90185e80109fbfca39d",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%252...2525)#(%2525)' == 'http://(%252...(%2525)#(%25)'\n  \n  Skipping 41 identical leading characters in diff, use -v to show\n  - 2525)#(%25)\n  + 2525)#(%2525)\n  ?           ++"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%C3%...%A9)#(%C3%A9)' == 'http://(%C3%...=(%C3%A9)#(é)'\n  \n  Skipping 43 identical leading characters in diff, use -v to show\n  - (%C3%A9)#(é)\n  ?           ^\n  + (%C3%A9)#(%C3%A9)\n  ?           ^^^^^^"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_unicodey",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://é.com/é?á=í#%C3%BA' == 'http://é.com/é?á=í#ú'\n  \n  - http://é.com/é?á=í#ú\n  ?                       ^^\n  + http://é.com/é?á=í#%C3%BA\n  ?                       ^^^^^^"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4294.723124999902
+    },
+    {
+      "mutantId": "m-218eb4cf6bd7a07e88c8479e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links_rejected_without_text",
+          "exceptionType": "AssertionError",
+          "message": "assert ['www.example.com'] == []\n  \n  Left contains one more item: 'www.example.com'\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4259.204291999922
+    },
+    {
+      "mutantId": "m-219eefff75e0af670d235e86",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_register_scheme_reclassify",
+          "exceptionType": "ValueError",
+          "message": "uses_netloc expected True, False, or None"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4282.735666999826
+    },
+    {
+      "mutantId": "m-223ce0e2bda4ae6e94279a78",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2116.570958999917
+    },
+    {
+      "mutantId": "m-226fddd42da22d776af391e1",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[test_url16]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[test_url16]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%20bar/]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo%20bar/]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%2Fbar/]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo%2Fbar/]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)]",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_parse_qsl_encoding",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_normalize_with_case",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links",
+          "exceptionType": "IndexError",
+          "message": "list index out of range"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.unquote",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.urlutils.unquote from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-9zi8vv/boltons/urlutils.py:279 (1 example)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4805.660625000019
+    },
+    {
+      "mutantId": "m-236328f05872cfeb510ed45d",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2112.273958000005
+    },
+    {
+      "mutantId": "m-23f86712277c3dd46a9af4ce",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://googlewebsite.com/e-shops.aspx]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://googl.../e-shops.aspx' == 'http://[goog.../e-shops.aspx'\n  \n  - http://[googlewebsite.com]/e-shops.aspx\n  ?        -                 -\n  + http://googlewebsite.com/e-shops.aspx"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://examp...ing%20Special' == 'http://[exam...ing%20Special'\n  \n  - http://[example.com]:8080/search?q=123&business=Nothing%20Special\n  ?        -           -\n  + http://example.com:8080/search?q=123&business=Nothing%20Special"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://hatnote.com:9000?arg=1&arg=2&arg=3]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://hatno...1&arg=2&arg=3' == 'http://[hatn...1&arg=2&arg=3'\n  \n  - http://[hatnote.com]:9000?arg=1&arg=2&arg=3\n  ?        -           -\n  + http://hatnote.com:9000?arg=1&arg=2&arg=3"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[https://xn--bcher-kva.ch]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://xn--bcher-kva.ch' == 'https://[bücher.ch]'\n  \n  - https://[bücher.ch]\n  + https://xn--bcher-kva.ch"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://xn--ggbla1c4e.xn--ngbc5azd/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://xn--g...xn--ngbc5azd/' == 'http://[اسماء.شبكة]/'\n  \n  - http://[اسماء.شبكة]/\n  + http://xn--ggbla1c4e.xn--ngbc5azd/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://tools.ietf.org/html/rfc3986#section-3.4]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://tools...6#section-3.4' == 'http://[tool...6#section-3.4'\n  \n  - http://[tools.ietf.org]/html/rfc3986#section-3.4\n  ?        -              -\n  + http://tools.ietf.org/html/rfc3986#section-3.4"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://wiki:pedia@hatnote.com]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[REDACTED]@hatnote.com' == 'http://wiki:...[hatnote.com]'\n  \n  - http://[REDACTED]@[hatnote.com]\n  ?                   -           -\n  + http://[REDACTED]@hatnote.com"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ftp://ftp.rfc-editor.org/in-notes/tar/RFCs0001-0500.tar.gz]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'ftp://ftp.rf...1-0500.tar.gz' == 'ftp://[ftp.r...1-0500.tar.gz'\n  \n  - ftp://[ftp.rfc-editor.org]/in-notes/tar/RFCs0001-0500.tar.gz\n  ?       -                  -\n  + ftp://ftp.rfc-editor.org/in-notes/tar/RFCs0001-0500.tar.gz"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://[1080:0:0:0:8:800:200C:417A]/index.html]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[1080...A]/index.html' == 'http://1080:...7A/index.html'\n  \n  - http://1080:0:0:0:8:800:200C:417A/index.html\n  + http://[1080:0:0:0:8:800:200C:417A]/index.html\n  ?        +                          +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ssh://192.0.2.16:2222/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'ssh://192.0.2.16:2222/' == 'ssh://[192.0.2.16]:2222/'\n  \n  - ssh://[192.0.2.16]:2222/\n  ?       -          -\n  + ssh://192.0.2.16:2222/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[https://[::101.45.75.219]:80/?hi=bye]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://[::1...9]:80/?hi=bye' == 'https://::10...19:80/?hi=bye'\n  \n  - https://::101.45.75.219:80/?hi=bye\n  + https://[::101.45.75.219]:80/?hi=bye\n  ?         +               +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ldap://[::192.9.5.5]/dc=example,dc=com??sub?(sn=Jensen)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'ldap://[::19...b?(sn=Jensen)' == 'ldap://::192...b?(sn=Jensen)'\n  \n  - ldap://::192.9.5.5/dc=example,dc=com??sub?(sn=Jensen)\n  + ldap://[::192.9.5.5]/dc=example,dc=com??sub?(sn=Jensen)\n  ?        +           +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost' == 'http://[localhost]'\n  \n  - http://[localhost]\n  ?        -         -\n  + http://localhost"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/' == 'http://[localhost]/'\n  \n  - http://[localhost]/\n  ?        -         -\n  + http://localhost/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo' == 'http://[localhost]/foo'\n  \n  - http://[localhost]/foo\n  ?        -         -\n  + http://localhost/foo"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo/' == 'http://[localhost]/foo/'\n  \n  - http://[localhost]/foo/\n  ?        -         -\n  + http://localhost/foo/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo!!bar/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo!!bar/' == 'http://[localhost]/foo!!bar/'\n  \n  - http://[localhost]/foo!!bar/\n  ?        -         -\n  + http://localhost/foo!!bar/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%20bar/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo%20bar/' == 'http://[loca...t]/foo%20bar/'\n  \n  - http://[localhost]/foo%20bar/\n  ?        -         -\n  + http://localhost/foo%20bar/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%2Fbar/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo%2Fbar/' == 'http://[loca...t]/foo%2Fbar/'\n  \n  - http://[localhost]/foo%2Fbar/\n  ?        -         -\n  + http://localhost/foo%2Fbar/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo?n]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo?n' == 'http://[localhost]/foo?n'\n  \n  - http://[localhost]/foo?n\n  ?        -         -\n  + http://localhost/foo?n"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo?n=v]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo?n=v' == 'http://[localhost]/foo?n=v'\n  \n  - http://[localhost]/foo?n=v\n  ?        -         -\n  + http://localhost/foo?n=v"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo?n=/a/b]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo?n=/a/b' == 'http://[loca...t]/foo?n=/a/b'\n  \n  - http://[localhost]/foo?n=/a/b\n  ?        -         -\n  + http://localhost/foo?n=/a/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://example.com/foo!@$bar?b!@z=123]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[REDACTED]@z=123' == 'http://[REDACTED]@z=123'\n  \n  - http://[example.com]/foo!@$bar?b!@z=123\n  ?        -           -\n  + http://example.com/foo!@$bar?b!@z=123"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://local...asd%20sdf/345' == 'http://[loca...asd%20sdf/345'\n  \n  - http://[localhost]/asd?a=asd%20sdf/345\n  ?        -         -\n  + http://localhost/asd?a=asd%20sdf/345"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%252...2525)#(%2525)' == 'http://[(%25...2525)#(%2525)'\n  \n  - http://[(%2525)]/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)\n  ?        -       -\n  + http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%C3%...%A9)#(%C3%A9)' == 'http://[(%C3...%A9)#(%C3%A9)'\n  \n  - http://[(%C3%A9)]/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)\n  ?        -        -\n  + http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_idna",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[bücher.ch]' == 'http://xn--bcher-kva.ch'\n  \n  - http://xn--bcher-kva.ch\n  + http://[bücher.ch]"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_url_copy",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('http://[example.com]/foo?bar=baz') == URL('http://[[example.com]]/foo?bar=baz')"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_parse_equals_in_qp_value",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[loca...]/?=x%3Dx%3Dx' == 'http://localhost/?=x%3Dx%3Dx'\n  \n  - http://localhost/?=x%3Dx%3Dx\n  + http://[localhost]/?=x%3Dx%3Dx\n  ?        +         +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_userinfo",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[REDACTED]@ignore' == 'http://[REDACTED]@ignore'\n  \n  - http://[REDACTED]@example.com/some-segment@ignore\n  + http://[REDACTED]@[example.com]/some-segment@ignore\n  ?                              +           +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_password_without_username",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://:secr...ple.com]/path' == 'http://:secr...mple.com/path'\n  \n  - http://[REDACTED]@example.com/path\n  + http://[REDACTED]@[example.com]/path\n  ?                +           +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_quoted_userinfo",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://user:...ikipedia.org]' == 'http://user:...wikipedia.org'\n  \n  - http://[REDACTED]@wikipedia.org\n  + http://[REDACTED]@[wikipedia.org]\n  ?                    +             +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_rel_navigate",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[a]/b/c/g' == 'http://a/b/c/g'\n  \n  - http://a/b/c/g\n  + http://[a]/b/c/g\n  ?        + +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[a.b]/c/d?e' == 'http://a.b/c/d?e'\n  \n  - http://a.b/c/d?e\n  + http://[a.b]/c/d?e\n  ?        +   +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate_absolute_normalizes",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://[example.org]/a/c' == 'https://example.org/a/c'\n  \n  - https://example.org/a/c\n  + https://[example.org]/a/c\n  ?         +           +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate_ipv6_keeps_brackets",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://::1/a/child' == 'https://[::1]/a/child'\n  \n  - https://[::1]/a/child\n  ?         -   -\n  + https://::1/a/child"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_port_zero_roundtrips",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[example.com]:0/path' == 'http://example.com:0/path'\n  \n  - http://example.com:0/path\n  + http://[example.com]:0/path\n  ?        +           +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host-paths0]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://host/b' == 'https://[host]/b'\n  \n  - https://[host]/b\n  ?         -    -\n  + https://host/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host-paths1]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://host/b' == 'https://[host]/b'\n  \n  - https://[host]/b\n  ?         -    -\n  + https://host/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/a/b-https://host-paths2]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://host/a/b' == 'https://[host]/a/b'\n  \n  - https://[host]/a/b\n  ?         -    -\n  + https://host/a/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host-paths3]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://host/b' == 'https://[host]/b'\n  \n  - https://[host]/b\n  ?         -    -\n  + https://host/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/a/b-https://host/a/-paths4]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://host/a/b' == 'https://[host]/a/b'\n  \n  - https://[host]/a/b\n  ?         -    -\n  + https://host/a/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host/a-paths5]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://host/b' == 'https://[host]/b'\n  \n  - https://[host]/b\n  ?         -    -\n  + https://host/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_self_normalize",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[hatn...?k=v#hashtags' == 'http://hatno...?k=v#hashtags'\n  \n  - http://hatnote.com/b?k=v#hashtags\n  + http://[hatnote.com]/b?k=v#hashtags\n  ?        +           +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_netloc_slashes",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[hatnote.com]' == 'http://hatnote.com'\n  \n  - http://hatnote.com\n  + http://[hatnote.com]\n  ?        +           +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[world.com]/' == 'http://world.com/'\n  \n  - http://world.com/\n  + http://[world.com]/\n  ?        +         +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_unicodey",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[é.com]/é?á=í#ú' == 'http://é.com/é?á=í#ú'\n  \n  - http://é.com/é?á=í#ú\n  + http://[é.com]/é?á=í#ú\n  ?        +     +"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_str_repr",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[goog.../e-shops.aspx' == 'http://googl.../e-shops.aspx'\n  \n  - http://googlewebsite.com/e-shops.aspx\n  + http://[googlewebsite.com]/e-shops.aspx\n  ?        +                 +"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.URL from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-UZN7Ru/boltons/urlutils.py:422 (4 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.get_authority",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.URL.get_authority from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-UZN7Ru/boltons/urlutils.py:705 (3 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.navigate",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.URL.navigate from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-UZN7Ru/boltons/urlutils.py:653 (2 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.to_text",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.URL.to_text from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-UZN7Ru/boltons/urlutils.py:751 (3 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.uses_netloc",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.URL.uses_netloc from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-UZN7Ru/boltons/urlutils.py:588 (2 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.find_all_links",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.find_all_links from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-UZN7Ru/boltons/urlutils.py:136 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4887.237500000047
+    },
+    {
+      "mutantId": "m-253adb55a2f1a53c2ba2c8dc",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_url_copy",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('http://example.com/foo?bar=baz') == URL('http://example.com/foo?bar=baz')"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_identical_equal",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('http://example.com/path?query=param#frag') == URL('http://example.com/path?query=param#frag')"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_equal",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('http://example.com/path?query=param#frag') == URL('http://example.com/path?query=param#frag')"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_normalize_with_case",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('example://a/b/c/{foo}') == URL('example://a/b/c/{foo}')"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links_rejected_without_text",
+          "exceptionType": "AssertionError",
+          "message": "assert [URL('https://example.org')] == [URL('https://example.org')]\n  \n  At index 0 diff: URL('https://example.org') != URL('https://example.org')\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4338.17970800004
+    },
+    {
+      "mutantId": "m-254b413c6e8a2e649664a715",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://googlewebsite.com/e-shops.aspx]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://googl.../e-shops.aspx' == ''\n  \n  + http://googlewebsite.com/e-shops.aspx"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://examp...ing%20Special' == ''\n  \n  + http://example.com:8080/search?q=123&business=Nothing%20Special"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://hatnote.com:9000?arg=1&arg=2&arg=3]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://hatno...1&arg=2&arg=3' == ''\n  \n  + http://hatnote.com:9000?arg=1&arg=2&arg=3"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[https://xn--bcher-kva.ch]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://xn--bcher-kva.ch' == ''\n  \n  + https://xn--bcher-kva.ch"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://xn--ggbla1c4e.xn--ngbc5azd/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://xn--g...xn--ngbc5azd/' == ''\n  \n  + http://xn--ggbla1c4e.xn--ngbc5azd/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://tools.ietf.org/html/rfc3986#section-3.4]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://tools...6#section-3.4' == ''\n  \n  + http://tools.ietf.org/html/rfc3986#section-3.4"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://wiki:pedia@hatnote.com]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[REDACTED]@hatnote.com' == ''\n  \n  + http://[REDACTED]@hatnote.com"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ftp://ftp.rfc-editor.org/in-notes/tar/RFCs0001-0500.tar.gz]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'ftp://ftp.rf...1-0500.tar.gz' == ''\n  \n  + ftp://ftp.rfc-editor.org/in-notes/tar/RFCs0001-0500.tar.gz"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://[1080:0:0:0:8:800:200C:417A]/index.html]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[1080...A]/index.html' == ''\n  \n  + http://[1080:0:0:0:8:800:200C:417A]/index.html"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ssh://192.0.2.16:2222/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'ssh://192.0.2.16:2222/' == ''\n  \n  + ssh://192.0.2.16:2222/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[https://[::101.45.75.219]:80/?hi=bye]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://[::1...9]:80/?hi=bye' == ''\n  \n  + https://[::101.45.75.219]:80/?hi=bye"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ldap://[::192.9.5.5]/dc=example,dc=com??sub?(sn=Jensen)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'ldap://[::19...b?(sn=Jensen)' == ''\n  \n  + ldap://[::192.9.5.5]/dc=example,dc=com??sub?(sn=Jensen)"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'mailto:me@ex...wikipedia.org' == ''\n  \n  + mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[news:alt.rec.motorcycle]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'news:alt.rec.motorcycle' == ''\n  \n  + news:alt.rec.motorcycle"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[tel:+1-800-867-5309]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'tel:+1-800-867-5309' == ''\n  \n  + tel:+1-800-867-5309"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[urn:oasis:member:A00024:x]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'urn:oasis:member:A00024:x' == ''\n  \n  + urn:oasis:member:A00024:x"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[test_url16]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'magnet:?xt=u...onii.com:1337' == ''\n  \n  + magnet:?xt=urn:btih:1a42b9e04e122b97a5254e3df77ab3c4b7da725f&dn=Puppy%20Linux%20precise-5.7.1.iso&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.publicbt.com:80&tr=udp://tracker.istole.it:6969&tr=udp://tracker.ccc.de:80&tr=udp://open.demonii.com:1337"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost' == ''\n  \n  + http://localhost"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/' == ''\n  \n  + http://localhost/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo' == ''\n  \n  + http://localhost/foo"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo/' == ''\n  \n  + http://localhost/foo/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo!!bar/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo!!bar/' == ''\n  \n  + http://localhost/foo!!bar/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%20bar/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo%20bar/' == ''\n  \n  + http://localhost/foo%20bar/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%2Fbar/]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo%2Fbar/' == ''\n  \n  + http://localhost/foo%2Fbar/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo?n]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo?n' == ''\n  \n  + http://localhost/foo?n"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo?n=v]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo?n=v' == ''\n  \n  + http://localhost/foo?n=v"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo?n=/a/b]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo?n=/a/b' == ''\n  \n  + http://localhost/foo?n=/a/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://example.com/foo!@$bar?b!@z=123]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[REDACTED]@z=123' == ''\n  \n  + http://example.com/foo!@$bar?b!@z=123"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://local...asd%20sdf/345' == ''\n  \n  + http://localhost/asd?a=asd%20sdf/345"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%252...2525)#(%2525)' == ''\n  \n  + http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%C3%...%A9)#(%C3%A9)' == ''\n  \n  + http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'googlewebsite.com'\n  \n  - googlewebsite.com"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_utf8_url",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'http'\n  \n  - http"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_idna",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'bücher.ch'\n  \n  - bücher.ch"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_iri_query",
+          "exceptionType": "KeyError",
+          "message": "'rock'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_iri_path",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == '/rock/☘/'\n  \n  - /rock/☘/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_invalid_port",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE ValueError"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_invalid_ipv6",
+          "exceptionType": "Failed",
+          "message": "DID NOT RAISE ValueError"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_parse_equals_in_qp_value",
+          "exceptionType": "KeyError",
+          "message": "''"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_not_equal",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('') != URL('')"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_userinfo",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'someuser'\n  \n  - someuser"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_password_without_username",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'http://:secr...mple.com/path'\n  \n  - http://[REDACTED]@example.com/path"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_quoted_userinfo",
+          "exceptionType": "AssertionError",
+          "message": "assert '//user:p%40ss@' == 'http://user:...wikipedia.org'\n  \n  - http://[REDACTED]@wikipedia.org\n  + //user:p%40ss@"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_mailto",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'mailto'\n  \n  - mailto"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_rel_navigate",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'http://a/b/c/g'\n  \n  - http://a/b/c/g"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'http://a.b/c/d?e'\n  \n  - http://a.b/c/d?e"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate_absolute_normalizes",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'https://example.org/a/c'\n  \n  - https://example.org/a/c"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate_ipv6_keeps_brackets",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'https://[::1]/a/child'\n  \n  - https://[::1]/a/child"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_port_zero_roundtrips",
+          "exceptionType": "AssertionError",
+          "message": "assert None == 0\n +  where None = URL('').port"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host-paths0]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://host/b' == ''\n  \n  + https://host/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host-paths1]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://host/b' == ''\n  \n  + https://host/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/a/b-https://host-paths2]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://host/a/b' == ''\n  \n  + https://host/a/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host-paths3]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://host/b' == ''\n  \n  + https://host/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/a/b-https://host/a/-paths4]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://host/a/b' == 'None'\n  \n  - None\n  + https://host/a/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host/a-paths5]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://host/b' == 'None'\n  \n  - None\n  + https://host/b"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_self_normalize",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'http://hatno...?k=v#hashtags'\n  \n  - http://hatnote.com/b?k=v#hashtags"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_normalize_with_case",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('') != URL('')"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_netloc_slashes",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'mailto'\n  \n  - mailto"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links_basic",
+          "exceptionType": "AssertionError",
+          "message": "assert 3 == 2\n +  where 3 = len([URL(''), URL(''), URL('')])"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'http://world.com/'\n  \n  - http://world.com/"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links_rejected_without_text",
+          "exceptionType": "AssertionError",
+          "message": "assert [] == [URL('')]\n  \n  Right contains one more item: URL('')\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_unicodey",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'é.com'\n  \n  - é.com"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_str_repr",
+          "exceptionType": "AssertionError",
+          "message": "assert '' == 'http://googl.../e-shops.aspx'\n  \n  - http://googlewebsite.com/e-shops.aspx"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.URL from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-OUW4Ax/boltons/urlutils.py:422 (4 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.get_authority",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.URL.get_authority from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-OUW4Ax/boltons/urlutils.py:705 (3 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.navigate",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.URL.navigate from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-OUW4Ax/boltons/urlutils.py:653 (2 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.query_params",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.URL.query_params from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-OUW4Ax/boltons/urlutils.py:None (2 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.to_text",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.URL.to_text from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-OUW4Ax/boltons/urlutils.py:751 (3 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.uses_netloc",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.URL.uses_netloc from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-OUW4Ax/boltons/urlutils.py:588 (2 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.find_all_links",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.find_all_links from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b003/work/existing-1-OUW4Ax/boltons/urlutils.py:136 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 5082.691916999989
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-20b065b015ed0e42d2ccb39a",
+      "kind": "return-none",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-223ce0e2bda4ae6e94279a78",
+      "kind": "condition-negation",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-236328f05872cfeb510ed45d",
+      "kind": "boolean-literal",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

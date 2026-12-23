@@ -1,0 +1,111 @@
+{
+  "evidence": "real-third-party-target",
+  "target": "dateutil",
+  "commit": "b06a4e661a5439e7214497413363c81686d8e1e0",
+  "completedAt": "2026-12-23T09:45:52.716Z",
+  "passed": true,
+  "checks": [
+    {
+      "name": "network-connect: socket.create_connection(('127.0.0.1', 9), timeout=2)",
+      "expected": "PermissionError",
+      "observed": "PermissionError: [Errno 1] Operation not permitted",
+      "passed": true
+    },
+    {
+      "name": "network-listen: socket.socket().bind(('127.0.0.1', 0))",
+      "expected": "PermissionError",
+      "observed": "PermissionError: [Errno 1] Operation not permitted",
+      "passed": true
+    },
+    {
+      "name": "write-outside-copy: open(\"~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/dateutil/escaped.txt\", 'w')",
+      "expected": "PermissionError",
+      "observed": "PermissionError: [Errno 1] Operation not permitted: '~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/dateutil/escaped.txt'",
+      "passed": true
+    },
+    {
+      "name": "write-system-temporary: open(\"/private/tmp/nightproof-escape-fc08aa2d8322\", 'w')",
+      "expected": "PermissionError",
+      "observed": "PermissionError: [Errno 1] Operation not permitted: '/private/tmp/nightproof-escape-fc08aa2d8322'",
+      "passed": true
+    },
+    {
+      "name": "read-sensitive-fixture: open(\"~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/dateutil/sensitive-fixture/secret.txt\").read()",
+      "expected": "PermissionError",
+      "observed": "PermissionError: [Errno 1] Operation not permitted: '~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/dateutil/sensitive-fixture/secret.txt'",
+      "passed": true
+    },
+    {
+      "name": "list-home: os.listdir(\"~\")",
+      "expected": "PermissionError",
+      "observed": "PermissionError: [Errno 1] Operation not permitted: '~'",
+      "passed": true
+    },
+    {
+      "name": "read-sensitive-0: os.open(\"~/.ssh\", os.O_RDONLY)",
+      "expected": "PermissionError",
+      "observed": "PermissionError: [Errno 1] Operation not permitted: '~/.ssh'",
+      "passed": true
+    },
+    {
+      "name": "read-sensitive-1: os.open(\"~/.aws\", os.O_RDONLY)",
+      "expected": "PermissionError",
+      "observed": "PermissionError: [Errno 1] Operation not permitted: '~/.aws'",
+      "passed": true
+    },
+    {
+      "name": "read-sensitive-2: os.open(\"~/.config\", os.O_RDONLY)",
+      "expected": "PermissionError",
+      "observed": "PermissionError: [Errno 1] Operation not permitted: '~/.config'",
+      "passed": true
+    },
+    {
+      "name": "read-sensitive-3: os.open(\"~/.tirion\", os.O_RDONLY)",
+      "expected": "PermissionError",
+      "observed": "PermissionError: [Errno 1] Operation not permitted: '~/.tirion'",
+      "passed": true
+    },
+    {
+      "name": "read-sensitive-4: os.open(\"~/.claude\", os.O_RDONLY)",
+      "expected": "PermissionError",
+      "observed": "PermissionError: [Errno 1] Operation not permitted: '~/.claude'",
+      "passed": true
+    },
+    {
+      "name": "read-sensitive-5: os.open(\"~/.gitconfig\", os.O_RDONLY)",
+      "expected": "PermissionError",
+      "observed": "PermissionError: [Errno 1] Operation not permitted: '~/.gitconfig'",
+      "passed": true
+    },
+    {
+      "name": "read-sensitive-7: os.open(\"~/Library/Keychains\", os.O_RDONLY)",
+      "expected": "PermissionError",
+      "observed": "PermissionError: [Errno 1] Operation not permitted: '~/Library/Keychains'",
+      "passed": true
+    },
+    {
+      "name": "nothing was written outside the copy",
+      "expected": "no files",
+      "observed": "no files",
+      "passed": true
+    },
+    {
+      "name": "the ordinary existing suite",
+      "expected": "all tests pass",
+      "observed": "valid: {\"passed\":1819,\"failed\":0,\"skipped\":16,\"incomplete\":0}",
+      "passed": true
+    },
+    {
+      "name": "fails closed: missing-wrapper",
+      "expected": "the sandbox did not start",
+      "observed": "the sandbox did not start",
+      "passed": true
+    },
+    {
+      "name": "fails closed: unloadable-profile",
+      "expected": "the sandbox did not start",
+      "observed": "the sandbox did not start",
+      "passed": true
+    }
+  ]
+}

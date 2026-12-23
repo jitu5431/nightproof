@@ -1,0 +1,127 @@
+{
+  "name": "existing-suite",
+  "fingerprint": "5d13cb78bde1f8c898396533fc7679f7c9430292282b55e74a03fa8441221dec",
+  "selection": [
+    "tests/test_more.py",
+    "tests/test_recipes.py",
+    "more_itertools/more.py",
+    "more_itertools/recipes.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/existing-suite.sb",
+      "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-plug2/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--doctest-modules",
+      "--doctest-path=more_itertools/more.py",
+      "--doctest-path=more_itertools/recipes.py",
+      "--",
+      "tests/test_more.py",
+      "tests/test_recipes.py",
+      "more_itertools/more.py",
+      "more_itertools/recipes.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug2/.nightproof/campaigns/demo-plug-002/preflight/1798022508452/more-itertools/work/existing-suite-QtRRvI",
+    "startedAt": "2026-12-23T10:42:08.295Z",
+    "finishedAt": "2026-12-23T10:42:20.752Z",
+    "durationMs": 12457.246084000002,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "........................................... [  4%]\n........................ [  7%]\n........................................................... [ 13%]\n............................................................................................................. [ 24%]\n............................................... [ 29%]\n....................................................... [ 35%]\n....................................................................................................................................... [ 50%]\n.......................................................................................................................................... [ 64%]\n........................................................................................................................ [ 77%]\n..................... [ 79%]\n...................... [ 81%]\n.......................................... [ 86%]\n.........................................s.............................. [ 94%]\n................................ssss....................                 [100%]\n938 passed, 5 skipped, 5 deselected, 21217 subtests passed in 11.97s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "30da46f0efae7da81b83c5d9df6667f058a14d852ea799827e99ce7077c20254"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 943,
+    "doctestsOutsideScope": [
+      "tests/test_more.py::tests.test_more.IterOnlyRange",
+      "tests/test_more.py::tests.test_more._FrozenMultiset.__contains__",
+      "tests/test_more.py::tests.test_more._FrozenMultiset.__iter__",
+      "tests/test_more.py::tests.test_more._FrozenMultiset.__len__",
+      "tests/test_more.py::tests.test_more._FrozenMultiset.has_duplicates"
+    ],
+    "counts": {
+      "passed": 938,
+      "failed": 0,
+      "skipped": 5,
+      "incomplete": 0
+    },
+    "outcomesHash": "dedb05370d210a167003d9c272d5e2eeb1cb728289b2fcae3b0100f2ec1768d2",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "more_itertools/more.py::more_itertools.more.powerset_of_sets",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/recipes.py::more_itertools.recipes.random_combination",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/recipes.py::more_itertools.recipes.random_combination_with_replacement",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/recipes.py::more_itertools.recipes.random_permutation",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/recipes.py::more_itertools.recipes.random_product",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      }
+    ]
+  },
+  "elapsedMs": 12576.602040999998
+}

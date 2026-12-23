@@ -1,0 +1,93 @@
+{
+  "expected": {
+    "campaign": "demo-plug-001",
+    "commit": "04e1128b944a30f5da71e66ddbe8a5ba7b6dc5a0",
+    "events": { "logged": 307, "countedBySummary": 304 },
+    "originalSha256": {
+      "events": "fc40273e2957467085fd2e3eef08c06bcdf2fead6da8285dc07a50b5ed6f501e"
+    },
+    "supervisorStarts": {
+      "1": {
+        "firstSequence": 1,
+        "lastSequence": 39,
+        "lastEvent": "lock-released",
+        "withStartOption": true,
+        "preflightChecks": 18,
+        "preflightFailed": ["ac-power"],
+        "createdCampaign": false
+      },
+      "2": {
+        "firstSequence": 40,
+        "lastSequence": 307,
+        "withStartOption": true,
+        "preflightChecks": 18,
+        "preflightFailed": [],
+        "createdCampaign": true
+      }
+    },
+    "window": {
+      "startedAt": "2026-12-23T09:51:46.427Z",
+      "deadline": "2026-12-23T10:06:46.427Z",
+      "configuredMinutes": 15,
+      "loggedMilliseconds": 1117192,
+      "duration": "0:18:37",
+      "starts": 1,
+      "workStartedAfterDeadline": 0
+    },
+    "exclusions": {
+      "byTarget": { "boltons": 990, "dateutil": 940, "more-itertools": 470 },
+      "ran": 0
+    },
+    "experiments": {
+      "mutants": 90,
+      "killed": 67,
+      "survived": 20,
+      "uncertain": 0,
+      "invalid": 3,
+      "byTarget": { "boltons": 30, "dateutil": 30, "more-itertools": 30 },
+      "classByTarget": {
+        "boltons": { "killed": 14, "survived": 14, "other-invalid": 2 },
+        "dateutil": { "killed": 27, "survived": 2, "test-timeout": 1 },
+        "more-itertools": { "killed": 26, "survived": 4 }
+      }
+    },
+    "batches": { "started": 9, "completed": 9, "failed": 0 },
+    "completedExperiments": {
+      "total": 94,
+      "existingSuite": 90,
+      "remeasurements": 4,
+      "duplicates": 0,
+      "startedAgainAfterEnd": 0
+    },
+    "remeasurements": { "total": 4, "killed": 2, "survived": 2 },
+    "modelCalls": {
+      "total": 3,
+      "finished": 3,
+      "generated": 3,
+      "failedExits": 0,
+      "repeated": 0,
+      "interrupted": 0
+    },
+    "acceptedTests": { "total": 2, "boltons": 2 },
+    "rejectedTests": { "total": 1 },
+    "interruptions": {
+      "restarts": 0,
+      "waiting": 0,
+      "interruptedExperiments": 0,
+      "supervisorLost": 0,
+      "lockTakeovers": 0,
+      "preserved": 0
+    },
+    "minutes": { "productive": 15.41 },
+    "closure": {
+      "batchesCompleted": 9,
+      "batchesFailed": 0,
+      "lastWorkerExitCode": 0,
+      "lastEvent": "lock-released"
+    }
+  },
+  "notRecomputable": [
+    "The participant's statement that this was meant to be the recovery demonstration, and that it finished before they interrupted it.",
+    "Whether two boltons mutants of the unstored Step 4 trial were repeated: UNKNOWN."
+  ]
+}

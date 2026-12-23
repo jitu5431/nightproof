@@ -1,0 +1,192 @@
+{
+  "runId": "demo-plug-001-dateutil-b003",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T10:06:25.809Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 9,
+    "survived": 1,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 3100.8949589999393,
+  "p90Ms": 3152.950041000033,
+  "survivalRate": 0.1,
+  "results": [
+    {
+      "mutantId": "m-ca8633697c0d8fbd4148a4b1",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::ParserTest::testCorrectErrorOnFuzzyWithTokens",
+          "exceptionType": "AssertionError",
+          "message": "ParserError not raised by parse"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyAMPMProblem",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: I have a meeting on March 1, 1974."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3125.2522090000566
+    },
+    {
+      "mutantId": "m-b098160e760812210d63f59a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyAMPMProblem",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: I have a meeting on March 1, 1974."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3109.898540999973
+    },
+    {
+      "mutantId": "m-1c721e3154d3ef9d1e7f6a33",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::ParserTest::testCustomParserShortDaynames",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Sa 21. Jan 2017"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyAMPMProblem",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: I have a meeting on March 1, 1974."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3152.950041000033
+    },
+    {
+      "mutantId": "m-da191b5d1534a99faed51f4f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::ParserTest::testCorrectErrorOnFuzzyWithTokens",
+          "exceptionType": "AssertionError",
+          "message": "ParserError not raised by parse"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testCustomParserShortDaynames",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Sa 21. Jan 2017"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyAMPMProblem",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: I have a meeting on March 1, 1974."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3167.0093750000233
+    },
+    {
+      "mutantId": "m-5ca7d861f625dd7b2e68dead",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyAMPMProblem",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: I have a meeting on March 1, 1974."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3097.7048749999376
+    },
+    {
+      "mutantId": "m-95acf3b537b01ae3b348fa01",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyAMPMProblem",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: I have a meeting on March 1, 1974."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3092.8890409999294
+    },
+    {
+      "mutantId": "m-425698db894fb75fd5c52870",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 1522.9484589999774
+    },
+    {
+      "mutantId": "m-b71d33c3faf33a2b84666728",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyAMPMProblem",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: I have a meeting on March 1, 1974."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3100.8949589999393
+    },
+    {
+      "mutantId": "m-3ddf1225a8e5021c25fd5383",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::ParserTest::testCorrectErrorOnFuzzyWithTokens",
+          "exceptionType": "AssertionError",
+          "message": "ParserError not raised by parse"
+        },
+        {
+          "testId": "tests/test_parser.py::ParserTest::testFuzzyAMPMProblem",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: I have a meeting on March 1, 1974."
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3120.4020840000594
+    },
+    {
+      "mutantId": "m-94d9345bdc0afc0e3a45e14a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_parser.py::ParserTest::testCustomParserShortDaynames",
+          "exceptionType": "ParserError",
+          "message": "Unknown string format: Sa 21. Jan 2017"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 3093.288249000092
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-425698db894fb75fd5c52870",
+      "kind": "constant-boundary",
+      "file": "src/dateutil/parser/_parser.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

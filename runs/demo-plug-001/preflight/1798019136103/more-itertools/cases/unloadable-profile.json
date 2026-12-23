@@ -1,0 +1,50 @@
+{
+  "name": "unloadable-profile",
+  "fingerprint": "18bee7cd460d1bfe81db3d918dfa1274e9d16cba7a62fad07fc32aaec449267a",
+  "selection": [
+    "tests/test_more.py",
+    "tests/test_recipes.py",
+    "more_itertools/more.py",
+    "more_itertools/recipes.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/more-itertools/cases/unloadable-profile.sb",
+      "~/Developer/nightproof-plug/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-plug/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--doctest-modules",
+      "--doctest-path=more_itertools/more.py",
+      "--doctest-path=more_itertools/recipes.py",
+      "--",
+      "tests/test_more.py",
+      "tests/test_recipes.py",
+      "more_itertools/more.py",
+      "more_itertools/recipes.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/more-itertools/work/unloadable-profile-ySoyqW",
+    "startedAt": "2026-12-23T09:46:09.719Z",
+    "finishedAt": "2026-12-23T09:46:09.736Z",
+    "durationMs": 17.153207999996084,
+    "exitCode": 65,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "",
+    "stderr": "sandbox-exec: unbound variable: no-such-operation at ~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/more-itertools/cases/unloadable-profile.sb, line 62, column 8\n\nBacktrace: \n~/Developer/nightproof-plug/.nightproof/campaigns/demo-plug-001/preflight/1798019136103/more-itertools/cases/unloadable-profile.sb:62:8:\n\tno-such-operation\n\n"
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "bf76a62ba9981136ee11f944623e4b1ae01b3d8e1e5609862c2ef8070714d1a9"
+  },
+  "sourceIntact": true,
+  "report": null,
+  "elapsedMs": 85.87524999999732
+}

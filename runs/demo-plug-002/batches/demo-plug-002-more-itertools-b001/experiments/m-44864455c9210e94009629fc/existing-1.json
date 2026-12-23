@@ -1,0 +1,257 @@
+{
+  "name": "existing-1",
+  "fingerprint": "7f3978e3f7da0e58f4d72b2e247a69185bfe135f1a2289504eb2e46a1f62f6fd",
+  "selection": [
+    "tests/test_more.py",
+    "tests/test_recipes.py",
+    "more_itertools/more.py",
+    "more_itertools/recipes.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/existing-1.sb",
+      "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/bin/python",
+      "~/Developer/nightproof-plug2/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=more_itertools",
+      "--import-root=.",
+      "--timeout-ms=10000",
+      "--doctest-modules",
+      "--doctest-path=more_itertools/more.py",
+      "--doctest-path=more_itertools/recipes.py",
+      "--",
+      "tests/test_more.py",
+      "tests/test_recipes.py",
+      "more_itertools/more.py",
+      "more_itertools/recipes.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/work/existing-1-x8wQZz",
+    "startedAt": "2026-12-23T10:47:32.234Z",
+    "finishedAt": "2026-12-23T10:47:46.280Z",
+    "durationMs": 14046.090292000008,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "........................................... [  4%]\n........................ [  7%]\n........................................................... [ 13%]\n............................................................................................................. [ 24%]\n........FFF.F..FFF....F...FF.F................. [ 29%]\n....................................................... [ 35%]\n....................................................................................................................................... [ 50%]\n.......................................................................................................................................... [ 64%]\n........................................................................................................................ [ 77%]\n..................... [ 79%]\n...................... [ 81%]\n.......................................... [ 86%]\n...............................F.........s.............................. [ 94%]\n................................ssss....................                 [100%]\n=================================== FAILURES ===================================\n_______________________ NumericRangeTests.test_arg_count _______________________\ntests/test_more.py:2823: in test_arg_count\n    mi.numeric_range(*args)\nmore_itertools/more.py:2334: in __init__\n    (self._stop,) = args\n    ^^^^^^^^^^^^^\nE   ValueError: not enough values to unpack (expected 1, got 0)\n________________________ NumericRangeTests.test_bad_key ________________________\ntests/test_more.py:3374: in test_bad_key\n    r = mi.numeric_range(7.0)\n        ^^^^^^^^^^^^^^^^^^^^^\nmore_itertools/more.py:2347: in __init__\n    raise TypeError(\nE   TypeError: numeric_range expected at most 3 arguments, got 1\n_________________________ NumericRangeTests.test_basic _________________________\ntests/test_more.py:2808: in test_basic\n    actual = list(mi.numeric_range(*args))\n                  ^^^^^^^^^^^^^^^^^^^^^^^\nmore_itertools/more.py:2347: in __init__\n    raise TypeError(\nE   TypeError: numeric_range expected at most 3 arguments, got 1\n_______________________ NumericRangeTests.test_contains ________________________\ntests/test_more.py:2905: in test_contains\n    r = mi.numeric_range(*args)\n        ^^^^^^^^^^^^^^^^^^^^^^^\nmore_itertools/more.py:2347: in __init__\n    raise TypeError(\nE   TypeError: numeric_range expected at most 3 arguments, got 1\n_________________________ NumericRangeTests.test_count _________________________\ntests/test_more.py:3314: in test_count\n    self.assertEqual(c, mi.numeric_range(*args).count(v))\n                        ^^^^^^^^^^^^^^^^^^^^^^^\nmore_itertools/more.py:2347: in __init__\n    raise TypeError(\nE   TypeError: numeric_range expected at most 3 arguments, got 1\n____________________ NumericRangeTests.test_empty_reversed _____________________\ntests/test_more.py:3402: in test_empty_reversed\n    self.assertEqual(list(reversed(mi.numeric_range(0))), [])\n                                   ^^^^^^^^^^^^^^^^^^^\nmore_itertools/more.py:2347: in __init__\n    raise TypeError(\nE   TypeError: numeric_range expected at most 3 arguments, got 1\n__________________________ NumericRangeTests.test_eq ___________________________\ntests/test_more.py:2952: in test_eq\n    self.assertNotEqual(mi.numeric_range(7.0), 1)\n                        ^^^^^^^^^^^^^^^^^^^^^\nmore_itertools/more.py:2347: in __init__\n    raise TypeError(\nE   TypeError: numeric_range expected at most 3 arguments, got 1\n_________________________ NumericRangeTests.test_index _________________________\ntests/test_more.py:3342: in test_index\n    self.assertEqual(i, mi.numeric_range(*args).index(v))\n                        ^^^^^^^^^^^^^^^^^^^^^^^\nmore_itertools/more.py:2347: in __init__\n    raise TypeError(\nE   TypeError: numeric_range expected at most 3 arguments, got 1\n____________________ NumericRangeTests.test_parent_classes _____________________\ntests/test_more.py:3367: in test_parent_classes\n    r = mi.numeric_range(7.0)\n        ^^^^^^^^^^^^^^^^^^^^^\nmore_itertools/more.py:2347: in __init__\n    raise TypeError(\nE   TypeError: numeric_range expected at most 3 arguments, got 1\n________________________ NumericRangeTests.test_pickle _________________________\ntests/test_more.py:3397: in test_pickle\n    r = mi.numeric_range(*args)\n        ^^^^^^^^^^^^^^^^^^^^^^^\nmore_itertools/more.py:2347: in __init__\n    raise TypeError(\nE   TypeError: numeric_range expected at most 3 arguments, got 1\n__________________ NumericRangeTests.test_repr (args=(7.0,)) ___________________\ntests/test_more.py:3237: in test_repr\n    self.assertIn(repr(mi.numeric_range(*args)), expected)\n                       ^^^^^^^^^^^^^^^^^^^^^^^\nmore_itertools/more.py:2347: in __init__\n    raise TypeError(\nE   TypeError: numeric_range expected at most 3 arguments, got 1\n_______________________ NumericRangeTests.test_reversed ________________________\ntests/test_more.py:3266: in test_reversed\n    self.assertEqual(expected, list(reversed(mi.numeric_range(*args))))\n                                             ^^^^^^^^^^^^^^^^^^^^^^^\nmore_itertools/more.py:2347: in __init__\n    raise TypeError(\nE   TypeError: numeric_range expected at most 3 arguments, got 1\n_________________ [doctest] more_itertools.more.numeric_range __________________\n2277 An extension of the built-in ``range()`` function whose arguments can\n2278     be any orderable numeric type.\n2279 \n2280     With only *stop* specified, *start* defaults to ``0`` and *step*\n2281     defaults to ``1``. The output items will match the type of *stop*:\n2282 \n2283         >>> list(numeric_range(3.5))\nUNEXPECTED EXCEPTION: TypeError('numeric_range expected at most 3 arguments, got 1')\nTraceback (most recent call last):\n  File \"~/.local/share/uv/python/cpython-3.12.16-macos-aarch64-none/lib/python3.12/doctest.py\", line 1368, in __run\n    exec(compile(example.source, filename, \"single\",\n  File \"<doctest more_itertools.more.numeric_range[0]>\", line 1, in <module>\n  File \"~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/work/existing-1-x8wQZz/more_itertools/more.py\", line 2347, in __init__\n    raise TypeError(\nTypeError: numeric_range expected at most 3 arguments, got 1\n~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/work/existing-1-x8wQZz/more_itertools/more.py:2283: UnexpectedException\n=========================== short test summary info ============================\nFAILED tests/test_more.py::NumericRangeTests::test_arg_count - ValueError: no...\nFAILED tests/test_more.py::NumericRangeTests::test_bad_key - TypeError: numer...\nFAILED tests/test_more.py::NumericRangeTests::test_basic - TypeError: numeric...\nFAILED tests/test_more.py::NumericRangeTests::test_contains - TypeError: nume...\nFAILED tests/test_more.py::NumericRangeTests::test_count - TypeError: numeric...\nFAILED tests/test_more.py::NumericRangeTests::test_empty_reversed - TypeError...\nFAILED tests/test_more.py::NumericRangeTests::test_eq - TypeError: numeric_ra...\nFAILED tests/test_more.py::NumericRangeTests::test_index - TypeError: numeric...\nFAILED tests/test_more.py::NumericRangeTests::test_parent_classes - TypeError...\nFAILED tests/test_more.py::NumericRangeTests::test_pickle - TypeError: numeri...\nSUBFAILED(args=(7.0,)) tests/test_more.py::NumericRangeTests::test_repr - Typ...\nFAILED tests/test_more.py::NumericRangeTests::test_reversed - TypeError: nume...\nFAILED more_itertools/more.py::more_itertools.more.numeric_range\n13 failed, 926 passed, 5 skipped, 5 deselected, 21216 subtests passed in 13.54s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "c3979be4abfe249c5814588a2b81aa0aefb2aa0cc1c88064665057b92b64a544"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 943,
+    "doctestsOutsideScope": [
+      "tests/test_more.py::tests.test_more.IterOnlyRange",
+      "tests/test_more.py::tests.test_more._FrozenMultiset.__contains__",
+      "tests/test_more.py::tests.test_more._FrozenMultiset.__iter__",
+      "tests/test_more.py::tests.test_more._FrozenMultiset.__len__",
+      "tests/test_more.py::tests.test_more._FrozenMultiset.has_duplicates"
+    ],
+    "counts": {
+      "passed": 925,
+      "failed": 13,
+      "skipped": 5,
+      "incomplete": 0
+    },
+    "outcomesHash": "b8d788e27c42c3caa69fb797f3e76eca25ccff7e5fb6cb9490cc9df9d250abe5",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "more_itertools": "more_itertools/__init__.py",
+      "more_itertools.more": "more_itertools/more.py",
+      "more_itertools.recipes": "more_itertools/recipes.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "ValueError",
+        "exceptionMessage": "not enough values to unpack (expected 1, got 0)",
+        "path": "more_itertools/more.py",
+        "line": 2334,
+        "testLine": null
+      },
+      {
+        "nodeId": "tests/test_more.py::NumericRangeTests::test_bad_key",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "numeric_range expected at most 3 arguments, got 1",
+        "path": "more_itertools/more.py",
+        "line": 2347,
+        "testLine": null
+      },
+      {
+        "nodeId": "tests/test_more.py::NumericRangeTests::test_basic",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "numeric_range expected at most 3 arguments, got 1",
+        "path": "more_itertools/more.py",
+        "line": 2347,
+        "testLine": null
+      },
+      {
+        "nodeId": "tests/test_more.py::NumericRangeTests::test_contains",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "numeric_range expected at most 3 arguments, got 1",
+        "path": "more_itertools/more.py",
+        "line": 2347,
+        "testLine": null
+      },
+      {
+        "nodeId": "tests/test_more.py::NumericRangeTests::test_count",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "numeric_range expected at most 3 arguments, got 1",
+        "path": "more_itertools/more.py",
+        "line": 2347,
+        "testLine": null
+      },
+      {
+        "nodeId": "tests/test_more.py::NumericRangeTests::test_empty_reversed",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "numeric_range expected at most 3 arguments, got 1",
+        "path": "more_itertools/more.py",
+        "line": 2347,
+        "testLine": null
+      },
+      {
+        "nodeId": "tests/test_more.py::NumericRangeTests::test_eq",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "numeric_range expected at most 3 arguments, got 1",
+        "path": "more_itertools/more.py",
+        "line": 2347,
+        "testLine": null
+      },
+      {
+        "nodeId": "tests/test_more.py::NumericRangeTests::test_index",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "numeric_range expected at most 3 arguments, got 1",
+        "path": "more_itertools/more.py",
+        "line": 2347,
+        "testLine": null
+      },
+      {
+        "nodeId": "tests/test_more.py::NumericRangeTests::test_parent_classes",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "numeric_range expected at most 3 arguments, got 1",
+        "path": "more_itertools/more.py",
+        "line": 2347,
+        "testLine": null
+      },
+      {
+        "nodeId": "tests/test_more.py::NumericRangeTests::test_pickle",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "numeric_range expected at most 3 arguments, got 1",
+        "path": "more_itertools/more.py",
+        "line": 2347,
+        "testLine": null
+      },
+      {
+        "nodeId": "tests/test_more.py::NumericRangeTests::test_repr",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "numeric_range expected at most 3 arguments, got 1",
+        "path": "more_itertools/more.py",
+        "line": 2347,
+        "testLine": 3237
+      },
+      {
+        "nodeId": "tests/test_more.py::NumericRangeTests::test_reversed",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "TypeError",
+        "exceptionMessage": "numeric_range expected at most 3 arguments, got 1",
+        "path": "more_itertools/more.py",
+        "line": 2347,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/more.py::more_itertools.more.numeric_range",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "UnexpectedException",
+        "exceptionMessage": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/work/existing-1-x8wQZz/more_itertools/more.py:2276 (18 examples)>",
+        "path": "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/doctest.py",
+        "line": 227,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/more.py::more_itertools.more.powerset_of_sets",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/recipes.py::more_itertools.recipes.random_combination",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/recipes.py::more_itertools.recipes.random_combination_with_replacement",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/recipes.py::more_itertools.recipes.random_permutation",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      },
+      {
+        "nodeId": "more_itertools/recipes.py::more_itertools.recipes.random_product",
+        "phase": "call",
+        "outcome": "skipped",
+        "exceptionType": "Skipped",
+        "exceptionMessage": "all tests skipped by +SKIP option",
+        "path": "~/Developer/nightproof-plug2/.nightproof/targets/more-itertools/venv/lib/python3.12/site-packages/_pytest/outcomes.py",
+        "line": 138,
+        "testLine": null
+      }
+    ]
+  },
+  "elapsedMs": 14171.388124999998
+}

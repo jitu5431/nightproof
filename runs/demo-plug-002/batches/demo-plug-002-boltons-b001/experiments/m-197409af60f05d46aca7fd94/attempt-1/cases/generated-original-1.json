@@ -1,0 +1,62 @@
+{
+  "name": "generated-original-1",
+  "fingerprint": "adcc70a92171f1a5f3afbeaa76fe96078cbbefdb03678dd643e916057135d338",
+  "selection": [
+    "tests/test_nightproof_197409af60f0.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-original-1.sb",
+      "~/Developer/nightproof-plug2/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-plug2/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_197409af60f0.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b001/work/generated-original-1-ZCsh2c",
+    "startedAt": "2026-12-23T10:45:19.217Z",
+    "finishedAt": "2026-12-23T10:45:19.381Z",
+    "durationMs": 163.82737500000803,
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": ".                                                                        [100%]\n1 passed in 0.02s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "268724bd43444cc5b82ed3a1dd77a767476277149e7ba16b0d477e4daf62e11e"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 0,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "a801237e35046dbf7a521287442284d54a7c6a7823f8bb34977497289d43718b",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.dictutils": "boltons/dictutils.py",
+      "boltons.typeutils": "boltons/typeutils.py",
+      "boltons.urlutils": "boltons/urlutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": []
+  },
+  "elapsedMs": 246.4666670000006
+}

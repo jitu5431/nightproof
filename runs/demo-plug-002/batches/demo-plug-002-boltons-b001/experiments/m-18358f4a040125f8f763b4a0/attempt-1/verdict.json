@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "reason": "it does not fail at one of its assertions when the rule is broken",
+  "decidedAt": "2026-12-23T10:45:19.115Z",
+  "verificationMs": 1314.7864160000026,
+  "testFile": "tests/test_nightproof_18358f4a0401.py",
+  "testHash": "528e4934f50ad095a0f2b1e7dbc37abd8d8ef5ec21639d389e0657c2e5274aef",
+  "patchHash": null,
+  "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons"
+}

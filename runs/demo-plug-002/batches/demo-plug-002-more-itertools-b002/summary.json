@@ -1,0 +1,1077 @@
+{
+  "runId": "demo-plug-002-more-itertools-b002",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T10:58:39.987Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 9,
+    "survived": 1,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 25237.83579099999,
+  "p90Ms": 31323.91850000003,
+  "survivalRate": 0.1,
+  "results": [
+    {
+      "mutantId": "m-496f2f5b4e22226d92d3f475",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+          "exceptionType": "ValueError",
+          "message": "not enough values to unpack (expected 3, got 0)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bool",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_items_with_inexact_step",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_non_items_with_inexact_step",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_count",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_slice",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_iter_twice",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len_matches_iteration",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_zero_step",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b002/work/existing-1-5iV4to/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 30670.07487499999
+    },
+    {
+      "mutantId": "m-04b6011f78b486b5a6acfe92",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bool",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_items_with_inexact_step",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_non_items_with_inexact_step",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_count",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_slice",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_iter_twice",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len_matches_iteration",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_zero_step",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b002/work/existing-1-cHEhSA/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 30967.83020800003
+    },
+    {
+      "mutantId": "m-41d5aab3241a60bbd5f8d46e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+          "exceptionType": "ValueError",
+          "message": "too many values to unpack (expected 3)"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bool",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_items_with_inexact_step",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_non_items_with_inexact_step",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_count",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_slice",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_iter_twice",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len_matches_iteration",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_zero_step",
+          "exceptionType": "TypeError",
+          "message": "numeric_range expected at most 3 arguments, got 3"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b002/work/existing-1-LgnUnP/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 30642.25675
+    },
+    {
+      "mutantId": "m-0de9ae7ce7cda560d336f623",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+          "exceptionType": "AssertionError",
+          "message": "\"numeric_range expected at least 1 argument, got 0\" does not match \"numeric_range expected at most 3 arguments, got 0\""
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24578.695083
+    },
+    {
+      "mutantId": "m-7d549a2c2e1eb5feac11abfb",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+          "exceptionType": "AssertionError",
+          "message": "\"numeric_range expected at least 1 argument, got 0\" does not match \"numeric_range expected at most 3 arguments, got 0\""
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24783.469207999937
+    },
+    {
+      "mutantId": "m-b69eac1a80dda177938132be",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+          "exceptionType": "AssertionError",
+          "message": "\"numeric_range expected at least 1 argument, got 0\" does not match \"numeric_range expected at most 3 arguments, got 0\""
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25003.42070800002
+    },
+    {
+      "mutantId": "m-18469d006cadeb68a077b7ad",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+          "exceptionType": "AssertionError",
+          "message": "\"numeric_range expected at least 1 argument, got 0\" does not match \"numeric_range expected at most 3 arguments, got 0\""
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25237.83579099999
+    },
+    {
+      "mutantId": "m-c7686e6e9a8e1ef7f3094dca",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bad_key",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bool",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_non_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_count",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_empty_reversed",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_index",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_slice",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_iter_twice",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len_matches_iteration",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_parent_classes",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_zero_step",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b002/work/existing-1-i8LAx6/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 31377.98908300011
+    },
+    {
+      "mutantId": "m-58c4b2eb762e769978b47f74",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bad_key",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_bool",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_contains_non_items_with_inexact_step",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_count",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_empty_reversed",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_eq_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_index",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_get_item_by_slice",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_hash_above_maxsize",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_index",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_iter_twice",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_len_matches_iteration",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_parent_classes",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_datetime_limits",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_reversed_preserves_float_values",
+          "exceptionType": "ValueError",
+          "message": "numeric_range() arg 3 must not be zero"
+        },
+        {
+          "testId": "tests/test_more.py::NumericRangeTests::test_zero_step",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b002/work/existing-1-HT5PxM/more_itertools/more.py:2276 (18 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 31323.91850000003
+    },
+    {
+      "mutantId": "m-4578530e121432c4dbfe3814",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 12191.946083999937
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [
+    {
+      "mutantId": "m-4578530e121432c4dbfe3814",
+      "kind": "comparison",
+      "file": "more_itertools/more.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": null,
+  "waitingMs": 0
+}

@@ -1,0 +1,74 @@
+{
+  "mutantId": "m-44864455c9210e94009629fc",
+  "outcome": "killed",
+  "reason": "the same existing tests failed twice",
+  "killedBy": [
+    {
+      "testId": "tests/test_more.py::NumericRangeTests::test_arg_count",
+      "exceptionType": "ValueError",
+      "message": "not enough values to unpack (expected 1, got 0)"
+    },
+    {
+      "testId": "tests/test_more.py::NumericRangeTests::test_bad_key",
+      "exceptionType": "TypeError",
+      "message": "numeric_range expected at most 3 arguments, got 1"
+    },
+    {
+      "testId": "tests/test_more.py::NumericRangeTests::test_basic",
+      "exceptionType": "TypeError",
+      "message": "numeric_range expected at most 3 arguments, got 1"
+    },
+    {
+      "testId": "tests/test_more.py::NumericRangeTests::test_contains",
+      "exceptionType": "TypeError",
+      "message": "numeric_range expected at most 3 arguments, got 1"
+    },
+    {
+      "testId": "tests/test_more.py::NumericRangeTests::test_count",
+      "exceptionType": "TypeError",
+      "message": "numeric_range expected at most 3 arguments, got 1"
+    },
+    {
+      "testId": "tests/test_more.py::NumericRangeTests::test_empty_reversed",
+      "exceptionType": "TypeError",
+      "message": "numeric_range expected at most 3 arguments, got 1"
+    },
+    {
+      "testId": "tests/test_more.py::NumericRangeTests::test_eq",
+      "exceptionType": "TypeError",
+      "message": "numeric_range expected at most 3 arguments, got 1"
+    },
+    {
+      "testId": "tests/test_more.py::NumericRangeTests::test_index",
+      "exceptionType": "TypeError",
+      "message": "numeric_range expected at most 3 arguments, got 1"
+    },
+    {
+      "testId": "tests/test_more.py::NumericRangeTests::test_parent_classes",
+      "exceptionType": "TypeError",
+      "message": "numeric_range expected at most 3 arguments, got 1"
+    },
+    {
+      "testId": "tests/test_more.py::NumericRangeTests::test_pickle",
+      "exceptionType": "TypeError",
+      "message": "numeric_range expected at most 3 arguments, got 1"
+    },
+    {
+      "testId": "tests/test_more.py::NumericRangeTests::test_repr",
+      "exceptionType": "TypeError",
+      "message": "numeric_range expected at most 3 arguments, got 1"
+    },
+    {
+      "testId": "tests/test_more.py::NumericRangeTests::test_reversed",
+      "exceptionType": "TypeError",
+      "message": "numeric_range expected at most 3 arguments, got 1"
+    },
+    {
+      "testId": "more_itertools/more.py::more_itertools.more.numeric_range",
+      "exceptionType": "UnexpectedException",
+      "message": "<DocTest more_itertools.more.numeric_range from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-more-itertools-b001/work/existing-1-x8wQZz/more_itertools/more.py:2276 (18 examples)>"
+    }
+  ],
+  "executions": 2,
+  "durationMs": 28168.058458
+}

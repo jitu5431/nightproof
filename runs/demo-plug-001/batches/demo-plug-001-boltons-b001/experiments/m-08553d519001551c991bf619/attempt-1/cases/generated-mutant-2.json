@@ -1,0 +1,73 @@
+{
+  "name": "generated-mutant-2",
+  "fingerprint": "f3121865f289b3adb7b8f4e422584416aedab0e404cc4ced994f17625f916eec",
+  "selection": [
+    "tests/test_nightproof_08553d519001.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-boltons-b001/experiments/m-08553d519001551c991bf619/attempt-1/cases/generated-mutant-2.sb",
+      "~/Developer/nightproof-plug/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-plug/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_08553d519001.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-boltons-b001/work/generated-mutant-2-4vY6lk",
+    "startedAt": "2026-12-23T09:53:05.607Z",
+    "finishedAt": "2026-12-23T09:53:05.788Z",
+    "durationMs": 181.40991700001177,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________ test_navigate_network_path_reference_uses_dest_port ______________\ntests/test_nightproof_08553d519001.py:6: in test_navigate_network_path_reference_uses_dest_port\n    assert navd.port == 8080\nE   AssertionError: assert 9000 == 8080\nE    +  where 9000 = URL('http://newhost:9000/x').port\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_08553d519001.py::test_navigate_network_path_reference_uses_dest_port\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "01bcc3076406750c91ea61b67291a5f25f493ab09e879dbad9c84598662c4ff9"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "1ed99f965bad5d1e3f10d4f57c5b08c3785275a68624ba09857db7e96052d1ed",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.dictutils": "boltons/dictutils.py",
+      "boltons.typeutils": "boltons/typeutils.py",
+      "boltons.urlutils": "boltons/urlutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_08553d519001.py::test_navigate_network_path_reference_uses_dest_port",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert 9000 == 8080\n +  where 9000 = URL('http://newhost:9000/x').port",
+        "path": "tests/test_nightproof_08553d519001.py",
+        "line": 6,
+        "testLine": 6
+      }
+    ]
+  },
+  "elapsedMs": 275.54499999999825
+}

@@ -1,0 +1,393 @@
+{
+  "runId": "demo-plug-001-more-itertools-b002",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T10:05:16.369Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 10,
+    "survived": 0,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 25624.238125000033,
+  "p90Ms": 26830.430333000026,
+  "survivalRate": 0,
+  "results": [
+    {
+      "mutantId": "m-c7d19b256af3f7d38719d330",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_base_type",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_iterables",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_strings",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.always_iterable",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.always_iterable from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b002/work/existing-1-3hZNXV/more_itertools/more.py:2134 (13 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25678.91129200009
+    },
+    {
+      "mutantId": "m-0c08828919f5060db7e6b332",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_base_type",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_generator",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_iterables",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_single",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.always_iterable",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.always_iterable from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b002/work/existing-1-N7AYwA/more_itertools/more.py:2134 (13 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25624.238125000033
+    },
+    {
+      "mutantId": "m-d6c9460ecfd963e165b834cc",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_single",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.always_iterable",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.always_iterable from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b002/work/existing-1-m1PFcv/more_itertools/more.py:2134 (13 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24949.45229200006
+    },
+    {
+      "mutantId": "m-f9ebc66a1d6c556a2989292a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_empty_iterable",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_negative_distance",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b002/work/existing-1-0xGRUw/more_itertools/more.py:2187 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26474.837207999895
+    },
+    {
+      "mutantId": "m-2fd4671a488fdf9467f4f008",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25027.72758299997
+    },
+    {
+      "mutantId": "m-a86cbfdf51b4e269e1310bc4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_empty_iterable",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_negative_distance",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b002/work/existing-1-tVDBt3/more_itertools/more.py:2187 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26830.430333000026
+    },
+    {
+      "mutantId": "m-1d99d380abf503b1de36cc76",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_negative_distance",
+          "exceptionType": "AssertionError",
+          "message": "ValueError not raised by <lambda>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25014.062292000046
+    },
+    {
+      "mutantId": "m-0cf4fc02a8ef4ab7d31ba265",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "ValueError",
+          "message": "distance must be at least 0"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25011.162916
+    },
+    {
+      "mutantId": "m-9f56154ab22e8cbd757ff7ee",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_empty_iterable",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "TypeError",
+          "message": "unsupported operand type(s) for /: 'list' and 'int'"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b002/work/existing-1-qX5tQ3/more_itertools/more.py:2187 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 27146.53666600003
+    },
+    {
+      "mutantId": "m-2c2a6bda7f326b8fe949b84f",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_call_once",
+          "exceptionType": "ValueError",
+          "message": "Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize."
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_consecutive_true",
+          "exceptionType": "ValueError",
+          "message": "Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize."
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_distance",
+          "exceptionType": "ValueError",
+          "message": "Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize."
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_empty_iterable",
+          "exceptionType": "ValueError",
+          "message": "Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize."
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_grouping",
+          "exceptionType": "ValueError",
+          "message": "Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize."
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_large_distance",
+          "exceptionType": "ValueError",
+          "message": "Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize."
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_length_one",
+          "exceptionType": "ValueError",
+          "message": "Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize."
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_typical",
+          "exceptionType": "ValueError",
+          "message": "Stop argument for islice() must be None or an integer: 0 <= x <= sys.maxsize."
+        },
+        {
+          "testId": "tests/test_more.py::AdjacentTests::test_zero_distance",
+          "exceptionType": "ZeroDivisionError",
+          "message": "division by zero"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.adjacent",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.adjacent from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b002/work/existing-1-dfGZka/more_itertools/more.py:2187 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 26826.314082999947
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [],
+  "remeasure": null,
+  "waitingMs": 0
+}

@@ -1,0 +1,73 @@
+{
+  "name": "generated-mutant-1",
+  "fingerprint": "ebabc36235e0b4c4d389fec3496dcc08e45f069f058a80bba0ce9688558ed303",
+  "selection": [
+    "tests/test_nightproof_079a4dbb407f.py"
+  ],
+  "command": {
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-boltons-b001/experiments/m-079a4dbb407fd28474a268ad/attempt-1/cases/generated-mutant-1.sb",
+      "~/Developer/nightproof-plug/.nightproof/targets/boltons/venv/bin/python",
+      "~/Developer/nightproof-plug/python/nightproof_target.py",
+      "pytest",
+      "--confined",
+      "--package=boltons",
+      "--import-root=.",
+      "--timeout-ms=5000",
+      "--",
+      "tests/test_nightproof_079a4dbb407f.py"
+    ],
+    "cwd": "~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-boltons-b001/work/generated-mutant-1-6o1zjw",
+    "startedAt": "2026-12-23T09:53:00.370Z",
+    "finishedAt": "2026-12-23T09:53:00.554Z",
+    "durationMs": 183.79858400000376,
+    "exitCode": 1,
+    "signal": null,
+    "timedOut": false,
+    "outputLimitExceeded": false,
+    "spawnError": null,
+    "stdout": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____ test_to_text_without_scheme_does_not_insert_slash_before_relative_path ____\ntests/test_nightproof_079a4dbb407f.py:6: in test_to_text_without_scheme_does_not_insert_slash_before_relative_path\n    assert url.to_text() == '//example.coma/b'\nE   AssertionError: assert '//example.com/a/b' == '//example.coma/b'\nE     \nE     - //example.coma/b\nE     + //example.com/a/b\nE     ?              +\n=========================== short test summary info ============================\nFAILED tests/test_nightproof_079a4dbb407f.py::test_to_text_without_scheme_does_not_insert_slash_before_relative_path\n1 failed in 0.03s\n",
+    "stderr": ""
+  },
+  "sandbox": {
+    "version": "sandbox-exec-v2",
+    "profileHash": "823ff37235a729ff3f12a481dd36e0925754314c71a64a13c9d053b8a389604e"
+  },
+  "sourceIntact": true,
+  "report": {
+    "exitCode": 1,
+    "collected": 1,
+    "doctestsOutsideScope": [],
+    "counts": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "incomplete": 0
+    },
+    "outcomesHash": "8361da927139c6816fb39a5ea7901ce8af15be91439e9fa078147e788ecf5344",
+    "collectionErrors": [],
+    "timeouts": [],
+    "imports": {
+      "boltons": "boltons/__init__.py",
+      "boltons.dictutils": "boltons/dictutils.py",
+      "boltons.typeutils": "boltons/typeutils.py",
+      "boltons.urlutils": "boltons/urlutils.py"
+    },
+    "importsInsideCopy": true,
+    "problems": [
+      {
+        "nodeId": "tests/test_nightproof_079a4dbb407f.py::test_to_text_without_scheme_does_not_insert_slash_before_relative_path",
+        "phase": "call",
+        "outcome": "failed",
+        "exceptionType": "AssertionError",
+        "exceptionMessage": "assert '//example.com/a/b' == '//example.coma/b'\n  \n  - //example.coma/b\n  + //example.com/a/b\n  ?              +",
+        "path": "tests/test_nightproof_079a4dbb407f.py",
+        "line": 6,
+        "testLine": 6
+      }
+    ]
+  },
+  "elapsedMs": 275.29495899999165
+}

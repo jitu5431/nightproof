@@ -1,0 +1,123 @@
+{
+  "expected": {
+    "campaign": "demo-plug-002",
+    "commit": "75de21e0d47a4463d59b6df17f9789977fc9fa10",
+    "events": { "logged": 234, "countedBySummary": 231 },
+    "originalSha256": {
+      "events": "4618950474366abaf0a5b0fb6228d58bbb52dd0ec0b74853358ff6d5106261c0"
+    },
+    "supervisorStarts": {
+      "1": {
+        "firstSequence": 1,
+        "lastSequence": 116,
+        "withStartOption": true,
+        "preflightChecks": 18,
+        "preflightFailed": [],
+        "createdCampaign": true
+      },
+      "2": {
+        "firstSequence": 117,
+        "lastSequence": 234,
+        "withStartOption": false,
+        "preflightChecks": 0,
+        "createdCampaign": false
+      }
+    },
+    "window": {
+      "startedAt": "2026-12-23T10:44:06.782Z",
+      "deadline": "2026-12-23T10:59:06.782Z",
+      "configuredMinutes": 15,
+      "loggedMilliseconds": 917775,
+      "duration": "0:15:18",
+      "starts": 1,
+      "workStartedAfterDeadline": 0
+    },
+    "exclusions": {
+      "byTarget": { "boltons": 1020, "dateutil": 970, "more-itertools": 500 },
+      "ran": 0
+    },
+    "experiments": {
+      "mutants": 70,
+      "killed": 55,
+      "survived": 15,
+      "uncertain": 0,
+      "invalid": 0,
+      "byTarget": { "boltons": 30, "dateutil": 20, "more-itertools": 20 },
+      "classByTarget": {
+        "boltons": { "killed": 17, "survived": 13 },
+        "dateutil": { "killed": 20 },
+        "more-itertools": { "killed": 18, "survived": 2 }
+      }
+    },
+    "batches": { "started": 7, "completed": 7, "failed": 0 },
+    "completedExperiments": {
+      "total": 76,
+      "existingSuite": 70,
+      "remeasurements": 6,
+      "duplicates": 0,
+      "startedAgainAfterEnd": 0
+    },
+    "remeasurements": { "total": 6, "killed": 1, "survived": 5 },
+    "modelCalls": {
+      "total": 3,
+      "finished": 3,
+      "generated": 3,
+      "failedExits": 0,
+      "repeated": 0,
+      "interrupted": 0
+    },
+    "acceptedTests": { "total": 1 },
+    "rejectedTests": { "total": 2 },
+    "interruptions": {
+      "restarts": 0,
+      "waiting": 0,
+      "interruptedExperiments": 1,
+      "supervisorLost": 1,
+      "lockTakeovers": 1,
+      "preserved": 1,
+      "orphansSignalled": 0
+    },
+    "recovery": {
+      "115": {
+        "kind": "experiment-start",
+        "mutantId": "m-44864455c9210e94009629fc",
+        "attempt": 1
+      },
+      "116": { "kind": "supervisor-lost", "supervisorPid": 36416 },
+      "117": { "kind": "process-start", "pid": 38535, "role": "supervisor" },
+      "118": { "kind": "lock-takeover", "pid": 38535, "previousPid": 36416 },
+      "119": { "kind": "child-started" },
+      "120": { "kind": "process-start", "role": "child" },
+      "121": { "kind": "lock-inherited" },
+      "122": {
+        "kind": "interruption-preserved",
+        "mutantId": "m-44864455c9210e94009629fc",
+        "evidence": "experiments/m-44864455c9210e94009629fc/interrupted-1"
+      },
+      "123": { "kind": "experiment-interrupted", "mutantId": "m-44864455c9210e94009629fc" },
+      "124": {
+        "kind": "experiment-start",
+        "mutantId": "m-44864455c9210e94009629fc",
+        "attempt": 2
+      },
+      "125": {
+        "kind": "experiment-end",
+        "mutantId": "m-44864455c9210e94009629fc",
+        "outcome": "killed"
+      }
+    },
+    "minutes": { "productive": 12.19 },
+    "closure": {
+      "batchesCompleted": 7,
+      "batchesFailed": 0,
+      "lastWorkerExitCode": 0,
+      "lastEvent": "lock-released"
+    }
+  },
+  "notRecomputable": [
+    "That the participant closed the launch Terminal window and ran the resume command by hand. The log shows the lost supervisor, a new supervisor process without --start, and no restart event.",
+    "The moment at which the window was closed.",
+    "That no lock files remain in the campaign's data directory. The log ends with lock-released.",
+    "Whether two boltons mutants of the unstored Step 4 trial were repeated: UNKNOWN."
+  ]
+}

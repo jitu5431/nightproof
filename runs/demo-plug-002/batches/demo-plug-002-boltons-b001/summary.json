@@ -1,0 +1,823 @@
+{
+  "runId": "demo-plug-002-boltons-b001",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T10:45:40.870Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 4,
+    "survived": 6,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 2116.301333000003,
+  "p90Ms": 4279.289958000005,
+  "survivalRate": 0.6,
+  "results": [
+    {
+      "mutantId": "m-16f492420cc2f3ea3bbfe24c",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2110.979457999999
+    },
+    {
+      "mutantId": "m-17f64d6f0eacd980b23180db",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_rel_navigate",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://a/b/c' == 'http://a/b/c/'\n  \n  - http://a/b/c/\n  ?             -\n  + http://a/b/c"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4270.833166
+    },
+    {
+      "mutantId": "m-18358f4a040125f8f763b4a0",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2109.645542
+    },
+    {
+      "mutantId": "m-197409af60f05d46aca7fd94",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2109.633749999999
+    },
+    {
+      "mutantId": "m-197510d0cf36180dcf6b2de2",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2108.610375
+    },
+    {
+      "mutantId": "m-1a1a650e9ce97fabe3732b7b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://googlewebsite.com/e-shops.aspx]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://googlewebsite.com/e-shops.aspx]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://examp...ing%20Special' == 'http://examp...m:8080/search'\n  \n  - http://example.com:8080/search\n  + http://example.com:8080/search?q=123&business=Nothing%20Special"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://hatnote.com:9000?arg=1&arg=2&arg=3]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://hatno...1&arg=2&arg=3' == 'http://hatnote.com:9000'\n  \n  - http://hatnote.com:9000\n  + http://hatnote.com:9000?arg=1&arg=2&arg=3"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[https://xn--bcher-kva.ch]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[https://xn--bcher-kva.ch]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://xn--ggbla1c4e.xn--ngbc5azd/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://xn--ggbla1c4e.xn--ngbc5azd/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://tools.ietf.org/html/rfc3986#section-3.4]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://tools.ietf.org/html/rfc3986#section-3.4]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://wiki:pedia@hatnote.com]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://wiki:pedia@hatnote.com]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ftp://ftp.rfc-editor.org/in-notes/tar/RFCs0001-0500.tar.gz]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[ftp://ftp.rfc-editor.org/in-notes/tar/RFCs0001-0500.tar.gz]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://[1080:0:0:0:8:800:200C:417A]/index.html]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://[1080:0:0:0:8:800:200C:417A]/index.html]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ssh://192.0.2.16:2222/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[ssh://192.0.2.16:2222/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[https://[::101.45.75.219]:80/?hi=bye]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'https://[::1...9]:80/?hi=bye' == 'https://[::1...5.75.219]:80/'\n  \n  - https://[::101.45.75.219]:80/\n  + https://[::101.45.75.219]:80/?hi=bye\n  ?                              +++++++"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ldap://[::192.9.5.5]/dc=example,dc=com??sub?(sn=Jensen)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'ldap://[::19...b?(sn=Jensen)' == 'ldap://[::19...xample,dc=com'\n  \n  - ldap://[::192.9.5.5]/dc=example,dc=com\n  + ldap://[::192.9.5.5]/dc=example,dc=com??sub?(sn=Jensen)\n  ?                                       +++++++++++++++++"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'mailto:me@ex...wikipedia.org' == 'mailto:me@example.com'\n  \n  - mailto:me@example.com\n  + mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[news:alt.rec.motorcycle]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[news:alt.rec.motorcycle]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[tel:+1-800-867-5309]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[tel:+1-800-867-5309]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[urn:oasis:member:A00024:x]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[urn:oasis:member:A00024:x]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[test_url16]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'magnet:?xt=u...onii.com:1337' == 'magnet:'\n  \n  - magnet:\n  + magnet:?xt=urn:btih:1a42b9e04e122b97a5254e3df77ab3c4b7da725f&dn=Puppy%20Linux%20precise-5.7.1.iso&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.publicbt.com:80&tr=udp://tracker.istole.it:6969&tr=udp://tracker.ccc.de:80&tr=udp://open.demonii.com:1337"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo!!bar/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo!!bar/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%20bar/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo%20bar/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo%2Fbar/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo%2Fbar/]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo?n]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo?n' == 'http://localhost/foo'\n  \n  - http://localhost/foo\n  + http://localhost/foo?n\n  ?                     ++"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo?n=v]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo?n=v' == 'http://localhost/foo'\n  \n  - http://localhost/foo\n  + http://localhost/foo?n=v\n  ?                     ++++"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo?n=/a/b]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://localhost/foo?n=/a/b' == 'http://localhost/foo'\n  \n  - http://localhost/foo\n  + http://localhost/foo?n=/a/b\n  ?                     +++++++"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://example.com/foo!@$bar?b!@z=123]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://[REDACTED]@z=123' == 'http://example.com/foo!@$bar'\n  \n  - http://example.com/foo!@$bar\n  + http://example.com/foo!@$bar?b!@z=123\n  ?                             +++++++++"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://local...asd%20sdf/345' == 'http://localhost/asd'\n  \n  - http://localhost/asd\n  + http://localhost/asd?a=asd%20sdf/345"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%252...2525)#(%2525)' == 'http://(%252...2525)#(%2525)'\n  \n  - http://(%2525)/(%2525)#(%2525)\n  + http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://(%C3%...%A9)#(%C3%A9)' == 'http://(%C3%...%A9)#(%C3%A9)'\n  \n  - http://(%C3%A9)/(%C3%A9)#(%C3%A9)\n  + http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_basic",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_idna",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_iri_query",
+          "exceptionType": "KeyError",
+          "message": "'rock'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_iri_path",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_url_copy",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('http://example.com/foo') == <[AttributeError(\"'NoneType' object has no attribute 'split'\") raised in repr()] URL object at 0x10b7df650>"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_parse_equals_in_qp_value",
+          "exceptionType": "KeyError",
+          "message": "''"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_not_equal",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('http://example.com/path#frag') != URL('http://example.com/path#frag')"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_userinfo",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_password_without_username",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_quoted_userinfo",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_mailto",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_rel_navigate",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate_absolute_normalizes",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate_ipv6_keeps_brackets",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_port_zero_roundtrips",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host-paths0]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host-paths1]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/a/b-https://host-paths2]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host-paths3]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/a/b-https://host/a/-paths4]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_chained_navigate[https://host/b-https://host/a-paths5]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_self_normalize",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://hatno...om/b#hashtags' == 'http://hatno...?k=v#hashtags'\n  \n  - http://hatnote.com/b?k=v#hashtags\n  ?                     ----\n  + http://hatnote.com/b#hashtags"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_normalize_with_case",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_netloc_slashes",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links_rejected_without_text",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_unicodey",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://é.com/é#ú' == 'http://é.com/é?á=í#ú'\n  \n  - http://é.com/é?á=í#ú\n  ?                ------\n  + http://é.com/é#ú"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_str_repr",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'split'"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.urlutils.URL from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b001/work/existing-1-5vF7mV/boltons/urlutils.py:422 (4 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.navigate",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.urlutils.URL.navigate from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b001/work/existing-1-5vF7mV/boltons/urlutils.py:653 (2 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.query_params",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.URL.query_params from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b001/work/existing-1-5vF7mV/boltons/urlutils.py:None (2 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.to_text",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.urlutils.URL.to_text from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b001/work/existing-1-5vF7mV/boltons/urlutils.py:751 (3 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.uses_netloc",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.urlutils.URL.uses_netloc from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b001/work/existing-1-5vF7mV/boltons/urlutils.py:588 (2 examples)>"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.find_all_links",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest boltons.urlutils.find_all_links from ~/Developer/nightproof-plug2/.nightproof/runs/demo-plug-002-boltons-b001/work/existing-1-5vF7mV/boltons/urlutils.py:136 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 6348.158334
+    },
+    {
+      "mutantId": "m-1a881d6059fbe40b4affb55a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_navigate_absolute_normalizes",
+          "exceptionType": "AssertionError",
+          "message": "assert 'HTTPS://EXAMPLE.ORG/a/c' == 'https://example.org/a/c'\n  \n  - https://example.org/a/c\n  + HTTPS://EXAMPLE.ORG/a/c"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_normalize_with_case",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('example://a/b/c/{foo}') == URL('eXAMPLE://a/b/c/{foo}')"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4279.289958000005
+    },
+    {
+      "mutantId": "m-1b8e873ae38e805c0deecd54",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_not_equal",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('http://example.com/path?query=param2#frag') != URL('http://example.com/path?query=param1#frag')"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_normalize_with_case",
+          "exceptionType": "AssertionError",
+          "message": "assert URL('example://a/b/c/{foo}') != URL('eXAMPLE://a/./b/../b/c/{foo}')"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4278.764833000001
+    },
+    {
+      "mutantId": "m-1c0e47be091905ee979426c4",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2116.301333000003
+    },
+    {
+      "mutantId": "m-1c3c2ee265e30e6cc632e4d1",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2119.300916
+    }
+  ],
+  "verdicts": [
+    {
+      "accepted": false,
+      "reason": "the code is outside the allowed test grammar",
+      "decidedAt": "2026-12-23T10:45:17.786Z",
+      "verificationMs": 0.15095799999835435,
+      "testFile": "tests/test_nightproof_16f492420cc2.py",
+      "testHash": "c23e2d95d8048930a4db15365b3d61bbfa3f8a0d2b3e8677ffb3db56717d89d7",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-16f492420cc2f3ea3bbfe24c",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "it does not fail at one of its assertions when the rule is broken",
+      "decidedAt": "2026-12-23T10:45:19.115Z",
+      "verificationMs": 1314.7864160000026,
+      "testFile": "tests/test_nightproof_18358f4a0401.py",
+      "testHash": "528e4934f50ad095a0f2b1e7dbc37abd8d8ef5ec21639d389e0657c2e5274aef",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-18358f4a040125f8f763b4a0",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T10:45:22.811Z",
+      "verificationMs": 3681.750542000009,
+      "testFile": "tests/test_nightproof_197409af60f0.py",
+      "testHash": "fca1751e880c039d4ec00992a6449e39283f91c69e7b2e7602061f2e3480d027",
+      "patchHash": "7de49cc66587adce82c187c903468ded2be60d362d439b4202bc86bf686f046a",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-197409af60f05d46aca7fd94",
+      "attempt": 1
+    }
+  ],
+  "modelCalls": [
+    {
+      "mutantId": "m-16f492420cc2f3ea3bbfe24c",
+      "attempt": 1,
+      "startedAt": "2026-12-23T10:44:47.506Z",
+      "durationMs": 15962.681292000001,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 13128,
+        "usage.turn.output_tokens": 499,
+        "usage.turn.reasoning_output_tokens": 275,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 10030,
+        "usage.turn.cache_write_1h_input_tokens": 10030,
+        "usage.turn.provider_requests.0.input_tokens": 13128,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 10030,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 10030,
+        "usage.turn.provider_requests.0.output_tokens": 499,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 275,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 11509,
+        "usage.turn.provider_requests.0.gate_input_tokens": 7277,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-18358f4a040125f8f763b4a0",
+      "attempt": 1,
+      "startedAt": "2026-12-23T10:45:03.711Z",
+      "durationMs": 7427.343540999995,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 13127,
+        "usage.turn.output_tokens": 380,
+        "usage.turn.reasoning_output_tokens": 207,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 10029,
+        "usage.turn.cache_write_1h_input_tokens": 10029,
+        "usage.turn.provider_requests.0.input_tokens": 13127,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 10029,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 10029,
+        "usage.turn.provider_requests.0.output_tokens": 380,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 207,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 11529,
+        "usage.turn.provider_requests.0.gate_input_tokens": 7292,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-197409af60f05d46aca7fd94",
+      "attempt": 1,
+      "startedAt": "2026-12-23T10:45:11.334Z",
+      "durationMs": 6320.963292,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 10455,
+        "usage.turn.output_tokens": 220,
+        "usage.turn.reasoning_output_tokens": 145,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 7357,
+        "usage.turn.cache_write_1h_input_tokens": 7357,
+        "usage.turn.provider_requests.0.input_tokens": 10455,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 7357,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 7357,
+        "usage.turn.provider_requests.0.output_tokens": 220,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 145,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 9172,
+        "usage.turn.provider_requests.0.gate_input_tokens": 5479,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    }
+  ],
+  "survivorCyclesMs": [
+    15962.83225,
+    8742.129956999997,
+    10002.71383400001
+  ],
+  "survivors": [
+    {
+      "mutantId": "m-16f492420cc2f3ea3bbfe24c",
+      "kind": "condition-negation",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 15962.83225
+    },
+    {
+      "mutantId": "m-18358f4a040125f8f763b4a0",
+      "kind": "comparison",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 8742.129956999997
+    },
+    {
+      "mutantId": "m-197409af60f05d46aca7fd94",
+      "kind": "arithmetic",
+      "file": "boltons/urlutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 10002.71383400001
+    },
+    {
+      "mutantId": "m-197510d0cf36180dcf6b2de2",
+      "kind": "constant-boundary",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-1c0e47be091905ee979426c4",
+      "kind": "boolean-operand-removal",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    },
+    {
+      "mutantId": "m-1c3c2ee265e30e6cc632e4d1",
+      "kind": "not-removal",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": {
+    "tests": [
+      {
+        "file": "tests/test_nightproof_197409af60f0.py",
+        "hash": "fca1751e880c039d4ec00992a6449e39283f91c69e7b2e7602061f2e3480d027"
+      }
+    ],
+    "durationMs": 14921.983917999984,
+    "results": [
+      {
+        "mutantId": "m-16f492420cc2f3ea3bbfe24c",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 2125.420708999998,
+        "id": "r-92d58453faa349813f6377d7",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-18358f4a040125f8f763b4a0",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 2123.229833000005,
+        "id": "r-5d7df83342864267b33c0292",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-197409af60f05d46aca7fd94",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_197409af60f0.py::test_unquote_preserves_non_ascii_text_after_escape",
+            "exceptionType": "AssertionError",
+            "message": "assert 'é é' == 'é ü'\n  \n  - é ü\n  + é é"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4290.642333999989,
+        "id": "r-31c55ec5b577aceaf6cc7502",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-197510d0cf36180dcf6b2de2",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 2121.575625000012,
+        "id": "r-95b08afdcf4ad7fceb1c68ba",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-1c0e47be091905ee979426c4",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 2130.7301249999873,
+        "id": "r-cf500361df6d620eb31144a4",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-1c3c2ee265e30e6cc632e4d1",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 2130.3852919999918,
+        "id": "r-a08bf846efd835776bd477b0",
+        "before": "survived"
+      }
+    ],
+    "possiblyEquivalentExcluded": 0,
+    "before": {
+      "killed": 4,
+      "survived": 6,
+      "uncertain": 0,
+      "invalid": 0,
+      "timeouts": 0,
+      "detection": 0.4
+    },
+    "after": {
+      "killed": 5,
+      "survived": 5,
+      "uncertain": 0,
+      "invalid": 0,
+      "timeouts": 0,
+      "detection": 0.5
+    }
+  },
+  "waitingMs": 0
+}

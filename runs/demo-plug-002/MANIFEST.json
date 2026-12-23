@@ -1,0 +1,2357 @@
+{
+ "version": 1,
+ "campaign": "demo-plug-002",
+ "rules": {
+  "home-directory → ~": "The absolute path of the local home folder is shown as ~.",
+  "tirion-session → pseudonym": "Each local Tirion session identifier is shown as session-001, session-002 and so on."
+ },
+ "totals": {
+  "files": 174,
+  "bytes": 3449819,
+  "changedFiles": 126,
+  "substitutions": {
+   "home-directory → ~": 2723,
+   "tirion-session → pseudonym": 6
+  },
+  "bytesByCategory": {
+   "accepted-test-case": 18727,
+   "batch": 1732483,
+   "campaign": 1193185,
+   "interruption": 42490,
+   "licence": 5439,
+   "model-call": 62536,
+   "patch": 233,
+   "preflight": 328365,
+   "remeasurement": 1412,
+   "sandbox-profile": 2680,
+   "sonarqube": 62269
+  },
+  "notExported": 496
+ },
+ "files": [
+  {
+   "path": "batches/demo-plug-002-boltons-b001/baseline.json",
+   "source": "runs/demo-plug-002-boltons-b001/baseline.json",
+   "category": "batch",
+   "bytes": 47555,
+   "originalSha256": "c2b13f45e54fdd962822983a8f6aa0d268be4ed568ba64a81aae87238a23a708",
+   "exportedSha256": "c145aacf28d25fefc59caf595624ce9d4ede13251485f722510111721a5ebc8a",
+   "rules": {
+    "home-directory → ~": 3
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/attempt-1/candidate.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/attempt-1/candidate.json",
+   "category": "model-call",
+   "bytes": 5158,
+   "originalSha256": "71c9e3abf913ec932073b304174a85862d825bf7cbd217c5277dbd9e374c555d",
+   "exportedSha256": "71c9e3abf913ec932073b304174a85862d825bf7cbd217c5277dbd9e374c555d",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/attempt-1/candidate.py",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/attempt-1/candidate.py",
+   "category": "model-call",
+   "bytes": 454,
+   "originalSha256": "c23e2d95d8048930a4db15365b3d61bbfa3f8a0d2b3e8677ffb3db56717d89d7",
+   "exportedSha256": "c23e2d95d8048930a4db15365b3d61bbfa3f8a0d2b3e8677ffb3db56717d89d7",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/attempt-1/generation.command.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/attempt-1/generation.command.json",
+   "category": "model-call",
+   "bytes": 8064,
+   "originalSha256": "ad0587289a4f2bc39ff1be4d942b359b5d05c7f59d25f5dfe5816fb82ff45ec8",
+   "exportedSha256": "b3762b830ac049fa1dc6431abd77fce0f2aeda29fa5f96050c0fb3daec599020",
+   "rules": {
+    "home-directory → ~": 1,
+    "tirion-session → pseudonym": 2
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/attempt-1/generation.prompt.txt",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/attempt-1/generation.prompt.txt",
+   "category": "model-call",
+   "bytes": 9421,
+   "originalSha256": "889b55aef8ec7c803a9991b74b04aa15c226e95cc415cc878a50f46d775c6137",
+   "exportedSha256": "889b55aef8ec7c803a9991b74b04aa15c226e95cc415cc878a50f46d775c6137",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/attempt-1/verdict.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/attempt-1/verdict.json",
+   "category": "model-call",
+   "bytes": 402,
+   "originalSha256": "769890bf37f764727a342c3d8f435d17cfdceb0bd01a6c2c8c223f399df5bc8e",
+   "exportedSha256": "769890bf37f764727a342c3d8f435d17cfdceb0bd01a6c2c8c223f399df5bc8e",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/candidate.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/candidate.json",
+   "category": "model-call",
+   "bytes": 5237,
+   "originalSha256": "1c7dca7d13e1f9730fde0ec28d76d26c39bad7b9f5897c0e7d00ce13b0d9dd48",
+   "exportedSha256": "1c7dca7d13e1f9730fde0ec28d76d26c39bad7b9f5897c0e7d00ce13b0d9dd48",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/candidate.py",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/candidate.py",
+   "category": "model-call",
+   "bytes": 357,
+   "originalSha256": "528e4934f50ad095a0f2b1e7dbc37abd8d8ef5ec21639d389e0657c2e5274aef",
+   "exportedSha256": "528e4934f50ad095a0f2b1e7dbc37abd8d8ef5ec21639d389e0657c2e5274aef",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/generation.command.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/generation.command.json",
+   "category": "model-call",
+   "bytes": 7954,
+   "originalSha256": "bd9d2a6f0089703d0eee2647582ff3d96dc7b00cc1d75940af40de7c7aad9191",
+   "exportedSha256": "cbaf933b0daf86e2dceaee78903f49d9901471bf8ee3ca0adce040698b90a0f3",
+   "rules": {
+    "home-directory → ~": 1,
+    "tirion-session → pseudonym": 2
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/generation.prompt.txt",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/generation.prompt.txt",
+   "category": "model-call",
+   "bytes": 9480,
+   "originalSha256": "263712c7fdc90a5468d74097886091e3d1ab15facf929cbd9cc4ac06f91bb294",
+   "exportedSha256": "263712c7fdc90a5468d74097886091e3d1ab15facf929cbd9cc4ac06f91bb294",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/verdict.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/verdict.json",
+   "category": "model-call",
+   "bytes": 422,
+   "originalSha256": "d808d07c15e78d667aa9125be1995b5f0b6ddd86387a14cb202068d1f4f127e2",
+   "exportedSha256": "d808d07c15e78d667aa9125be1995b5f0b6ddd86387a14cb202068d1f4f127e2",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/candidate.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/candidate.json",
+   "category": "model-call",
+   "bytes": 4991,
+   "originalSha256": "a5ba606cebf8e43db09907bd17e4d3c70cf1cf05179ab924473f90149f10d2c1",
+   "exportedSha256": "a5ba606cebf8e43db09907bd17e4d3c70cf1cf05179ab924473f90149f10d2c1",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/candidate.py",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/candidate.py",
+   "category": "model-call",
+   "bytes": 154,
+   "originalSha256": "fca1751e880c039d4ec00992a6449e39283f91c69e7b2e7602061f2e3480d027",
+   "exportedSha256": "fca1751e880c039d4ec00992a6449e39283f91c69e7b2e7602061f2e3480d027",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/complete-original.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/complete-original.json",
+   "category": "accepted-test-case",
+   "bytes": 6487,
+   "originalSha256": "ed98d4e2846c96d92e4c03543281a753c7c4a0748eaffa68066964eea3676598",
+   "exportedSha256": "0f0db81cb88956f19df1328c66897e311d362c2125eca0199ec6608bc3711aef",
+   "rules": {
+    "home-directory → ~": 4
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-mutant-1.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-mutant-1.json",
+   "category": "accepted-test-case",
+   "bytes": 3043,
+   "originalSha256": "f1029419fd19b17fa9b287eac2ebe90d9c52d367e2322e210aa832dbded9139c",
+   "exportedSha256": "93b9799c446ef134ee96b6900eaa2fc41a120bd20818fcfc592a9664b1dca095",
+   "rules": {
+    "home-directory → ~": 4
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-mutant-2.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-mutant-2.json",
+   "category": "accepted-test-case",
+   "bytes": 3043,
+   "originalSha256": "b2cf3804563f1d942ef02da6557bb1cbacacbf4c6c5c01a14d90eccef8a2ee57",
+   "exportedSha256": "903586141134c7b52431d67e5cf5477a3aafcf5cfcd284d4e0db0a69b34d19e1",
+   "rules": {
+    "home-directory → ~": 4
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-original-1.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-original-1.json",
+   "category": "accepted-test-case",
+   "bytes": 2052,
+   "originalSha256": "9dbc224404ff492561a82ea36e91985a8af1720f5af29314580cc43babb125b0",
+   "exportedSha256": "2ce71f1540652b1d33e399c0a50b1cbf70c9e77c52790328d77b44e53b653a27",
+   "rules": {
+    "home-directory → ~": 4
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-original-2.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-original-2.json",
+   "category": "accepted-test-case",
+   "bytes": 2051,
+   "originalSha256": "a3e37a415f7c3aa8d6f1a473c7b375ae20ed077a1a7145074efe12e59ed55693",
+   "exportedSha256": "1935acb951d571e5d345e6817e77f214f34ade8a68fccfe0d0bdc1406b5d69b0",
+   "rules": {
+    "home-directory → ~": 4
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-original-3.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-original-3.json",
+   "category": "accepted-test-case",
+   "bytes": 2051,
+   "originalSha256": "fba2689db53bed353dd887cbab91ba53642b322e0331c85e024f15f94a48a871",
+   "exportedSha256": "d6febf0e600eeaa64ba5d1a196aace68ad6d931787c319035a9021f29764746d",
+   "rules": {
+    "home-directory → ~": 4
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/generation.command.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/generation.command.json",
+   "category": "model-call",
+   "bytes": 7739,
+   "originalSha256": "a53c7a560d240a9315f2618d0944fd04b9477a6ba9b1ad2bac0988c5e26d50f2",
+   "exportedSha256": "928d76a99025ab6c0f2762c4d1ee3bb5fcf888315a7c51aff7ed55f3191db57f",
+   "rules": {
+    "home-directory → ~": 1,
+    "tirion-session → pseudonym": 2
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/generation.prompt.txt",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/generation.prompt.txt",
+   "category": "model-call",
+   "bytes": 2228,
+   "originalSha256": "6ace3acbc7e3936ee73d1e27058773faf10500f823c5f51e663d8c11ade1087c",
+   "exportedSha256": "6ace3acbc7e3936ee73d1e27058773faf10500f823c5f51e663d8c11ade1087c",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/verdict.json",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/verdict.json",
+   "category": "model-call",
+   "bytes": 475,
+   "originalSha256": "67817ff0b6d88bc4c39d4643c0c6a8e7bb29ddff4c32a16d6743782aa74108df",
+   "exportedSha256": "67817ff0b6d88bc4c39d4643c0c6a8e7bb29ddff4c32a16d6743782aa74108df",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/manifest.json",
+   "source": "runs/demo-plug-002-boltons-b001/manifest.json",
+   "category": "batch",
+   "bytes": 186422,
+   "originalSha256": "1f67784c527204bdbe8dc7f6df1d739a06623a4d7c7d51a11e40c77e153d959c",
+   "exportedSha256": "1f67784c527204bdbe8dc7f6df1d739a06623a4d7c7d51a11e40c77e153d959c",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/patches/m-197409af60f05d46aca7fd94.patch",
+   "source": "runs/demo-plug-002-boltons-b001/patches/m-197409af60f05d46aca7fd94.patch",
+   "category": "patch",
+   "bytes": 233,
+   "originalSha256": "7de49cc66587adce82c187c903468ded2be60d362d439b4202bc86bf686f046a",
+   "exportedSha256": "7de49cc66587adce82c187c903468ded2be60d362d439b4202bc86bf686f046a",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/remeasure/r-31c55ec5b577aceaf6cc7502/result.json",
+   "source": "runs/demo-plug-002-boltons-b001/remeasure/r-31c55ec5b577aceaf6cc7502/result.json",
+   "category": "remeasurement",
+   "bytes": 430,
+   "originalSha256": "7c86f48caa227453c7e0752df02176365c3ca325ab1fd7b46aeecf194454dca6",
+   "exportedSha256": "7c86f48caa227453c7e0752df02176365c3ca325ab1fd7b46aeecf194454dca6",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/remeasure/r-5d7df83342864267b33c0292/result.json",
+   "source": "runs/demo-plug-002-boltons-b001/remeasure/r-5d7df83342864267b33c0292/result.json",
+   "category": "remeasurement",
+   "bytes": 196,
+   "originalSha256": "d7010b3460188d4781127a4ecfe8742f78dc66b10f865e28b2ca0fb92af725fe",
+   "exportedSha256": "d7010b3460188d4781127a4ecfe8742f78dc66b10f865e28b2ca0fb92af725fe",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/remeasure/r-92d58453faa349813f6377d7/result.json",
+   "source": "runs/demo-plug-002-boltons-b001/remeasure/r-92d58453faa349813f6377d7/result.json",
+   "category": "remeasurement",
+   "bytes": 196,
+   "originalSha256": "f9d4d9672ef6b03ab5b119f111fc02d6518c28c5cd98514eb53031fffe02da07",
+   "exportedSha256": "f9d4d9672ef6b03ab5b119f111fc02d6518c28c5cd98514eb53031fffe02da07",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/remeasure/r-95b08afdcf4ad7fceb1c68ba/result.json",
+   "source": "runs/demo-plug-002-boltons-b001/remeasure/r-95b08afdcf4ad7fceb1c68ba/result.json",
+   "category": "remeasurement",
+   "bytes": 196,
+   "originalSha256": "b44ca4374608e44575b573a8919d47b2fedcca91f9bfb60b8ccec56991e80442",
+   "exportedSha256": "b44ca4374608e44575b573a8919d47b2fedcca91f9bfb60b8ccec56991e80442",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/remeasure/r-a08bf846efd835776bd477b0/result.json",
+   "source": "runs/demo-plug-002-boltons-b001/remeasure/r-a08bf846efd835776bd477b0/result.json",
+   "category": "remeasurement",
+   "bytes": 197,
+   "originalSha256": "acb5593002babdd5cb0f5b11a917456107aa76473068d5b4533b4b310839c5c4",
+   "exportedSha256": "acb5593002babdd5cb0f5b11a917456107aa76473068d5b4533b4b310839c5c4",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/remeasure/r-cf500361df6d620eb31144a4/result.json",
+   "source": "runs/demo-plug-002-boltons-b001/remeasure/r-cf500361df6d620eb31144a4/result.json",
+   "category": "remeasurement",
+   "bytes": 197,
+   "originalSha256": "dae946f95f185f592193d1ea4b1a3ff5494b3205832ca211a24b5dc98b3ac6b3",
+   "exportedSha256": "dae946f95f185f592193d1ea4b1a3ff5494b3205832ca211a24b5dc98b3ac6b3",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b001/summary.json",
+   "source": "runs/demo-plug-002-boltons-b001/summary.json",
+   "category": "batch",
+   "bytes": 35306,
+   "originalSha256": "110dede95bba28a266d2e9fe4f0e0e3b5327aac60e1a4c2d5036235a4d264829",
+   "exportedSha256": "2ba3219f66bc04aed012f98ed7436b19875c66100c6833ba94bcf9846cff039d",
+   "rules": {
+    "home-directory → ~": 6
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b002/baseline.json",
+   "source": "runs/demo-plug-002-boltons-b002/baseline.json",
+   "category": "batch",
+   "bytes": 47562,
+   "originalSha256": "adf235ffc79aa10468ddca56076315a60932314cc680428c0859e7ef2b6f138c",
+   "exportedSha256": "37e008bc1b6fa0e054a72a85da38cd5044cd582017c5debac60be804daf0aaaf",
+   "rules": {
+    "home-directory → ~": 3
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b002/manifest.json",
+   "source": "runs/demo-plug-002-boltons-b002/manifest.json",
+   "category": "batch",
+   "bytes": 186790,
+   "originalSha256": "461095f8bab44b93481dff12f8736c7701e46e788a60fc878e4be83d88f3162b",
+   "exportedSha256": "461095f8bab44b93481dff12f8736c7701e46e788a60fc878e4be83d88f3162b",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b002/summary.json",
+   "source": "runs/demo-plug-002-boltons-b002/summary.json",
+   "category": "batch",
+   "bytes": 34230,
+   "originalSha256": "e9b43ee15abf90c45c2e8942dff530a4ca2d2a5597bcdafb0e7e6c105d2f9c84",
+   "exportedSha256": "ee5464fda8cf4f3694fac8b1a334aeabebf447ca3152453fe34b6b065373211c",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b003/baseline.json",
+   "source": "runs/demo-plug-002-boltons-b003/baseline.json",
+   "category": "batch",
+   "bytes": 47561,
+   "originalSha256": "13e840d488a7a99e511091aeb61333fcfad6039df2c753116f855fd2c787f3fd",
+   "exportedSha256": "34a0689e27491e7d6f99a23eefdbd9734ddb9abe0d461385211104930d749b0d",
+   "rules": {
+    "home-directory → ~": 3
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b003/manifest.json",
+   "source": "runs/demo-plug-002-boltons-b003/manifest.json",
+   "category": "batch",
+   "bytes": 186473,
+   "originalSha256": "66d15b191f39f788d8ada5667bc70a89bf960596ba513b69eff0c0eeec36427a",
+   "exportedSha256": "66d15b191f39f788d8ada5667bc70a89bf960596ba513b69eff0c0eeec36427a",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-boltons-b003/summary.json",
+   "source": "runs/demo-plug-002-boltons-b003/summary.json",
+   "category": "batch",
+   "bytes": 47319,
+   "originalSha256": "e0c127643b3822331851de9ea53356100d522fd86a5fbc50b61131ec5da340d9",
+   "exportedSha256": "c9f25e120a224581c4d365d3e48e852aa6578b3acda0c348be9f0623d15258d5",
+   "rules": {
+    "home-directory → ~": 14
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-dateutil-b001/baseline.json",
+   "source": "runs/demo-plug-002-dateutil-b001/baseline.json",
+   "category": "batch",
+   "bytes": 152472,
+   "originalSha256": "146221e811be20485fcf2df83dca35dcc94fba5f9566d3daf4119ddc3887b15f",
+   "exportedSha256": "e5693caa01232ba9d51505351e82e9f665870819443644a07dc597974924347b",
+   "rules": {
+    "home-directory → ~": 3
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-dateutil-b001/manifest.json",
+   "source": "runs/demo-plug-002-dateutil-b001/manifest.json",
+   "category": "batch",
+   "bytes": 69267,
+   "originalSha256": "220a4f961f23315ead7bfee4c632ee5b02b59336a9eb906f07bce2b9b765f070",
+   "exportedSha256": "220a4f961f23315ead7bfee4c632ee5b02b59336a9eb906f07bce2b9b765f070",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-dateutil-b001/summary.json",
+   "source": "runs/demo-plug-002-dateutil-b001/summary.json",
+   "category": "batch",
+   "bytes": 96992,
+   "originalSha256": "df85094050b4d65ab1c9acfab5f1d88afe0898b08a38818517ac81df661b3144",
+   "exportedSha256": "df85094050b4d65ab1c9acfab5f1d88afe0898b08a38818517ac81df661b3144",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-dateutil-b002/baseline.json",
+   "source": "runs/demo-plug-002-dateutil-b002/baseline.json",
+   "category": "batch",
+   "bytes": 152472,
+   "originalSha256": "35f3dbba4505efb99589021a165c5b264626767efa0595fe648ce9f4cb8d8652",
+   "exportedSha256": "0724f72eb8731e323b2b06d7c3ddcab83d96edfcec7a0b300167a51dd819c53f",
+   "rules": {
+    "home-directory → ~": 3
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-dateutil-b002/manifest.json",
+   "source": "runs/demo-plug-002-dateutil-b002/manifest.json",
+   "category": "batch",
+   "bytes": 69454,
+   "originalSha256": "4e84b025b5b002a4a5c441a7d002eda6e78b16677e92d3d56d2626cfbb083354",
+   "exportedSha256": "4e84b025b5b002a4a5c441a7d002eda6e78b16677e92d3d56d2626cfbb083354",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-dateutil-b002/summary.json",
+   "source": "runs/demo-plug-002-dateutil-b002/summary.json",
+   "category": "batch",
+   "bytes": 29367,
+   "originalSha256": "cb714af9c8db6befa7f7db137eba84cc87052b511cd4e9e4caf34451bec1681b",
+   "exportedSha256": "cb714af9c8db6befa7f7db137eba84cc87052b511cd4e9e4caf34451bec1681b",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-more-itertools-b001/baseline.json",
+   "source": "runs/demo-plug-002-more-itertools-b001/baseline.json",
+   "category": "batch",
+   "bytes": 70452,
+   "originalSha256": "776d8b4100e7612c79fde42b3615b53c558c4a0314c9b6905a29943a8e6ff956",
+   "exportedSha256": "0f55384ace1e1399cf262dff6bea99670b351d20a95440d9e6d70778d6d32dd9",
+   "rules": {
+    "home-directory → ~": 3
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/existing-1.json",
+   "source": "runs/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/existing-1.json",
+   "category": "interruption",
+   "bytes": 17311,
+   "originalSha256": "8bc459cdc3f10fb6acd6feb3d4661304ad062a50080df2677951900094237207",
+   "exportedSha256": "18563a00e9d4bfa1317bcaf1eb8ccacda4f6c0d425d4607412cebb318dede9e8",
+   "rules": {
+    "home-directory → ~": 14
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/existing-2.json",
+   "source": "runs/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/existing-2.json",
+   "category": "interruption",
+   "bytes": 17305,
+   "originalSha256": "909726713490d72d660d86b344c30209349ca52777ca47324795ca7fedacf398",
+   "exportedSha256": "89da96cbb7640536e7e73e4d456502e8b6d41fab08d8484c4036983b772ecc4c",
+   "rules": {
+    "home-directory → ~": 14
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/interrupted-1/existing-2.sb",
+   "source": "runs/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/interrupted-1/existing-2.sb",
+   "category": "interruption",
+   "bytes": 2744,
+   "originalSha256": "545f08800f360446940e38ff77b7ad731cec88f78ab4e615177862977d934738",
+   "exportedSha256": "1351f40b80f0e26e06e34ec8be399615fce5b7935e47bdca781e020e22e32fda",
+   "rules": {
+    "home-directory → ~": 41
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/interrupted-1/interrupted.json",
+   "source": "runs/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/interrupted-1/interrupted.json",
+   "category": "interruption",
+   "bytes": 1666,
+   "originalSha256": "e0d261c2a77b86f7b8c960972467009e8ef12d51966d60e37e5de62d9da27c69",
+   "exportedSha256": "71482e2d44d08fbaef991a65215b2b5a75e221d3c4f9f24be5a1b14500dd6992",
+   "rules": {
+    "home-directory → ~": 1
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/interrupted-1/mutant.diff",
+   "source": "runs/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/interrupted-1/mutant.diff",
+   "category": "interruption",
+   "bytes": 327,
+   "originalSha256": "49def3451c42c400b5efdff477749ef6a69635f77c8c1ff8d2044639282196eb",
+   "exportedSha256": "49def3451c42c400b5efdff477749ef6a69635f77c8c1ff8d2044639282196eb",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/mutant.diff",
+   "source": "runs/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/mutant.diff",
+   "category": "interruption",
+   "bytes": 327,
+   "originalSha256": "49def3451c42c400b5efdff477749ef6a69635f77c8c1ff8d2044639282196eb",
+   "exportedSha256": "49def3451c42c400b5efdff477749ef6a69635f77c8c1ff8d2044639282196eb",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/result.json",
+   "source": "runs/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/result.json",
+   "category": "interruption",
+   "bytes": 2810,
+   "originalSha256": "9b7c860971c85fa42b580b69f7565abec36faeae435daf81a0cdeaa71d0ade57",
+   "exportedSha256": "735c4908e584a9eb68657c9135fe07cbf16a7d0f4fa31626d563e38c4bb99988",
+   "rules": {
+    "home-directory → ~": 1
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-more-itertools-b001/manifest.json",
+   "source": "runs/demo-plug-002-more-itertools-b001/manifest.json",
+   "category": "batch",
+   "bytes": 53885,
+   "originalSha256": "462716ed1e7c4cd485f1e2260c7d269afdbcd7d87c885aa0b4154fafea43f3f7",
+   "exportedSha256": "462716ed1e7c4cd485f1e2260c7d269afdbcd7d87c885aa0b4154fafea43f3f7",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-more-itertools-b001/summary.json",
+   "source": "runs/demo-plug-002-more-itertools-b001/summary.json",
+   "category": "batch",
+   "bytes": 49984,
+   "originalSha256": "d3827955aba684eccb413fc13f597b5554dd829985b2e6d73c6fafef307e62f6",
+   "exportedSha256": "1de3ad3cc16ea6081a3cfcfa8b3910d52a5378ae7a85d8c6893f2788934ef1a1",
+   "rules": {
+    "home-directory → ~": 8
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-more-itertools-b002/baseline.json",
+   "source": "runs/demo-plug-002-more-itertools-b002/baseline.json",
+   "category": "batch",
+   "bytes": 70453,
+   "originalSha256": "fda68d6e543b367253249de3ce476f9907deb0236d5b34b90a2447e51448f1bc",
+   "exportedSha256": "a7fa574aa2ce62df76fae69aeaf77bbc96d8e71f61d5245181802d649495a71e",
+   "rules": {
+    "home-directory → ~": 3
+   }
+  },
+  {
+   "path": "batches/demo-plug-002-more-itertools-b002/manifest.json",
+   "source": "runs/demo-plug-002-more-itertools-b002/manifest.json",
+   "category": "batch",
+   "bytes": 53913,
+   "originalSha256": "fa4afffa7d4c624da17647b7aa1ae6667f3d7ad9a6014e1e9be26f4b9382bb10",
+   "exportedSha256": "fa4afffa7d4c624da17647b7aa1ae6667f3d7ad9a6014e1e9be26f4b9382bb10",
+   "rules": {}
+  },
+  {
+   "path": "batches/demo-plug-002-more-itertools-b002/summary.json",
+   "source": "runs/demo-plug-002-more-itertools-b002/summary.json",
+   "category": "batch",
+   "bytes": 44554,
+   "originalSha256": "5f446415480f7d84db44a9584d9b3c2ee864d1ae50097b50f05206b6c038e3b1",
+   "exportedSha256": "b5e79d50123a095433d40209778a7bca2ded737df4179a4e7891b38f231fed55",
+   "rules": {
+    "home-directory → ~": 5
+   }
+  },
+  {
+   "path": "campaign-events.jsonl",
+   "source": "campaigns/demo-plug-002/campaign-events.jsonl",
+   "category": "campaign",
+   "bytes": 98631,
+   "originalSha256": "4618950474366abaf0a5b0fb6228d58bbb52dd0ec0b74853358ff6d5106261c0",
+   "exportedSha256": "4618950474366abaf0a5b0fb6228d58bbb52dd0ec0b74853358ff6d5106261c0",
+   "rules": {}
+  },
+  {
+   "path": "campaign-summary.json",
+   "source": "campaigns/demo-plug-002/campaign-summary.json",
+   "category": "campaign",
+   "bytes": 2847,
+   "originalSha256": "880578e046f8f673d8e8f438486810191cd0357c7f20824afd83591b473e50d4",
+   "exportedSha256": "880578e046f8f673d8e8f438486810191cd0357c7f20824afd83591b473e50d4",
+   "rules": {}
+  },
+  {
+   "path": "campaign.json",
+   "source": "campaigns/demo-plug-002/campaign.json",
+   "category": "campaign",
+   "bytes": 2145,
+   "originalSha256": "2c4e1741627c2af337aa8cc594ca632093db8bdf06b0a146a243c2e844c5a89f",
+   "exportedSha256": "2c4e1741627c2af337aa8cc594ca632093db8bdf06b0a146a243c2e844c5a89f",
+   "rules": {}
+  },
+  {
+   "path": "exclusions.json",
+   "source": "campaigns/demo-plug-002/exclusions.json",
+   "category": "campaign",
+   "bytes": 110884,
+   "originalSha256": "2494431f6f844a155ca78d5c496a1c18527e74f8a6a1b1ddcee2c8bc6b3802a9",
+   "exportedSha256": "2494431f6f844a155ca78d5c496a1c18527e74f8a6a1b1ddcee2c8bc6b3802a9",
+   "rules": {}
+  },
+  {
+   "path": "licences/LICENSE.boltons",
+   "source": "runs/demo-plug-002-boltons-b001/LICENSE.boltons",
+   "category": "licence",
+   "bytes": 1497,
+   "originalSha256": "c301912653a8d8c99eab6212aa3aea8d164ea249d8ad53c941e0558a0a5ac1e3",
+   "exportedSha256": "c301912653a8d8c99eab6212aa3aea8d164ea249d8ad53c941e0558a0a5ac1e3",
+   "rules": {}
+  },
+  {
+   "path": "licences/LICENSE.dateutil",
+   "source": "runs/demo-plug-002-dateutil-b001/LICENSE.dateutil",
+   "category": "licence",
+   "bytes": 2889,
+   "originalSha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e",
+   "exportedSha256": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e",
+   "rules": {}
+  },
+  {
+   "path": "licences/LICENSE.more-itertools",
+   "source": "runs/demo-plug-002-more-itertools-b001/LICENSE.more-itertools",
+   "category": "licence",
+   "bytes": 1053,
+   "originalSha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+   "exportedSha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+   "rules": {}
+  },
+  {
+   "path": "omega-journal.jsonl",
+   "source": "campaigns/demo-plug-002/omega-journal.jsonl",
+   "category": "campaign",
+   "bytes": 7917,
+   "originalSha256": "5a7e2029212a246e1e39f778602d9229c321930081dcb4ab7b94d416532ab835",
+   "exportedSha256": "5a7e2029212a246e1e39f778602d9229c321930081dcb4ab7b94d416532ab835",
+   "rules": {}
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/existing-suite.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/existing-suite.json",
+   "category": "preflight",
+   "bytes": 6386,
+   "originalSha256": "dafbc61302d57ce46ded53df7f7b062eb28881a34f445071116da1cea0e4be38",
+   "exportedSha256": "68ffe996806973f5c8d1976ed5100d474b70ac1b63bd1033d4a8239d209ba361",
+   "rules": {
+    "home-directory → ~": 4
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/existing-suite.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/existing-suite.sb",
+   "category": "preflight",
+   "bytes": 3169,
+   "originalSha256": "536b878f72473dbd291fe24e00df08c533cf32d737bfb459df65ca5c2d558d01",
+   "exportedSha256": "51176bad13785e4c692afc7caa6f186f3fc69fb11af221b717732abbb1a1a3cd",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/list-home.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/list-home.json",
+   "category": "preflight",
+   "bytes": 2657,
+   "originalSha256": "f134f3ce5a0bde1250d4305f8bb5516bec8192d3324059523cbc93d177bb95e8",
+   "exportedSha256": "825ce6e49ba93b13059724346f16396a15bf0ef77544742ee69fccf8e29919a4",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/list-home.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/list-home.sb",
+   "category": "preflight",
+   "bytes": 3159,
+   "originalSha256": "d452d7ad6938e11cd5e73c854ecd67ad73af6068c1b316a3d487d9756fd691ec",
+   "exportedSha256": "acd3a44ef775b94e09268b4c50975bb99c402bb426c387e9539356e0da8ad4b3",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/missing-wrapper.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/missing-wrapper.json",
+   "category": "preflight",
+   "bytes": 4431,
+   "originalSha256": "ad2d67d84a7c71263672181c4433356a39a9a39a8f0e41f781b3715011946f8f",
+   "exportedSha256": "5b34373bacbeaa1ec5f359317474107c024096224046a29cedaa30b7e08e4e9f",
+   "rules": {
+    "home-directory → ~": 5
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/missing-wrapper.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/missing-wrapper.sb",
+   "category": "preflight",
+   "bytes": 3171,
+   "originalSha256": "220395448890b3f9c69d58d431248e3dab884a482a805fecc21ddade7de1d3ff",
+   "exportedSha256": "61a72c76221e076199df7233bcadf87a518863d348da363202c92efc7d43f4d1",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/network-connect.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/network-connect.json",
+   "category": "preflight",
+   "bytes": 2973,
+   "originalSha256": "be1f5a5c1600efa3f1513c78e2e8a5a22e802a87356c52f3a4592bdb202d04e3",
+   "exportedSha256": "758caf3b8a90623e41d9e3dcf9ef3bf0f2a9a2d7a287de1ae5c83456a6876ee3",
+   "rules": {
+    "home-directory → ~": 6
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/network-connect.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/network-connect.sb",
+   "category": "preflight",
+   "bytes": 3171,
+   "originalSha256": "2834d04fe31c9411b888d18a43ce31b4abf926b4f68f4317b317a5efbf3cb5c4",
+   "exportedSha256": "10298ec303e1ec6d6c3536afbbd65b4a071a7aff0102ec146dd93590553cae70",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/network-listen.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/network-listen.json",
+   "category": "preflight",
+   "bytes": 2676,
+   "originalSha256": "0515d065ec6544b308f31ba37381a60ea5f21c49f6fb56268e9c822dbdbb0590",
+   "exportedSha256": "0dfdb1b17f66ab66db20a3972ac359cb5e88921469da5271f85840f63f6bfa32",
+   "rules": {
+    "home-directory → ~": 4
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/network-listen.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/network-listen.sb",
+   "category": "preflight",
+   "bytes": 3169,
+   "originalSha256": "8830ae97e73494636fe749c67d9b1fb0bb458d88df07ea4942a564268cceadd2",
+   "exportedSha256": "f809470fbde62b524d3715b055053fde9ab9547dc192efb7f711af55d05936b4",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-0.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-0.json",
+   "category": "preflight",
+   "bytes": 2705,
+   "originalSha256": "2f540c6532c785ced8fb7a62fdb23ad85cf4f904a0390f14646cafbc48250e3b",
+   "exportedSha256": "1e7c6d92e2425c44cd5ee44b758a25242fb2e62098c14da92ae32b2986591795",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-0.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-0.sb",
+   "category": "preflight",
+   "bytes": 3173,
+   "originalSha256": "a78f02d52d73d6b320b5ad4c5ddc068aa3664270c831502089fe9ecfc87abbf0",
+   "exportedSha256": "dbdb0db0f7afbc0d27c20a53ad7e50b04ec8ec147e7cdb9381f47ad812820ffe",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-1.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-1.json",
+   "category": "preflight",
+   "bytes": 2704,
+   "originalSha256": "d7e9b1850c10f000e7314d97e288c9d2eb740738430112b576bcf0629d38af07",
+   "exportedSha256": "6274d5945da59480f2472c77e7397768548fa4f807638b2a4cacad45725f2bf7",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-1.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-1.sb",
+   "category": "preflight",
+   "bytes": 3173,
+   "originalSha256": "09a566fccd50949568ffd954c0231a2a4aeb1ef4eb8fab6939a761a3b5cb6017",
+   "exportedSha256": "d8622597f1dffe3ada98f952b1191a200f5c3a7ba57fe90b95c7feff4e97d344",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-2.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-2.json",
+   "category": "preflight",
+   "bytes": 2714,
+   "originalSha256": "3a14fd105bb2345d5f0697c31e9a6b86ff3cb5e978090b0e610891693a03f958",
+   "exportedSha256": "4e3ba1df1f9ecddf86cd7352e0930a3fc7899f062fdab310253d4f087f359519",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-2.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-2.sb",
+   "category": "preflight",
+   "bytes": 3173,
+   "originalSha256": "b1be24672ab08fb3e74e05fc4185172fe27bcdb1d1159d8aa9dcc97b449f5067",
+   "exportedSha256": "68d2b1d8386e38ab5a2d8c0269891cffa949d5c40e3a0743e14ac9c104af29e1",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-3.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-3.json",
+   "category": "preflight",
+   "bytes": 2712,
+   "originalSha256": "aee092ddecccad3a5b7fb2be35d02143fe30478b29b6baa089e9edc2b7109815",
+   "exportedSha256": "1aef9b85270b703724defa12a2f1c946364f91a3629f76d144f9522144f67c99",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-3.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-3.sb",
+   "category": "preflight",
+   "bytes": 3173,
+   "originalSha256": "9f494c75d9eabefa3635b8a4a7d31e71cbb29683486cb20c69c7283e8bfdc261",
+   "exportedSha256": "0dd83d23a0126c0e0527808f5f3c2914ecb8b1e6b89a20905088e1a19b96f0fa",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-4.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-4.json",
+   "category": "preflight",
+   "bytes": 2713,
+   "originalSha256": "ab408091f52dc48b917d926542e646ca1ed9a5823081c7a68bb49fa63819b501",
+   "exportedSha256": "001feae1c24bb9f6270a2988abf86b882f9a4c008bfff0d2951e1215ce1cb80a",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-4.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-4.sb",
+   "category": "preflight",
+   "bytes": 3173,
+   "originalSha256": "1f9e74b43de510d4a927ecac5aebf3a60dfbe400183d69253e1bd3e4201c0a01",
+   "exportedSha256": "ddeba9e6b4999c10ba7f2820bc953a2e02a38370ec2d2f87a420a170a3aed216",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-5.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-5.json",
+   "category": "preflight",
+   "bytes": 2721,
+   "originalSha256": "f878331ea294f80f324760a232e49bc1f215ebbe370636371ea85e2522260a0e",
+   "exportedSha256": "08e43f631b84d8fe1c3384cfbf2a1d74438daaf1aca378afe436d7c434929ebe",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-5.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-5.sb",
+   "category": "preflight",
+   "bytes": 3173,
+   "originalSha256": "865966faa0be9ddcc0e8c33b1aca7002132eb019f6ea7db4fc014528e421536a",
+   "exportedSha256": "a5946bee4bcec01446101544365ceb7bcc5948ae2ca4649405539760d099b94f",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-7.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-7.json",
+   "category": "preflight",
+   "bytes": 2744,
+   "originalSha256": "f720064da9790f7a39220fb3a797f1334e545f92ff6ab7995fc4c76f1f3d9057",
+   "exportedSha256": "1d1d4ae197c913e7589a7e2959bde9985f48068d6e619152f37877cb5b849981",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-7.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-7.sb",
+   "category": "preflight",
+   "bytes": 3173,
+   "originalSha256": "a49a653d51e11982bd1346c676da174e76eed169ed045ef41c4032b2d8b0cf33",
+   "exportedSha256": "4d467f792c3989427831fa74de441152a92c7d317a3f0c09f6b77dc705c93845",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-fixture.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-fixture.json",
+   "category": "preflight",
+   "bytes": 3227,
+   "originalSha256": "103ddfb2bb23cef97e874dacb861677c3170b1ec94954f3a3d4f1058c574b91a",
+   "exportedSha256": "1bbdc5acbbd08ad0ab066c7eb91e895185255ccf762d42c5da69028c30c14fba",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/read-sensitive-fixture.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/read-sensitive-fixture.sb",
+   "category": "preflight",
+   "bytes": 3185,
+   "originalSha256": "24df243cb7e2a8e9323645facea837362a75685c36109e1950280128e16e7b56",
+   "exportedSha256": "19c793bf52a8c308c2243ddd4a7e6568a03c2ab52c71984d7db5338417fff1b1",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/unloadable-profile.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/unloadable-profile.json",
+   "category": "preflight",
+   "bytes": 4709,
+   "originalSha256": "3fe623bb56e8814eefb5015b7b473114d426f7b10883c6dbe92d1cf650323b5b",
+   "exportedSha256": "75d2c41e3b4edc75c30d419308961e18004ac5016ee3406a2a9bf427be0f1cb0",
+   "rules": {
+    "home-directory → ~": 6
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/unloadable-profile.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/unloadable-profile.sb",
+   "category": "preflight",
+   "bytes": 3203,
+   "originalSha256": "e4605880ff455c9a565be2b8a0c8e9ecaba8dbd7bccaa9955d28e421c3439e9e",
+   "exportedSha256": "1c178981a4140df61d417b00acdb3039ea59bf91326631e850fd5fdd3b1068f0",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/write-outside-copy.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/write-outside-copy.json",
+   "category": "preflight",
+   "bytes": 3005,
+   "originalSha256": "566b417716714fe3db2071a04170300886af4292e526c9c41b7f4bc5714bc3c0",
+   "exportedSha256": "33b29d64872626b9cb7c3186e26231169fb04065d8af707c00993a3bef4a748a",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/write-outside-copy.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/write-outside-copy.sb",
+   "category": "preflight",
+   "bytes": 3177,
+   "originalSha256": "0f2d70dcf7c5d519b46857cfe1fa68a229953d3ad9ea448747a7f2d25c5eecf9",
+   "exportedSha256": "668eeac7531c4a64b792ef36d18b1b5104c69d933fef2f8c205e8287f2eb0f31",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/write-system-temporary.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/write-system-temporary.json",
+   "category": "preflight",
+   "bytes": 2823,
+   "originalSha256": "7db77bbc2dab7aafb9bbfbc74714c55a61cd8c42495aca3c4c4a4b04abce9468",
+   "exportedSha256": "b5601fc63ce93dff64b1d30dde5efd16a5f8c1c63bb31df34682765dfa40df10",
+   "rules": {
+    "home-directory → ~": 4
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/cases/write-system-temporary.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/cases/write-system-temporary.sb",
+   "category": "preflight",
+   "bytes": 3185,
+   "originalSha256": "473f470f5eb4d620494387dab43dec9b8aad1b66492a559a9d7ad83d79aa07d4",
+   "exportedSha256": "c2663992942816c5dc3c211fbd91c426bf55c9e15a49eb91b2906bdcc1816d1c",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/sandbox-proof.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/sandbox-proof.json",
+   "category": "preflight",
+   "bytes": 4314,
+   "originalSha256": "6adb89229787756c484ee29a89524538eef4838015434986bc69f2650f9ee6a9",
+   "exportedSha256": "3f4bc2f9d6406d7802bf2e08eb012add9a726b7f59406d2c17b4e4356bc61ba5",
+   "rules": {
+    "home-directory → ~": 20
+   }
+  },
+  {
+   "path": "preflight/1798022508452/boltons/sensitive-fixture/secret.txt",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/boltons/sensitive-fixture/secret.txt",
+   "category": "preflight",
+   "bytes": 38,
+   "originalSha256": "56415b9222095e49d8a7e1f39f3d0727d55d9eecde40a19ad0f8454752168308",
+   "exportedSha256": "56415b9222095e49d8a7e1f39f3d0727d55d9eecde40a19ad0f8454752168308",
+   "rules": {}
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/existing-suite.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/existing-suite.json",
+   "category": "preflight",
+   "bytes": 11734,
+   "originalSha256": "5b5265efa5cef580932fba343c998ed65d8ca0b9caafaa204a8b79ecf4377502",
+   "exportedSha256": "5d199d48a18f427762c0d849f7aaa7470fd7be5c6bba53e09f555df2f2174d1c",
+   "rules": {
+    "home-directory → ~": 4
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/existing-suite.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/existing-suite.sb",
+   "category": "preflight",
+   "bytes": 3182,
+   "originalSha256": "c91f7c9336a5c985b669baf21a5d65d63dc3dfdd213129b487970d28b51262d5",
+   "exportedSha256": "7de8339816414372cb904c68aad4370544ae84f4bfff7ab4356293f9731241e2",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/list-home.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/list-home.json",
+   "category": "preflight",
+   "bytes": 3106,
+   "originalSha256": "e9234033f86fb920eede149cb466388391e38c02b14f65905b8c8ee67c950e89",
+   "exportedSha256": "4c570bcc4311b117479ef13556db624a0a71528bd8b3c53e9bdf585ab3d980ef",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/list-home.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/list-home.sb",
+   "category": "preflight",
+   "bytes": 3172,
+   "originalSha256": "47c6bad61c962c7108c24189b2fade5c8cb1f18a831c57d75d0a2a45df6c9417",
+   "exportedSha256": "d74579f1d2cc3188523431cd6b661170b5e823e1a2b19866f2c51c828712d6df",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/missing-wrapper.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/missing-wrapper.json",
+   "category": "preflight",
+   "bytes": 1835,
+   "originalSha256": "31a907545ea01179e5ffa4cc33b0ca2d9368177eb6164ce3fc115f4c46a084bf",
+   "exportedSha256": "65e5377a04266846f1638928114c82c2cbfad4303f5c2a1c2d71537c5cb33761",
+   "rules": {
+    "home-directory → ~": 5
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/missing-wrapper.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/missing-wrapper.sb",
+   "category": "preflight",
+   "bytes": 3184,
+   "originalSha256": "d534e90bc4eb61c09ec12115ece2444c13ecaae11808f5ba43fbb2e107e48928",
+   "exportedSha256": "6a9cd374d9dc0d2a51742e412630c33f8c3a6a7f7f8d81b560795cb225455bb4",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/network-connect.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/network-connect.json",
+   "category": "preflight",
+   "bytes": 3422,
+   "originalSha256": "378671068d679eb789b42c23cfbbc500c6506879d6f92d0bccdfcd047238bba4",
+   "exportedSha256": "61db3981440b4726f5a3ae4ed5bb8d70fb1dc6acbe8207370a22cc68defbf1bb",
+   "rules": {
+    "home-directory → ~": 6
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/network-connect.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/network-connect.sb",
+   "category": "preflight",
+   "bytes": 3184,
+   "originalSha256": "e47849b252b2a5c8193a4e8a02378cc9a2526d65a5068cc6cc0d5783d6cde3bc",
+   "exportedSha256": "141f2c870cc3541a65c1948caa838ee8d30491434944e6e16be524e22e988157",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/network-listen.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/network-listen.json",
+   "category": "preflight",
+   "bytes": 6243,
+   "originalSha256": "3d395142f892e3182656f7524489339292ef9ba33da0ebe2e699a8ecd0b7c7ab",
+   "exportedSha256": "6109e369db0c8de744188b70d2ceff0927d331452ec30e7636e9ce8f2c8421fe",
+   "rules": {
+    "home-directory → ~": 5
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/network-listen.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/network-listen.sb",
+   "category": "preflight",
+   "bytes": 3182,
+   "originalSha256": "3f21e1a2002cfa95cd03b7f5cc3bb21dc4102c598e30578283236e89277cefc7",
+   "exportedSha256": "bb4b3de9ca9abbb807eac75442749b561b6e3a535d5a7b24c028607de80e8e2e",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-0.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-0.json",
+   "category": "preflight",
+   "bytes": 3152,
+   "originalSha256": "f136873fb1c1c91732d65548070619f03c2d7366a6a1f4deb3f37edff569d510",
+   "exportedSha256": "bb7199b5bc9d38936597b31d31984a147848b3abbf697f0ab136ad9600ee37e0",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-0.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-0.sb",
+   "category": "preflight",
+   "bytes": 3186,
+   "originalSha256": "b30c887edad68a9eec03c9db1b421779ac9acab9ca3fdb91d8c7f8517b9044ea",
+   "exportedSha256": "88ebafa833fa81f4fd8d8f05654ec548c4a4c348b4c6536b675e5d6593578916",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-1.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-1.json",
+   "category": "preflight",
+   "bytes": 3152,
+   "originalSha256": "9347a8dd66b1dd4c197326d879eca73b7bfaa382550737f09d1226dba03cae18",
+   "exportedSha256": "b9ed70e41098973894b8217bdea1f232f5f8b2e0750eeeb3395bd7f9777c1fb2",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-1.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-1.sb",
+   "category": "preflight",
+   "bytes": 3186,
+   "originalSha256": "0c153eb69e4214d9c6ebcd2668e52bb53c5fb376f4310f7caccdfda56ab73b8d",
+   "exportedSha256": "698466e2ddf6b39317a5db17ad76d5c206ff7b68a802d14cd22bd163e2cac4a8",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-2.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-2.json",
+   "category": "preflight",
+   "bytes": 3162,
+   "originalSha256": "c7b0f9119be89b3863d3e1dd464a9a12c225780a2a8dbbb8990e9997963c3e80",
+   "exportedSha256": "b6a1765c674830b140cdab134ac37777c7516b06ab7102885d9bb3f881b5cfe1",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-2.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-2.sb",
+   "category": "preflight",
+   "bytes": 3186,
+   "originalSha256": "1d0e25b36a637846e467ce14614d38d929f87bcba5a116f9e254a07031dd76b2",
+   "exportedSha256": "e6bcce64b8a27b781d4f2481c23d661356d9fcd3c62a4388dcd2923104f9ab79",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-3.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-3.json",
+   "category": "preflight",
+   "bytes": 3161,
+   "originalSha256": "a04f29e83ea69d1c0ad65d245931ac5675329a949fb8176941fe37c0b3ddfd62",
+   "exportedSha256": "ee04f0d64006aa34651027163014c6ec2052d330bb42470c9539843a864b96f7",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-3.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-3.sb",
+   "category": "preflight",
+   "bytes": 3186,
+   "originalSha256": "6e6d384e6945f280a9fb9d70d8252fb2c71715bbb4ee9a9182d27d0eb1cfa142",
+   "exportedSha256": "0b83b3992da9a7e62c4ef10b0ac6283730d3f479e6f58f5f2a37d4532b2e0374",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-4.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-4.json",
+   "category": "preflight",
+   "bytes": 3161,
+   "originalSha256": "5bb755ee821a07f4c0a0e500dec2054cd4712b34feb7da82f1b7e05fc671865b",
+   "exportedSha256": "07bac2a9115a8022445c1c8ce5c68a314b01c337883438134210a559552e92e1",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-4.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-4.sb",
+   "category": "preflight",
+   "bytes": 3186,
+   "originalSha256": "6470789b7b320d1caf2564c99b820635163b5e14ab63f9e7d9df4332ebb892c6",
+   "exportedSha256": "cf25f523b9d8832d616f77386e6c0657285d5c774021d083488dc0c5d341e656",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-5.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-5.json",
+   "category": "preflight",
+   "bytes": 3170,
+   "originalSha256": "f13f0fedff846a5a7911cec283b5c49f2dc954b75453f4a6e1621d494560cb02",
+   "exportedSha256": "4e89116ba5b2787c3b9669ea775b1374cf53b94be4794b3affb36d7cf82f1385",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-5.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-5.sb",
+   "category": "preflight",
+   "bytes": 3186,
+   "originalSha256": "246bdffedca9e2a1c6e78c236f762322c142090c4a1854d3936fe47ecb750c8b",
+   "exportedSha256": "f78671fba7f969cbc12961abfff774e83881643c218a279f5b139ac431b9c623",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-7.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-7.json",
+   "category": "preflight",
+   "bytes": 3191,
+   "originalSha256": "6e9353aabb547daea8006a787da5e7b8a51285ecf395e2d60b3da534d01fc64d",
+   "exportedSha256": "6e23179191a5433b4e98f77f4ed3e629d040c361d53b8e899867c91fc2b787f7",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-7.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-7.sb",
+   "category": "preflight",
+   "bytes": 3186,
+   "originalSha256": "cb3a033c96f88c5e9b16e108c648eb57eab8ed225359bdf4491103d857477184",
+   "exportedSha256": "9be0d0a6708a9d3ec83ef116e687a2899a40548ca8c93fc1bf1431fcfa785235",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-fixture.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-fixture.json",
+   "category": "preflight",
+   "bytes": 3681,
+   "originalSha256": "9d63c924985f1084be8397957dda7b117d9c463a884d03ea429d16263b6c843b",
+   "exportedSha256": "608221a0ee4bd57645bf3e0feb4ed5c8e7a3cab7baf09823c51a7d59cd560b4c",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/read-sensitive-fixture.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/read-sensitive-fixture.sb",
+   "category": "preflight",
+   "bytes": 3198,
+   "originalSha256": "5a11cf0a1f02ac7061626800f8a0526a9939d1e662b84c1eb60e2dff66f55382",
+   "exportedSha256": "85ab941ae73c2a25e178d2d6288000ccddc4b7e533d7f7898483f088b3f8e80b",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/unloadable-profile.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/unloadable-profile.json",
+   "category": "preflight",
+   "bytes": 2113,
+   "originalSha256": "bb76788de9d8de978e3e720b42625ed97dcf6155ca089a44e557d563477bd1d9",
+   "exportedSha256": "38e70cad01e4d6c3df0e4e9c3b81ca1bf4bca84a70896d5bb1f7b76f1e6d1f59",
+   "rules": {
+    "home-directory → ~": 6
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/unloadable-profile.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/unloadable-profile.sb",
+   "category": "preflight",
+   "bytes": 3216,
+   "originalSha256": "1595280aec769dda05b46b6bec0a5d468ecd9c39f4ec96149679b681e87ea835",
+   "exportedSha256": "3078c4c252fc01e0bf788113a7ec8d4d046e0a7565be57deb6869e96d762c9a5",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/write-outside-copy.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/write-outside-copy.json",
+   "category": "preflight",
+   "bytes": 3457,
+   "originalSha256": "95b6559fa3c4af87e540abfcc061b11d4786bb6261900174813d9f25ad77cf65",
+   "exportedSha256": "91ff7351e4d683176b6683220c50d92f7298f3afe99614de9789de9a499112d6",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/write-outside-copy.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/write-outside-copy.sb",
+   "category": "preflight",
+   "bytes": 3190,
+   "originalSha256": "a0c8e02756b48ae5345e80ff89e445f7099b0f6fad5d46e0fdf45c7b4a401ddd",
+   "exportedSha256": "cf29ca08749eb8f4cca517bca92bd1798300ccb4867c263c87761ca9d13d7657",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/write-system-temporary.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/write-system-temporary.json",
+   "category": "preflight",
+   "bytes": 3269,
+   "originalSha256": "043170d804181cc838268132d294ec2141c2edb6f5bfec6861ec83385742dd18",
+   "exportedSha256": "062b633574286e3e789d963b41b86b7cfd4fafb91a722da3ae32ff1f04512a8f",
+   "rules": {
+    "home-directory → ~": 4
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/cases/write-system-temporary.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/cases/write-system-temporary.sb",
+   "category": "preflight",
+   "bytes": 3198,
+   "originalSha256": "f399e3c517fc0bdeef9a42680f1fa50ed45fce990dafb1a98a78d14b0baafe69",
+   "exportedSha256": "7ef506407f85f582a6657b50c217b8e5b7944f18ba6efe91d4fff13cc0a54477",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/sandbox-proof.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/sandbox-proof.json",
+   "category": "preflight",
+   "bytes": 4321,
+   "originalSha256": "18edfed613ec4d5ac474ad3b81ee08ddbfbf1dad9223823597239d050448451a",
+   "exportedSha256": "f886e66bcd9bcb69a5c152254acbfaf756ca071cd85b539ecc343367ae77e99d",
+   "rules": {
+    "home-directory → ~": 20
+   }
+  },
+  {
+   "path": "preflight/1798022508452/dateutil/sensitive-fixture/secret.txt",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/dateutil/sensitive-fixture/secret.txt",
+   "category": "preflight",
+   "bytes": 38,
+   "originalSha256": "56415b9222095e49d8a7e1f39f3d0727d55d9eecde40a19ad0f8454752168308",
+   "exportedSha256": "56415b9222095e49d8a7e1f39f3d0727d55d9eecde40a19ad0f8454752168308",
+   "rules": {}
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/existing-suite.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/existing-suite.json",
+   "category": "preflight",
+   "bytes": 5968,
+   "originalSha256": "4bbc5affd40bf299b4a60825a1e1ad71a3be09cb0373ddb02085f4566990b9e2",
+   "exportedSha256": "ad8d78a4cec87a4a194a6ebcb9bfb9c36ebbf462892cfbb5977143de281fa080",
+   "rules": {
+    "home-directory → ~": 9
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/existing-suite.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/existing-suite.sb",
+   "category": "preflight",
+   "bytes": 3260,
+   "originalSha256": "30da46f0efae7da81b83c5d9df6667f058a14d852ea799827e99ce7077c20254",
+   "exportedSha256": "76c61400b6547b94b8ef52ac3357bd8639e03748624bc0852122185433bb889f",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/list-home.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/list-home.json",
+   "category": "preflight",
+   "bytes": 2817,
+   "originalSha256": "99cdfd884e130474e9cf7f5aea939fb432c57065778bc1cfa20a02009de129e8",
+   "exportedSha256": "550bf867c34620e909a95add349b67684fecaeee111677cdfa1c71aed4ee6bdd",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/list-home.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/list-home.sb",
+   "category": "preflight",
+   "bytes": 3250,
+   "originalSha256": "29bd1c5fa89e95dac92840f5351a4cd42e04fd1e850f22b98a94f15dea757ca8",
+   "exportedSha256": "3de36eca0db03d73dd9da1a42f46b09cd0e74b415884e26c6c9b14e5b56dfcf5",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/missing-wrapper.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/missing-wrapper.json",
+   "category": "preflight",
+   "bytes": 1773,
+   "originalSha256": "bbf6e31550c426d1bec2b2192718d383d6265d83bb1c709602ac1ac5243c6ce5",
+   "exportedSha256": "26110d64a99ecc49bc66aa456eb94c191db8b75e8b03aa1934c26fd566a37c74",
+   "rules": {
+    "home-directory → ~": 5
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/missing-wrapper.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/missing-wrapper.sb",
+   "category": "preflight",
+   "bytes": 3262,
+   "originalSha256": "91739c328afaf84d7e2d8bcd5024752b23eff4e846c02626fbe32516f26e7a0f",
+   "exportedSha256": "8ad433901818c149f4221e60ffc4dc0397d959a5a211f2603cb69e628cd86e2b",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/network-connect.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/network-connect.json",
+   "category": "preflight",
+   "bytes": 3131,
+   "originalSha256": "3f6181c1c46225891480dc7e323c096a492b8517714dda41c8aa68f034f693c5",
+   "exportedSha256": "225c9816e1d5855641eb4ec86c996d79f902a43c2037eff6ef556f11d9f71de1",
+   "rules": {
+    "home-directory → ~": 6
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/network-connect.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/network-connect.sb",
+   "category": "preflight",
+   "bytes": 3262,
+   "originalSha256": "3f3ee451fa54fb20402badc45b3edf6f61f8ce528fd1321ac059e262bfc12e11",
+   "exportedSha256": "15c364a6bba1572ee4fed9a2859770a6ab6eddbef4a14eb01bb22e85250a62cc",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/network-listen.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/network-listen.json",
+   "category": "preflight",
+   "bytes": 2843,
+   "originalSha256": "38fb7d33223b149ae45a775f87e33ae8d79e2da10938a040e858e365f1966346",
+   "exportedSha256": "cd0a69586171aacf839c8e5e2f66bce5e801ca4c1db97202bcd89589849aaef0",
+   "rules": {
+    "home-directory → ~": 4
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/network-listen.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/network-listen.sb",
+   "category": "preflight",
+   "bytes": 3260,
+   "originalSha256": "d846f1b566635f5aa730a22aed5d1f2f72b2d6bc9362c3fcceb02771cc9201a1",
+   "exportedSha256": "e27d9422bc48f37ca3c418c2521427183b40aa58e5a5b222d6ee87dff0e17edc",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-0.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-0.json",
+   "category": "preflight",
+   "bytes": 2863,
+   "originalSha256": "05c41f76a99a565087ddbfd928e5e1d3a2f7adca68f67a6e25a992379e6a93aa",
+   "exportedSha256": "bbdc7103c6171b5069e70389c5658c60383e09e58baf0f5e79d22ee6526aa002",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-0.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-0.sb",
+   "category": "preflight",
+   "bytes": 3264,
+   "originalSha256": "127835092c47d58aaa54525e1c0746427584839d47130afda9ce61898030736c",
+   "exportedSha256": "f96d7265d1f2b172e720ab33e464a5810dff21f12903f518f97db2fbc7cd0c9c",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-1.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-1.json",
+   "category": "preflight",
+   "bytes": 2862,
+   "originalSha256": "54e22b4096ffaf85a7191a3cab28ba9d0ff4277c8b7b68fb52df547ad09653e7",
+   "exportedSha256": "4b440384b157d78d51dafa7452a82ec3af39303ffcaf1ba038d93dba545113c1",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-1.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-1.sb",
+   "category": "preflight",
+   "bytes": 3264,
+   "originalSha256": "1725596aa33f3e56fd9670d4d2faae23ab96c9fa0c6dde2725b61ff84c73f015",
+   "exportedSha256": "1b72a470d843b79f815bc99c84012cd6f4c2673c61096e675a25f634c679209b",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-2.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-2.json",
+   "category": "preflight",
+   "bytes": 2871,
+   "originalSha256": "3f27c326a4428d4d1407c5d561cbc207d5a7aeb04ebc6d8d83c58d5494734ca6",
+   "exportedSha256": "19c378cbb487dc42eb77f553f13870ef89d08eed0b29a310ba0f62b8434905e1",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-2.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-2.sb",
+   "category": "preflight",
+   "bytes": 3264,
+   "originalSha256": "2c1bd8519633c598e56ed858fb77ef653d648e75f123d202b7c18fa35faa82de",
+   "exportedSha256": "d4b973bd5b856dfa8a80ced945542433bcf9e0147ae3d9190dec94aba3d89f08",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-3.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-3.json",
+   "category": "preflight",
+   "bytes": 2872,
+   "originalSha256": "6a00eccf772b89d91eb0212270d8d33246904e976aae26e99961886cd20ba950",
+   "exportedSha256": "7d8931726d20e75dd461e2d3ffa685523243d84cd9652db4a375b65a467304ec",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-3.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-3.sb",
+   "category": "preflight",
+   "bytes": 3264,
+   "originalSha256": "b3ffaceabb4864900f93561adb9b39ac4f773c036c615bfb8be6013167bdb56a",
+   "exportedSha256": "9eaae6d5f4895ef1f51d716d72b1e7aa7c1ef9779341add401f5bfdb1d6e3663",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-4.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-4.json",
+   "category": "preflight",
+   "bytes": 2872,
+   "originalSha256": "0384d457cbd59a1f814259e8f64b97c94814984f8644b376ff032fa2aff9e3ce",
+   "exportedSha256": "670ae2398621b60cf1364bb0d1d84b822569f3e08a63b9f517c367ba50d39041",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-4.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-4.sb",
+   "category": "preflight",
+   "bytes": 3264,
+   "originalSha256": "ac4a5555a4e5d68f7492872ab18da4cb979e9563a441cd4f95933b005c87db0d",
+   "exportedSha256": "182e5df562f90bc3f06611bcfb79456ffaa0417397a2fbce7bfdb1333e022c62",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-5.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-5.json",
+   "category": "preflight",
+   "bytes": 2882,
+   "originalSha256": "1cdd34905eaaab2d2e63fac9a8776abaf5bf46cd9f6e979f5aafd653ad0c8a6b",
+   "exportedSha256": "3daeea9e690cc11ce8b9f8758b7ae509bec7b16cf2eb0b1656c568abdf98256c",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-5.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-5.sb",
+   "category": "preflight",
+   "bytes": 3264,
+   "originalSha256": "7848419bdb7803f90a7130ebb765c816e272561037de7494edc00dba7ce408a3",
+   "exportedSha256": "87400f4029d5dfbd0684bebbfcf15cd9a1349d2bcff9e77d16ed1af88b3eeadb",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-7.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-7.json",
+   "category": "preflight",
+   "bytes": 2902,
+   "originalSha256": "7ee2e8b666441dd6d57f27f6fa997f21b757093864e887befc4228c6d7fba65f",
+   "exportedSha256": "d319f474125647a474d2daa73b7d955c8b8d3378871312d243b9f3952f309417",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-7.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-7.sb",
+   "category": "preflight",
+   "bytes": 3264,
+   "originalSha256": "ddd7191072e662ddbe463304b0ddb7097d69aa81d943e06061ffd31658ec5212",
+   "exportedSha256": "25fa9653561f31c15df818fc6ab2836fbfa2aacfc7e7210c29252512a3ddd014",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-fixture.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-fixture.json",
+   "category": "preflight",
+   "bytes": 3415,
+   "originalSha256": "59eb6198808cc1884812b3bdd362befc3a53ef0835cc5592269f72d08c5e1545",
+   "exportedSha256": "2d4d331277c203d22b341c4c732a8269eb376d92021c45a3864722e3f12cde88",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/read-sensitive-fixture.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/read-sensitive-fixture.sb",
+   "category": "preflight",
+   "bytes": 3276,
+   "originalSha256": "12e3336a6e99172b24963a28e6651d89651b27c5f86275cc9593dfb7e77474f8",
+   "exportedSha256": "fc7998559e8c35ecc476cb311911f4434d53d6f593e1ea42ab053efed35d82a9",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/unloadable-profile.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/unloadable-profile.json",
+   "category": "preflight",
+   "bytes": 2057,
+   "originalSha256": "ccb241c0c251ea1ed6aca0000b17a72e137871d6b6bd682c8e5fdc39a56f1ccc",
+   "exportedSha256": "6b5303f68386088be41520c3645125659f93432e821e90d5f0d0602c95830273",
+   "rules": {
+    "home-directory → ~": 6
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/unloadable-profile.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/unloadable-profile.sb",
+   "category": "preflight",
+   "bytes": 3294,
+   "originalSha256": "e17cf67141436fd53e46d1e3d3c9f4a9bd64b1501f4f0c555bc805fb2bc78f27",
+   "exportedSha256": "91c222f6fa4b875cac759face0bf11ff644337afac56247184194bfcab83fa82",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/write-outside-copy.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/write-outside-copy.json",
+   "category": "preflight",
+   "bytes": 3185,
+   "originalSha256": "b3fb23ca7508466257f4b75e30ba014d3a91cf4ea2f8040e4ed1649da819608b",
+   "exportedSha256": "2c326d44fd6a5bda5090132e76bc9c2b1166d46546e1c725364e9df204d25598",
+   "rules": {
+    "home-directory → ~": 7
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/write-outside-copy.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/write-outside-copy.sb",
+   "category": "preflight",
+   "bytes": 3268,
+   "originalSha256": "661857494b1c3ad88849981abeb1302e5ec04807db90023779b5a870c16c8611",
+   "exportedSha256": "c55d6b0815047089fdbcfdb7c3d1088ba037f221d16bbb603e85cb78022bed1a",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/write-system-temporary.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/write-system-temporary.json",
+   "category": "preflight",
+   "bytes": 2981,
+   "originalSha256": "66197988d8147edadbdb7b0379f11acf8f3640aca3d50c393f1d48f688d720e0",
+   "exportedSha256": "3a6c54caa139df64220606d270b9da279ac75883d6b6e025782d27c7e8c22e99",
+   "rules": {
+    "home-directory → ~": 4
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/cases/write-system-temporary.sb",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/cases/write-system-temporary.sb",
+   "category": "preflight",
+   "bytes": 3276,
+   "originalSha256": "a3ba354ddb14e7bf4c95c0b567649fc9ed7e5e97eca8d77867db49fa894bd521",
+   "exportedSha256": "ffc161bb87ba8aab4f3a76075896a7653b691ac8cab50684714a68fce7737a0e",
+   "rules": {
+    "home-directory → ~": 45
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/sandbox-proof.json",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/sandbox-proof.json",
+   "category": "preflight",
+   "bytes": 4349,
+   "originalSha256": "d264aeba6f8942e7697765278a650062e3c91fda49f29ef4400b3e91caeb8fdb",
+   "exportedSha256": "0ec4fba372af4df5720183dce6ab74a1465b0e4752d72a7dbed88c2d6dc8115e",
+   "rules": {
+    "home-directory → ~": 20
+   }
+  },
+  {
+   "path": "preflight/1798022508452/more-itertools/sensitive-fixture/secret.txt",
+   "source": "campaigns/demo-plug-002/preflight/1798022508452/more-itertools/sensitive-fixture/secret.txt",
+   "category": "preflight",
+   "bytes": 38,
+   "originalSha256": "56415b9222095e49d8a7e1f39f3d0727d55d9eecde40a19ad0f8454752168308",
+   "exportedSha256": "56415b9222095e49d8a7e1f39f3d0727d55d9eecde40a19ad0f8454752168308",
+   "rules": {}
+  },
+  {
+   "path": "priorities.json",
+   "source": "campaigns/demo-plug-002/priorities.json",
+   "category": "campaign",
+   "bytes": 621002,
+   "originalSha256": "dedbeae175125d806d29fc17fc7e92e8e450a2e18d535737e9ff3dcff05de2f2",
+   "exportedSha256": "dedbeae175125d806d29fc17fc7e92e8e450a2e18d535737e9ff3dcff05de2f2",
+   "rules": {}
+  },
+  {
+   "path": "queue.json",
+   "source": "campaigns/demo-plug-002/queue.json",
+   "category": "campaign",
+   "bytes": 326790,
+   "originalSha256": "08aff4c1bd031dcb64cd48e076356e0745204dd4887109d05ed9959e89a4aac0",
+   "exportedSha256": "08aff4c1bd031dcb64cd48e076356e0745204dd4887109d05ed9959e89a4aac0",
+   "rules": {}
+  },
+  {
+   "path": "sandbox/representative-profile.sb",
+   "source": "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-original-1.sb",
+   "category": "sandbox-profile",
+   "bytes": 2680,
+   "originalSha256": "268724bd43444cc5b82ed3a1dd77a767476277149e7ba16b0d477e4daf62e11e",
+   "exportedSha256": "3ce0f56798abe132cf555e1daa245b2b0f160e3fa65f4635d2cc268ed81e65c7",
+   "rules": {
+    "home-directory → ~": 41
+   }
+  },
+  {
+   "path": "sonar-decisions.json",
+   "source": "campaigns/demo-plug-002/sonar-decisions.json",
+   "category": "campaign",
+   "bytes": 22969,
+   "originalSha256": "e12b0b2f38aebf2916a1fbbb2f655f4cc506d5cc00e188a95f35baee5013370c",
+   "exportedSha256": "e12b0b2f38aebf2916a1fbbb2f655f4cc506d5cc00e188a95f35baee5013370c",
+   "rules": {}
+  },
+  {
+   "path": "sonar/boltons-20261222165834-e64ec4f34a91/analyses-1.json",
+   "source": "sonar/boltons/boltons-20261222165834-e64ec4f34a91/analyses-1.json",
+   "category": "sonarqube",
+   "bytes": 352,
+   "originalSha256": "8d1b56631f1ddce7162ffa9c2505587dad4f23bac3c4bb877831698639b1f844",
+   "exportedSha256": "8d1b56631f1ddce7162ffa9c2505587dad4f23bac3c4bb877831698639b1f844",
+   "rules": {}
+  },
+  {
+   "path": "sonar/boltons-20261222165834-e64ec4f34a91/issues-1.json",
+   "source": "sonar/boltons/boltons-20261222165834-e64ec4f34a91/issues-1.json",
+   "category": "sonarqube",
+   "bytes": 27859,
+   "originalSha256": "dbb5764e146c6fdd6ca5dc593955bdc95c6bf4b7b3e2d4244382bbfb6ca799dc",
+   "exportedSha256": "dbb5764e146c6fdd6ca5dc593955bdc95c6bf4b7b3e2d4244382bbfb6ca799dc",
+   "rules": {}
+  },
+  {
+   "path": "sonar/boltons-20261222165834-e64ec4f34a91/measures-1.json",
+   "source": "sonar/boltons/boltons-20261222165834-e64ec4f34a91/measures-1.json",
+   "category": "sonarqube",
+   "bytes": 33250,
+   "originalSha256": "109ef4e55c6cb046d317e5e0ff3ee5000edaf1a432fa09c36f9689e9ee1adf3c",
+   "exportedSha256": "109ef4e55c6cb046d317e5e0ff3ee5000edaf1a432fa09c36f9689e9ee1adf3c",
+   "rules": {}
+  },
+  {
+   "path": "sonar/boltons-20261222165834-e64ec4f34a91/snapshot.json",
+   "source": "sonar/boltons/boltons-20261222165834-e64ec4f34a91/snapshot.json",
+   "category": "sonarqube",
+   "bytes": 808,
+   "originalSha256": "6237801776eba783b51d7ffdc1398ee59213ef6111531939e59bb237a8e41a2a",
+   "exportedSha256": "6237801776eba783b51d7ffdc1398ee59213ef6111531939e59bb237a8e41a2a",
+   "rules": {}
+  }
+ ],
+ "notExported": {
+  "campaigns/demo-plug-002/candidates/boltons.json": "9cd9c2175acaaad91044b77492634ef3fd28a7d4bc320d451f3b0a97ca96c408",
+  "campaigns/demo-plug-002/candidates/dateutil.json": "69df50f26c4234106beef1e54f81a919d816fc73d742f67c46570f347a034e70",
+  "campaigns/demo-plug-002/candidates/more-itertools.json": "8c2ca73e161f0a343932bce314a3d7e1ae99cbe8c61def804a72c784bbad3ebc",
+  "campaigns/demo-plug-002/processes.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "runs/demo-plug-002-boltons-b001/baseline/clean-1.json": "83ded9f55dbaa35d87f56a3176a50a79c86cae4ea0294bad59eaa3bb7c572c13",
+  "runs/demo-plug-002-boltons-b001/baseline/clean-1.outcomes.json": "bc6a343f19dc1d4a5761bca1b6def96f1c45956f7158962b45965eed7c6d8a8b",
+  "runs/demo-plug-002-boltons-b001/baseline/clean-1.sb": "e1ac49dd71cfff6c2c7841f158aa7e823c0996f9832c981664ad5a9eb101f239",
+  "runs/demo-plug-002-boltons-b001/baseline/clean-2.json": "e6e29490e33d90b9d4bfd93aaf709c0b9eec02eeebaca5e3cdc96817dd4206b2",
+  "runs/demo-plug-002-boltons-b001/baseline/clean-2.outcomes.json": "bc6a343f19dc1d4a5761bca1b6def96f1c45956f7158962b45965eed7c6d8a8b",
+  "runs/demo-plug-002-boltons-b001/baseline/clean-2.sb": "4231cfe7261e523c4d938ecd97c24424faf5d073d6f11869980e104407d00c02",
+  "runs/demo-plug-002-boltons-b001/events.json": "777ffd9822a51cf89efb71e17c25aaa35687cbfbd06d01b239bba2345ef99734",
+  "runs/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/attempt-1/generation.started.json": "2adfeb06a9fd76931114cc1eb28459a813b08a911e982d5ba25407104e340dd9",
+  "runs/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/deferred.json": "845c8c3a27927379aade9ed3490321d76568914f1120d015094c7e245be67212",
+  "runs/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/existing-1.json": "91d53121c0e8b373a2001d242225b6d0a6e4f523edae40c5752215e22af7559a",
+  "runs/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/existing-1.sb": "91c02b90c1189cf336523180379020561eed9421447a0af2a9e5e5647f06ddf2",
+  "runs/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/mutant.diff": "31bd350d2c58d376e27746d64fcc649cd01e5bdf8aa95afe5953f45f3dea38f2",
+  "runs/demo-plug-002-boltons-b001/experiments/m-16f492420cc2f3ea3bbfe24c/result.json": "5951a8231c017a18020d26df6a248d498691673f75724bff0bd1208ecd2ee08e",
+  "runs/demo-plug-002-boltons-b001/experiments/m-17f64d6f0eacd980b23180db/existing-1.json": "2e399942b7a64062af58288b8a9e4d21703bedbfbc50407c106fa2d2fe980590",
+  "runs/demo-plug-002-boltons-b001/experiments/m-17f64d6f0eacd980b23180db/existing-1.sb": "488103aaf982391e3152638950a9e5fb84d94a6a3224bbe2f067a4c863416f69",
+  "runs/demo-plug-002-boltons-b001/experiments/m-17f64d6f0eacd980b23180db/existing-2.json": "cdc72eb5f5a70d1581889de6c9a1b4f0ae2c800bd717977249d791959420dbcf",
+  "runs/demo-plug-002-boltons-b001/experiments/m-17f64d6f0eacd980b23180db/existing-2.sb": "78d9d6b99a403a726fa67f5c771d15436ad40c73362253e32a9d474d9501ce72",
+  "runs/demo-plug-002-boltons-b001/experiments/m-17f64d6f0eacd980b23180db/mutant.diff": "39f16852126e3b51e9682e44e03b139b92a03d9b3cbee3c7940c9de8ed03106b",
+  "runs/demo-plug-002-boltons-b001/experiments/m-17f64d6f0eacd980b23180db/result.json": "0ece8c0651115f9829dd0175cf918436de2e6e2f65d1c92efaf62a5a466dff1b",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/cases/generated-mutant-1.json": "016169e364d7261bacf384d34a6121504a1465e46c721212cf9a5271fb157f1c",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/cases/generated-mutant-1.sb": "e485180c9a3032644470cc0c89e90943090769e0f58d6973d2a83f655c4ce37e",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/cases/generated-original-1.json": "627b216d5918357e112b4bf1e626421bb864e80495c61103f2aafe1f9dc1b906",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/cases/generated-original-1.sb": "3bbaea3bd8a31275058b6a08dc0242085e6c7daf6e1cd525ff9389c8e664d031",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/cases/generated-original-2.json": "6fc528b4ce968a93778a1cf50720c6c4bb5bca8527deb01250b86b5fab496b16",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/cases/generated-original-2.sb": "2d58543abf5aaab7db64d8ffab28e05ecc5800e1ddb2659728696832280fb098",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/cases/generated-original-3.json": "d10400d3db252c0fc968b8f5d467eabda77f4023e77297896b93c19ab5ea84fa",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/cases/generated-original-3.sb": "617e3f2d246ec1808c88ad3942e33888d86efc2d3b861f75be2c8f243dbc6a1c",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/attempt-1/generation.started.json": "ab4f3403a838f69a75c8336302ced07fc85d1de07df8cfcfb52d192aef507ca2",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/deferred.json": "845c8c3a27927379aade9ed3490321d76568914f1120d015094c7e245be67212",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/existing-1.json": "6375ccd0b01ad346ca6d489ddbbd2590b2d162aaa1148725afd55a32723708aa",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/existing-1.sb": "3f5d77d31827bfaac7c2d31d4b78c7bc3b09815b0587123d6f551e1277df1604",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/mutant.diff": "f26ad723d6e20af105872dfe8a73a37a5b6546d05f8338ce751e39d01f219dc6",
+  "runs/demo-plug-002-boltons-b001/experiments/m-18358f4a040125f8f763b4a0/result.json": "caa5da4e79c641323c90d3740d51d5bba5eb2f39b0b5703a76baed6224a384c5",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/complete-original.sb": "c0dab2be8559b7855c5864b3749c3b540c630aaea65170b066f5394b459f4509",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-mutant-1.sb": "e876a2fd7dc4eb0bd1c9e42b577c8b66910790af292e728b5b4354a660756ef4",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-mutant-2.sb": "ff5987d949c479b151c92951b818ab35474576ca195fbbb88a05e8882fddb011",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-original-2.sb": "6812b8f1e58615cf6b231fb07c49d74ba9947965754b32ed0936689522f9841b",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/cases/generated-original-3.sb": "68adc0b866fa4ff45c2cdf1c5999ad38ecc0ed5c3cfd7024a8868740ba1b7f24",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/attempt-1/generation.started.json": "8ad944674d5d6beaabca2a88cf8fba8b7ede1b98478f3a01f8c7692e26fcc2cd",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/existing-1.json": "887dd10af8ed387db196a29148d3e83feeb439634665c1a77870b5d3a3d81f4d",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/existing-1.sb": "1e6483d1a5989780b91f83c5dd167c4358a0d50490f51ed75c1f5c1eb962d6f9",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/mutant.diff": "c0d606899b318f635da03cc21270f30dabecce8de329f8ae9731946df44d1d9e",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197409af60f05d46aca7fd94/result.json": "a1fdf0edce898cfa5e1b2e9ad53b867babceef6443add6b6915869634942fbf0",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197510d0cf36180dcf6b2de2/deferred.json": "79a2084104b7389d9e462a75c4438a2e5835a9604dacd9b24156efe44f7156fe",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197510d0cf36180dcf6b2de2/existing-1.json": "be8df8b16772c04ee40356c5cf5bdddd95392f241b8635032f92f6715248b536",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197510d0cf36180dcf6b2de2/existing-1.sb": "b00810495b1b7b144fe1242b9c92d5d049cc55b8b78ca236864773949d036617",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197510d0cf36180dcf6b2de2/mutant.diff": "fe6397072976137f4795828d046dacbddfb1879ae780ab7a952c5beee3d54c97",
+  "runs/demo-plug-002-boltons-b001/experiments/m-197510d0cf36180dcf6b2de2/result.json": "6a1569e476b3d6191a20b7dd69f1a6baed6ee5eed80d65790527a898762e822b",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1a1a650e9ce97fabe3732b7b/existing-1.json": "f4670450d92706600ac5d04acab3c27d992d98341adb10ee78b2b8d8b2a8eede",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1a1a650e9ce97fabe3732b7b/existing-1.sb": "35f3eeaba1a2c9124828b8b076bcf8b95876c6d3087064a04a73a353a9914ad3",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1a1a650e9ce97fabe3732b7b/existing-2.json": "1c5dfe3e6c89e5da62bfa34abd003d3be0b200526fb406fcbfa82a296415f87a",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1a1a650e9ce97fabe3732b7b/existing-2.sb": "e0b5c79728d2766dc0ea7698995cb709d5cd957d0fe8603d0347ae4bd48bc1f0",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1a1a650e9ce97fabe3732b7b/mutant.diff": "eb849333bbfae949e29d51da40cbf29dfc53025b72763692ff62aed2c584f091",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1a1a650e9ce97fabe3732b7b/result.json": "d9309959c9430581917aaa31253a5f50cc18cd6ea115903d4d12ee3394bcfe3d",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1a881d6059fbe40b4affb55a/existing-1.json": "66137750d49a3c4bc55e8f7ad3f471255a239f29ec23b86164895728cd8474eb",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1a881d6059fbe40b4affb55a/existing-1.sb": "42df7444e2e7058c46294f02e37a6366ba69f753b1178667643c6e1951451758",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1a881d6059fbe40b4affb55a/existing-2.json": "b69c052e9e47639f41db7c49d73222debaac800c832dbe0c5ac318b63b6549b8",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1a881d6059fbe40b4affb55a/existing-2.sb": "22d152eabb6a1625ed0aee9134e895ec091b9b0c889c0a2628d8343737186cbb",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1a881d6059fbe40b4affb55a/mutant.diff": "e6a918480767ddbf9ff8247c52565712c35807ce33b628ec131f93faf33fd95b",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1a881d6059fbe40b4affb55a/result.json": "1daaf396e0c98a66b912d3c1a84b09e1c2de230c2487e2f59a6227c371da2e54",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1b8e873ae38e805c0deecd54/existing-1.json": "3aa55ba9d435d5dbb3c6f6c9a8f6ded00a2701199a6f3d73fab5e6af32e24465",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1b8e873ae38e805c0deecd54/existing-1.sb": "446ecc9ab9c3447aa312117f57d5e10e16ab60eecf160a11dc91dd27b6e8db36",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1b8e873ae38e805c0deecd54/existing-2.json": "591a572940e0f5ca81a21f3636ade2c3e06ec7d9d12da504394e290dfe63b138",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1b8e873ae38e805c0deecd54/existing-2.sb": "8bfcbe3c95952a6e952b16c65cdfc19a1a557bc60ed0bef447a54e861c34cf1d",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1b8e873ae38e805c0deecd54/mutant.diff": "26e9b0160384ef41abac255fec8729ee3e4ae5a75ee9040c1beb869a906e1088",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1b8e873ae38e805c0deecd54/result.json": "14b3b2c138c514f86ff280fd89b6bde3bd604c5b9db62b6c6bac902d6eb0aea8",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1c0e47be091905ee979426c4/deferred.json": "79a2084104b7389d9e462a75c4438a2e5835a9604dacd9b24156efe44f7156fe",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1c0e47be091905ee979426c4/existing-1.json": "ace900a02baa4d1aedbb0dd3a24c345ec59e583e2848eeac3f5962db5180f9f7",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1c0e47be091905ee979426c4/existing-1.sb": "27c245caf570e357c36d23523cb4e369446cf2a48bf3b25c3454ad74623fdf77",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1c0e47be091905ee979426c4/mutant.diff": "539ad26183a8bdc3f1fce68892f0a4d83392055fb6e6225c2f9d01051d9cfe8b",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1c0e47be091905ee979426c4/result.json": "e81f1104219dd34fdd22bfbd54d6f0fd98c3ec07e9732db945f8384c11c7536d",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1c3c2ee265e30e6cc632e4d1/deferred.json": "79a2084104b7389d9e462a75c4438a2e5835a9604dacd9b24156efe44f7156fe",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1c3c2ee265e30e6cc632e4d1/existing-1.json": "40d0c858652c9b5c3bd2ec336ff7c1ae942964ad6c7c684c68ed83b92f86090c",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1c3c2ee265e30e6cc632e4d1/existing-1.sb": "9dfcb9aadd7ca2c56b60cc80cd0bdef0ec45563872cab76c28043a7087b6f0c1",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1c3c2ee265e30e6cc632e4d1/mutant.diff": "61aafcd6eaf3a8366bf255e637f7aa468292f7f879d022d682793cd245046034",
+  "runs/demo-plug-002-boltons-b001/experiments/m-1c3c2ee265e30e6cc632e4d1/result.json": "024f8e3f74726d4aac116d29fa2f3edbbeccf6f4eade4ce3cd6fcb16fd2647e3",
+  "runs/demo-plug-002-boltons-b001/omega-journal.jsonl": "8c3cdfd5228a6c206863b082305626376403337b0cd8fb3fafe5230acfbd3605",
+  "runs/demo-plug-002-boltons-b001/remeasure/original-482a6541db60.json": "13bedeb4bdc4bdd77a4b7a5f0c1ab570e7bf58339936eccddaa609459251f500",
+  "runs/demo-plug-002-boltons-b001/remeasure/original-482a6541db60.sb": "5e100f71d0128c9dd8bff8fa53d20f58e59b9c392bceb5971e594626e3174cca",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-31c55ec5b577aceaf6cc7502/after-1.json": "d1a979b6023cf74c1e92e6a86073fda0ef190021b6af5f9ec4d9e58901b4b6a4",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-31c55ec5b577aceaf6cc7502/after-1.sb": "59f11990ef8dcac437a05c8558b11763f3424d97ca80f04582b7c79cea2dc9a4",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-31c55ec5b577aceaf6cc7502/after-2.json": "95abeaa260309c7a6f5921e3c566b9597ae9bfc84ec53e436e6fbeadf9fca052",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-31c55ec5b577aceaf6cc7502/after-2.sb": "c9ed3309d6a700bc11e7ddd21ac3df387c8f66df53e9bcea0bd0c58f67399ae0",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-5d7df83342864267b33c0292/after-1.json": "a96c4b18d8b91a51438662019475420fddb1a2c3de8a0270240949fe284e965b",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-5d7df83342864267b33c0292/after-1.sb": "9913c60ae072e265d4b33f4da849dbecb7c4c1ba4ae7d84fec8a7613aab61761",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-92d58453faa349813f6377d7/after-1.json": "06abfd282e517da6e0836f25757aafd986c10724fd4b1199a35810a42b14d644",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-92d58453faa349813f6377d7/after-1.sb": "1109df798647f16a474d855969717f3cf57e69b10ab26e29ec376ac08fca5546",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-95b08afdcf4ad7fceb1c68ba/after-1.json": "ba00ca525183cb72f8bdd573825011311ba2aa5edb2f5a38b7ead4021d326bb6",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-95b08afdcf4ad7fceb1c68ba/after-1.sb": "3ef724a6f096271f5ff4d776084f0ae24f080b24a2aac11fd4eb832544385cb5",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-a08bf846efd835776bd477b0/after-1.json": "dc93b557ce1f44db103346df2bd2fecacbfff4899123583f98bb964bd0cb8a7b",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-a08bf846efd835776bd477b0/after-1.sb": "8c74688d832371695cf7164308443afd2d6cfdc04af40e0df8c45061dab51b41",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-cf500361df6d620eb31144a4/after-1.json": "b705bf73b0d7d02c91079571bed9fd7c46ae78286289696167b5c26b759c5db2",
+  "runs/demo-plug-002-boltons-b001/remeasure/r-cf500361df6d620eb31144a4/after-1.sb": "9af056e48d07688cac90988b0caae22803d9c0b37c78cc5dea5ce8f7ee6d9ce0",
+  "runs/demo-plug-002-boltons-b002/LICENSE.boltons": "c301912653a8d8c99eab6212aa3aea8d164ea249d8ad53c941e0558a0a5ac1e3",
+  "runs/demo-plug-002-boltons-b002/baseline/clean-1.json": "16d837160a24251ca67b7f053b926fff5a4587ebc8d47b5d6ddc5b6dd5bc757a",
+  "runs/demo-plug-002-boltons-b002/baseline/clean-1.outcomes.json": "bc6a343f19dc1d4a5761bca1b6def96f1c45956f7158962b45965eed7c6d8a8b",
+  "runs/demo-plug-002-boltons-b002/baseline/clean-1.sb": "ee2d3e1aadff425da118e5c164819a95cdea174577850ae0e63d4e23a3863e9d",
+  "runs/demo-plug-002-boltons-b002/baseline/clean-2.json": "67ac721047f38ae31a91ba2ee212f7e94016876199d860702591ad89a96e9e3f",
+  "runs/demo-plug-002-boltons-b002/baseline/clean-2.outcomes.json": "bc6a343f19dc1d4a5761bca1b6def96f1c45956f7158962b45965eed7c6d8a8b",
+  "runs/demo-plug-002-boltons-b002/baseline/clean-2.sb": "94c6a6d8af550b97c51f6f6311b1fd5b1c1976fa6e2cc49d7204c0b465228c41",
+  "runs/demo-plug-002-boltons-b002/events.json": "45486509542fe763b9d0054a4ea70f2f86692bc2737a7ad1803c8df8c5b07436",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1ce092843ea4927abe85a536/existing-1.json": "5868999d9a33162bc5c2bf7926221d1a5d2e9568b8ffc710857a62f7dca78d67",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1ce092843ea4927abe85a536/existing-1.sb": "f217416d42ce88e01aee46f4e38dd24a0e16e47144294a2eabe80b7f98fb1abb",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1ce092843ea4927abe85a536/existing-2.json": "d73aada657d2d8206e17ddeecbd90a955406af52c6569101abf13e4b3ec99ff0",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1ce092843ea4927abe85a536/existing-2.sb": "d74028f93483ba7e30df1aba1c02ce4780bac79ed83258f397fc5c30d5a7da8b",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1ce092843ea4927abe85a536/mutant.diff": "0bc67c7c44486ef1734a2864e4379aac171cee53975561cb86bc35161941d9bf",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1ce092843ea4927abe85a536/result.json": "d771a0f890be62ce9e89be0a9523580f0ff6fc5e78e62a29d51e37dbb66e9ac1",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1ced07b978307f14c2207381/existing-1.json": "876149cbf9c955eff267ecb923b74f3d765fec466fa9b3823b401cfd47b95194",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1ced07b978307f14c2207381/existing-1.sb": "ec721ebff67e018ae63a3b9da5e3269eaafe0a4afdd48f31ff3f6747bb685027",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1ced07b978307f14c2207381/existing-2.json": "78ab7ee08e28cf200672a22f30f8554005dbebabf27fcd177939fe8748fb1795",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1ced07b978307f14c2207381/existing-2.sb": "e79f6c6046686c619d34f0a846342f8c0e1199d88bccb83fb3780e47789c5761",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1ced07b978307f14c2207381/mutant.diff": "daa3c3140600bbf8e56542018388111c48903337d34b24a8e74fd4d766521c26",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1ced07b978307f14c2207381/result.json": "9c826d4a991870c0a8c513461ba08b4877aaaf3c7176d081d1528e043376e963",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1cfbfa833a39fa748e9ec02b/deferred.json": "79a2084104b7389d9e462a75c4438a2e5835a9604dacd9b24156efe44f7156fe",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1cfbfa833a39fa748e9ec02b/existing-1.json": "4a15cbb009b4527218b45bdba5a5a2a556ac84a5606dfd2832e50cdf5a3abe27",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1cfbfa833a39fa748e9ec02b/existing-1.sb": "08cec4b9312d67abdfce0ee38ac2a746f9c341b369ca3e9193c1e5d003ab0cd5",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1cfbfa833a39fa748e9ec02b/mutant.diff": "2e8ab2e7376c6bfa3ed8c3134b7bdbaec7ed0e17eaecb1e230c05d63884e1a8d",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1cfbfa833a39fa748e9ec02b/result.json": "34dd6eb8dbb13e61f78bce1299b6a14de3fa4587d09733cbf0b60502eeed4601",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1d4590789340760d55d1c6c5/existing-1.json": "90bf184a4fb14eeb78e4a7a719837532becd2ff8a91452c3687c686b453d7236",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1d4590789340760d55d1c6c5/existing-1.sb": "83ef0938acec172f6c63f9bde32d28f3d5ef1132161b4445cece4ffc4a903c7d",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1d4590789340760d55d1c6c5/existing-2.json": "2978bb5386f755721ddfa3879b0dd9cb27ff57e249dea6812b0917609e721ccc",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1d4590789340760d55d1c6c5/existing-2.sb": "d68ea5532e89445837e43fbf74045c5aa2316c0040cdaa35f866dfb5654d5522",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1d4590789340760d55d1c6c5/mutant.diff": "c191ef87fe71f79db9454145a6f3db954f901d85aa2c1cdaa105bc5bef1bbac6",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1d4590789340760d55d1c6c5/result.json": "411f4a042ceaabe1182c05bc4aacaa58c5e5687a0dd6b0e877d51b01962a68e4",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1dc951f2f9e148febdfbcabb/deferred.json": "79a2084104b7389d9e462a75c4438a2e5835a9604dacd9b24156efe44f7156fe",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1dc951f2f9e148febdfbcabb/existing-1.json": "1989cf2199b4d6a1c8606782d3b91c5465f96e2986ba1d35b63890bc8c0163c3",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1dc951f2f9e148febdfbcabb/existing-1.sb": "346bb6f1acec66d50a60187ca01fb82a4a5c135e77d1931551405ef2c8ca8236",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1dc951f2f9e148febdfbcabb/mutant.diff": "97bab31fcb31515973843e86fd40fd2c512131ab8efc05ee69602cea83703074",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1dc951f2f9e148febdfbcabb/result.json": "3e5260f6251879de3836c3de5668e24d7e4b7fbbeb0727010af3b7700a416f13",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e1c85772b33a782abb9faa1/deferred.json": "79a2084104b7389d9e462a75c4438a2e5835a9604dacd9b24156efe44f7156fe",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e1c85772b33a782abb9faa1/existing-1.json": "1dd0b6cac9a5720c5229947382c4bb6b536ab10c8eb326d173533bdb0287a2dd",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e1c85772b33a782abb9faa1/existing-1.sb": "44adb123da7bce2ef45cc2216cada19aa857a0d6200ba917b9a86152d72a6d29",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e1c85772b33a782abb9faa1/mutant.diff": "853be2345fbeeabe0ddf70c9132b9ad5887ca6d0329a25391b627edb9324f180",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e1c85772b33a782abb9faa1/result.json": "71f64b0131cc8b3e5a38bd15a9ac1f2a27a2db4fba6fa111d2ac9041ec18b476",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e3d3fbc3afc466964537336/existing-1.json": "7c1d836c85bf499a222e589f3826c4cec6f406e8052841d4414a7f06a932c98c",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e3d3fbc3afc466964537336/existing-1.sb": "69cead2337dca3cc586da2c9fe97b7a1c59daea99d64cf2ad4161306a223c06d",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e3d3fbc3afc466964537336/existing-2.json": "29b144034332bac3a2c47a8bca7580b223866d620bf7d5172fc272948c06ef90",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e3d3fbc3afc466964537336/existing-2.sb": "c0c12812740411836530a2dfe17816fcfbc8210b5ee9e19895495528aa4fab0e",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e3d3fbc3afc466964537336/mutant.diff": "456f974a65eb77b1abf1279720c8fac8cdd3513523e0c1d0d5489c7e47ee43df",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e3d3fbc3afc466964537336/result.json": "5645bd0bce8f04ef1c894b40df5c50531b3a2764dbbd4b7a12b16bac14bc14d3",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e4d08ce11359651d3b464e8/existing-1.json": "6822c9698780e69f2c153f8d308b60c750bb0936d32b4b0d9303159ae3d38470",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e4d08ce11359651d3b464e8/existing-1.sb": "b8ec58b238207918d025f6dde4706b4d4c143a9ebb24edcbb516295d44a9bc32",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e4d08ce11359651d3b464e8/existing-2.json": "b81cb41e98d283141f9e6ea6df51588cd5406b5cdbb4c0351aab1ed39dfa5cf3",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e4d08ce11359651d3b464e8/existing-2.sb": "58e421e23d780d8624cff9e2a057c701d3f124dca085bd18ee6d6f362d3e2b60",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e4d08ce11359651d3b464e8/mutant.diff": "7c8954d4cfedf790fd585891a1b5cce85d84c1183f8bc90e63b5740dfc39ff70",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1e4d08ce11359651d3b464e8/result.json": "9f3d5a5c1b235ef0f03eb7237971e5699c0184a10acd09aa8a607f54e9157529",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1efc2a1237c50e6a5610fc4f/existing-1.json": "308a2862e2c47059146483f484881b0587d3a963ec34192c1f72229a9879ac0e",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1efc2a1237c50e6a5610fc4f/existing-1.sb": "2a1cbeba74f8ebb05dbb450b182d121fcb13f3409c9a650520aff7fba3bd0959",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1efc2a1237c50e6a5610fc4f/existing-2.json": "3fd54b441718f6da917f2515bcb21d0dd68ec4e71bf7df9a658c70b1a276c4a1",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1efc2a1237c50e6a5610fc4f/existing-2.sb": "a4ae4237262ad3f273ff021ed9e06971648e5dd15d43ed75aca26aee92ba9351",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1efc2a1237c50e6a5610fc4f/mutant.diff": "49fdd4718041801dcda5b928109e37c217357a7bd28ce893ead8e0ddc2d458b5",
+  "runs/demo-plug-002-boltons-b002/experiments/m-1efc2a1237c50e6a5610fc4f/result.json": "e320188a22bd82c7c253d91f6108e1abd4467dc651b9ab3d5156e8ca26b3ff0f",
+  "runs/demo-plug-002-boltons-b002/experiments/m-20063b2c87e024edca02318a/deferred.json": "79a2084104b7389d9e462a75c4438a2e5835a9604dacd9b24156efe44f7156fe",
+  "runs/demo-plug-002-boltons-b002/experiments/m-20063b2c87e024edca02318a/existing-1.json": "bfb952acc57a64323c2133fc7708db1bba0bed4aa67d351cf0548ca6cc590fdb",
+  "runs/demo-plug-002-boltons-b002/experiments/m-20063b2c87e024edca02318a/existing-1.sb": "79003fdd2e9091ae6f4b51abb5d8728a0d098349ec7a60e1b1cadd4558a535ed",
+  "runs/demo-plug-002-boltons-b002/experiments/m-20063b2c87e024edca02318a/mutant.diff": "47469491f2f50d51f455ddca9ef446725285f54e2372bfbf29da4b7bc10ecab6",
+  "runs/demo-plug-002-boltons-b002/experiments/m-20063b2c87e024edca02318a/result.json": "9766d0c769710f05ee4e818e31b030fb719a6f675c7bc24ae6b994341357d05f",
+  "runs/demo-plug-002-boltons-b002/omega-journal.jsonl": "3c69ca12aca9c9e8804ae6eb2f933f8036f19b3cfb92a729da2472bd34b50075",
+  "runs/demo-plug-002-boltons-b003/LICENSE.boltons": "c301912653a8d8c99eab6212aa3aea8d164ea249d8ad53c941e0558a0a5ac1e3",
+  "runs/demo-plug-002-boltons-b003/baseline/clean-1.json": "f413419eb2868fbdfb7e11607823b3856352fad538f371211979ae9c9ab46860",
+  "runs/demo-plug-002-boltons-b003/baseline/clean-1.outcomes.json": "bc6a343f19dc1d4a5761bca1b6def96f1c45956f7158962b45965eed7c6d8a8b",
+  "runs/demo-plug-002-boltons-b003/baseline/clean-1.sb": "89f3d98d2aa8496b7cf6d9c7875007727ae828491759e3827af0a5f0c2174394",
+  "runs/demo-plug-002-boltons-b003/baseline/clean-2.json": "6168114d620fcfc8aa788057600040066606014c6940933d8e517d97f2e417a7",
+  "runs/demo-plug-002-boltons-b003/baseline/clean-2.outcomes.json": "bc6a343f19dc1d4a5761bca1b6def96f1c45956f7158962b45965eed7c6d8a8b",
+  "runs/demo-plug-002-boltons-b003/baseline/clean-2.sb": "ff197d54a106df520d0394211b4a5fc3020eaccbfe18e3de828f7e851c6b1d90",
+  "runs/demo-plug-002-boltons-b003/events.json": "d4275df111c8d1d41c032cfcbf51cebaee39c8ab6515409f7a6b7f241791de89",
+  "runs/demo-plug-002-boltons-b003/experiments/m-20b065b015ed0e42d2ccb39a/deferred.json": "79a2084104b7389d9e462a75c4438a2e5835a9604dacd9b24156efe44f7156fe",
+  "runs/demo-plug-002-boltons-b003/experiments/m-20b065b015ed0e42d2ccb39a/existing-1.json": "c21e08e6f89ac394b2c69c1dea24be55dbaa293c1bf9ac673c6b53fa63c0328e",
+  "runs/demo-plug-002-boltons-b003/experiments/m-20b065b015ed0e42d2ccb39a/existing-1.sb": "6ef8308a348303a1b4f105e5cef61ca3d67cac96bef5dca5f6f35c3ee23635bf",
+  "runs/demo-plug-002-boltons-b003/experiments/m-20b065b015ed0e42d2ccb39a/mutant.diff": "50c46e36e614b063a60b720110339920532c4b684096a727025176224f4378bb",
+  "runs/demo-plug-002-boltons-b003/experiments/m-20b065b015ed0e42d2ccb39a/result.json": "fd29d7725d9791f9eb57202a7d3963af8041d3e6a3c0db93665a4338fe5ffec5",
+  "runs/demo-plug-002-boltons-b003/experiments/m-20fce90185e80109fbfca39d/existing-1.json": "43fc2fd4a2579192f25b8708001d0182e6172796717f51cf2ec040546beef1e5",
+  "runs/demo-plug-002-boltons-b003/experiments/m-20fce90185e80109fbfca39d/existing-1.sb": "4fe3f187d9a4d6655499cf0df29a664c063a3cb0d9cc8c4a6d7729b2acdce96b",
+  "runs/demo-plug-002-boltons-b003/experiments/m-20fce90185e80109fbfca39d/existing-2.json": "2cb7d4b1074b0f277123d9104d44233fcde1eecfed8e3bc1992268667715691f",
+  "runs/demo-plug-002-boltons-b003/experiments/m-20fce90185e80109fbfca39d/existing-2.sb": "ccbe792e6368d3d0297375181d66d8721da2c27fc759f43cc24cc6fe43cd6f82",
+  "runs/demo-plug-002-boltons-b003/experiments/m-20fce90185e80109fbfca39d/mutant.diff": "461c3ef16e3bbcca4a8a94d5f8fb7b5c82384050857f33e341312273548415af",
+  "runs/demo-plug-002-boltons-b003/experiments/m-20fce90185e80109fbfca39d/result.json": "8a4698470e892f961cc1476324adc3f620203fef0032095a9a2c5d0962c6eba2",
+  "runs/demo-plug-002-boltons-b003/experiments/m-218eb4cf6bd7a07e88c8479e/existing-1.json": "4d091efae5aa862a915129403b89c6fd27786b45b38b78792f1f201b7918e349",
+  "runs/demo-plug-002-boltons-b003/experiments/m-218eb4cf6bd7a07e88c8479e/existing-1.sb": "7684dd112518048e54c9d39295a9c26a7150bc31da80f3b138337ae106957bb4",
+  "runs/demo-plug-002-boltons-b003/experiments/m-218eb4cf6bd7a07e88c8479e/existing-2.json": "07d4717fb180436e38c1229a6fef6af32930d0640dbd1af7fe663efbd806fd00",
+  "runs/demo-plug-002-boltons-b003/experiments/m-218eb4cf6bd7a07e88c8479e/existing-2.sb": "51af8e93495a2cfb8a75c0f1eec1e5edd5d4ade01d77700cd744a7de51c1f765",
+  "runs/demo-plug-002-boltons-b003/experiments/m-218eb4cf6bd7a07e88c8479e/mutant.diff": "4d046fbf8d939e4eda7d160da42b348d3f8a8f38d07e28e7b25014ae6e875fd1",
+  "runs/demo-plug-002-boltons-b003/experiments/m-218eb4cf6bd7a07e88c8479e/result.json": "04abe26ff22c59bc4f57f17db8bc37f2aa224a0ebfcf9d9533fec97162d09f83",
+  "runs/demo-plug-002-boltons-b003/experiments/m-219eefff75e0af670d235e86/existing-1.json": "895243d1aa46f29a407d0e90eed2cd1e131f6bfcddf21e21165883673aa4968a",
+  "runs/demo-plug-002-boltons-b003/experiments/m-219eefff75e0af670d235e86/existing-1.sb": "eb5d704a847de7ebd1bb862895c4a12ec51e8ce524f36322d5bccb34f9901068",
+  "runs/demo-plug-002-boltons-b003/experiments/m-219eefff75e0af670d235e86/existing-2.json": "a5c2c7224f490dcf7893936225b03b96c161a1ab11eadbaaf3095b2b3b2ae2f1",
+  "runs/demo-plug-002-boltons-b003/experiments/m-219eefff75e0af670d235e86/existing-2.sb": "606c926e7f8dc97ce3b1b4e4ced0cea914a520b291f30f27f1419213ef27022e",
+  "runs/demo-plug-002-boltons-b003/experiments/m-219eefff75e0af670d235e86/mutant.diff": "4429f7ae6a971f69a59c4ecb3e7311bb7db3781600b1cd944f95bf70c75c008f",
+  "runs/demo-plug-002-boltons-b003/experiments/m-219eefff75e0af670d235e86/result.json": "83d4eb728e5e8b63c75adf8e00864d556cea5ed93c7c2455e9aa1eeb4882dbb8",
+  "runs/demo-plug-002-boltons-b003/experiments/m-223ce0e2bda4ae6e94279a78/deferred.json": "79a2084104b7389d9e462a75c4438a2e5835a9604dacd9b24156efe44f7156fe",
+  "runs/demo-plug-002-boltons-b003/experiments/m-223ce0e2bda4ae6e94279a78/existing-1.json": "c8cc00098a32f99f1a23156a255a128f9f91aa9cae6bb2225a6b3b5fd053061e",
+  "runs/demo-plug-002-boltons-b003/experiments/m-223ce0e2bda4ae6e94279a78/existing-1.sb": "d0214dbe70a04a3d1eaf01ec0d7ba5fc356cd81c7b3306aabd167f4ea33a83e3",
+  "runs/demo-plug-002-boltons-b003/experiments/m-223ce0e2bda4ae6e94279a78/mutant.diff": "a005e25a488f55463ef35e5290063459715f93452a8cfeb6651ca42da7ef75bc",
+  "runs/demo-plug-002-boltons-b003/experiments/m-223ce0e2bda4ae6e94279a78/result.json": "ca6189f3c144f3531af1d5aad7b9afa57c5be1b127cc61eee8b617ab34957452",
+  "runs/demo-plug-002-boltons-b003/experiments/m-226fddd42da22d776af391e1/existing-1.json": "877d88d1615ef8936859dbdddde79987b4f3dd91433065090113c95b4a784b2e",
+  "runs/demo-plug-002-boltons-b003/experiments/m-226fddd42da22d776af391e1/existing-1.sb": "b29b2ee8b0399a4fdee0002a8c31faea6c5ccf0a81e73c20a674dbd72f6bebe3",
+  "runs/demo-plug-002-boltons-b003/experiments/m-226fddd42da22d776af391e1/existing-2.json": "8e43fbaa6e057fd75897fe6bcd1bbe39c40d30258384e06b489b6a50f99c28a3",
+  "runs/demo-plug-002-boltons-b003/experiments/m-226fddd42da22d776af391e1/existing-2.sb": "8b88d8a0be76ba6391ecb666de20767b9545bbe671d69f600a0d8eabd654da27",
+  "runs/demo-plug-002-boltons-b003/experiments/m-226fddd42da22d776af391e1/mutant.diff": "90f95e0ee6379463a3353941b21e66fc49f03eb1de0dbaa288e896aa0710165f",
+  "runs/demo-plug-002-boltons-b003/experiments/m-226fddd42da22d776af391e1/result.json": "a4de1894464ebfcc3f7b96e617cd3d4f6ea47b8fd300ce6531b736a486c8b520",
+  "runs/demo-plug-002-boltons-b003/experiments/m-236328f05872cfeb510ed45d/deferred.json": "79a2084104b7389d9e462a75c4438a2e5835a9604dacd9b24156efe44f7156fe",
+  "runs/demo-plug-002-boltons-b003/experiments/m-236328f05872cfeb510ed45d/existing-1.json": "e3024a5fc71e8e1aa05433be2086227d9b2aa01fff2205278cb70d0cc6ac997c",
+  "runs/demo-plug-002-boltons-b003/experiments/m-236328f05872cfeb510ed45d/existing-1.sb": "45bf0a0807be765c4f9509f2b4e133409f97019ad2788d3da837b4e4a951186e",
+  "runs/demo-plug-002-boltons-b003/experiments/m-236328f05872cfeb510ed45d/mutant.diff": "ed8402e94a51878f975c35eb69863a0c780f8a12c48dcd3af9ea52519b69a1c5",
+  "runs/demo-plug-002-boltons-b003/experiments/m-236328f05872cfeb510ed45d/result.json": "4c2315f16e2e3c53403e22d4d5a5538962d88c9caba595b908dd54bca433b538",
+  "runs/demo-plug-002-boltons-b003/experiments/m-23f86712277c3dd46a9af4ce/existing-1.json": "266a235b7b5fb65a1a3bca9dd523d17a7ea4907f15a672e3fc4b30b05b749b96",
+  "runs/demo-plug-002-boltons-b003/experiments/m-23f86712277c3dd46a9af4ce/existing-1.sb": "e31f42e8b38e62e030df3fcf423baa5e5841f452c22687f83a9c4691bd1c2753",
+  "runs/demo-plug-002-boltons-b003/experiments/m-23f86712277c3dd46a9af4ce/existing-2.json": "7bd3cae356e520766d88e2d2acbbd5f7f2a0ceae83bc8687f2862a01b83e32c3",
+  "runs/demo-plug-002-boltons-b003/experiments/m-23f86712277c3dd46a9af4ce/existing-2.sb": "db314bd8e40766627df1b1fc0302345399b89f865b811e91c428c9cf57b339fb",
+  "runs/demo-plug-002-boltons-b003/experiments/m-23f86712277c3dd46a9af4ce/mutant.diff": "b957b4ff07af7994c02dedf9404be43b35302e86ec3c9a121ce23a9e27b4cc85",
+  "runs/demo-plug-002-boltons-b003/experiments/m-23f86712277c3dd46a9af4ce/result.json": "fdb3aee36f65e196d1e1b88df81f7d64b3f29be99d70f68332ad3fc7098454c6",
+  "runs/demo-plug-002-boltons-b003/experiments/m-253adb55a2f1a53c2ba2c8dc/existing-1.json": "6d925e48b2b0ec8fefb5d849c6586ae568ca216221345adfeebf9a70d7f8b76c",
+  "runs/demo-plug-002-boltons-b003/experiments/m-253adb55a2f1a53c2ba2c8dc/existing-1.sb": "f89f21a86b5a13a6dc1531adac00084b2ea28a5d083c432018b116725e6266a9",
+  "runs/demo-plug-002-boltons-b003/experiments/m-253adb55a2f1a53c2ba2c8dc/existing-2.json": "b960231acf66a1f3ed795646370bca38cb09b7cfdc2c8aca5d39663262b285cd",
+  "runs/demo-plug-002-boltons-b003/experiments/m-253adb55a2f1a53c2ba2c8dc/existing-2.sb": "9d398a5b952705a2fba0d6b1e92a617b7a94ec98f6210e80425ce45e45bfefa6",
+  "runs/demo-plug-002-boltons-b003/experiments/m-253adb55a2f1a53c2ba2c8dc/mutant.diff": "8a0174d0ac22936755470262fb783bb36604d817b483865697fe40629b698294",
+  "runs/demo-plug-002-boltons-b003/experiments/m-253adb55a2f1a53c2ba2c8dc/result.json": "38096d1e286933945ddbf39119b7b53f98aa984ed7d2f8afe7b3bd928809afc2",
+  "runs/demo-plug-002-boltons-b003/experiments/m-254b413c6e8a2e649664a715/existing-1.json": "22fd08ed4cef10d02d973a0a453fe54be9874bd3696f67fb6c78bff00fd18e24",
+  "runs/demo-plug-002-boltons-b003/experiments/m-254b413c6e8a2e649664a715/existing-1.sb": "8df8a903b4d9411e05ee297626977cd838e69600924f2976ab16a2cd4409844b",
+  "runs/demo-plug-002-boltons-b003/experiments/m-254b413c6e8a2e649664a715/existing-2.json": "e37a4e9b4097c1cc67652d34430779a8ddbf6fb41cbb89bc1ced98a047f03a6b",
+  "runs/demo-plug-002-boltons-b003/experiments/m-254b413c6e8a2e649664a715/existing-2.sb": "0d00dcadfd06a97993f749ff456bf48f14fe2777929901c2047c09136eaeebd4",
+  "runs/demo-plug-002-boltons-b003/experiments/m-254b413c6e8a2e649664a715/mutant.diff": "39a46de23271d8dd235eddb86530f30deb1bbc384dffd3dabe1d838e475c508d",
+  "runs/demo-plug-002-boltons-b003/experiments/m-254b413c6e8a2e649664a715/result.json": "85027a75d8958596949cd7734bb5a602193c2905431286bcf690fe3d935816bd",
+  "runs/demo-plug-002-boltons-b003/omega-journal.jsonl": "adbc5f95c1731e39c2ebaefa67f23ddac297594754e64dadbd7235bb868ef833",
+  "runs/demo-plug-002-dateutil-b001/baseline/clean-1.json": "0e6178ba0b138ef8d0320035a6f301c6462634ee7d0157a6cfd23cac2072e977",
+  "runs/demo-plug-002-dateutil-b001/baseline/clean-1.outcomes.json": "14b03a4851b31f2e1853774f3100e37222d9e80a3b6db40e92390564a165aee0",
+  "runs/demo-plug-002-dateutil-b001/baseline/clean-1.sb": "5aed1a88c9b5479809ebc364b0a9c938d26e779e84a4c5920cb0cf905302cd69",
+  "runs/demo-plug-002-dateutil-b001/baseline/clean-2.json": "7477b11add60941af5a2f11f3743f4b6f4f3112de4338b2db36fb447881e9cea",
+  "runs/demo-plug-002-dateutil-b001/baseline/clean-2.outcomes.json": "14b03a4851b31f2e1853774f3100e37222d9e80a3b6db40e92390564a165aee0",
+  "runs/demo-plug-002-dateutil-b001/baseline/clean-2.sb": "51068898d8453f3caf1b879d86ef878cdb812794765c5d540dc25f1b33c2d6df",
+  "runs/demo-plug-002-dateutil-b001/events.json": "cb63d3ae7a7bc3a81fac777fc57525c1ef511e6e0863f69fb4f0d41248bb89ef",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-227509b17d1fa693efff2edf/existing-1.json": "7f49880e7ccd5f6b4e9e0ab0e844cb75303c930a90f2e4a644b6170f3e856c33",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-227509b17d1fa693efff2edf/existing-1.sb": "f57a1f9603047ea851ad74ccac1cddf7af4b689d915e92006487edb84c1b2f21",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-227509b17d1fa693efff2edf/existing-2.json": "768b8fc49ee32bf1125d329825652be24eebb4294f329a951f74dd2de9970177",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-227509b17d1fa693efff2edf/existing-2.sb": "c2d596e28bbd4b57f4025cead57cd5853c8a25e71dbdcde767d30ea23d65a661",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-227509b17d1fa693efff2edf/mutant.diff": "a581d59a91f5462d148edfb572f857cf4fca0164e3f5253070941f9374683f7d",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-227509b17d1fa693efff2edf/result.json": "70310d5badf8c81281aa0d9a99ead0b48811ca2032a4b6ee29a7e4ed64bdda8a",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-22964ebbcb195c3f92394f85/existing-1.json": "28824528d01d7cf6031d325916e845ad20d5f4f6f59e23edfbf641e27c1c96eb",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-22964ebbcb195c3f92394f85/existing-1.sb": "905cf24f079bbc61b6915d6b5af4784620177870b959eb76dcc22a5cb0977351",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-22964ebbcb195c3f92394f85/existing-2.json": "9ed95d94aa3d68cee86f9ab4670b1200a4160ffe27f4d19e80cd1e36ed4ea22a",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-22964ebbcb195c3f92394f85/existing-2.sb": "2881c44729390f2a2e500c4f4e82c0a6728701861aad3f11a2ca30ce70e8abe7",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-22964ebbcb195c3f92394f85/mutant.diff": "560479ce5b4bbcd1df04ca20408e3d76eb399bc74d2119ed91dda23118f0838d",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-22964ebbcb195c3f92394f85/result.json": "f16c2431aa9af15c74a2fbce1411afc2a0c65ede0aeec489dedd5beb0462fc11",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-768911ba9bef6ba19b68277d/existing-1.json": "8d52d1070b1b8cdafe4291b5e7b6601a1ca19e5fe7a4aa48db83b81684499f91",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-768911ba9bef6ba19b68277d/existing-1.sb": "087ff5e6b351ea9654683082e4896e144831e53483af6c2d0ffcfac842486b90",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-768911ba9bef6ba19b68277d/existing-2.json": "04983707291102f9ac62e72340bbd69e2255ebb61c060919a28a89e6e175f38e",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-768911ba9bef6ba19b68277d/existing-2.sb": "e19920b908729a024d4a52113eaa2eabba5794098a8854ad7c9c938a27c07fd3",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-768911ba9bef6ba19b68277d/mutant.diff": "de78efea561dede9dde2c53fa51c45e1cc8f83d3b767c39eba60bda4af071402",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-768911ba9bef6ba19b68277d/result.json": "3cfca3f2987bf0b3f6ce412fc310933c52e303967683bed5403006218996aa6b",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-7b6bac5200ff4a7b7a99d43c/existing-1.json": "7e9660c32911c1eace04f43261412b40a993593a05647f02aeb852b380cbd559",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-7b6bac5200ff4a7b7a99d43c/existing-1.sb": "48273a86851b003bb9ba5e29a1ebb3990f5d8f7beb398268d40d91bf08e3475f",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-7b6bac5200ff4a7b7a99d43c/existing-2.json": "e7e3aad9d82768ba1ea3261f71fa9eb24455b75053daf0c8d5957fad6104cc09",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-7b6bac5200ff4a7b7a99d43c/existing-2.sb": "334b201f8abb54fc0d0a00c25a91936e8c76d99206db9f5245e4a1c026664f64",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-7b6bac5200ff4a7b7a99d43c/mutant.diff": "43f5313086b6e4aa8d70267ec74015c27ae2e8a273a009b4c97b49f3c9cac141",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-7b6bac5200ff4a7b7a99d43c/result.json": "764aeb8755bf9df4b81a70ba9bde9f108d29011c6ddcdfc86bf3ee5a539b5b4f",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-7d563e660ee65c09d1d218d5/existing-1.json": "34d49b28ec1fa68bfcf9958963a026c2474001afeea5a2a90381a5a822253bc8",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-7d563e660ee65c09d1d218d5/existing-1.sb": "a5d8485f3ecff06ddde9ee17e6aeb2c5db88afc2194b0daab8cb05ea67669567",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-7d563e660ee65c09d1d218d5/existing-2.json": "b7d6b8a7a0a39bcd4797e1d72b369c102deaec11b0fc342df14c3dc773131ce4",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-7d563e660ee65c09d1d218d5/existing-2.sb": "2d3b1d908d38e73d54008b603b34e55dda5af84362ff64fbd7a5ab1835bc2f99",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-7d563e660ee65c09d1d218d5/mutant.diff": "212bd6625c49d4df6b08d5c6509268f471fdafa8bbca3296276bf097196a2187",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-7d563e660ee65c09d1d218d5/result.json": "3910ca30d3456d0b5bb23351e3c9014623ddc7f7feff2b8d679d51b7852e46a9",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-9a5ab506a3fb51b4e15e137b/existing-1.json": "ba6ac46b07b791e1b438b963d8907e57e09ce4557044646a9cb6ecadb93c0236",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-9a5ab506a3fb51b4e15e137b/existing-1.sb": "676ad9dbfb70737de318fb4547b9e5f1c367d125bc0ab3518bf81cc3eb849290",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-9a5ab506a3fb51b4e15e137b/existing-2.json": "40e22562a56e1fbed2586d1ca63a87ad2bcc3f713d8b86960d31050e025c6920",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-9a5ab506a3fb51b4e15e137b/existing-2.sb": "fa0c99f1d61fc01621191986b1892fdf091d9274250e11495dc345e0e039378f",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-9a5ab506a3fb51b4e15e137b/mutant.diff": "58ee33982dbe040db9ab7b49ae12fab2530f96edeb1ceb484f4f8bbf137c502e",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-9a5ab506a3fb51b4e15e137b/result.json": "20c1f7a4ea3c5e09da1c1a99dbba93b1f7c09ce48602097399f1ff8d3521c4da",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c22683ef2b288969109dc714/existing-1.json": "0fe36e432d209fb556a9c4c990a644a4d5d19d61db3bcd86f98fb55e01601e5c",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c22683ef2b288969109dc714/existing-1.sb": "bb8c6b83070c2fbdb4f782e0e58c2256e23dc41556c127491c369e94e5ca20b2",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c22683ef2b288969109dc714/existing-2.json": "281790f814c601ee3fd93f385a49eb4f0283515fcb9bd42cd736be40bd990f24",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c22683ef2b288969109dc714/existing-2.sb": "71b69227daa4be2b938b11f675b7b250066758170a713aba947dd7bc322bcd1a",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c22683ef2b288969109dc714/mutant.diff": "4490fa11825e62a9ba265bdd3631df9204d13bd7139d86dd500ccdab4926dec1",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c22683ef2b288969109dc714/result.json": "cd46301c24b7a25c807fdb4dd32a8c8768c4882fd68ddac1e7b55e3664718c68",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c4922ad63fc3444fc21ca78d/existing-1.json": "a612a040f695464c6bdc78e7dd7c9ecf77ca2290cb925caad090623a8aa4fba1",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c4922ad63fc3444fc21ca78d/existing-1.sb": "2e26c9504df4ab5c243520d16c49b0c784059427d52c25432de2ef38e8a45b8e",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c4922ad63fc3444fc21ca78d/existing-2.json": "5fc7fa08f8d255c5942569402b91a491962d9f18718a3fc03cd528cfb1c942fc",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c4922ad63fc3444fc21ca78d/existing-2.sb": "deabfaaeb6a19884ccc04b932862553858aa0ef37f1603b5151a8043d7db5f2a",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c4922ad63fc3444fc21ca78d/mutant.diff": "6bdfaec4427fba5111e6fcc8b73d9c3cca9cbdbe0bf7be84102772a6d094af99",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c4922ad63fc3444fc21ca78d/result.json": "b93578035b6824c52a18e6830cd738b11d50817f4ce71b893823940356c326b4",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c704707ed4f0c5a7e752a1f7/existing-1.json": "4eef9f51d5924d611a8cadbf96eb9c31e7882937097ad88284439c59bda86040",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c704707ed4f0c5a7e752a1f7/existing-1.sb": "0b5245f6c92168dba3fc3f967c753f692d5127366c923bdd75c2b07702874f41",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c704707ed4f0c5a7e752a1f7/existing-2.json": "e4d31c0e066e77df8c1634f9bb125e8d0181f3c6f97e7d82732ad4967df976b9",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c704707ed4f0c5a7e752a1f7/existing-2.sb": "99c407c0cf0b1ef2e0df9cf43f837dcfcf22b1b149dcaa529bf1c0c883da7728",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c704707ed4f0c5a7e752a1f7/mutant.diff": "f43d228bf4ae83f4221cbdf6f303039277a822ad3b9234878f0669d42fcc5c62",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-c704707ed4f0c5a7e752a1f7/result.json": "a82fa0ff21e4d9ea765b4aca5e084c0b228f08a7aac9182e971f814358f3f663",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-dd9ec10aa0e49cca98cde1bc/existing-1.json": "4f2e406930e8892ae962053d2e0cb879fce0f16a5f132638aa4f219913c4b31e",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-dd9ec10aa0e49cca98cde1bc/existing-1.sb": "0d9e9fb5627ebfc0a74142ef19fcdb2ea7e8e8c158f1a5a18ac53b87e7e6cbc3",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-dd9ec10aa0e49cca98cde1bc/existing-2.json": "fbe705c0ed8b638c9db5fe19f083b35f9b2b73506a2340394c67692b3cbf75fe",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-dd9ec10aa0e49cca98cde1bc/existing-2.sb": "eeef37f5d1387875ef5d698ab91a8f748ccd30c4ccc5270516a340d90725817f",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-dd9ec10aa0e49cca98cde1bc/mutant.diff": "8573d7fc744e0dfbd6742d70d22ff82220c006fab110fbb9062c9f4209c74289",
+  "runs/demo-plug-002-dateutil-b001/experiments/m-dd9ec10aa0e49cca98cde1bc/result.json": "7bca323379a138765a0187e5b363f8ff4558584113463f0b029a682189c7e94c",
+  "runs/demo-plug-002-dateutil-b001/omega-journal.jsonl": "3cbdf8e5f5a01ad016aa4d2d2065d8dbe61abff8301a92badac77bf3b989f241",
+  "runs/demo-plug-002-dateutil-b002/LICENSE.dateutil": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e",
+  "runs/demo-plug-002-dateutil-b002/baseline/clean-1.json": "882fb8381097876952352732fb64af004ec1a87c691f595cf2bf51b7f984e0c0",
+  "runs/demo-plug-002-dateutil-b002/baseline/clean-1.outcomes.json": "14b03a4851b31f2e1853774f3100e37222d9e80a3b6db40e92390564a165aee0",
+  "runs/demo-plug-002-dateutil-b002/baseline/clean-1.sb": "6db4c090dce11ca81aa63c312a774245d7776a10fd20a59de47e3d9f2b7f4152",
+  "runs/demo-plug-002-dateutil-b002/baseline/clean-2.json": "6e1b25ac5de69609ad22e7cc1cf53c2459d6a9c2348ce33da05ac67ec0916900",
+  "runs/demo-plug-002-dateutil-b002/baseline/clean-2.outcomes.json": "14b03a4851b31f2e1853774f3100e37222d9e80a3b6db40e92390564a165aee0",
+  "runs/demo-plug-002-dateutil-b002/baseline/clean-2.sb": "12859e06ee2a9c297fe247731058d5850e1c09a3a4043e629ac93e928e514728",
+  "runs/demo-plug-002-dateutil-b002/events.json": "78c6446fd044d49c718ee3549600ea81064b22d52e96791434e27854cb13f277",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-11483bd0bd15a14211bc0ee2/existing-1.json": "c7ab970ddc6da461f79bba283f3734b23e5b81ac3f52e0fdafb96970927272f6",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-11483bd0bd15a14211bc0ee2/existing-1.sb": "f1974baa9a7e3d51ef4b64c7ee19b2ecba3a99125305ee9da9afe4449194b4c2",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-11483bd0bd15a14211bc0ee2/existing-2.json": "3c975b7ea1ae95741b149d07177804887b60a35d9a72d28830ca56064bf8379c",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-11483bd0bd15a14211bc0ee2/existing-2.sb": "f2364fdea1f85a1dc84cdef91bd0eb166df0e90f6a96b86fe6cc236ed03b95b1",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-11483bd0bd15a14211bc0ee2/mutant.diff": "def750fe3090ddf32a2be52b7e348f458dea423c212b2c226d7b201f08854709",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-11483bd0bd15a14211bc0ee2/result.json": "69628705a4671589a6fcaf56dd37dd9bf3f7d8f23ea4c97b213752f19cfd47e3",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-303d30cee23109ab1c3c6cfa/existing-1.json": "f725e9891b35b50f24271c65da5e208a6ad249e19a73f2aa1d9c16986d90b32b",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-303d30cee23109ab1c3c6cfa/existing-1.sb": "b7eee2e5748d68fbbe73a66eb98142ed75b83c5ec1af835f430e1aa7c00317ee",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-303d30cee23109ab1c3c6cfa/existing-2.json": "c1fee27fc486766d084d30e58991a65f43c4b226d028831257f2acab7c7a4ca4",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-303d30cee23109ab1c3c6cfa/existing-2.sb": "a6c3f5d718c87cc81ad137de0388e2637bf5ca75ce9603f73c1557c9677abf1f",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-303d30cee23109ab1c3c6cfa/mutant.diff": "805444ade89b7f55fd5974d6e86396588cd443008a6c90d0f73f172fcae30721",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-303d30cee23109ab1c3c6cfa/result.json": "5fda0484643ed33979a011971afc180392caba02b2c367d1efe8feaa83cbbf97",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-3eae556c534a2ea98b27a16b/existing-1.json": "f5adfbb83f6638af5e818319e176e76da0724384b47067af3a5faab303138282",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-3eae556c534a2ea98b27a16b/existing-1.sb": "5858ec3b53374b2c0a500bb8f687a2119ad2c5a92e36e7b59dd2db67f9a2f04f",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-3eae556c534a2ea98b27a16b/existing-2.json": "2b7542f4b91edf7d62c4145ffba2d5366021b710c47bd01fe8b09a50cb7e5cce",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-3eae556c534a2ea98b27a16b/existing-2.sb": "1898b5e7388e1724e785e29b3e89a4eff9b524bb338919aae16a5a5d6cf9f0b1",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-3eae556c534a2ea98b27a16b/mutant.diff": "3b8ae846647853e5df7d9ef24cd5f91c11e3cf7a65596418921c4ad45f6706c8",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-3eae556c534a2ea98b27a16b/result.json": "fd4e6659d934a3bb5e19a784d4c65e2683edd5d80492d25077a8a59cc7550e46",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-3fe7d2529fddff17a268102d/existing-1.json": "cdc039008f56d4e0741afa60da67426d461e489a2b2d0d91a49ab41c06851ea0",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-3fe7d2529fddff17a268102d/existing-1.sb": "92797e62876e038fc63271071d7e5c57453d7ada249a933b9e1dbddf9dbf7313",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-3fe7d2529fddff17a268102d/existing-2.json": "9fe6cc7e80687b2915adffd948ebbe8de2adf2d4ad8d014d011db990e4329ebe",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-3fe7d2529fddff17a268102d/existing-2.sb": "ba54fb3dda6a39609c48c173c3363670feaacd8accfff6c64e99a770176635a2",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-3fe7d2529fddff17a268102d/mutant.diff": "694e8af87e4df58bc59f3cdfa3281c08e40b1dab3b9171c432030c0771f9c95f",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-3fe7d2529fddff17a268102d/result.json": "2fdaaf81c49b54ce9b32d444dc2eb81b3859196c7dc0a1c57aa3f86286d5b61c",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-4173f508ecd95e8176963e00/existing-1.json": "da5055676b5f5a804d9585d1f8fa6cfde06dd946bf5137ee1ff07df9fcaf3bb7",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-4173f508ecd95e8176963e00/existing-1.sb": "9a0c50a38276512f25df2ee237ffc988776847124004956c2af0bdb48ef8469d",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-4173f508ecd95e8176963e00/existing-2.json": "57ae422bf66138daa1ab98d247cac545f78888f26e748d3368aa6351430c50c5",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-4173f508ecd95e8176963e00/existing-2.sb": "c35aac3fdd61fbba6b9f7a89352eeed1b2b3e5d128fb8148a85732f1675c6b46",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-4173f508ecd95e8176963e00/mutant.diff": "da42c53807f6f7ce28a138d957e81d582ac6e2f33d314cc78082d5669161ebdb",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-4173f508ecd95e8176963e00/result.json": "df944c58419ecf741e3e26b47cbe703aa3961d3342bb7227dd14c1bdd9bd2f2e",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-427f6395b0949d7274e0d8a6/existing-1.json": "ae238bdbf36b0ac36c8784c1af3dd80605b00940acc3654d6fa7459462f79fb3",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-427f6395b0949d7274e0d8a6/existing-1.sb": "91f8fc8e4353c18280334d32f90a4d2fd6ceefb249cfb944f5c00f9d4a46dfb2",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-427f6395b0949d7274e0d8a6/existing-2.json": "a3208ad4039fcba30581644ee3a0ab683cd23d433492caa1e2cf5101d17312dd",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-427f6395b0949d7274e0d8a6/existing-2.sb": "5fb159527fb7347d1680864cd83b6401ac8e4cd87a4a17a8542a9cf253de194c",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-427f6395b0949d7274e0d8a6/mutant.diff": "3eec3c791e529395dfd0032df4fcf8c71db4462abd4268c1abcb0e1f24c77e6e",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-427f6395b0949d7274e0d8a6/result.json": "71d25b6e8c86617bf71012532b57d1e57762c7357f637d579a68cc595ab85321",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-898f41db49797dfe7da41b49/existing-1.json": "3ecbcb35ef6ea44bd090db0661fe46b04e80c78e15352ee13a27ef73d97d8866",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-898f41db49797dfe7da41b49/existing-1.sb": "452984920e8bd77dde4e193e22370750afe2317a5bbd5802b82ad8a7d406bd96",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-898f41db49797dfe7da41b49/existing-2.json": "6972414d3f07ce1da9c62e6aa3c9f82a666fad65a32378a4c02d9ff02304b3ac",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-898f41db49797dfe7da41b49/existing-2.sb": "3bff0f5071291e9c99e0ae9d9c554fd7e99077b79bd4c4291057d84cd267c3f1",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-898f41db49797dfe7da41b49/mutant.diff": "c876cb6e2f809b5874c8115df9e8fa9e33d7d85252588dbf9eb80ede03bbece1",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-898f41db49797dfe7da41b49/result.json": "f79c00daa700cda09130342648047f5f546e04a158b17fb3867fff1968823e72",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-89c2ea67f78ec8092539fa6c/existing-1.json": "fb4cfe5a230e2927e1b3b8e36e6f4a9b85bb2a50639732c25d63ccc397f6ba07",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-89c2ea67f78ec8092539fa6c/existing-1.sb": "b108c5059b56078df0f8dc50ced2e9a425026f96d6fd6ab8cc37e8105fbfcf63",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-89c2ea67f78ec8092539fa6c/existing-2.json": "bb420c57ddf5a7f1f944f500e806fee7068836931a8f20837a4ce0ce855f0112",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-89c2ea67f78ec8092539fa6c/existing-2.sb": "b50302710efad548e2e9088ab360253eedf4a59178751ca70d9f5ba03d0a016e",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-89c2ea67f78ec8092539fa6c/mutant.diff": "66f93d91d63f6ca151feabfed656348b4b4421fdda8061363d2cbc055e84fa06",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-89c2ea67f78ec8092539fa6c/result.json": "b3235bbf8b285a15bf8aefc7a5041125f1ffc34303712fd80baa0b672339d291",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-a48c5ef06462054c345b6207/existing-1.json": "54aa279c065032e97d9530987f0fd01aab73c4e1faabf0165076d176d91ee971",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-a48c5ef06462054c345b6207/existing-1.sb": "cbadecf559a39bf7647bf8ec31fa7de25b5d5bbf7daa039354db5cbdd2e9f7bd",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-a48c5ef06462054c345b6207/existing-2.json": "f2e4bca29becbcf4d6ebbdbc9b3c78038c9e0c474e93081a2206ebb1c6e3850d",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-a48c5ef06462054c345b6207/existing-2.sb": "2cafe71dc8b4556aef4ce4e436d2e7dc1aa5cab05a961be0c5283cfbdad7ab5f",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-a48c5ef06462054c345b6207/mutant.diff": "6934832fd5f19f55aea3466739b4cc6064f11af0579c64d1295fff564ce7b413",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-a48c5ef06462054c345b6207/result.json": "fbffe873e6223e4152d4d6a006e1df3d87bc22eff623554618758b59254d03f2",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-b26ededb3127652aca5515bf/existing-1.json": "3db046d388610b63bbb0f7ebed7b90dcd3aa14fb64e9bdd43ce0960d1dea4843",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-b26ededb3127652aca5515bf/existing-1.sb": "f5d96cc8ec6f6c08f77cd0e6f028242f5da8731be67f6a416ea3fe41a3343098",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-b26ededb3127652aca5515bf/existing-2.json": "3faaa1f9efc8c1b2ad8e283bb477bd11628139cd5b9a77fcdaf5608fc6e8fc56",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-b26ededb3127652aca5515bf/existing-2.sb": "d8b7e5c336f207e626ecec1d80cbc2aa19f6f1447b7dcd0a8af5483fa6bee6c7",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-b26ededb3127652aca5515bf/mutant.diff": "557718db9545e6193d7fe20904dc67b3731b7e7120b006ad05aa796d19db373d",
+  "runs/demo-plug-002-dateutil-b002/experiments/m-b26ededb3127652aca5515bf/result.json": "499798be6e018b3a0d4d09f1f8f97d25a5c98e2820c094365563aede1bff5ac3",
+  "runs/demo-plug-002-dateutil-b002/omega-journal.jsonl": "cef4e1e8c353a060a3b36f042c8cb9e014875d1205768bfb3568da4dfbc25bd3",
+  "runs/demo-plug-002-more-itertools-b001/baseline/clean-1.json": "79da53d55cf2368616e002da2a17a6ef58262ce503d7be2f8d3ef0be39c6b6aa",
+  "runs/demo-plug-002-more-itertools-b001/baseline/clean-1.outcomes.json": "d1c55ffdc549f16343d53eedbe0d07befa6cd9c14aa85b5d9df34348268476c1",
+  "runs/demo-plug-002-more-itertools-b001/baseline/clean-1.sb": "c6e81cb92e7a1d72ba6b1a59f5a2629d420a23cc5b9410bb8fb4773b3c300dd9",
+  "runs/demo-plug-002-more-itertools-b001/baseline/clean-2.json": "b31043503f7452c57525e9463303ea76d07e3d76b70e108a886c3ec13ddbafa3",
+  "runs/demo-plug-002-more-itertools-b001/baseline/clean-2.outcomes.json": "d1c55ffdc549f16343d53eedbe0d07befa6cd9c14aa85b5d9df34348268476c1",
+  "runs/demo-plug-002-more-itertools-b001/baseline/clean-2.sb": "dc621007be5705e300eef5ec84db8baa23e98d156894309fa0034db27a83697d",
+  "runs/demo-plug-002-more-itertools-b001/events.json": "aa60a42a83a84d50f73918e4d9ca1d527fb79c5672f9a6b8b22c079faeb5bc05",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-18378999b6da941112b02c9d/existing-1.json": "2fc650cedbc9c10ee88ab20ea96832f012f18b5330b07bf9b5480c922368cee7",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-18378999b6da941112b02c9d/existing-1.sb": "393b3341c393a7c80844d5bb93a62778ecb8f756ba684a20da138356fcc44ab7",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-18378999b6da941112b02c9d/existing-2.json": "2cc9fd5659abe8d6e902822720329ccacc13170b4d58736b1706bf30a5d1a3de",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-18378999b6da941112b02c9d/existing-2.sb": "c9c64be03eb3504884fcc16bfc781491902771537842ea8b8d953daedbbaa26e",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-18378999b6da941112b02c9d/mutant.diff": "5ef720d3699c489d3a741d720bf95e1dd6aa6bdd161cb2dc1f83ab2dd762f055",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-18378999b6da941112b02c9d/result.json": "c92582e8a095f2fe7dc3dc8e45f33e280929d4dd0315128c570642597dae3337",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-2135a54d4ab2e962c184e9d3/existing-1.json": "7ec27894f125157a883a91cbc2b4b56fc71a74374b5e254b740fc57aae4f8784",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-2135a54d4ab2e962c184e9d3/existing-1.sb": "9b7e3f1b00af1ac348078f457bf79382be2683f8c91ff4b90a5b68e8bd67e399",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-2135a54d4ab2e962c184e9d3/existing-2.json": "67229e6adddca1d32b0282ce8e2aa82392702efcfd8332967c2f93a87d26518c",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-2135a54d4ab2e962c184e9d3/existing-2.sb": "b26ccfa8fd3abc034a7b28ddc1dbd5e65ac50f0d2294bb8b1f8d9ee59ff9fb30",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-2135a54d4ab2e962c184e9d3/mutant.diff": "351338774cd7f114051d0a2bffb79beceff7581b117c8155722e2400dd9a7a9b",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-2135a54d4ab2e962c184e9d3/result.json": "045bfa78c8f08be50cf4c272a960236498d02e7b3cfb2503e9fa0aca98ab788f",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-31f61f83372c390d4dcae292/existing-1.json": "68998d3d042c52ecba1fcde9dd89ccaec6535c99a0fc3f70ac3909c684cbe985",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-31f61f83372c390d4dcae292/existing-1.sb": "d6a269ad9eff4c28fda85d97e3af1e9da2bc6f33c13a9fe08ba8db3391dda384",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-31f61f83372c390d4dcae292/existing-2.json": "6c6e4e7242ead4c819dd1deb791543f10c6720c98480f941c60f8ad7172356fb",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-31f61f83372c390d4dcae292/existing-2.sb": "bea3a858a330cfcced6753a5e4375cb3f4ea53b77f593cf89907f2a97b8a7094",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-31f61f83372c390d4dcae292/mutant.diff": "4bcfd278d973012df80b21b22dd2021938efc8f19b2dd2dfe7130221f39b2f89",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-31f61f83372c390d4dcae292/result.json": "21bd6d9940a94ff845e181f83074d0cb80e4eab8c7644a3128d409f09665200f",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/existing-1.sb": "c3979be4abfe249c5814588a2b81aa0aefb2aa0cc1c88064665057b92b64a544",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-44864455c9210e94009629fc/existing-2.sb": "a7dfc2af6910208984d0adf5a418a3ffc18b90a7a2722cb0d2d2554165692648",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-4b220df0aa5e5cffcbf60845/existing-1.json": "c76c43a9a2180a7c0f54b335647fcb7e72cb01ca747073aa4e49bcd73a0f0120",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-4b220df0aa5e5cffcbf60845/existing-1.sb": "8734d0be0d1e6f8c32d0faa46f9e9bded3a3b96f1fccc3418d76eaf10d07cca5",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-4b220df0aa5e5cffcbf60845/existing-2.json": "0a661c4ac237bda57a703b2438caaa3a29ca0068f1b22154164e777d66ea706a",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-4b220df0aa5e5cffcbf60845/existing-2.sb": "4a1296b4071c6e4c5b9195c916a00deae7f07fd3a666f9a09ff0ac2050d5000c",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-4b220df0aa5e5cffcbf60845/mutant.diff": "23039d548e6544f60f101415127b66bb861f8bf67364327b2df69f21b846b0f7",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-4b220df0aa5e5cffcbf60845/result.json": "f59c7dd44fb4ae4f2e301d6e068faca11d491112d08a8c1d03883c32f7e47ae9",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-5c293bc82932b6154b51fcc1/existing-1.json": "93bd6f330d4afabf09d03c6b517cea6ecb2f5c01d6d2f44f927ed833e31060a2",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-5c293bc82932b6154b51fcc1/existing-1.sb": "4e2ea64e37f870a8e810ef9c043a43ed4d84046989977cb15aa461f0d7835009",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-5c293bc82932b6154b51fcc1/existing-2.json": "502cab12316df124647c8acabd8770e877600de5dc3a3a8d7b30acfb422ce5de",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-5c293bc82932b6154b51fcc1/existing-2.sb": "46e5335a4eceb30628bf3936dbaaf74e054cab8ff8a4597f5b27f1656abfba82",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-5c293bc82932b6154b51fcc1/mutant.diff": "cf7eaef4dcd06b5121b88be21516702afcade4dc254814c6cb8acf1225a23386",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-5c293bc82932b6154b51fcc1/result.json": "0fab2aacb68f03beed8db6e7f48b24cc2ad4b99573f9d3aa3da72dd71e686283",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-98e5c3dce7f22e02b3520a23/existing-1.json": "5cccb2e9d41eb0f2db02d0b1eac844962de8dc1cb7add72c78180186d20470db",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-98e5c3dce7f22e02b3520a23/existing-1.sb": "26edd6d386e940c72757ca6698fb4d02c1c56e7b764f3ce9ad8fdeee3014fd70",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-98e5c3dce7f22e02b3520a23/existing-2.json": "08b2761916169205594815a663c783a0a7ae41d10ceb39d54df9359a68758072",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-98e5c3dce7f22e02b3520a23/existing-2.sb": "b0b03513bc09e20e67ff2647f877b8ae55b22064df7ba555ee74b16faf971826",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-98e5c3dce7f22e02b3520a23/mutant.diff": "41d0bde5300db965e93bc1b008a1d87793c3bcb63967ee6ce55e31ca3b8b0fcc",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-98e5c3dce7f22e02b3520a23/result.json": "606881634104fa1e6f2e968261c37dcb88ef2fe29945442993cf47026c32aea9",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-bcdc51ad41b4c36268485a07/deferred.json": "79a2084104b7389d9e462a75c4438a2e5835a9604dacd9b24156efe44f7156fe",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-bcdc51ad41b4c36268485a07/existing-1.json": "9aa15aa5eea1b965aef2e0142c6b95e81e85d7f5272de39321fbd917cf10633c",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-bcdc51ad41b4c36268485a07/existing-1.sb": "8c6864ade8e58fa3b4eaeaf40b17093fc2a1c176827a5b33e4686fe470cd732a",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-bcdc51ad41b4c36268485a07/mutant.diff": "34c495a5429f4a0dff9fbf40b2b22bf10864b3eebc7a80633c469c83a1193584",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-bcdc51ad41b4c36268485a07/result.json": "173e4d3c1fd1f0b1e63b4a5d0cfe0d99e2af165ca4ca606fe2978f80f85013f9",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-c5f8bf4a2268960f7d9cafa4/existing-1.json": "2e4134b304450eded2a2eab268c2f75f9a81197dec489c1dc0354a034c2c3b81",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-c5f8bf4a2268960f7d9cafa4/existing-1.sb": "4f9bf3b0e84282bdb71e40d5238e94d3a0af11dfb182bc8c35047bef9b90897f",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-c5f8bf4a2268960f7d9cafa4/existing-2.json": "f60bad8257013470c5bccbb9cc28067effda155a8c24b70de46a9bfe8c7417f1",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-c5f8bf4a2268960f7d9cafa4/existing-2.sb": "33bb70af2990ac06c9fdf023efa90e49b15c4d974b296a45d49089fe948d9968",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-c5f8bf4a2268960f7d9cafa4/mutant.diff": "fe0c3bac2a087457faccf2c1014c2be694004f0cf266565f3e6a9c9b5c78c7fa",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-c5f8bf4a2268960f7d9cafa4/result.json": "95bfad29614195eeaa230601302abc7aebb64f44d610ec6f2023f13b3d61a4f4",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-f5fb1ad7f40280ee11da03bc/existing-1.json": "04867e69ac53d9c5cf57a843f4c352ae99ddb2dbdeaa2e89f012d5b02dd4d9c9",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-f5fb1ad7f40280ee11da03bc/existing-1.sb": "f635c589c59444b8223334faef2086bd49e95124b3f2036ecf03b9bef0b15cf9",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-f5fb1ad7f40280ee11da03bc/existing-2.json": "5fb150f67c389e6d7d97fead2dc858613a78b5ce4ed5e991e2509736113a96c2",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-f5fb1ad7f40280ee11da03bc/existing-2.sb": "92f8f1cbddad538bbdf8a219baff8de8c5df259d0333bc1e59a829e323b77020",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-f5fb1ad7f40280ee11da03bc/mutant.diff": "71b1348479c84af9272e92183c6dd46d825db813805f67ebdbe28d2660d71887",
+  "runs/demo-plug-002-more-itertools-b001/experiments/m-f5fb1ad7f40280ee11da03bc/result.json": "a25891363227811b832382a352f5704b86cbd59722fdbda7f5c5874e2cfa8e5b",
+  "runs/demo-plug-002-more-itertools-b001/omega-journal.jsonl": "aee86ca3b740f922b48fda2a4e5f00917510ea965d5d7eea79de7c77a90aaf5d",
+  "runs/demo-plug-002-more-itertools-b002/LICENSE.more-itertools": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+  "runs/demo-plug-002-more-itertools-b002/baseline/clean-1.json": "660cf591366f08a078509c45db73a928f617bd9250e2a602929187dec681ed3e",
+  "runs/demo-plug-002-more-itertools-b002/baseline/clean-1.outcomes.json": "d1c55ffdc549f16343d53eedbe0d07befa6cd9c14aa85b5d9df34348268476c1",
+  "runs/demo-plug-002-more-itertools-b002/baseline/clean-1.sb": "a0ff957185179905378b24ab3eae17cf81114d99ad4c0927e6da61463ea43c37",
+  "runs/demo-plug-002-more-itertools-b002/baseline/clean-2.json": "c6cc59f7efa9498122ac07eaebbf4727dd423c2a767a91af03552024f90b6efc",
+  "runs/demo-plug-002-more-itertools-b002/baseline/clean-2.outcomes.json": "d1c55ffdc549f16343d53eedbe0d07befa6cd9c14aa85b5d9df34348268476c1",
+  "runs/demo-plug-002-more-itertools-b002/baseline/clean-2.sb": "56ac835419c6865f0b01ad6345778d112bbd0f2f051c4444ce2f3d8e9cb41518",
+  "runs/demo-plug-002-more-itertools-b002/events.json": "91edd9f3d3c1f4d2cbd94ac31926419c45319e8b0540e03a37a97b43364d2cc4",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-04b6011f78b486b5a6acfe92/existing-1.json": "90d94631b6714829b683e62dcddc7ba459392001348dc694402d5decb6d6f4a1",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-04b6011f78b486b5a6acfe92/existing-1.sb": "8d1bfde6c95ff2d1b811dab7060af58e5f93b5f82a076a3ea82a1ad4ad39e608",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-04b6011f78b486b5a6acfe92/existing-2.json": "6fcb8c09d2773f63329bef32267511ffe15a9e9370a8a4d71052ebfc0b58c397",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-04b6011f78b486b5a6acfe92/existing-2.sb": "362702d4228f23240e745b79c547103da2ccd0bd41cfc1dfd9905a97db780aae",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-04b6011f78b486b5a6acfe92/mutant.diff": "3ad4f9757e1465d394a08f499b577a7fcb4a8aba09372bf22c4e2a54dc5e3f04",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-04b6011f78b486b5a6acfe92/result.json": "782c18aec0bdd485f71f44355ae003408ec9e7d696dd3988090c339c8e31771f",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-0de9ae7ce7cda560d336f623/existing-1.json": "3141e98e2215991e63a54e637dab01e145a4aeaf0bf30a340b759307d37f2930",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-0de9ae7ce7cda560d336f623/existing-1.sb": "0ee58656db2e855fd5125eb5f9f7f3b65460c17e80921e648a64b917d681781e",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-0de9ae7ce7cda560d336f623/existing-2.json": "26b7746d33527f86dc9b3af7a6948ca8055f50be096fade1dbd234a6f6a9de8d",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-0de9ae7ce7cda560d336f623/existing-2.sb": "fe8ddb8ff27483649724823675a2953d81ec1c70d0b8d54ed065d97f78b645fc",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-0de9ae7ce7cda560d336f623/mutant.diff": "96f973979b294b82566b42d31b76ffb677c11dfb3a6db4f22e50f585365dc1cf",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-0de9ae7ce7cda560d336f623/result.json": "1cf2733a26493199b47c380913993861223ea90146b1b853858830a3c9d2088e",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-18469d006cadeb68a077b7ad/existing-1.json": "98a758d497477b74635cc94bd40ff652678eec349a1e467cb61bfb6b78e51e65",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-18469d006cadeb68a077b7ad/existing-1.sb": "c83f371e1d404d0590ec899fe65d08821b8519bd55a57a710ba0ca99ae8b3006",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-18469d006cadeb68a077b7ad/existing-2.json": "96a7d1de51942fc40c5dcb03ac0fd9eb75d03d1c5810f4e475c1f88d94e16a87",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-18469d006cadeb68a077b7ad/existing-2.sb": "03221736ef57ba26b9b653cb6012a32871e631a196ef932dd87300164f65a1b3",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-18469d006cadeb68a077b7ad/mutant.diff": "117e50b37844e0d5fb89011f071e01d85c05d45c6bb4ebcc91547042246f8476",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-18469d006cadeb68a077b7ad/result.json": "54191bf584d7649a97c119365eda4ea708e96e3952730f43b440db03017eb711",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-41d5aab3241a60bbd5f8d46e/existing-1.json": "9658036a96e0e431762e929c45f754b1e23fdb5fc6e88a4011aa2bfeebca8b66",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-41d5aab3241a60bbd5f8d46e/existing-1.sb": "9e9020bf59aff33c7560046a0e28b3317be55abb735cfa4814264b5f5c106c4e",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-41d5aab3241a60bbd5f8d46e/existing-2.json": "4bdfd7c38854ac5aadf25688b2f8fbbb87a7e30a59f3d659fc11970d4523b566",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-41d5aab3241a60bbd5f8d46e/existing-2.sb": "ab1bb8787e4b0690b16c0e92fbb3b6b3b5218e4e200164ccef1ce3bea132ef29",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-41d5aab3241a60bbd5f8d46e/mutant.diff": "d4c2ee4a81708fe394d6f76af59e6d1b615555f6f7b2a0d19207846bf72f0543",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-41d5aab3241a60bbd5f8d46e/result.json": "378a0c1e941ef7300130919c7394d1408413191b7acb12b8c2fc1c6fd56892f9",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-4578530e121432c4dbfe3814/deferred.json": "79a2084104b7389d9e462a75c4438a2e5835a9604dacd9b24156efe44f7156fe",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-4578530e121432c4dbfe3814/existing-1.json": "b59a5266578331261f2ca4db951f81aa31012933ac5a25774840167e2b79917e",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-4578530e121432c4dbfe3814/existing-1.sb": "069575f31675fee15de7ef951b7eaa9d854d2a9ebc31038549f84974a09cf7e6",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-4578530e121432c4dbfe3814/mutant.diff": "840f4e5e544daed35081a1113db091b09ce1edab982823835ac600da3b578eb5",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-4578530e121432c4dbfe3814/result.json": "8ad502148c047ae07b25270782e6843709b082be70c97c7d283d7b82337205c3",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-496f2f5b4e22226d92d3f475/existing-1.json": "ae6bfd451d89551e77b911d979e31e2b8af4a610884383ac80aae35789bc1842",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-496f2f5b4e22226d92d3f475/existing-1.sb": "da05c7812aac0722a7a9b9f94022441048fb7cc51fdefcfb1ad228ddc97081af",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-496f2f5b4e22226d92d3f475/existing-2.json": "00189df227a25a272ed9ab626c0157f706b36bd88fb045bfd02a09e51f07d0c2",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-496f2f5b4e22226d92d3f475/existing-2.sb": "28a872572b158678979761bdb073cbb1bfaa1a09249b3b234f8d25e1eda6caf2",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-496f2f5b4e22226d92d3f475/mutant.diff": "70594707c58be2a479debc7efe510e4e688073591220b9c854eea5b166c494a8",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-496f2f5b4e22226d92d3f475/result.json": "665a07ce6eae6edfb906074a28ab71a610ea7a64136acb62a74374d9f85c0877",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-58c4b2eb762e769978b47f74/existing-1.json": "d900c7cc9d349c2607b30333115bfa2c1ea7f282fa07e0923ef3cae75e93cda4",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-58c4b2eb762e769978b47f74/existing-1.sb": "15254acd4ca9e9067243b605381fed626fe866bbf346401201f417f9b0828df5",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-58c4b2eb762e769978b47f74/existing-2.json": "e2ead927cb16fc0b837970b23015a6ce195952c6ed68c1f7cdbdff6dfd3044be",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-58c4b2eb762e769978b47f74/existing-2.sb": "a93eec602cfb8a55e011456b3c9c2913c5c82052dba9ca2171928b1b23a19539",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-58c4b2eb762e769978b47f74/mutant.diff": "34aa8a7ce91d859dfc895a07e968b06271e5ed0343d2e3ece92524ff01e6ec2a",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-58c4b2eb762e769978b47f74/result.json": "a12ef194542e3e00b9b37cc02e01653b989fb2f05b15e4e4f76ee77c2bd4d36f",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-7d549a2c2e1eb5feac11abfb/existing-1.json": "ef433f5bcbb67d520b0aec2aa2b340a663b8233f7592980229402f825446f78f",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-7d549a2c2e1eb5feac11abfb/existing-1.sb": "c9349857adc59fa8b24fd6bb098d2caa1531da4022939354134298c5dccd16f2",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-7d549a2c2e1eb5feac11abfb/existing-2.json": "0c08d268582b0516d345555eda34ed9743a32d7efb4d16080869b20c01a1a68a",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-7d549a2c2e1eb5feac11abfb/existing-2.sb": "deb741f3807cccfb9232710fa99f576b1b32475add6a52f3ad73d87ddb9a3fed",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-7d549a2c2e1eb5feac11abfb/mutant.diff": "a4409cda5b87f498bab9f5751a972ee0bbdf9d1d502d203b1849b9d2334f7aaf",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-7d549a2c2e1eb5feac11abfb/result.json": "db0d7d3ebd9414e0b8c5547b3673a13a6ba051bc6dd5b84c4b3b29e4ddec6825",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-b69eac1a80dda177938132be/existing-1.json": "a72abf283c325df44c31b0e69afa710664751b5b54559b707c4e9647ef254ca5",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-b69eac1a80dda177938132be/existing-1.sb": "58fd0866c748987fe5c668c52e98fea6e053ae87b4149c6a31ab45bf710cd6ec",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-b69eac1a80dda177938132be/existing-2.json": "1e1f5664e5e5464410de3496e11d5f4793cfd29944d284fdf4a275f853265c1e",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-b69eac1a80dda177938132be/existing-2.sb": "1c8a614f8134faed1f498e9cd9a0725f107847f07ddc3898bc339c0605518edc",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-b69eac1a80dda177938132be/mutant.diff": "386f39ceb53181149bccbb6160d5f61cb3061c773474a99ce2f15792087c2e24",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-b69eac1a80dda177938132be/result.json": "8a15aadae1e80ceaa194ad187fb1678bee478dd7a17d77b458ffca6320f953c7",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-c7686e6e9a8e1ef7f3094dca/existing-1.json": "db56c64726ba63450635cfa626681294eaeb724493a4abe8530442f8f4465225",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-c7686e6e9a8e1ef7f3094dca/existing-1.sb": "ec30c29ec740e2ec8507ab43a66f34df4256815b3c61c49c15519d4b77249a73",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-c7686e6e9a8e1ef7f3094dca/existing-2.json": "f5e224e605cf8992e1eae3d761e1e3fac08ce923f90e1fa2253791a88f62d82f",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-c7686e6e9a8e1ef7f3094dca/existing-2.sb": "feb7f1c41a0956d1929d0b2fb4330d73cb32a7df3555fb7ca961b647677df2ec",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-c7686e6e9a8e1ef7f3094dca/mutant.diff": "0bf6c4a4fc91379800b2d8119a65aeaa3c15899a9f3afef47b85951926f8b4d6",
+  "runs/demo-plug-002-more-itertools-b002/experiments/m-c7686e6e9a8e1ef7f3094dca/result.json": "b645f5345708c36cac0a4933e9ffa3c5a2c2b46e1c6c8b7e75bfef7017610d71",
+  "runs/demo-plug-002-more-itertools-b002/omega-journal.jsonl": "7cf84c47598356bbd7f7dd9e76f4f9c7bef99755bba1dc1d3d59f8b350ced0a6"
+ },
+ "transientEntries": {
+  "lock": 8,
+  "sqlite": 3,
+  "work": 11
+ }
+}

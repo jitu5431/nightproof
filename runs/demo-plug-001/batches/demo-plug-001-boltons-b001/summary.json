@@ -1,0 +1,567 @@
+{
+  "runId": "demo-plug-001-boltons-b001",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T09:53:23.855Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 6,
+    "survived": 4,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 4262.113292000002,
+  "p90Ms": 4427.429709000004,
+  "survivalRate": 0.4,
+  "results": [
+    {
+      "mutantId": "m-079a4dbb407fd28474a268ad",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2098.5859580000006
+    },
+    {
+      "mutantId": "m-07c62470aab35482bbaf0dcd",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2124.391916999999
+    },
+    {
+      "mutantId": "m-08101a16d22ae091775abed8",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links_basic",
+          "exceptionType": "AssertionError",
+          "message": "assert 5 == 2\n +  where 5 = len(['hi my name is prince nigeria, please visit my website\\n    ', URL('http://richprince.biz'), \" or if that's blocked t...ttps://getprince.ly'), '! Thanks for your attention.bye!\\n\\n    PS if those ports are blocked, how about trying\\n    '])"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links",
+          "exceptionType": "AssertionError",
+          "message": "assert 2 == 1\n +  where 2 = len(['a little something before, hello ', URL('http://world.com/')])\n +  and   1 = len(['http://world.com/'])"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links_rejected_without_text",
+          "exceptionType": "AssertionError",
+          "message": "assert [' and ', URL...example.org')] == [URL('https://example.org')]\n  \n  At index 0 diff: ' and ' != URL('https://example.org')\n  Left contains one more item: URL('https://example.org')\n  Use -v to get more diff"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.find_all_links",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.find_all_links from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-boltons-b001/work/existing-1-qCA1ON/boltons/urlutils.py:136 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4303.468999999999
+    },
+    {
+      "mutantId": "m-08553d519001551c991bf619",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2105.881874999999
+    },
+    {
+      "mutantId": "m-0a0a3b6f7c1322b3dfe08165",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'mailto:me@ex...wikipedia.org' == 'mailto://[REDACTED]@...wikipedia.org'\n  \n  - mailto://[REDACTED]@example.com&body=hi%20http://wikipedia.org\n  ?        --\n  + mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[news:alt.rec.motorcycle]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'news:alt.rec.motorcycle' == 'news://alt.rec.motorcycle'\n  \n  - news://alt.rec.motorcycle\n  ?      --\n  + news:alt.rec.motorcycle"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[tel:+1-800-867-5309]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'tel:+1-800-867-5309' == 'tel://+1-800-867-5309'\n  \n  - tel://+1-800-867-5309\n  ?     --\n  + tel:+1-800-867-5309"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[urn:oasis:member:A00024:x]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'urn:oasis:member:A00024:x' == 'urn://oasis:member:A00024:x'\n  \n  - urn://oasis:member:A00024:x\n  ?     --\n  + urn:oasis:member:A00024:x"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[test_url16]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'magnet:?xt=u...onii.com:1337' == 'magnet://?xt...onii.com:1337'\n  \n  - magnet://?xt=urn:btih:1a42b9e04e122b97a5254e3df77ab3c4b7da725f&dn=Puppy%20Linux%20precise-5.7.1.iso&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.publicbt.com:80&tr=udp://tracker.istole.it:6969&tr=udp://tracker.ccc.de:80&tr=udp://open.demonii.com:1337\n  ?        --\n  + magnet:?xt=urn:btih:1a42b9e04e122b97a5254e3df77ab3c4b7da725f&dn=Puppy%20Linux%20precise-5.7.1.iso&tr=udp://tracker.openbittorrent.com:80&tr=u"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_mailto",
+          "exceptionType": "AssertionError",
+          "message": "assert 'mailto://[REDACTED]@hatnote.com' == 'mailto:mahmoud@hatnote.com'\n  \n  - mailto:mahmoud@hatnote.com\n  + mailto://[REDACTED]@hatnote.com\n  ?        ++"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_netloc_slashes",
+          "exceptionType": "AssertionError",
+          "message": "assert 'mailto://[REDACTED]@hatnote.com' == 'mailto:mahmoud@hatnote.com'\n  \n  - mailto:mahmoud@hatnote.com\n  + mailto://[REDACTED]@hatnote.com\n  ?        ++"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_find_all_links",
+          "exceptionType": "AssertionError",
+          "message": "assert 'rdar:///1234' == 'rdar:/1234'\n  \n  - rdar:/1234\n  + rdar:///1234\n  ?       ++"
+        },
+        {
+          "testId": "boltons/urlutils.py::boltons.urlutils.URL.uses_netloc",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest boltons.urlutils.URL.uses_netloc from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-boltons-b001/work/existing-1-Q1V4ME/boltons/urlutils.py:588 (2 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4362.975166999997
+    },
+    {
+      "mutantId": "m-0aca9410ede821f824cf575e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_parse_qsl_encoding",
+          "exceptionType": "AssertionError",
+          "message": "assert [('k', '�')] == [('k', 'é')]\n  \n  At index 0 diff: ('k', '�') != ('k', 'é')\n  Use -v to get more diff"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4262.113292000002
+    },
+    {
+      "mutantId": "m-0ae9268835fddb715e2e933c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://[1080:0:0:0:8:800:200C:417A]/index.html]",
+          "exceptionType": "IndexError",
+          "message": "string index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://[1080:0:0:0:8:800:200C:417A]/index.html]",
+          "exceptionType": "IndexError",
+          "message": "string index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ldap://[::192.9.5.5]/dc=example,dc=com??sub?(sn=Jensen)]",
+          "exceptionType": "IndexError",
+          "message": "string index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[ldap://[::192.9.5.5]/dc=example,dc=com??sub?(sn=Jensen)]",
+          "exceptionType": "IndexError",
+          "message": "string index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_invalid_ipv6",
+          "exceptionType": "IndexError",
+          "message": "string index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate_ipv6_keeps_brackets",
+          "exceptionType": "IndexError",
+          "message": "string index out of range"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4426.352584
+    },
+    {
+      "mutantId": "m-0afe74e80918b8b514c981a5",
+      "outcome": "survived",
+      "reason": "every existing test kept its outcome",
+      "killedBy": [],
+      "executions": 1,
+      "durationMs": 2109.9495419999985
+    },
+    {
+      "mutantId": "m-0b21ddb8042b53f96a0eff50",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://examp...ing%20Special' == 'http://examp...g%2520Special'\n  \n  Skipping 45 identical leading characters in diff, use -v to show\n  - =Nothing%2520Special\n  ?           --\n  + =Nothing%20Special"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://example.com:8080/search?q=123&business=Nothing%20Special]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x10b252100>('q=123&business=Nothing%2520Special')\n +    where <built-in method endswith of str object at 0x10b252100> = 'http://example.com:8080/search?q=123&business=Nothing%20Special'.endswith"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'mailto:me@ex...wikipedia.org' == 'mailto:me@ex...wikipedia.org'\n  \n  Skipping 39 identical leading characters in diff, use -v to show\n  - &body=hi%2520http://wikipedia.org\n  ?          --\n  + &body=hi%20http://wikipedia.org"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x10b251840>('to=me@example.com&body=hi%2520http://wikipedia.org')\n +    where <built-in method endswith of str object at 0x10b251840> = 'mailto:me@example.com?to=me@example.com&body=hi%20http://wikipedia.org'.endswith"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[test_url16]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'magnet:?xt=u...onii.com:1337' == 'magnet:?xt=u...onii.com:1337'\n  \n  Skipping 61 identical leading characters in diff, use -v to show\n  - dn=Puppy%2520Linux%2520precise-5.7.1.iso&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.publicbt.com:80&tr=udp://tracker.istole.it:6969&tr=udp://tracker.ccc.de:80&tr=udp://open.demonii.com:1337\n  ?           --       --\n  + dn=Puppy%20Linux%20precise-5.7.1.iso&tr=udp://tracker.openbittorrent.com:80&tr=udp://tracker.publicbt.com:80&tr=udp://tra"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[test_url16]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x10af96040>('xt=urn:btih:1a42b9e04e122b97a5254e3df77ab3c4b7da725f&dn=Puppy%2520Linux%2520precise-5.7.1.iso&tr=udp://tracker.openbi...dp://tracker.publicbt.com:80&tr=udp://tracker.istole.it:6969&tr=udp://tracker.ccc.de:80&tr=udp://open.demonii.com:1337')\n +    where <built-in method endswith of str object at 0x10af96040> = 'magnet:?xt=urn:btih:1a42b9e04e122b97a5254e3df77ab3c4b7da725f&dn=Puppy%20Linux%20precise-5.7.1.iso&tr"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/foo?n]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'replace'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/foo?n]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'replace'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "AssertionError",
+          "message": "assert 'http://local...asd%20sdf/345' == 'http://local...d%2520sdf/345'\n  \n  - http://localhost/asd?a=asd%2520sdf/345\n  ?                             --\n  + http://localhost/asd?a=asd%20sdf/345"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://localhost/asd?a=asd%20sdf/345]",
+          "exceptionType": "AssertionError",
+          "message": "assert False\n +  where False = <built-in method endswith of str object at 0x10b2c0e40>('a=asd%2520sdf/345')\n +    where <built-in method endswith of str object at 0x10b2c0e40> = 'http://localhost/asd?a=asd%20sdf/345'.endswith"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'replace'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://(%2525)/(%2525)?(%2525)&(%2525)=(%2525)#(%2525)]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'replace'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'replace'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://(%C3%A9)/(%C3%A9)?(%C3%A9)&(%C3%A9)=(%C3%A9)#(%C3%A9)]",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'replace'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_parse_qsl_encoding",
+          "exceptionType": "AssertionError",
+          "message": "assert [('k', '%E9')] == [('k', 'é')]\n  \n  At index 0 diff: ('k', '%E9') != ('k', 'é')\n  Use -v to get more diff"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_rel_navigate",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'replace'"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate",
+          "exceptionType": "AttributeError",
+          "message": "'NoneType' object has no attribute 'replace'"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4603.0507919999945
+    },
+    {
+      "mutantId": "m-0b6e782c33f4af6876d1e97e",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[http://[1080:0:0:0:8:800:200C:417A]/index.html]",
+          "exceptionType": "IndexError",
+          "message": "string index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[http://[1080:0:0:0:8:800:200C:417A]/index.html]",
+          "exceptionType": "IndexError",
+          "message": "string index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_roundtrip[ldap://[::192.9.5.5]/dc=example,dc=com??sub?(sn=Jensen)]",
+          "exceptionType": "IndexError",
+          "message": "string index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_query_params[ldap://[::192.9.5.5]/dc=example,dc=com??sub?(sn=Jensen)]",
+          "exceptionType": "IndexError",
+          "message": "string index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_invalid_ipv6",
+          "exceptionType": "IndexError",
+          "message": "string index out of range"
+        },
+        {
+          "testId": "tests/test_urlutils.py::test_navigate_ipv6_keeps_brackets",
+          "exceptionType": "IndexError",
+          "message": "string index out of range"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 4427.429709000004
+    }
+  ],
+  "verdicts": [
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T09:53:03.034Z",
+      "verificationMs": 3858.3775830000086,
+      "testFile": "tests/test_nightproof_079a4dbb407f.py",
+      "testHash": "1c60ed988f4e37e21085ae4de1b4143769e9204068c6fe169f86d1aee9c40da4",
+      "patchHash": "f979667897f1ce7d1575783f6b677835ebb8fad38381c47233152ba006914b5d",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-079a4dbb407fd28474a268ad",
+      "attempt": 1
+    },
+    {
+      "accepted": false,
+      "reason": "it does not fail at one of its assertions when the rule is broken",
+      "decidedAt": "2026-12-23T09:53:04.265Z",
+      "verificationMs": 1219.2427079999907,
+      "testFile": "tests/test_nightproof_07c62470aab3.py",
+      "testHash": "466560aba778efac1cff387b22d00a6b1927c38f4630c0c2cf28fc8d6241d411",
+      "patchHash": null,
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-07c62470aab35482bbaf0dcd",
+      "attempt": 1
+    },
+    {
+      "accepted": true,
+      "reason": "passed on the original and failed relevantly on the mutant",
+      "decidedAt": "2026-12-23T09:53:07.952Z",
+      "verificationMs": 3673.7873339999933,
+      "testFile": "tests/test_nightproof_08553d519001.py",
+      "testHash": "9b0df64cee16fa6e6e45c031aba3ac77c402d5262883eef0c5967ec40398df73",
+      "patchHash": "d1502c51bb87bc6e05c1342922c622bb2ae048e0b5eaa417df7325d632d7ee25",
+      "licence": "Written against boltons (BSD-3-Clause); see LICENSE.boltons",
+      "mutantId": "m-08553d519001551c991bf619",
+      "attempt": 1
+    }
+  ],
+  "modelCalls": [
+    {
+      "mutantId": "m-079a4dbb407fd28474a268ad",
+      "attempt": 1,
+      "startedAt": "2026-12-23T09:52:29.982Z",
+      "durationMs": 16414.915,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 16855,
+        "usage.turn.output_tokens": 853,
+        "usage.turn.reasoning_output_tokens": 752,
+        "usage.turn.cached_input_tokens": 0,
+        "usage.turn.cache_write_input_tokens": 16853,
+        "usage.turn.cache_write_1h_input_tokens": 16853,
+        "usage.turn.provider_requests.0.input_tokens": 16855,
+        "usage.turn.provider_requests.0.cached_input_tokens": 0,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 16853,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 16853,
+        "usage.turn.provider_requests.0.output_tokens": 853,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 752,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 14279,
+        "usage.turn.provider_requests.0.gate_input_tokens": 9408,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-07c62470aab35482bbaf0dcd",
+      "attempt": 1,
+      "startedAt": "2026-12-23T09:52:46.644Z",
+      "durationMs": 5290.2383340000015,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 13111,
+        "usage.turn.output_tokens": 209,
+        "usage.turn.reasoning_output_tokens": 0,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 10013,
+        "usage.turn.cache_write_1h_input_tokens": 10013,
+        "usage.turn.provider_requests.0.input_tokens": 13111,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 10013,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 10013,
+        "usage.turn.provider_requests.0.output_tokens": 209,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 0,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 11500,
+        "usage.turn.provider_requests.0.gate_input_tokens": 7270,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    },
+    {
+      "mutantId": "m-08553d519001551c991bf619",
+      "attempt": 1,
+      "startedAt": "2026-12-23T09:52:52.122Z",
+      "durationMs": 6920.784457999995,
+      "exitCode": 0,
+      "outcome": "generated",
+      "tokens": {
+        "usage.turn.input_tokens": 16835,
+        "usage.turn.output_tokens": 324,
+        "usage.turn.reasoning_output_tokens": 215,
+        "usage.turn.cached_input_tokens": 3096,
+        "usage.turn.cache_write_input_tokens": 13737,
+        "usage.turn.cache_write_1h_input_tokens": 13737,
+        "usage.turn.provider_requests.0.input_tokens": 16835,
+        "usage.turn.provider_requests.0.cached_input_tokens": 3096,
+        "usage.turn.provider_requests.0.cache_write_input_tokens": 13737,
+        "usage.turn.provider_requests.0.cache_write_1h_input_tokens": 13737,
+        "usage.turn.provider_requests.0.output_tokens": 324,
+        "usage.turn.provider_requests.0.reasoning_output_tokens": 215,
+        "usage.turn.provider_requests.0.estimated_input_tokens": 14293,
+        "usage.turn.provider_requests.0.gate_input_tokens": 9418,
+        "usage.turn.provider_requests.0.raw_context_window_tokens": 1000000,
+        "usage.turn.provider_requests.0.effective_input_window_tokens": 938000,
+        "usage.turn.provider_requests.0.requested_output_tokens": 1500
+      }
+    }
+  ],
+  "survivorCyclesMs": [
+    20273.29258300001,
+    6509.481041999992,
+    10594.571791999988
+  ],
+  "survivors": [
+    {
+      "mutantId": "m-079a4dbb407fd28474a268ad",
+      "kind": "boolean-operand-removal",
+      "file": "boltons/urlutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 20273.29258300001
+    },
+    {
+      "mutantId": "m-07c62470aab35482bbaf0dcd",
+      "kind": "condition-negation",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 6509.481041999992
+    },
+    {
+      "mutantId": "m-08553d519001551c991bf619",
+      "kind": "boolean-operand-removal",
+      "file": "boltons/urlutils.py",
+      "resolution": "accepted",
+      "calls": 1,
+      "verifiedAttempts": 1,
+      "cycleMs": 10594.571791999988
+    },
+    {
+      "mutantId": "m-0afe74e80918b8b514c981a5",
+      "kind": "condition-negation",
+      "file": "boltons/urlutils.py",
+      "resolution": "call-cap",
+      "calls": 0,
+      "verifiedAttempts": 0,
+      "cycleMs": null
+    }
+  ],
+  "remeasure": {
+    "tests": [
+      {
+        "file": "tests/test_nightproof_079a4dbb407f.py",
+        "hash": "1c60ed988f4e37e21085ae4de1b4143769e9204068c6fe169f86d1aee9c40da4"
+      },
+      {
+        "file": "tests/test_nightproof_08553d519001.py",
+        "hash": "9b0df64cee16fa6e6e45c031aba3ac77c402d5262883eef0c5967ec40398df73"
+      }
+    ],
+    "durationMs": 12953.740541000006,
+    "results": [
+      {
+        "mutantId": "m-079a4dbb407fd28474a268ad",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_079a4dbb407f.py::test_to_text_without_scheme_does_not_insert_slash_before_relative_path",
+            "exceptionType": "AssertionError",
+            "message": "assert '//example.com/a/b' == '//example.coma/b'\n  \n  - //example.coma/b\n  + //example.com/a/b\n  ?              +"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4331.867583999978,
+        "id": "r-034feba4d65ee4663d134a2a",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-07c62470aab35482bbaf0dcd",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 2145.248958000011,
+        "id": "r-18eea36062013c0d2739707b",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-08553d519001551c991bf619",
+        "outcome": "killed",
+        "reason": "the same existing tests failed twice",
+        "killedBy": [
+          {
+            "testId": "tests/test_nightproof_08553d519001.py::test_navigate_network_path_reference_uses_dest_port",
+            "exceptionType": "AssertionError",
+            "message": "assert 9000 == 8080\n +  where 9000 = URL('http://newhost:9000/x').port"
+          }
+        ],
+        "executions": 2,
+        "durationMs": 4329.924499000015,
+        "id": "r-a5241a119d783484a7020b54",
+        "before": "survived"
+      },
+      {
+        "mutantId": "m-0afe74e80918b8b514c981a5",
+        "outcome": "survived",
+        "reason": "every existing test kept its outcome",
+        "killedBy": [],
+        "executions": 1,
+        "durationMs": 2146.6995000000024,
+        "id": "r-688981444692f5649a158cbd",
+        "before": "survived"
+      }
+    ],
+    "possiblyEquivalentExcluded": 0,
+    "before": {
+      "killed": 6,
+      "survived": 4,
+      "uncertain": 0,
+      "invalid": 0,
+      "timeouts": 0,
+      "detection": 0.6
+    },
+    "after": {
+      "killed": 8,
+      "survived": 2,
+      "uncertain": 0,
+      "invalid": 0,
+      "timeouts": 0,
+      "detection": 0.8
+    }
+  },
+  "waitingMs": 0
+}

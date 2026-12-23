@@ -1,0 +1,298 @@
+{
+  "runId": "demo-plug-001-more-itertools-b001",
+  "evidence": "real-third-party-target",
+  "completedAt": "2026-12-23T09:59:08.410Z",
+  "concurrency": 1,
+  "outcomes": {
+    "killed": 10,
+    "survived": 0,
+    "uncertain": 0,
+    "invalid": 0
+  },
+  "medianMs": 25256.095915999962,
+  "p90Ms": 25682.767125000013,
+  "survivalRate": 0,
+  "results": [
+    {
+      "mutantId": "m-d125f1fafd92b2f635f8e74b",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6], [7, 8, 9, 10]] != [[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]]\n\nFirst differing element 0:\n[1, 2, 3, 4, 5, 6]\n[1, 2, 3, 4, 5]\n\n- [[1, 2, 3, 4, 5, 6], [7, 8, 9, 10]]\n?                ---\n\n+ [[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]]\n?                    +++\n"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_large_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[], [], [], [], [1], [2]] != [[1], [2], [3], [4], [], []]\n\nFirst differing element 0:\n[]\n[1]\n\n- [[], [], [], [], [1], [2]]\n+ [[1], [2], [3], [4], [], []]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.divide",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.divide from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b001/work/existing-1-AvEEnU/more_itertools/more.py:2083 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24733.166916000016
+    },
+    {
+      "mutantId": "m-169d115995dcd7512039fc56",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3], [4, 5, 6], [7, 8, 9]] != [[1, 2, 3, 4], [5, 6, 7], [8, 9, 10]]\n\nFirst differing element 0:\n[1, 2, 3]\n[1, 2, 3, 4]\n\n- [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\n?              ---        ---\n\n+ [[1, 2, 3, 4], [5, 6, 7], [8, 9, 10]]\n?          +++        +++        ++++\n"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_large_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1], [2], [3], [], [], []] != [[1], [2], [3], [4], [], []]\n\nFirst differing element 3:\n[]\n[4]\n\n- [[1], [2], [3], [], [], []]\n?                     ----\n\n+ [[1], [2], [3], [4], [], []]\n?                 +++++\n"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.divide",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.divide from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b001/work/existing-1-7P4A5L/more_itertools/more.py:2083 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 24932.265833000012
+    },
+    {
+      "mutantId": "m-6932d68cf3436a591ef84167",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::DivideTest::test_basic",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[1, 2, 3, 4, 5, 6], [7, 8, 9, 10]] != [[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]]\n\nFirst differing element 0:\n[1, 2, 3, 4, 5, 6]\n[1, 2, 3, 4, 5]\n\n- [[1, 2, 3, 4, 5, 6], [7, 8, 9, 10]]\n?                ---\n\n+ [[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]]\n?                    +++\n"
+        },
+        {
+          "testId": "tests/test_more.py::DivideTest::test_large_n",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[], [], [], [], [1], [2]] != [[1], [2], [3], [4], [], []]\n\nFirst differing element 0:\n[]\n[1]\n\n- [[], [], [], [], [1], [2]]\n+ [[1], [2], [3], [4], [], []]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.divide",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.divide from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b001/work/existing-1-kbs1hu/more_itertools/more.py:2083 (7 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25182.09262500002
+    },
+    {
+      "mutantId": "m-d5de2bff583c794206cb4907",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_base_type",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['a', 'b']\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n'a'\n\n- []\n+ ['a', 'b']"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_generator",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [0, 1]\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n0\n\n- []\n+ [0, 1]"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_iterables",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [0, 1]\n\nSecond list contains 2 additional elements.\nFirst extra element 0:\n0\n\n- []\n+ [0, 1]"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_none",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [None] != []\n\nFirst list contains 1 additional elements.\nFirst extra element 0:\nNone\n\n- [None]\n+ []"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_single",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != [1]\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n1\n\n- []\n+ [1]\n?  +\n"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_strings",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [] != ['foo']\n\nSecond list contains 1 additional elements.\nFirst extra element 0:\n'foo'\n\n- []\n+ ['foo']"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.always_iterable",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.always_iterable from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b001/work/existing-1-m2mRTi/more_itertools/more.py:2134 (13 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25256.095915999962
+    },
+    {
+      "mutantId": "m-c6bfe1d0a467671c42ecd2b2",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_none",
+          "exceptionType": "TypeError",
+          "message": "'NoneType' object is not iterable"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.always_iterable",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.always_iterable from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b001/work/existing-1-H1K7YQ/more_itertools/more.py:2134 (13 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25198.410375999985
+    },
+    {
+      "mutantId": "m-5d8dfe5b7a5726c9e28d3afd",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_base_type",
+          "exceptionType": "TypeError",
+          "message": "isinstance() arg 2 must be a type, a tuple of types, or a union"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.always_iterable",
+          "exceptionType": "UnexpectedException",
+          "message": "<DocTest more_itertools.more.always_iterable from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b001/work/existing-1-bo8dBP/more_itertools/more.py:2134 (13 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25276.717208999966
+    },
+    {
+      "mutantId": "m-eb34ea00eb2fe506cf80f82c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_base_type",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [{'a': 1, 'b': 2}] != ['a', 'b']\n\nFirst differing element 0:\n{'a': 1, 'b': 2}\n'a'\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n'b'\n\n- [{'a': 1, 'b': 2}]\n+ ['a', 'b']"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_generator",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [<generator object TestAlwaysIterable.test[36 chars]350>] != [0, 1]\n\nFirst differing element 0:\n<generator object TestAlwaysIterable.test[35 chars]6350>\n0\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n1\n\n- [<generator object TestAlwaysIterable.test_generator.<locals>._gen at 0x109df6350>]\n+ [0, 1]"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_iterables",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[0, 1]] != [0, 1]\n\nFirst differing element 0:\n[0, 1]\n0\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n1\n\n- [[0, 1]]\n? -      -\n\n+ [0, 1]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.always_iterable",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.always_iterable from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b001/work/existing-1-rvfJiH/more_itertools/more.py:2134 (13 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25457.90745800006
+    },
+    {
+      "mutantId": "m-fff9ced92bd558c3cfedad4a",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_base_type",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [{'a': 1, 'b': 2}] != ['a', 'b']\n\nFirst differing element 0:\n{'a': 1, 'b': 2}\n'a'\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n'b'\n\n- [{'a': 1, 'b': 2}]\n+ ['a', 'b']"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_generator",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [<generator object TestAlwaysIterable.test[36 chars]350>] != [0, 1]\n\nFirst differing element 0:\n<generator object TestAlwaysIterable.test[35 chars]6350>\n0\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n1\n\n- [<generator object TestAlwaysIterable.test_generator.<locals>._gen at 0x10c5e6350>]\n+ [0, 1]"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_iterables",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[0, 1]] != [0, 1]\n\nFirst differing element 0:\n[0, 1]\n0\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n1\n\n- [[0, 1]]\n? -      -\n\n+ [0, 1]"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_strings",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['f', 'o', 'o'] != ['foo']\n\nFirst differing element 0:\n'f'\n'foo'\n\nFirst list contains 2 additional elements.\nFirst extra element 1:\n'o'\n\n- ['f', 'o', 'o']\n+ ['foo']"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.always_iterable",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.always_iterable from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b001/work/existing-1-5Ez0ZS/more_itertools/more.py:2134 (13 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25682.767125000013
+    },
+    {
+      "mutantId": "m-d9a0335e0e83b42ba1f0c04c",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_base_type",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['a', 'b'] != [{'a': 1, 'b': 2}]\n\nFirst differing element 0:\n'a'\n{'a': 1, 'b': 2}\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n'b'\n\n- ['a', 'b']\n+ [{'a': 1, 'b': 2}]"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_iterables",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [0, 1] != [[0, 1]]\n\nFirst differing element 0:\n0\n[0, 1]\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n1\n\n- [0, 1]\n+ [[0, 1]]\n? +      +\n"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_strings",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: ['f', 'o', 'o'] != ['foo']\n\nFirst differing element 0:\n'f'\n'foo'\n\nFirst list contains 2 additional elements.\nFirst extra element 1:\n'o'\n\n- ['f', 'o', 'o']\n+ ['foo']"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.always_iterable",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.always_iterable from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b001/work/existing-1-WEYsoV/more_itertools/more.py:2134 (13 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25321.595583000046
+    },
+    {
+      "mutantId": "m-994e97984b92db36c13923a4",
+      "outcome": "killed",
+      "reason": "the same existing tests failed twice",
+      "killedBy": [
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_base_type",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [{'a': 1, 'b': 2}] != ['a', 'b']\n\nFirst differing element 0:\n{'a': 1, 'b': 2}\n'a'\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n'b'\n\n- [{'a': 1, 'b': 2}]\n+ ['a', 'b']"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_generator",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [<generator object TestAlwaysIterable.test[36 chars]350>] != [0, 1]\n\nFirst differing element 0:\n<generator object TestAlwaysIterable.test[35 chars]a350>\n0\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n1\n\n- [<generator object TestAlwaysIterable.test_generator.<locals>._gen at 0x10c49a350>]\n+ [0, 1]"
+        },
+        {
+          "testId": "tests/test_more.py::TestAlwaysIterable::test_iterables",
+          "exceptionType": "AssertionError",
+          "message": "Lists differ: [[0, 1]] != [0, 1]\n\nFirst differing element 0:\n[0, 1]\n0\n\nSecond list contains 1 additional elements.\nFirst extra element 1:\n1\n\n- [[0, 1]]\n? -      -\n\n+ [0, 1]"
+        },
+        {
+          "testId": "more_itertools/more.py::more_itertools.more.always_iterable",
+          "exceptionType": "DocTestFailure",
+          "message": "<DocTest more_itertools.more.always_iterable from ~/Developer/nightproof-plug/.nightproof/runs/demo-plug-001-more-itertools-b001/work/existing-1-ekv0bC/more_itertools/more.py:2134 (13 examples)>"
+        }
+      ],
+      "executions": 2,
+      "durationMs": 25798.323957999935
+    }
+  ],
+  "verdicts": [],
+  "modelCalls": [],
+  "survivorCyclesMs": [],
+  "survivors": [],
+  "remeasure": null,
+  "waitingMs": 0
+}
