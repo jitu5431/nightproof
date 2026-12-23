@@ -8,6 +8,7 @@ import { exitCodeOf } from './campaign/supervisor.js';
 import { parseConfig } from './config.js';
 import { assertRunId, canonicalPath, readJson } from './evidence/files.js';
 import { sanitizeText } from './execution/process.js';
+import { EVIDENCE_USAGE, evidenceCommand } from './export/command.js';
 import { defaultSandbox } from './execution/sandbox.js';
 import { createLogger } from './logging.js';
 import { runTarget } from './orchestration/target.js';
@@ -34,6 +35,7 @@ export const USAGE = [
   '  project-conservative --safe-calls N <run>...    size it without overstating the work',
   '     --exclude-run ID    also leave out mutants which that run executed (repeatable)',
   CAMPAIGN_USAGE,
+  EVIDENCE_USAGE,
 ].join('\n');
 
 export async function targetCommand(args: string[], env: NodeJS.ProcessEnv): Promise<string> {
@@ -50,9 +52,18 @@ export async function targetCommand(args: string[], env: NodeJS.ProcessEnv): Pro
       'retry-preflight': { type: 'boolean' },
       'exclude-from': { type: 'string', multiple: true },
       start: { type: 'boolean' },
+      from: { type: 'string' },
+      to: { type: 'string' },
+      replace: { type: 'boolean' },
     },
   });
   const [command, first, second, ...rest] = positionals;
+  if (command === 'evidence') {
+    const { from, to, replace = false } = values;
+    const reply = await evidenceCommand(positionals.slice(1), { from, to, replace }, env);
+    if (reply === null) throw new Error(USAGE);
+    return reply;
+  }
   if (command === 'campaign') {
     const options = { start: values.start ?? false, excludeFrom: values['exclude-from'] ?? [] };
     const reply = await campaignCommand(positionals.slice(1), options, env);
